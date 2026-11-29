@@ -1,37 +1,37 @@
 import { MODULE_ID, log, sleep } from "../api/utils.mjs";
 import { canonicalUuid } from "../content-sources/policy.mjs";
 import { equal } from "../migrations/patches.mjs";
+import { importAutomationIndex } from "./imported-automation-index.mjs";
+import { GPS, automationBindings, builtInAutomation, hasExternalAutomation } from "./imported-automation-policy.mjs";
 
 const SETTING = "autoApplyImportedAutomation";
-const CPR = "chris-premades";
-const GPS = "gambits-premades";
 const REQUEST = "applyImportedAutomation";
-const RULES = "2014";
-
-// CAT replaces activities and effects. Only reviewed Classpack sources can opt in.
-const reviewed = new Map([
-  ["spell.Item.6EjLIIN4ug7eSp4P", ["shield", CPR]],
-  ["spell.Item.q0FYQJX9EBseJ9KN", ["magic-missile", CPR]],
-  ["spell.Item.GnufPimtOtp06irY", ["frost-fingers", CPR]],
-  ["spell.Item.Y7NbrJlvdfWKm57j", ["circle-of-power", CPR]],
-  ["extra-ability.Item.w7YF2HtdcugREsx4", ["gift-of-the-protectors", CPR]]
-]);
-const reviewedSources = [...new Set([...reviewed.values()].flatMap(entry => entry.slice(1)))];
+const indexedSources = [...new Set([...importAutomationIndex.values()].flatMap(entry => entry.sources))];
 const pending = new Map();
 const newSpellCaches = new WeakSet();
 
 function hasAutomationModules() {
   return game.modules.get("midi-qol")?.active && game.modules.get("cat")?.active
-    && reviewedSources.some(source => game.modules.get(source)?.active);
+    && indexedSources.some(source => game.modules.get(source)?.active);
 }
 
-function enabledSources(providers) {
+function enabledSources({ sources, gambitsSetting }) {
   const settings = game.settings.get("cat", "automationSources");
-  return providers.filter(source => game.modules.get(source)?.active && settings?.[source]?.enabled !== false);
+  return sources.filter(source => game.modules.get(source)?.active && settings?.[source]?.enabled !== false
+    && (source !== GPS || !gambitsSetting || game.settings.get(GPS, gambitsSetting)));
 }
 
 function provenance(item) {
   return canonicalUuid(item?._stats?.compendiumSource ?? item?.flags?.dnd5e?.sourceId ?? item?._stats?.duplicateSource);
+}
+
+function itemProvenance(item) {
+  const source = provenance(item);
+  if (source) return source;
+  const actorSource = provenance(item?.actor);
+  if (actorSource?.startsWith(`Compendium.${MODULE_ID}.`) && /\.Actor\.[^.]+$/.test(actorSource)) {
+    return actorSource + ".Item." + item.id;
+  }
 }
 
 function candidate(item) {
@@ -39,9 +39,7 @@ function candidate(item) {
     || !game.settings.get(MODULE_ID, SETTING)) return;
   if (item?.documentName !== "Item" || item.inCompendium || item.pack) return;
   const flags = item.flags;
-  if (flags.cat?.automation || flags.cat?.ignoreItem || flags["chris-premades"]?.info
-    || flags[GPS]?.gpsUuid || flags.dae?.macro?.command || flags["midi-qol"]?.onUseMacroName) return;
-  if (item.system.source?.rules !== RULES) return;
+  if (hasExternalAutomation(item) || flags.cat?.ignoreItem) return;
 
   const cachedFor = flags.dnd5e?.cachedFor;
   const cast = cachedFor ? item.system.linkedActivity : null;
@@ -49,19 +47,29 @@ function candidate(item) {
   if (cachedFor && (cast?.type !== "cast" || cast.relativeUUID !== cachedFor || !linkedUuid
     || linkedUuid !== canonicalUuid(item._stats?.compendiumSource))) return;
 
-  let source = provenance(item);
-  if (cast && !linkedUuid.startsWith("Compendium.")) source = provenance(fromUuidSync(linkedUuid));
+  let source = itemProvenance(item);
+  if (cast && !linkedUuid.startsWith("Compendium.")) source = itemProvenance(fromUuidSync(linkedUuid));
   const prefix = "Compendium." + MODULE_ID + ".";
   if (!source?.startsWith(prefix)) return;
-  const entry = reviewed.get(source.slice(prefix.length));
-  if (!entry || item.system.identifier !== entry[0]) return;
-  return { source, providers: enabledSources(entry.slice(1)), cast };
+  const entry = importAutomationIndex.get(source.slice(prefix.length));
+  if (!entry || item.system.identifier !== entry.identifier || item.system.source?.rules !== entry.rules) return;
+  return { source, rules: entry.rules, providers: enabledSources(entry), gambitsReplacesNative: entry.gambitsReplacesNative, cast };
 }
 
 function comparableEffects(effects, omitId) {
   return effects.filter(effect => effect._id !== omitId).map(effect => {
     const { _stats, ownership, ...data } = effect;
     return data;
+  });
+}
+
+function uniqueProvider(utils, item, rules, providers) {
+  const available = utils.getAvailableAutomations(item, { rules });
+  return providers.find(source => {
+    const matches = available.filter(automation => automation.source === source
+      && (automation.rules === rules || automation.rules === "all"));
+    return matches.length === 1 && (item.type !== "feat" || !matches[0].featType
+      || !item.system.type?.value || matches[0].featType === item.system.type.value);
   });
 }
 
@@ -76,16 +84,23 @@ async function apply(item) {
   if (match.cast && !enchantment) return;
   const data = item.toObject(), original = template.toObject();
   if (!equal(data.system.activities, original.system.activities)
-    || !equal(comparableEffects(data.effects, enchantmentId), comparableEffects(original.effects))) return;
+    || !equal(comparableEffects(data.effects, enchantmentId), comparableEffects(original.effects))
+    || !equal(automationBindings(data), automationBindings(original)) || hasExternalAutomation(original)) return;
+  const hasBuiltIn = builtInAutomation(original).length > 0;
+  const providers = match.providers.filter(source => source !== GPS || !hasBuiltIn || match.gambitsReplacesNative);
+  if (!providers.length) return;
 
-  // CPR and GPS register asynchronously after catReady. Keep CPR first while it loads.
+  // CAT builds its compendium indexes before notifying CPR and Gambits.
+  const registry = globalThis.cat.lib?.constants?.automations;
+  const startupDeadline = Date.now() + 60_000;
+  while (registry?.ready === false && Date.now() < startupDeadline) await sleep(100);
+
+  // Allow provider registration to finish after catReady, while keeping CPR first.
   const deadline = Date.now() + 2000;
   let provider;
   do {
-    const available = globalThis.cat?.utils?.automationUtils?.getAvailableAutomations(item, { rules: RULES }) ?? [];
-    provider = match.providers.find(source => available.some(automation =>
-      automation.source === source && automation.rules === RULES));
-    if (provider === match.providers[0]) break;
+    provider = uniqueProvider(globalThis.cat.utils.automationUtils, item, match.rules, providers);
+    if (provider === providers[0]) break;
     if (Date.now() >= deadline) break;
     await sleep(50);
   } while (true);
@@ -93,14 +108,16 @@ async function apply(item) {
   const utils = globalThis.cat?.utils?.automationUtils;
   const current = candidate(item);
   if (!current?.providers.includes(provider) || current.source !== match.source
-    || current.cast?.uuid !== match.cast?.uuid) return;
+    || current.rules !== match.rules || current.cast?.uuid !== match.cast?.uuid
+    || uniqueProvider(utils, item, current.rules, [provider]) !== provider) return;
   if (item.actor && item.actor.items.get(item.id) !== item) return;
   if (!item.actor && game.items.get(item.id) !== item) return;
   // A macro or another module could have edited the item while CAT registered.
   const latest = item.toObject();
-  if (!equal(latest.system.activities, data.system.activities) || !equal(latest.effects, data.effects)) return;
+  if (!equal(latest.system.activities, data.system.activities) || !equal(latest.effects, data.effects)
+    || !equal(automationBindings(latest), automationBindings(data))) return;
 
-  await utils.updateItem(item, { source: provider, rules: RULES });
+  await utils.updateItem(item, { source: provider, rules: match.rules });
   if (item.flags.cat?.automation?.source === provider) return provider;
 }
 
