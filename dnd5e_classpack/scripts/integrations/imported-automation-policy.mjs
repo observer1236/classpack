@@ -1,5 +1,10 @@
 export const CPR = "chris-premades";
 export const GPS = "gambits-premades";
+export const supportedRules = new Set(["2014", "2024"]);
+
+export function isPortent(item) {
+  return item.type === "feat" && item.system?.identifier === "portent";
+}
 
 export function hasExternalAutomation(item) {
   const flags = item.flags ?? {};

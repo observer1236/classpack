@@ -1,21 +1,22 @@
 import { MODULE_ID, log, sleep } from "../api/utils.mjs";
 import { canonicalUuid } from "../content-sources/policy.mjs";
 import { equal } from "../migrations/patches.mjs";
-import { importAutomationIndex } from "./imported-automation-index.mjs";
-import { GPS, automationBindings, builtInAutomation, hasExternalAutomation } from "./imported-automation-policy.mjs";
+import { gambitsOverrides } from "./imported-automation-gambits-overrides.mjs";
+import { CPR, GPS, automationBindings, builtInAutomation, hasExternalAutomation, isPortent, supportedRules } from "./imported-automation-policy.mjs";
 
 const SETTING = "autoApplyImportedAutomation";
 const REQUEST = "applyImportedAutomation";
-const indexedSources = [...new Set([...importAutomationIndex.values()].flatMap(entry => entry.sources))];
+const sources = [CPR, GPS];
 const pending = new Map();
 const newSpellCaches = new WeakSet();
+let registrationDeadline = 0;
 
 function hasAutomationModules() {
   return game.modules.get("midi-qol")?.active && game.modules.get("cat")?.active
-    && indexedSources.some(source => game.modules.get(source)?.active);
+    && sources.some(source => game.modules.get(source)?.active);
 }
 
-function enabledSources({ sources, gambitsSetting }) {
+function enabledSources(gambitsSetting) {
   const settings = game.settings.get("cat", "automationSources");
   return sources.filter(source => game.modules.get(source)?.active && settings?.[source]?.enabled !== false
     && (source !== GPS || !gambitsSetting || game.settings.get(GPS, gambitsSetting)));
@@ -39,7 +40,10 @@ function candidate(item) {
     || !game.settings.get(MODULE_ID, SETTING)) return;
   if (item?.documentName !== "Item" || item.inCompendium || item.pack) return;
   const flags = item.flags;
-  if (hasExternalAutomation(item) || flags.cat?.ignoreItem) return;
+  const { identifier, source: itemSource } = item.system;
+  const rules = itemSource?.rules;
+  if (!identifier || !supportedRules.has(rules) || isPortent(item)
+    || hasExternalAutomation(item) || flags.cat?.ignoreItem) return;
 
   const cachedFor = flags.dnd5e?.cachedFor;
   const cast = cachedFor ? item.system.linkedActivity : null;
@@ -51,9 +55,9 @@ function candidate(item) {
   if (cast && !linkedUuid.startsWith("Compendium.")) source = itemProvenance(fromUuidSync(linkedUuid));
   const prefix = "Compendium." + MODULE_ID + ".";
   if (!source?.startsWith(prefix)) return;
-  const entry = importAutomationIndex.get(source.slice(prefix.length));
-  if (!entry || item.system.identifier !== entry.identifier || item.system.source?.rules !== entry.rules) return;
-  return { source, rules: entry.rules, providers: enabledSources(entry), gambitsReplacesNative: entry.gambitsReplacesNative, cast };
+  const override = gambitsOverrides.get(source.slice(prefix.length));
+  const gambitsOverride = override?.identifier === identifier && override.rules === rules ? override : null;
+  return { source, rules, providers: enabledSources(gambitsOverride?.setting), gambitsOverride, cast };
 }
 
 function comparableEffects(effects, omitId) {
@@ -77,7 +81,9 @@ async function apply(item) {
   const match = candidate(item);
   if (!match?.providers.length) return;
   const template = await fromUuid(match.source);
-  if (template?.type !== item.type) return;
+  if (template?.documentName !== "Item" || template.type !== item.type || template.flags.cat?.ignoreItem
+    || template.system.identifier !== item.system.identifier || template.system.source?.rules !== match.rules
+    || (item.type === "feat" && template.system.type?.value !== item.system.type?.value)) return;
 
   const enchantmentId = match.cast?.constructor.ENCHANTMENT_ID;
   const enchantment = enchantmentId ? item.effects.get(enchantmentId) : null;
@@ -87,7 +93,7 @@ async function apply(item) {
     || !equal(comparableEffects(data.effects, enchantmentId), comparableEffects(original.effects))
     || !equal(automationBindings(data), automationBindings(original)) || hasExternalAutomation(original)) return;
   const hasBuiltIn = builtInAutomation(original).length > 0;
-  const providers = match.providers.filter(source => source !== GPS || !hasBuiltIn || match.gambitsReplacesNative);
+  const providers = match.providers.filter(source => source !== GPS || !hasBuiltIn || match.gambitsOverride);
   if (!providers.length) return;
 
   // CAT builds its compendium indexes before notifying CPR and Gambits.
@@ -95,8 +101,8 @@ async function apply(item) {
   const startupDeadline = Date.now() + 60_000;
   while (registry?.ready === false && Date.now() < startupDeadline) await sleep(100);
 
-  // Allow provider registration to finish after catReady, while keeping CPR first.
-  const deadline = Date.now() + 2000;
+  // CPR and Gambits may still be registering their packs when CAT becomes ready.
+  const deadline = registrationDeadline || Date.now() + 2000;
   let provider;
   do {
     provider = uniqueProvider(globalThis.cat.utils.automationUtils, item, match.rules, providers);
@@ -165,6 +171,12 @@ export function registerImportedAutomation() {
     config: true,
     type: Boolean,
     default: false
+  });
+
+  const waitForProviders = () => { registrationDeadline = Date.now() + 2000; };
+  Hooks.once("catReady", waitForProviders);
+  Hooks.on("updateSetting", setting => {
+    if (setting.key === "cat.automationSources") waitForProviders();
   });
 
   const onCreate = item => {
