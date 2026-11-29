@@ -20,6 +20,7 @@
 import { canUpdateToken, firstOwner, log, MODULE_ID, SOCKET_NAME, registerHandlebarsHelpers, resolveOriginPoint, resolveToken, resolveUserId, toSocketSafeOptions } from "./api/utils.mjs";
 import { ClasspackDialogApp } from "./api/dialog-app.mjs";
 import { isCPRIntegrationEnabled, registerCPRIntegration } from "./integrations/cpr.mjs";
+import { registerImportedAutomation, installImportedSpellUse, prepareImportedItem } from "./integrations/imported-automation.mjs";
 import { ClasspackCrosshairs } from "./api/crosshairs.mjs";
 import { ClasspackTeleport } from "./api/teleport.mjs";
 import { createDialogUtils } from "./api/dialog-utils.mjs";
@@ -46,6 +47,7 @@ import { registerChannelDivinity } from "./channel-divinity.mjs";
 
 const api = {
   createActorItems,
+  prepareImportedItem,
   addFavorite,
   removeFavorite,
   hideActivity,
@@ -196,6 +198,7 @@ api.lucky2014 = registerLucky2014(api);
 
 Hooks.once("init", () => {
   registerMigrationSettings();
+  registerImportedAutomation();
   api.lucky2014.registerSettings();
   api.rollInterventions.installEffectFilter();
   registerHandlebarsHelpers();
@@ -231,6 +234,7 @@ Hooks.once("socketlib.ready", () => {
 Hooks.once("ready", () => {
   api.compatibility = checkCompatibility();
   installActivityVisibility();
+  installImportedSpellUse();
   api.rollDisplay.install();
   installSpellAdvancementRules();
   registerCantripFormulas();

@@ -7,6 +7,7 @@ import { ClasspackDialogApp } from "./dialog-app.mjs";
 import { createActorItemsOnGM, addFavoriteOnGM, removeFavoriteOnGM } from "./actor-items.mjs";
 import { hideActivityOnGM } from "./activity-visibility.mjs";
 import { cprSocketFunctions } from "../integrations/cpr.mjs";
+import { applyImportedAutomationOnGM } from "../integrations/imported-automation.mjs";
 
 /* -------------------------------------------------------------------------- *
  *  Local API + socket functions
@@ -14,6 +15,7 @@ import { cprSocketFunctions } from "../integrations/cpr.mjs";
 
 const socketFunctions = {
   ...cprSocketFunctions,
+  applyImportedAutomation: applyImportedAutomationOnGM,
   createActorItems: createActorItemsOnGM,
   addFavorite: addFavoriteOnGM,
   removeFavorite: removeFavoriteOnGM,
