@@ -13,16 +13,16 @@ const reviewed = new Map([
   ["spell.Item.6EjLIIN4ug7eSp4P", ["shield", CPR]],
   ["spell.Item.q0FYQJX9EBseJ9KN", ["magic-missile", CPR]],
   ["spell.Item.GnufPimtOtp06irY", ["frost-fingers", CPR]],
-  ["spell.Item.EPA95aL0TTwT4WCb", ["intellect-fortress", GPS]],
-  ["spell.Item.Y7NbrJlvdfWKm57j", ["circle-of-power", CPR, GPS]],
+  ["spell.Item.Y7NbrJlvdfWKm57j", ["circle-of-power", CPR]],
   ["extra-ability.Item.w7YF2HtdcugREsx4", ["gift-of-the-protectors", CPR]]
 ]);
+const reviewedSources = [...new Set([...reviewed.values()].flatMap(entry => entry.slice(1)))];
 const pending = new Map();
 const newSpellCaches = new WeakSet();
 
 function hasAutomationModules() {
   return game.modules.get("midi-qol")?.active && game.modules.get("cat")?.active
-    && (game.modules.get(CPR)?.active || game.modules.get(GPS)?.active);
+    && reviewedSources.some(source => game.modules.get(source)?.active);
 }
 
 function enabledSources(providers) {
