@@ -3,7 +3,112 @@
   "name": "重甲大师 Heavy Armor Master",
   "type": "feat",
   "img": "icons/equipment/chest/breastplate-helmet-metal.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "重甲大师 Heavy Armor Master",
+      "img": "icons/equipment/chest/breastplate-helmet-metal.webp",
+      "system": {
+        "magical": false,
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.feats-all.Item.NNZtbgPBPfGsCUOB",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [
+          {
+            "key": "system.traits.dm.amount.bludgeoning",
+            "type": "subtract",
+            "value": 3,
+            "phase": "initial",
+            "_id": "BpXVYP7KpFUc5oWo",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          },
+          {
+            "key": "system.traits.dm.amount.piercing",
+            "type": "subtract",
+            "value": 3,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null,
+            "_id": "ZfOkrTHO1bEXrsvE"
+          },
+          {
+            "key": "system.traits.dm.amount.slashing",
+            "type": "subtract",
+            "value": 3,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null,
+            "_id": "Vbl3usdfI0gF6PvC"
+          },
+          {
+            "key": "system.traits.dm.bypasses",
+            "type": "add",
+            "value": "mgc",
+            "phase": "initial",
+            "_id": "QamIPncQHXaKBUf9",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
+        "conditions": "{\"k\":\"attributes.ac.equippedArmor.system.type.value\",\"o\":\"exact\",\"v\":\"heavy\"}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "_id": "YSPvHi7DdpILFPTm",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": "Compendium.dnd5e_classpack.feats-all.Item.NNZtbgPBPfGsCUOB",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796062158853,
+        "modifiedTime": 1796062404451,
+        "lastModifiedBy": "dvg25zW2MvzsvMOU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!NNZtbgPBPfGsCUOB.YSPvHi7DdpILFPTm"
+    }
+  ],
   "folder": "qiJofEGkS1454LSL",
   "sort": 2200000,
   "flags": {
@@ -29,7 +134,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>你可以用护甲偏斜大多数致命的攻击。你获得下列增益：</p>\n<ul><li>你的力量加1，上限为20。</li> <li>你着装重甲时，非魔法攻击对你造成的钝击、穿刺、挥砍伤害减少３点。</li></ul>",
+      "value": "<p>你可以用护甲偏斜大多数致命的攻击。你获得下列增益：</p><ul><li><p>你的力量加1，上限为20。</p></li><li><p>你着装重甲时，非魔法攻击对你造成的钝击、穿刺、挥砍伤害减少３点。</p></li></ul>",
       "chat": ""
     },
     "source": {

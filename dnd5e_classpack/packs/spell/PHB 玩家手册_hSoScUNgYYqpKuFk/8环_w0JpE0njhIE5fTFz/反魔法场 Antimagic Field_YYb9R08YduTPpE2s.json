@@ -55,7 +55,7 @@
     "target": {
       "affects": {
         "choice": false,
-        "type": ""
+        "type": "self"
       },
       "template": {
         "units": "ft",
@@ -88,8 +88,7 @@
       "vocal",
       "somatic",
       "material",
-      "concentration",
-      "mgc"
+      "concentration"
     ],
     "activities": {
       "dnd5eactivity000": {
@@ -201,7 +200,14 @@
         },
         "otherActivityId": "none",
         "img": null,
-        "behaviors": [],
+        "behaviors": [
+          {
+            "type": "antimagic",
+            "_id": "6yjcFBSwPUCtvr6Z",
+            "config": {},
+            "level": {}
+          }
+        ],
         "flags": {},
         "visibility": {
           "level": {},

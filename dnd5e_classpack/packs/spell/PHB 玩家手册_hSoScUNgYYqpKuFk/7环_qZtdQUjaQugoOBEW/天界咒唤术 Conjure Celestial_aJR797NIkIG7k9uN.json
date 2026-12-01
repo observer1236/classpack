@@ -153,7 +153,7 @@
           "proficiency": false,
           "saves": false,
           "ability": "",
-          "disposition": false
+          "disposition": true
         },
         "profiles": [
           {
@@ -246,12 +246,15 @@
         "behaviors": [],
         "flags": {},
         "visibility": {
-          "level": {},
+          "level": {
+            "min": null,
+            "max": null
+          },
           "requireAttunement": false,
           "requireIdentification": false,
           "requireMagic": false
         },
-        "otherActivityId": null,
+        "otherActivityId": "",
         "regionBehavior": {
           "enabled": false,
           "dispositionFilter": -1,
@@ -274,7 +277,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "friendlySummon": false
+        "friendlySummon": false,
+        "tempHP": ""
       }
     },
     "identifier": "conjure-celestial",
