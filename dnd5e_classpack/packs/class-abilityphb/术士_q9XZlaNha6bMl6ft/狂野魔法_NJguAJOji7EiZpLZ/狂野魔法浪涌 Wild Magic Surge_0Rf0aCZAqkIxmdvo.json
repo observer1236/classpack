@@ -462,6 +462,48 @@
           "override": true
         }
       },
+      "wmAct00000000045": {
+        "_id": "wmAct00000000045",
+        "type": "cast",
+        "name": "浮空术",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.GNvrHluGdgqD06wZ",
+          "level": 2,
+          "spellbook": false,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ]
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "self"
+          },
+          "override": true
+        }
+      },
       "wmAct00000000063": {
         "_id": "wmAct00000000063",
         "type": "cast",

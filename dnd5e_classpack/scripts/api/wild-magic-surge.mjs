@@ -150,7 +150,7 @@ async function applyResult(result, { feature, token, userId }) {
     case "missile":
       return surgeMagicMissile(feature, token, creaturesWithin(token, 120), userId);
     case "note":
-      return surgeMessage(feature, "<p>"+automation.text+"</p>");
+      return surgeMessage(feature, `<p>${automation.text ?? result.description}</p>`, automation.formula);
     case "spellSlot":
       return recoverSpellSlot(caster);
     case "teleport": {
