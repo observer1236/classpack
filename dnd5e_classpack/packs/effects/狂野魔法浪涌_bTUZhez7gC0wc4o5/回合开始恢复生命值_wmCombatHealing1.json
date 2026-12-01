@@ -1,15 +1,15 @@
 {
-  "_id": "wmBlindingGlow01",
-  "name": "狂野魔法浪涌：耀眼光芒",
+  "_id": "wmCombatHealing1",
+  "name": "回合开始恢复生命值",
   "type": "base",
-  "img": "icons/magic/light/explosion-star-glow-blue-purple.webp",
+  "img": "icons/magic/life/heart-cross-strong-purple-orange.webp",
   "system": {
     "changes": [
       {
-        "_id": "wmGlowLight00001",
-        "key": "token.light.bright",
-        "type": "upgrade",
-        "value": 30,
+        "_id": "wmHealChange0001",
+        "key": "flags.midi-qol.OverTime",
+        "type": "add",
+        "value": "turn=start, label=狂野魔法浪涌, rollType=damage, damageRoll=5, damageType=healing, allowIncapacitated=true",
         "phase": "initial",
         "priority": 20,
         "conditions": "{}",
@@ -37,22 +37,19 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "<p>散发半径 30 尺的明亮光照。其他生物在 5 尺内结束回合时目盲。</p>",
+  "description": "",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
       "specialDuration": []
-    },
-    "dnd5e_classpack": {
-      "wildMagicSurgeTurnEffect": "light"
     }
   },
-  "_key": "!effects!wmBlindingGlow01"
+  "_key": "!effects!wmCombatHealing1"
 }

@@ -1,15 +1,15 @@
 {
-  "_id": "wmExtra000000051",
-  "name": "狂野魔法浪涌：鬼灵盾牌",
+  "_id": "wmSpellMaxDmg001",
+  "name": "下一个法术伤害取满",
   "type": "base",
-  "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-blue.webp",
+  "img": "icons/magic/lightning/bolt-strike-blue.webp",
   "system": {
     "changes": [
       {
-        "_id": "wmRule0000000051",
-        "key": "system.attributes.ac.bonus",
-        "type": "add",
-        "value": 2,
+        "_id": "wmMaxDmgChange01",
+        "key": "flags.midi-qol.onUseMacroName",
+        "type": "custom",
+        "value": "ItemMacro,postDamageRoll",
         "phase": "initial",
         "priority": 20,
         "conditions": "{}",
@@ -37,13 +37,13 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "<p>AC +2，并免疫魔法飞弹造成的伤害。</p>",
+  "description": "",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
@@ -51,8 +51,8 @@
       "specialDuration": []
     },
     "dnd5e_classpack": {
-      "wildMagicSurgeShield": true
+      "wildMagicSurgeExpires": "damage"
     }
   },
-  "_key": "!effects!wmExtra000000051"
+  "_key": "!effects!wmSpellMaxDmg001"
 }

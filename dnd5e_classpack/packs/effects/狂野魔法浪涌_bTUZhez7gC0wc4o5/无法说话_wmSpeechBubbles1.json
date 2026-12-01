@@ -1,16 +1,19 @@
 {
-  "_id": "wmExtra000000031",
-  "name": "狂野魔法浪涌：遁入星界",
+  "_id": "wmSpeechBubbles1",
+  "name": "无法说话",
   "type": "base",
-  "img": "icons/svg/d20-black.svg",
+  "img": "systems/dnd5e/icons/svg/statuses/silenced.svg",
   "system": {
     "changes": [
       {
-        "key": "flags.midi-qol.neverTarget",
-        "type": "custom",
-        "value": "1",
+        "_id": "wmSilenceChange1",
+        "key": "flags.midi-qol.fail.spell.vocal",
+        "type": "add",
+        "value": 1,
         "phase": "initial",
-        "priority": 20
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
       }
     ],
     "origin": {
@@ -29,18 +32,20 @@
   "disabled": false,
   "start": null,
   "duration": {
-    "value": null,
+    "value": 60,
     "units": "seconds",
-    "expiry": null,
+    "expiry": "turnStart",
     "expired": false
   },
-  "description": "<p>施法者遁入星界，在下一次自身回合结束后返回。原位被占据时，返回附近的空位。</p>",
+  "description": "",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
-  "statuses": [],
+  "statuses": [
+    "silenced"
+  ],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
@@ -48,5 +53,5 @@
       "specialDuration": []
     }
   },
-  "_key": "!effects!wmExtra000000031"
+  "_key": "!effects!wmSpeechBubbles1"
 }

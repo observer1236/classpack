@@ -1,21 +1,10 @@
 {
-  "_id": "wmCombatHealing1",
-  "name": "狂野魔法浪涌：回合开始恢复生命值",
+  "_id": "wmExtra000000025",
+  "name": "第三只眼",
   "type": "base",
-  "img": "icons/magic/life/heart-cross-strong-purple-orange.webp",
+  "img": "icons/creatures/eyes/humanoid-single-blue.webp",
   "system": {
-    "changes": [
-      {
-        "_id": "wmHealChange0001",
-        "key": "flags.midi-qol.OverTime",
-        "type": "add",
-        "value": "turn=start, label=狂野魔法浪涌, rollType=damage, damageRoll=5, damageType=healing, allowIncapacitated=true",
-        "phase": "initial",
-        "priority": 20,
-        "conditions": "{}",
-        "replacement": ""
-      }
-    ],
+    "changes": [],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -37,13 +26,13 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "",
+  "description": "<p>依赖视觉的感知（察觉）检定具有优势。进行该检定时选择优势。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
@@ -51,5 +40,5 @@
       "specialDuration": []
     }
   },
-  "_key": "!effects!wmCombatHealing1"
+  "_key": "!effects!wmExtra000000025"
 }

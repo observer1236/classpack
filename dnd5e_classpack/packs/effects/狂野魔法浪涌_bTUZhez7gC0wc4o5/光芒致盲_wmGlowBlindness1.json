@@ -1,8 +1,8 @@
 {
-  "_id": "wmTurnReroll0001",
-  "name": "狂野魔法浪涌：回合开始重掷",
+  "_id": "wmGlowBlindness1",
+  "name": "光芒致盲",
   "type": "base",
-  "img": "icons/svg/d20-black.svg",
+  "img": "systems/dnd5e/icons/svg/statuses/blinded.svg",
   "system": {
     "changes": [],
     "origin": {
@@ -21,18 +21,20 @@
   "disabled": false,
   "start": null,
   "duration": {
-    "value": 60,
+    "value": null,
     "units": "seconds",
-    "expiry": "turnStart",
+    "expiry": "targetEnd",
     "expired": false
   },
-  "description": "<p>在接下来 1 分钟内，每个自己回合开始时重掷浪涌表，排除 1–2。</p>",
+  "description": "<p>目盲持续至你下一个回合结束。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
-  "statuses": [],
+  "statuses": [
+    "blinded"
+  ],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
@@ -40,8 +42,8 @@
       "specialDuration": []
     },
     "dnd5e_classpack": {
-      "wildMagicSurgeTurnEffect": "reroll"
+      "wildMagicSurgeTurnEffect": "blind"
     }
   },
-  "_key": "!effects!wmTurnReroll0001"
+  "_key": "!effects!wmGlowBlindness1"
 }

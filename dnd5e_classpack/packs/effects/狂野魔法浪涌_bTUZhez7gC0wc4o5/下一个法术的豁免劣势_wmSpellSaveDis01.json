@@ -1,15 +1,15 @@
 {
-  "_id": "wmSpeechBubbles1",
-  "name": "狂野魔法浪涌：无法说话",
+  "_id": "wmSpellSaveDis01",
+  "name": "下一个法术的豁免劣势",
   "type": "base",
-  "img": "systems/dnd5e/icons/svg/statuses/silenced.svg",
+  "img": "icons/magic/control/debuff-energy-hold-yellow.webp",
   "system": {
     "changes": [
       {
-        "_id": "wmSilenceChange1",
-        "key": "flags.midi-qol.fail.spell.vocal",
+        "_id": "wmSaveDisChange1",
+        "key": "flags.midi-qol.grants.disadvantage.save.all",
         "type": "add",
-        "value": 1,
+        "value": "workflow?.item?.type === \"spell\"",
         "phase": "initial",
         "priority": 20,
         "conditions": "{}",
@@ -41,17 +41,18 @@
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
-  "statuses": [
-    "silenced"
-  ],
+  "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
       "specialDuration": []
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurgeExpires": "save"
     }
   },
-  "_key": "!effects!wmSpeechBubbles1"
+  "_key": "!effects!wmSpellSaveDis01"
 }

@@ -1,21 +1,10 @@
 {
-  "_id": "wmExtra000000023",
-  "name": "狂野魔法浪涌：蓝色皮肤",
+  "_id": "wmSummonClock001",
+  "name": "临时召唤",
   "type": "base",
   "img": "icons/svg/d20-black.svg",
   "system": {
-    "changes": [
-      {
-        "_id": "wmRule0000000023",
-        "key": "token.texture.tint",
-        "type": "override",
-        "value": "#8ebaff",
-        "phase": "initial",
-        "priority": 20,
-        "conditions": "{}",
-        "replacement": ""
-      }
-    ],
+    "changes": [],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -32,27 +21,24 @@
   "disabled": false,
   "start": null,
   "duration": {
-    "value": null,
+    "value": 60,
     "units": "seconds",
     "expiry": null,
     "expired": false
   },
-  "description": "<p>皮肤变蓝。效果持续到受到移除诅咒。</p>",
+  "description": "<p>持续 1 分钟，效果到期时移除对应的召唤 Token。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
-      "stackable": "noneName",
+      "stackable": "multi",
       "specialDuration": []
-    },
-    "dnd5e_classpack": {
-      "wildMagicSurgeCurse": true
     }
   },
-  "_key": "!effects!wmExtra000000023"
+  "_key": "!effects!wmSummonClock001"
 }

@@ -1,8 +1,8 @@
 {
-  "_id": "wmExtra000000025",
-  "name": "狂野魔法浪涌：第三只眼",
+  "_id": "wmInvisibility01",
+  "name": "隐形",
   "type": "base",
-  "img": "icons/creatures/eyes/humanoid-single-blue.webp",
+  "img": "systems/dnd5e/icons/svg/statuses/invisible.svg",
   "system": {
     "changes": [],
     "origin": {
@@ -26,19 +26,24 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "<p>依赖视觉的感知（察觉）检定具有优势。进行该检定时选择优势。</p>",
+  "description": "",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
-  "statuses": [],
+  "statuses": [
+    "invisible"
+  ],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
-      "specialDuration": []
+      "specialDuration": [
+        "1Attack",
+        "1Spell"
+      ]
     }
   },
-  "_key": "!effects!wmExtra000000025"
+  "_key": "!effects!wmInvisibility01"
 }

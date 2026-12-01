@@ -1,21 +1,10 @@
 {
-  "_id": "wmSizeIncrease01",
-  "name": "狂野魔法浪涌：体型变大",
+  "_id": "wmNearestFear001",
+  "name": "因最近生物而恐慌",
   "type": "base",
-  "img": "icons/magic/control/buff-strength-muscle-damage.webp",
+  "img": "systems/dnd5e/icons/svg/statuses/frightened.svg",
   "system": {
-    "changes": [
-      {
-        "_id": "wmSizeUpChange01",
-        "key": "system.traits.size",
-        "type": "add",
-        "value": "+1",
-        "phase": "initial",
-        "priority": 20,
-        "conditions": "{}",
-        "replacement": ""
-      }
-    ],
+    "changes": [],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -32,18 +21,20 @@
   "disabled": false,
   "start": null,
   "duration": {
-    "value": 60,
+    "value": null,
     "units": "seconds",
-    "expiry": "turnStart",
+    "expiry": "targetEnd",
     "expired": false
   },
-  "description": "",
+  "description": "<p>受到恐慌，直到你的下一回合结束。恐慌来源：</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
-  "statuses": [],
+  "statuses": [
+    "frightened"
+  ],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
@@ -51,5 +42,5 @@
       "specialDuration": []
     }
   },
-  "_key": "!effects!wmSizeIncrease01"
+  "_key": "!effects!wmNearestFear001"
 }

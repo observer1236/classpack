@@ -1,10 +1,21 @@
 {
-  "_id": "wmExtra000000027",
-  "name": "狂野魔法浪涌：迅捷施法",
+  "_id": "wmExtra000000023",
+  "name": "蓝色皮肤",
   "type": "base",
   "img": "icons/svg/d20-black.svg",
   "system": {
-    "changes": [],
+    "changes": [
+      {
+        "_id": "wmRule0000000023",
+        "key": "token.texture.tint",
+        "type": "override",
+        "value": "#8ebaff",
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      }
+    ],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -21,24 +32,27 @@
   "disabled": false,
   "start": null,
   "duration": {
-    "value": 60,
+    "value": null,
     "units": "seconds",
-    "expiry": "turnStart",
+    "expiry": null,
     "expired": false
   },
-  "description": "<p>你可以把原本需要一个动作施放的法术改为一个附赠动作施放。请按正常法术位和 2014 年附赠动作施法规则处理。</p>",
+  "description": "<p>皮肤变蓝。效果持续到受到移除诅咒。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
       "specialDuration": []
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurgeCurse": true
     }
   },
-  "_key": "!effects!wmExtra000000027"
+  "_key": "!effects!wmExtra000000023"
 }

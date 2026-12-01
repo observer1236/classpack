@@ -1,10 +1,21 @@
 {
-  "_id": "wmRandomPoison01",
-  "name": "狂野魔法浪涌：中毒",
+  "_id": "wmPiercingVuln01",
+  "name": "穿刺易伤",
   "type": "base",
-  "img": "systems/dnd5e/icons/svg/statuses/poisoned.svg",
+  "img": "icons/skills/melee/strike-sword-stabbed-brown.webp",
   "system": {
-    "changes": [],
+    "changes": [
+      {
+        "_id": "wmPierceChange01",
+        "key": "system.traits.dv.value",
+        "type": "add",
+        "value": "piercing",
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      }
+    ],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -21,8 +32,8 @@
   "disabled": false,
   "start": null,
   "duration": {
-    "value": 1,
-    "units": "hours",
+    "value": 60,
+    "units": "seconds",
     "expiry": "turnStart",
     "expired": false
   },
@@ -30,11 +41,9 @@
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
-  "statuses": [
-    "poisoned"
-  ],
+  "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
@@ -42,5 +51,5 @@
       "specialDuration": []
     }
   },
-  "_key": "!effects!wmRandomPoison01"
+  "_key": "!effects!wmPiercingVuln01"
 }

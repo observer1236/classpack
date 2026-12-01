@@ -1,21 +1,10 @@
 {
-  "_id": "wmSpellSaveDis01",
-  "name": "狂野魔法浪涌：下一个法术的豁免劣势",
+  "_id": "wmTurnReroll0001",
+  "name": "回合开始重掷",
   "type": "base",
-  "img": "icons/magic/control/debuff-energy-hold-yellow.webp",
+  "img": "icons/svg/d20-black.svg",
   "system": {
-    "changes": [
-      {
-        "_id": "wmSaveDisChange1",
-        "key": "flags.midi-qol.grants.disadvantage.save.all",
-        "type": "add",
-        "value": "workflow?.item?.type === \"spell\"",
-        "phase": "initial",
-        "priority": 20,
-        "conditions": "{}",
-        "replacement": ""
-      }
-    ],
+    "changes": [],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -37,13 +26,13 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "",
+  "description": "<p>在接下来 1 分钟内，每个自己回合开始时重掷浪涌表，排除 1–2。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
@@ -51,8 +40,8 @@
       "specialDuration": []
     },
     "dnd5e_classpack": {
-      "wildMagicSurgeExpires": "save"
+      "wildMagicSurgeTurnEffect": "reroll"
     }
   },
-  "_key": "!effects!wmSpellSaveDis01"
+  "_key": "!effects!wmTurnReroll0001"
 }

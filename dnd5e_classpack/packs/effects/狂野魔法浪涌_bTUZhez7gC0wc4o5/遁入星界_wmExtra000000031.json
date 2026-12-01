@@ -1,10 +1,18 @@
 {
-  "_id": "wmSummonClock001",
-  "name": "狂野魔法浪涌：临时召唤",
+  "_id": "wmExtra000000031",
+  "name": "遁入星界",
   "type": "base",
   "img": "icons/svg/d20-black.svg",
   "system": {
-    "changes": [],
+    "changes": [
+      {
+        "key": "flags.midi-qol.neverTarget",
+        "type": "custom",
+        "value": "1",
+        "phase": "initial",
+        "priority": 20
+      }
+    ],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -21,24 +29,24 @@
   "disabled": false,
   "start": null,
   "duration": {
-    "value": 60,
+    "value": null,
     "units": "seconds",
     "expiry": null,
     "expired": false
   },
-  "description": "<p>持续 1 分钟，效果到期时移除对应的召唤 Token。</p>",
+  "description": "<p>施法者遁入星界，在下一次自身回合结束后返回。原位被占据时，返回附近的空位。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
-      "stackable": "multi",
+      "stackable": "noneName",
       "specialDuration": []
     }
   },
-  "_key": "!effects!wmSummonClock001"
+  "_key": "!effects!wmExtra000000031"
 }

@@ -1,15 +1,15 @@
 {
-  "_id": "wmPiercingVuln01",
-  "name": "狂野魔法浪涌：穿刺易伤",
+  "_id": "wmExtra000000051",
+  "name": "鬼灵盾牌",
   "type": "base",
-  "img": "icons/skills/melee/strike-sword-stabbed-brown.webp",
+  "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-blue.webp",
   "system": {
     "changes": [
       {
-        "_id": "wmPierceChange01",
-        "key": "system.traits.dv.value",
+        "_id": "wmRule0000000051",
+        "key": "system.attributes.ac.bonus",
         "type": "add",
-        "value": "piercing",
+        "value": 2,
         "phase": "initial",
         "priority": 20,
         "conditions": "{}",
@@ -37,19 +37,22 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "",
+  "description": "<p>AC +2，并免疫魔法飞弹造成的伤害。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
       "specialDuration": []
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurgeShield": true
     }
   },
-  "_key": "!effects!wmPiercingVuln01"
+  "_key": "!effects!wmExtra000000051"
 }

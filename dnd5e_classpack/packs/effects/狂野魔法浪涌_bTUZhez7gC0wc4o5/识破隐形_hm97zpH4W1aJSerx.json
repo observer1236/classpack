@@ -7,9 +7,12 @@
   "system": {
     "changes": [
       {
-        "key": "token.detectionModes.seeInvisibility.range",
-        "type": "add",
-        "value": "",
+        "key": "token.detectionModes.seeInvisibility",
+        "type": "override",
+        "value": {
+          "enabled": true,
+          "range": null
+        },
         "phase": "initial",
         "_id": "h2MdvrVJ6jlmHbps",
         "conditions": "{}",
@@ -25,7 +28,7 @@
       "message": null
     },
     "conditions": "{}",
-    "magical": false,
+    "magical": true,
     "rider": {
       "statuses": []
     }

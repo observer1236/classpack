@@ -1,21 +1,10 @@
 {
-  "_id": "wmAllResistance1",
-  "name": "狂野魔法浪涌：全伤害抗性",
+  "_id": "wmSilentInvis001",
+  "name": "隐形且无法被听见",
   "type": "base",
-  "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-blue.webp",
+  "img": "systems/dnd5e/icons/svg/statuses/invisible.svg",
   "system": {
-    "changes": [
-      {
-        "_id": "wmResistChange01",
-        "key": "system.traits.dr.value",
-        "type": "add",
-        "value": "ALL",
-        "phase": "initial",
-        "priority": 20,
-        "conditions": "{}",
-        "replacement": ""
-      }
-    ],
+    "changes": [],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -37,19 +26,24 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "",
+  "description": "<p>隐形期间，其他生物听不见你的声音。攻击或施法时，隐形结束。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
-  "statuses": [],
+  "statuses": [
+    "invisible"
+  ],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
-      "specialDuration": []
+      "specialDuration": [
+        "1Attack",
+        "1Spell"
+      ]
     }
   },
-  "_key": "!effects!wmAllResistance1"
+  "_key": "!effects!wmSilentInvis001"
 }

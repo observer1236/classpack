@@ -1,10 +1,21 @@
 {
-  "_id": "wmExtra000000057",
-  "name": "狂野魔法浪涌：点燃可燃物",
+  "_id": "wmBlindingGlow01",
+  "name": "耀眼光芒",
   "type": "base",
-  "img": "icons/svg/d20-black.svg",
+  "img": "icons/magic/light/explosion-star-glow-blue-purple.webp",
   "system": {
-    "changes": [],
+    "changes": [
+      {
+        "_id": "wmGlowLight00001",
+        "key": "token.light.bright",
+        "type": "upgrade",
+        "value": 30,
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      }
+    ],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -26,19 +37,22 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "<p>接触未被着装或携带的可燃物时会将其点燃，由 GM 判断接触。</p>",
+  "description": "<p>散发半径 30 尺的明亮光照。其他生物在 5 尺内结束回合时目盲。</p>",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
       "specialDuration": []
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurgeTurnEffect": "light"
     }
   },
-  "_key": "!effects!wmExtra000000057"
+  "_key": "!effects!wmBlindingGlow01"
 }

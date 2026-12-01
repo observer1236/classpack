@@ -1,15 +1,15 @@
 {
-  "_id": "wmSpellMaxDmg001",
-  "name": "狂野魔法浪涌：下一个法术伤害取满",
+  "_id": "wmSizeIncrease01",
+  "name": "体型变大",
   "type": "base",
-  "img": "icons/magic/lightning/bolt-strike-blue.webp",
+  "img": "icons/magic/control/buff-strength-muscle-damage.webp",
   "system": {
     "changes": [
       {
-        "_id": "wmMaxDmgChange01",
-        "key": "flags.midi-qol.onUseMacroName",
-        "type": "custom",
-        "value": "ItemMacro,postDamageRoll",
+        "_id": "wmSizeUpChange01",
+        "key": "system.traits.size",
+        "type": "add",
+        "value": "+1",
         "phase": "initial",
         "priority": 20,
         "conditions": "{}",
@@ -43,16 +43,13 @@
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
       "specialDuration": []
-    },
-    "dnd5e_classpack": {
-      "wildMagicSurgeExpires": "damage"
     }
   },
-  "_key": "!effects!wmSpellMaxDmg001"
+  "_key": "!effects!wmSizeIncrease01"
 }

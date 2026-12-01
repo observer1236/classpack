@@ -1,10 +1,21 @@
 {
-  "_id": "wmExtra000000091",
-  "name": "狂野魔法浪涌：转生",
+  "_id": "wmAllResistance1",
+  "name": "全伤害抗性",
   "type": "base",
-  "img": "icons/svg/d20-black.svg",
+  "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-blue.webp",
   "system": {
-    "changes": [],
+    "changes": [
+      {
+        "_id": "wmResistChange01",
+        "key": "system.traits.dr.value",
+        "type": "add",
+        "value": "ALL",
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      }
+    ],
     "origin": {
       "actor": null,
       "behavior": null,
@@ -26,22 +37,19 @@
     "expiry": "turnStart",
     "expired": false
   },
-  "description": "<p>如果你在这一分钟内死亡，立刻按转生术结算。GM 会在角色获得死亡状态时收到提示。</p>",
+  "description": "",
   "origin": null,
   "tint": "#ffffff",
   "transfer": false,
   "statuses": [],
   "showIcon": 1,
-  "folder": null,
+  "folder": "bTUZhez7gC0wc4o5",
   "sort": 0,
   "flags": {
     "dae": {
       "stackable": "noneName",
       "specialDuration": []
-    },
-    "dnd5e_classpack": {
-      "wildMagicSurgeReincarnate": true
     }
   },
-  "_key": "!effects!wmExtra000000091"
+  "_key": "!effects!wmAllResistance1"
 }
