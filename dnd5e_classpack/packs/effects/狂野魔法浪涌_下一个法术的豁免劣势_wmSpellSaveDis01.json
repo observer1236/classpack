@@ -1,0 +1,58 @@
+{
+  "_id": "wmSpellSaveDis01",
+  "name": "狂野魔法浪涌：下一个法术的豁免劣势",
+  "type": "base",
+  "img": "icons/magic/control/debuff-energy-hold-yellow.webp",
+  "system": {
+    "changes": [
+      {
+        "_id": "wmSaveDisChange1",
+        "key": "flags.midi-qol.grants.disadvantage.save.all",
+        "type": "add",
+        "value": "workflow?.item?.type === \"spell\"",
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      }
+    ],
+    "origin": {
+      "actor": null,
+      "behavior": null,
+      "effect": null,
+      "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+      "message": null
+    },
+    "conditions": "{}",
+    "magical": true,
+    "rider": {
+      "statuses": []
+    }
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+  },
+  "description": "",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [],
+  "showIcon": 1,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dae": {
+      "stackable": "noneName",
+      "specialDuration": []
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurgeExpires": "save"
+    }
+  },
+  "_key": "!effects!wmSpellSaveDis01"
+}

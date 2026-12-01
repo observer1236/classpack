@@ -1,0 +1,49 @@
+{
+  "_id": "wmInvisibility01",
+  "name": "狂野魔法浪涌：隐形",
+  "type": "base",
+  "img": "systems/dnd5e/icons/svg/statuses/invisible.svg",
+  "system": {
+    "changes": [],
+    "origin": {
+      "actor": null,
+      "behavior": null,
+      "effect": null,
+      "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+      "message": null
+    },
+    "conditions": "{}",
+    "magical": true,
+    "rider": {
+      "statuses": []
+    }
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+  },
+  "description": "",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [
+    "invisible"
+  ],
+  "showIcon": 1,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dae": {
+      "stackable": "noneName",
+      "specialDuration": [
+        "1Attack",
+        "1Spell"
+      ]
+    }
+  },
+  "_key": "!effects!wmInvisibility01"
+}

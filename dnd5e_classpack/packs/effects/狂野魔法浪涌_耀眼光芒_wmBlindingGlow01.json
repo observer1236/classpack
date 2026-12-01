@@ -1,0 +1,58 @@
+{
+  "_id": "wmBlindingGlow01",
+  "name": "狂野魔法浪涌：耀眼光芒",
+  "type": "base",
+  "img": "icons/magic/light/explosion-star-glow-blue-purple.webp",
+  "system": {
+    "changes": [
+      {
+        "_id": "wmGlowLight00001",
+        "key": "token.light.bright",
+        "type": "upgrade",
+        "value": 30,
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      }
+    ],
+    "origin": {
+      "actor": null,
+      "behavior": null,
+      "effect": null,
+      "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+      "message": null
+    },
+    "conditions": "{}",
+    "magical": true,
+    "rider": {
+      "statuses": []
+    }
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+  },
+  "description": "<p>散发半径 30 尺的明亮光照。其他生物在 5 尺内结束回合时目盲。</p>",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [],
+  "showIcon": 1,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dae": {
+      "stackable": "noneName",
+      "specialDuration": []
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurgeTurnEffect": "light"
+    }
+  },
+  "_key": "!effects!wmBlindingGlow01"
+}

@@ -45,7 +45,10 @@ import { installSpellAdvancementRules } from "./advancement-spells.mjs";
 import { registerCantripFormulas } from "./cantrip-formulas.mjs";
 import { registerChannelDivinity } from "./channel-divinity.mjs";
 
+import { registerWildMagicSurgeTurnEffects, wildMagicSurge } from "./api/wild-magic-surge.mjs";
+
 const api = {
+  wildMagicSurge,
   createActorItems,
   prepareImportedItem,
   addFavorite,
@@ -197,6 +200,17 @@ api.lucky2014 = registerLucky2014(api);
  * -------------------------------------------------------------------------- */
 
 Hooks.once("init", () => {
+  if (game.modules.get("midi-qol")?.active) {
+    registerWildMagicSurgeTurnEffects();
+    game.settings.register(MODULE_ID, "wildMagicSurgeGMConfirmation", {
+      name: "Classpack.WildSurge.GMConfirmation",
+      hint: "Classpack.WildSurge.GMConfirmationHint",
+      scope: "world",
+      config: true,
+      type: Boolean,
+      default: false
+    });
+  }
   registerMigrationSettings();
   registerImportedAutomation();
   api.lucky2014.registerSettings();

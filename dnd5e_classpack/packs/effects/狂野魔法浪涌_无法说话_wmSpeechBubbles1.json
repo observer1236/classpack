@@ -1,0 +1,57 @@
+{
+  "_id": "wmSpeechBubbles1",
+  "name": "狂野魔法浪涌：无法说话",
+  "type": "base",
+  "img": "systems/dnd5e/icons/svg/statuses/silenced.svg",
+  "system": {
+    "changes": [
+      {
+        "_id": "wmSilenceChange1",
+        "key": "flags.midi-qol.fail.spell.vocal",
+        "type": "add",
+        "value": 1,
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      }
+    ],
+    "origin": {
+      "actor": null,
+      "behavior": null,
+      "effect": null,
+      "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+      "message": null
+    },
+    "conditions": "{}",
+    "magical": true,
+    "rider": {
+      "statuses": []
+    }
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+  },
+  "description": "",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [
+    "silenced"
+  ],
+  "showIcon": 1,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dae": {
+      "stackable": "noneName",
+      "specialDuration": []
+    }
+  },
+  "_key": "!effects!wmSpeechBubbles1"
+}

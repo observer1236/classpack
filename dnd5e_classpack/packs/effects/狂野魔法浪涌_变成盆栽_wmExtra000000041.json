@@ -1,0 +1,69 @@
+{
+  "_id": "wmExtra000000041",
+  "name": "狂野魔法浪涌：变成盆栽",
+  "type": "base",
+  "img": "icons/sundries/misc/plant-potted.webp",
+  "system": {
+    "changes": [
+      {
+        "_id": "wmRule0000000041",
+        "key": "system.traits.dv.value",
+        "type": "add",
+        "value": "ALL",
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      },
+      {
+        "_id": "wmRule0000000410",
+        "key": "token.texture.src",
+        "type": "override",
+        "value": "icons/sundries/misc/plant-potted.webp",
+        "phase": "initial",
+        "priority": 20,
+        "conditions": "{}",
+        "replacement": ""
+      }
+    ],
+    "origin": {
+      "actor": null,
+      "behavior": null,
+      "effect": null,
+      "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+      "message": null
+    },
+    "conditions": "{}",
+    "magical": true,
+    "rider": {
+      "statuses": []
+    }
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": "targetStart",
+    "expired": false
+  },
+  "description": "<p>你处于失能状态并具有全部伤害易伤。下一回合开始或生命值降到 0 时恢复原形。</p>",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [
+    "incapacitated"
+  ],
+  "showIcon": 1,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dae": {
+      "stackable": "noneName",
+      "specialDuration": [
+        "zeroHP"
+      ]
+    }
+  },
+  "_key": "!effects!wmExtra000000041"
+}

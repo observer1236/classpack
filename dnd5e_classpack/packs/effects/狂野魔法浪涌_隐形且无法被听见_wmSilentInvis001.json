@@ -1,0 +1,49 @@
+{
+  "_id": "wmSilentInvis001",
+  "name": "狂野魔法浪涌：隐形且无法被听见",
+  "type": "base",
+  "img": "systems/dnd5e/icons/svg/statuses/invisible.svg",
+  "system": {
+    "changes": [],
+    "origin": {
+      "actor": null,
+      "behavior": null,
+      "effect": null,
+      "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+      "message": null
+    },
+    "conditions": "{}",
+    "magical": true,
+    "rider": {
+      "statuses": []
+    }
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+  },
+  "description": "<p>隐形期间，其他生物听不见你的声音。攻击或施法时，隐形结束。</p>",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [
+    "invisible"
+  ],
+  "showIcon": 1,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dae": {
+      "stackable": "noneName",
+      "specialDuration": [
+        "1Attack",
+        "1Spell"
+      ]
+    }
+  },
+  "_key": "!effects!wmSilentInvis001"
+}

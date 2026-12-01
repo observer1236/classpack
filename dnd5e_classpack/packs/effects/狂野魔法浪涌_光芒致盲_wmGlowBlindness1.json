@@ -1,0 +1,49 @@
+{
+  "_id": "wmGlowBlindness1",
+  "name": "狂野魔法浪涌：光芒致盲",
+  "type": "base",
+  "img": "systems/dnd5e/icons/svg/statuses/blinded.svg",
+  "system": {
+    "changes": [],
+    "origin": {
+      "actor": null,
+      "behavior": null,
+      "effect": null,
+      "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+      "message": null
+    },
+    "conditions": "{}",
+    "magical": true,
+    "rider": {
+      "statuses": []
+    }
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": "targetEnd",
+    "expired": false
+  },
+  "description": "<p>目盲持续至你下一个回合结束。</p>",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [
+    "blinded"
+  ],
+  "showIcon": 1,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dae": {
+      "stackable": "noneName",
+      "specialDuration": []
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurgeTurnEffect": "blind"
+    }
+  },
+  "_key": "!effects!wmGlowBlindness1"
+}

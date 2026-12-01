@@ -18,14 +18,136 @@
       "rules": "2014"
     },
     "uses": {
-      "max": "",
       "spent": 0,
-      "recovery": []
+      "max": "1",
+      "recovery": [
+        {
+          "period": "turn",
+          "type": "recoverAll"
+        }
+      ]
     },
     "requirements": "狂野魔法等级 1",
     "activities": {
+      "wmSurgeBlink0001": {
+        "_id": "wmSurgeBlink0001",
+        "type": "teleport",
+        "name": "浪涌传送",
+        "sort": 300000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "self"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "teleport": {
+          "override": true,
+          "units": "ft",
+          "value": "20"
+        },
+        "midiTeleport": {
+          "movers": "caster",
+          "plan": "auto",
+          "blocked": "refuse",
+          "requireSight": false
+        },
+        "useConditionText": "!combat?.started || !workflow.actor.inCombat || isCombatTurn",
+        "useConditionReason": "只能在自己的回合使用浪涌传送。",
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1"
+            }
+          ]
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "turnStart",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "midiProperties": {
+          "otherActivityCompatible": false
+        }
+      },
+      "wmSurgeCheck0001": {
+        "_id": "wmSurgeCheck0001",
+        "type": "utility",
+        "name": "浪涌触发检定",
+        "uses": {
+          "spent": 0,
+          "max": "1",
+          "recovery": [
+            {
+              "period": "turn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        }
+      },
+      "wmLightning00001": {
+        "_id": "wmLightning00001",
+        "sort": 100000,
+        "name": "浪涌闪电",
+        "type": "damage",
+        "activation": {
+          "type": "special",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "3",
+            "choice": true
+          },
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 10,
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "ignoreTraits": [],
+          "magicDamage": true
+        }
+      },
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
+        "name": "掷浪涌表",
         "type": "utility",
         "activation": {
           "type": "",
@@ -39,7 +161,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -86,7 +208,7 @@
           "recovery": []
         },
         "roll": {
-          "formula": "d20",
+          "formula": "",
           "name": "",
           "prompt": false,
           "visible": false
@@ -177,6 +299,702 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true
+      },
+      "wmAct00000000007": {
+        "_id": "wmAct00000000007",
+        "type": "cast",
+        "name": "火球术",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Uh3zcz4PO4DXP3Dj",
+          "level": 3,
+          "spellbook": false,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ]
+        },
+        "duration": {
+          "value": "",
+          "units": "inst",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "",
+            "choice": false
+          },
+          "template": {
+            "type": "radius",
+            "size": "20",
+            "units": "ft",
+            "stationary": true
+          },
+          "override": true,
+          "prompt": false
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        }
+      },
+      "wmAct00000000013": {
+        "_id": "wmAct00000000013",
+        "type": "cast",
+        "name": "困惑术",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.MZ1jwLEJukFjSv1a",
+          "level": 4,
+          "spellbook": false,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ]
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "",
+            "choice": false
+          },
+          "template": {
+            "type": "radius",
+            "size": "10",
+            "units": "ft",
+            "stationary": true
+          },
+          "override": true,
+          "prompt": false
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        }
+      },
+      "wmAct00000000019": {
+        "_id": "wmAct00000000019",
+        "type": "cast",
+        "name": "油腻术",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.ocOtoi8hLFVfkG8V",
+          "level": 1,
+          "spellbook": false,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ]
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "",
+            "choice": false
+          },
+          "template": {
+            "type": "square",
+            "size": "10",
+            "units": "ft",
+            "stationary": true
+          },
+          "override": true,
+          "prompt": true
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        }
+      },
+      "wmAct00000000063": {
+        "_id": "wmAct00000000063",
+        "type": "cast",
+        "name": "云雾术",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.rKLSWNBCS8eqGUll",
+          "level": 1,
+          "spellbook": false,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ]
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "",
+            "choice": false
+          },
+          "template": {
+            "type": "radius",
+            "size": "20",
+            "units": "ft",
+            "stationary": true
+          },
+          "override": true,
+          "prompt": false
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        }
+      },
+      "wmAct00000000085": {
+        "_id": "wmAct00000000085",
+        "type": "cast",
+        "name": "镜影术",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.1EkQSAH6o8WMxUU3",
+          "level": 2,
+          "spellbook": false,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ]
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        }
+      },
+      "wmAct00000000087": {
+        "_id": "wmAct00000000087",
+        "type": "cast",
+        "name": "飞行术",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.N6gooaEP5pDVtJTV",
+          "level": 3,
+          "spellbook": false,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ]
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        }
+      },
+      "wmAct00000000005": {
+        "_id": "wmAct00000000005",
+        "type": "summon",
+        "name": "召唤魔冢",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "range": {
+          "value": "5",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "match": {
+          "disposition": false
+        },
+        "summon": {
+          "mode": "",
+          "prompt": true
+        },
+        "profiles": [
+          {
+            "_id": "wmProfile5000000",
+            "count": "1",
+            "name": "单元冢",
+            "uuid": "Compendium.dnd5e_classpack.monster.Actor.u2JTNe1CBb5hLWoe"
+          },
+          {
+            "_id": "wmProfile5100000",
+            "count": "1",
+            "name": "二元冢",
+            "uuid": "Compendium.dnd5e_classpack.monster.Actor.mvwSbccmrrYYGwJa"
+          },
+          {
+            "_id": "wmProfile5200000",
+            "count": "1",
+            "name": "三元冢",
+            "uuid": "Compendium.dnd5e_classpack.monster.Actor.VxOAXtfiQAmSPY9J"
+          },
+          {
+            "_id": "wmProfile5300000",
+            "count": "1",
+            "name": "四元冢",
+            "uuid": "Compendium.dnd5e_classpack.monster.Actor.FTbBiWNQX6gduQ4C"
+          },
+          {
+            "_id": "wmProfile5400000",
+            "count": "1",
+            "name": "五元冢",
+            "uuid": "Compendium.dnd5e_classpack.monster.Actor.9KP7Z9Wkg5Qogoop"
+          }
+        ],
+        "flags": {
+          "dnd5e_classpack": {
+            "wildMagicSurgeSummon": "modron"
+          }
+        }
+      },
+      "wmAct00000000037": {
+        "_id": "wmAct00000000037",
+        "type": "summon",
+        "name": "召唤呋噜",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "match": {
+          "disposition": false
+        },
+        "summon": {
+          "mode": "",
+          "prompt": true
+        },
+        "profiles": [
+          {
+            "_id": "wmProfile3700000",
+            "count": "1d6",
+            "name": "呋噜",
+            "uuid": "Compendium.dnd5e_classpack.monster.Actor.6lQudzFAEuTxGQMl"
+          }
+        ],
+        "flags": {
+          "dnd5e_classpack": {
+            "wildMagicSurgeSummon": "flumph"
+          }
+        }
+      },
+      "wmAct00000000047": {
+        "_id": "wmAct00000000047",
+        "type": "summon",
+        "name": "召唤独角兽",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "range": {
+          "value": "5",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "match": {
+          "disposition": false
+        },
+        "summon": {
+          "mode": "",
+          "prompt": true
+        },
+        "profiles": [
+          {
+            "_id": "wmProfile4700000",
+            "count": "1",
+            "name": "独角兽",
+            "uuid": "Compendium.dnd5e_classpack.monster.Actor.YG1mVKu1RiRvYOVQ"
+          }
+        ],
+        "flags": {
+          "dnd5e_classpack": {
+            "wildMagicSurgeSummon": "unicorn"
+          }
+        }
+      },
+      "wmAct00000000077": {
+        "_id": "wmAct00000000077",
+        "type": "save",
+        "name": "绵羊变形豁免",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "affects": {
+            "type": "self"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "flags": {
+          "dnd5e_classpack": {
+            "wildMagicSurgeTransform": "wmSheepTransform"
+          }
+        }
+      },
+      "wmAct00000000083": {
+        "_id": "wmAct00000000083",
+        "type": "damage",
+        "name": "浪涌汲取生命",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "otherActivityCompatible": false,
+          "magicDamage": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 10,
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false
+              }
+            }
+          ]
+        }
+      },
+      "wmSheepTransform": {
+        "type": "transform",
+        "_id": "wmSheepTransform",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour",
+          "concentration": false,
+          "override": true
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false,
+            "type": "self"
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "profiles": [
+          {
+            "_id": "wmSheepProfile01",
+            "uuid": "Compendium.dnd5e_classpack.monster.Actor.wmSheep000000001"
+          }
+        ],
+        "settings": {
+          "effects": [
+            "all"
+          ],
+          "keep": [],
+          "tempFormula": "",
+          "transformTokens": true
+        },
+        "transform": {
+          "customize": true,
+          "preset": "polymorph",
+          "mode": ""
+        },
+        "name": "狂野魔法浪涌：变为绵羊",
+        "img": "icons/creatures/mammals/livestock-sheep-green.webp",
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": true,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        }
       }
     },
     "identifier": "wild-magic-surge",
@@ -195,10 +1013,96 @@
       "mgc"
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "wmSurgeListener1",
+      "name": "狂野魔法浪涌",
+      "type": "base",
+      "img": "icons/magic/light/explosion-glow-spiral-teal.webp",
+      "system": {
+        "changes": [
+          {
+            "_id": "wmSurgeItemMacro",
+            "key": "flags.midi-qol.onUseMacroName",
+            "type": "custom",
+            "value": "ItemMacro,postActiveEffects",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      },
+      "transfer": true,
+      "disabled": false,
+      "statuses": [],
+      "flags": {},
+      "sort": 0,
+      "_key": "!items.effects!0Rf0aCZAqkIxmdvo.wmSurgeListener1"
+    },
+    {
+      "_id": "wmBonusBlink0001",
+      "name": "狂野魔法浪涌：附赠动作传送",
+      "type": "enchantment",
+      "img": "icons/magic/lightning/orb-ball-blue.webp",
+      "system": {
+        "changes": [],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "activities": [
+            "wmSurgeBlink0001"
+          ],
+          "effects": [],
+          "items": []
+        }
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": 60,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>每个自己的回合可以用一个附赠动作传送至多 20 尺。</p>",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "stackable": "noneName",
+          "specialDuration": []
+        }
+      },
+      "_key": "!items.effects!0Rf0aCZAqkIxmdvo.wmBonusBlink0001"
+    }
+  ],
   "folder": "NJguAJOji7EiZpLZ",
   "sort": 4700000,
   "flags": {
+    "dae": {
+      "macro": {
+        "name": "狂野魔法浪涌 Wild Magic Surge",
+        "type": "script",
+        "scope": "global",
+        "command": "const feature = macroItem;\nconst caster = feature.actor;\nconst moduleId = \"dnd5e_classpack\";\nif (workflow.aborted || !caster?.isOwner) return;\n\nfunction findFeature(identifier) {\n  return caster.items.find(item => item.type === \"feat\" && item.system.identifier === identifier\n    && item.system.source?.rules === \"2014\");\n}\n\nconst surge = dnd5eClasspack.wildMagicSurge;\nif (args[0]?.macroPass === \"postDamageRoll\") return surge.maximizeSpellDamage(workflow);\nawait surge.expireUsedSpellEffects(caster, workflow);\n\nconst item = workflow.item;\nconst manual = item.id === feature.id && workflow.activity.id === \"dnd5eactivity000\";\nif (!manual && (item.type !== \"spell\" || !item.system.level || item.system.sourceItem !== \"class:sorcerer\")) return;\n\nconst combat = game.combat;\nconst inCombat = combat?.started && combat.combatants.some(combatant => combatant.actor?.uuid === caster.uuid);\nif (inCombat && !feature.system.uses.value) return;\n\nif (manual) return surge.rollSurge(feature, { token: workflow.token });\n\nconst tides = findFeature(\"tides-of-chaos\");\nconst spentTides = tides?.system.uses.spent > 0 ? tides : null;\nconst triggerCheck = feature.system.activities.get(\"wmSurgeCheck0001\");\nif (inCombat && !spentTides && !triggerCheck.uses.value) return;\n\nif (game.settings.get(moduleId, \"wildMagicSurgeGMConfirmation\")) {\n  const gm = game.users.activeGM;\n  if (!gm || !await dnd5eClasspack.dialogUtils.confirmUseItem(feature, { userId: gm.id })) return;\n}\nif (spentTides) return surge.rollSurge(feature, { token: workflow.token, tides: spentTides });\nif (inCombat && !await surge.spendUse(feature, triggerCheck)) return;\n\nconst check = await new Roll(\"1d20\").evaluate();\nawait check.toMessage({ speaker: ChatMessage.getSpeaker({ actor: caster }), flavor: feature.name });\nif (check.total === 1) return surge.rollSurge(feature, { token: workflow.token });"
+      }
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurge": "Compendium.dnd5e_classpack.rtable.RollTable.H1gj354134YePQDp"
+    },
     "_sheetTab": {},
     "entityorder": {
       "order": 171
@@ -208,7 +1112,13 @@
       "alwaysActive": false,
       "effects": []
     },
-    "dnd5e": {},
+    "dnd5e": {
+      "riders": {
+        "activity": [
+          "wmSurgeBlink0001"
+        ]
+      }
+    },
     "midi-qol": {
       "rollAttackPerTarget": "default",
       "removeAttackDamageButtons": "default",

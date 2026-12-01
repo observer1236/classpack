@@ -1,0 +1,47 @@
+{
+  "_id": "wmTurnReroll0001",
+  "name": "狂野魔法浪涌：回合开始重掷",
+  "type": "base",
+  "img": "icons/svg/d20-black.svg",
+  "system": {
+    "changes": [],
+    "origin": {
+      "actor": null,
+      "behavior": null,
+      "effect": null,
+      "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.0Rf0aCZAqkIxmdvo",
+      "message": null
+    },
+    "conditions": "{}",
+    "magical": true,
+    "rider": {
+      "statuses": []
+    }
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": 60,
+    "units": "seconds",
+    "expiry": "turnStart",
+    "expired": false
+  },
+  "description": "<p>在接下来 1 分钟内，每个自己回合开始时重掷浪涌表，排除 1–2。</p>",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [],
+  "showIcon": 1,
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "dae": {
+      "stackable": "noneName",
+      "specialDuration": []
+    },
+    "dnd5e_classpack": {
+      "wildMagicSurgeTurnEffect": "reroll"
+    }
+  },
+  "_key": "!effects!wmTurnReroll0001"
+}

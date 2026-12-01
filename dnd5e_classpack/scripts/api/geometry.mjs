@@ -1,5 +1,5 @@
 /** Token geometry always uses committed document data, never animation state. */
-export function tokenDocument(token) { return token?.document ?? token; }
+export function tokenDocument(token) { return token?.documentName === "Token" ? token : token?.document ?? token; }
 
 export function tokenPosition(token) {
   const doc = tokenDocument(token);
