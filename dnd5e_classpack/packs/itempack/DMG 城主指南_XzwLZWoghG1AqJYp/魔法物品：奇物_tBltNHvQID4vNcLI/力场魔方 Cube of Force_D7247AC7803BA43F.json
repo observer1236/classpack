@@ -63,7 +63,13 @@
       "max": "36",
       "autoDestroy": false,
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d20"
+        }
+      ]
     },
     "damage": {
       "base": {

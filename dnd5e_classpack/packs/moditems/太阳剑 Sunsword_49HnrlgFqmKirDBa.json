@@ -58,13 +58,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d10 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -74,15 +74,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [
           "radiant"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -448,7 +448,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "2"
   },
   "_key": "!items!49HnrlgFqmKirDBa"
 }

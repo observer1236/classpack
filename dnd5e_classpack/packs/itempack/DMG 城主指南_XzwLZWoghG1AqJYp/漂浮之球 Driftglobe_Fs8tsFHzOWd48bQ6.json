@@ -57,7 +57,7 @@
       "max": "1",
       "recovery": [
         {
-          "period": "day",
+          "period": "dawn",
           "type": "recoverAll"
         }
       ],
@@ -94,12 +94,27 @@
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
-        "type": "utility",
-        "activation": {
-          "type": "action",
-          "value": 1,
-          "condition": "在它周围60尺内;说出命令语",
-          "override": false
+        "type": "cast",
+        "name": "昼明术",
+        "sort": 100000,
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.uRF0L8no150cYca4",
+          "ability": "",
+          "level": 3,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "save": ""
+          }
         },
         "consumption": {
           "targets": [
@@ -107,153 +122,78 @@
               "type": "itemUses",
               "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "scaling": {}
             }
           ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": false
           },
-          "spellSlot": true
+          "spellSlot": false
         },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
+        "activation": {
+          "type": "action",
+          "condition": "距离球体不超过 60 尺。",
+          "value": 1,
+          "override": true
+        }
+      },
+      "cpGlobeLight1000": {
+        "_id": "cpGlobeLight1000",
+        "type": "cast",
+        "name": "光亮术",
+        "sort": 0,
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
         },
-        "duration": {
-          "concentration": false,
-          "value": "",
-          "units": "inst",
-          "special": "",
-          "override": false,
-          "expiry": null
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.rW5ZoeX4jjZw4hBO",
+          "ability": "",
+          "level": 0,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "save": ""
+          }
         },
-        "effects": [],
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "activation": {
+          "type": "action",
+          "condition": "距离球体不超过 60 尺。",
+          "value": 1,
+          "override": true
+        },
         "range": {
-          "units": "self",
-          "special": "",
-          "override": false
+          "value": "60",
+          "units": "ft",
+          "override": true
         },
         "target": {
+          "affects": {
+            "type": "object",
+            "count": "1",
+            "choice": false,
+            "special": "只能指定漂浮之球本身。"
+          },
           "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
             "units": "ft",
+            "contiguous": false,
             "stationary": false
           },
-          "affects": {
-            "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
-        },
-        "uses": {
-          "spent": 0,
-          "max": "",
-          "recovery": []
-        },
-        "roll": {
-          "formula": "",
-          "name": "",
-          "prompt": false,
-          "visible": false
-        },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
-        "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
-        },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "otherActivityId": null,
-        "macroData": {
-          "name": "",
-          "command": ""
-        },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
-        },
-        "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "otherActivityAsParentType": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
-        },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "rollAs": "target",
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": ""
-        },
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
-        },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
-        },
-        "otherActivityAsParentType": true
+          "override": true,
+          "prompt": true
+        }
       }
     },
     "identifier": "driftglobe",

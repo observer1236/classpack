@@ -34,7 +34,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>这件魔法物品的外观像是一根用皮革包裹着的金属棒，上面装饰着黎明之父培罗的徽记。持握此武器时，你可以用一个附赠动作让一团噼啪作响的光辉喷薄而出。这柄战锤由光组成的锤头可以为其身边<span class=\"1\">15</span>尺半径范围提供明亮光照，以及其外<span class=\"1\">15</span>尺范围的微光光照。战锤发出的光视为阳光。</p><p>碎暮者的锤头被激活后，你在使用碎暮者发动的攻击和伤害掷骰获得<span class=\"1\">+2</span>加值，它造成光耀伤害而非钝击伤害。被这柄战锤击中的不死生物将额外受到[[/r 1d8]]点光耀伤害。</p><p>你持握锤头被激活后的碎暮者时，你可以使用一个动作施放法术@UUID[Compendium.dnd5e_classpack.spell.Item.oU9SfwCYsV2eiZiQ]{阳炎射线}<span class=\"1\">(</span>豁免<span class=\"1\">dc15)</span>。第二天黎明前，此特性无法再次使用。</p>",
+      "value": "<p>这件魔法物品的外观像是一根用皮革包裹着的金属棒，上面装饰着黎明之父培罗的徽记。持握此武器时，你可以用一个附赠动作让一团噼啪作响的光辉喷薄而出。这柄战锤由光组成的锤头可以为其身边<span class=\"1\">15</span>尺半径范围提供明亮光照，以及其外<span class=\"1\">15</span>尺范围的微光光照。战锤发出的光视为阳光。</p><p>碎暮者的锤头被激活后，你在使用碎暮者发动的攻击和伤害掷骰获得<span class=\"1\">+2</span>加值，它造成光耀伤害而非钝击伤害。被这柄战锤击中的不死生物将额外受到[[/damage 1d8 type=radiant]]点光耀伤害。</p><p>你持握锤头被激活后的碎暮者时，你可以使用一个动作施放法术@UUID[Compendium.dnd5e_classpack.spell.Item.oU9SfwCYsV2eiZiQ]{阳炎射线}<span class=\"1\">(</span>豁免<span class=\"1\">dc15)</span>。第二天黎明前，此特性无法再次使用。</p>",
       "chat": ""
     },
     "source": {
@@ -69,13 +69,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d10 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -85,15 +85,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [
           "bludgeoning"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -188,7 +188,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "2",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -449,6 +449,62 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true
+      },
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "阳炎射线",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "锤头已激活。",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.oU9SfwCYsV2eiZiQ",
+          "level": 6,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "15",
+            "override": true
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
       }
     },
     "identifier": "duskcrusher",
@@ -459,7 +515,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "2"
   },
   "_stats": {
     "systemId": "dnd5e",

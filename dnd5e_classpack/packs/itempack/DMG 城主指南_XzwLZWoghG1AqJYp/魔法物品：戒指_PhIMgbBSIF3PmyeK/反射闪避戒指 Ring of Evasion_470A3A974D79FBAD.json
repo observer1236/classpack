@@ -58,7 +58,13 @@
     "uses": {
       "max": "3",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d3"
+        }
+      ]
     },
     "armor": {
       "value": 0,

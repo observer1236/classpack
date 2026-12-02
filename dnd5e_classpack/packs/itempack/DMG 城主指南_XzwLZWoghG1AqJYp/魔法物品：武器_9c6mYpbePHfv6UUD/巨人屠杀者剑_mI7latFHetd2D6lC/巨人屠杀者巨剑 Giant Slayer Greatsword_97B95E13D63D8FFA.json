@@ -11,7 +11,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>巨剑，珍稀</p>\n<p>你在使用此魔法武器进行的攻击和伤害骰上获得+1加值。</p>\n<p>当你以此武器命中巨人时，它将受与武器的伤害类型相同的到额外2d6伤害，并且必须通过一次DC15的力量豁免否则倒地。此处的“巨人”指任何生物类型为巨人的生物，包括 双头巨人 ettin 和 巨魔 troll 等等。</p>",
+      "value": "<p>巨剑，珍稀</p>\n<p>你在使用此魔法武器进行的攻击和伤害骰上获得+1加值。</p>\n<p>当你以此武器命中巨人时，它将受与武器的伤害类型相同的到额外2d6伤害，并且必须通过一次[[/save activity=dnd5eactivity100]]{力量豁免}否则倒地。此处的“巨人”指任何生物类型为巨人的生物，包括 双头巨人 ettin 和 巨魔 troll 等等。</p>",
       "chat": ""
     },
     "source": {
@@ -62,15 +62,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 2,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "2d6 + @mod +1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -166,7 +166,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "1",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -602,7 +602,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_stats": {
     "systemId": "dnd5e",

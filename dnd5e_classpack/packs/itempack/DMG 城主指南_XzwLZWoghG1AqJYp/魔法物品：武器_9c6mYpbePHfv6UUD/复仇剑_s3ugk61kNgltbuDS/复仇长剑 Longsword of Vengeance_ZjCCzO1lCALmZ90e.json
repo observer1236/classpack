@@ -36,7 +36,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p>\n<p>你在用该魔法武器发动攻击检定和伤害掷骰时获得+1加值。</p>\n<p><strong>诅咒Curse</strong>。这把剑被寄宿其中一个渴望复仇的精魂所诅咒，与之同调的生物将受到其诅咒影响。只要诅咒还在生效，你总是会把剑带在身边，不愿与它分开。与这把剑的同调持续期间，你在用其他武器进行的攻击检定和伤害掷骰具有劣势。</p>\n<p>持握该剑时，每当你在战斗中受到伤害，你就必须进行一次DC 15的感知豁免。如果豁免失败，则你必须持续攻击对你造成伤害的生物，直到你的生命值降至0或你的无法到达近战攻击距离以对该发动近战攻击为止。</p>\n<p>你可以用常见方式解除剑上的诅咒，也可以对剑施展@UUID[Compendium.dnd5e_classpack.spell.lopw7wVkPoE7gbNu]{放逐术 Banishment}以驱逐其中寄宿的复仇精魂。此后，这把剑将变为一把普通的+1武器。</p>",
+      "value": "<p><em>（需同调）</em></p>\n<p>你在用该魔法武器发动攻击检定和伤害掷骰时获得+1加值。</p>\n<p><strong>诅咒Curse</strong>。这把剑被寄宿其中一个渴望复仇的精魂所诅咒，与之同调的生物将受到其诅咒影响。只要诅咒还在生效，你总是会把剑带在身边，不愿与它分开。与这把剑的同调持续期间，你在用其他武器进行的攻击检定和伤害掷骰具有劣势。</p>\n<p>持握该剑时，每当你在战斗中受到伤害，你就必须进行一次[[/save activity=dnd5eactivity100]]{感知豁免}。如果豁免失败，则你必须持续攻击对你造成伤害的生物，直到你的生命值降至0或你的无法到达近战攻击距离以对该发动近战攻击为止。</p>\n<p>你可以用常见方式解除剑上的诅咒，也可以对剑施展@UUID[Compendium.dnd5e_classpack.spell.Item.lopw7wVkPoE7gbNu]{放逐术 Banishment}以驱逐其中寄宿的复仇精魂。此后，这把剑将变为一把普通的+1武器。</p>",
       "chat": ""
     },
     "source": {
@@ -71,13 +71,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d10 + @mod+1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -87,15 +87,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod+1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -190,7 +190,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "1",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -473,7 +473,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_stats": {
     "systemId": "dnd5e",

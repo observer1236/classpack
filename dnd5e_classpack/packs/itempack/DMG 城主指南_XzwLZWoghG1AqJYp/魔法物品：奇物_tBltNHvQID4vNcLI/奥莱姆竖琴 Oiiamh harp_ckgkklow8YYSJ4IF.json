@@ -3,7 +3,43 @@
   "name": "奥莱姆竖琴 Oiiamh harp",
   "type": "tool",
   "img": "icons/tools/instruments/lute-gold-brown.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "cpBardCharmSave1",
+      "type": "base",
+      "name": "吟游诗人乐器：魅惑豁免",
+      "img": "icons/tools/instruments/lute-gold-brown.webp",
+      "transfer": true,
+      "disabled": false,
+      "showIcon": 0,
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "system": {
+        "magical": true,
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        },
+        "changes": [
+          {
+            "_id": "cpBardCharmFlag1",
+            "key": "flags.midi-qol.grants.disadvantage.save.all",
+            "value": "riderStatuses?.charmed === true && workflow?.item?.system?.linkedActivity?.item?.flags?.dnd5e_classpack?.bardicInstrument === true",
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      },
+      "_key": "!items.effects!ckgkklow8YYSJ4IF.cpBardCharmSave1"
+    }
+  ],
   "folder": "tBltNHvQID4vNcLI",
   "flags": {
     "core": {},
@@ -15,11 +51,14 @@
       "itemCondition": "",
       "effectCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "dnd5e_classpack": {
+      "bardicInstrument": true
+    }
   },
   "system": {
     "description": {
-      "value": "<p><em>（需吟游诗人同调）</em></p><p>    吟游诗人乐器是乐器中的精品，在各方面都优于普通乐器。这类乐器共有七种，每种都以一个传奇吟游诗人学院的名字命名。下表列出了每种乐器的稀有度、乐器间共通的法术以及每种乐器独有的法术。未与一件吟游诗人乐器同调的生物在尝试弹奏它时必须成功通过一次DC 15的感知豁免否则将受[[/r 2d4]]的心灵伤害。</p><p>   你可以用一个动作演奏乐器并施展它的一个法术。一旦乐器被用来施展了某一法术，直到次日黎明前它都无法再被用来施展该法术。用乐器施展的法术使用你的法术豁免DC和施法关键属性。</p><p>    当你用乐器施展目标豁免失败则陷入魅惑的法术时，该目标的豁免具有劣势。你使用乐器施展的法术和以乐器为法器施展的法术都可以享受这个效果。</p><table><tbody><tr><th>乐器</th><th>稀有度</th><th>法术</th></tr><tr><td>全部</td><td>—</td><td>@UUID[Compendium.dnd5e_classpack.spell.N6gooaEP5pDVtJTV]{飞行术 Fly}, @UUID[Compendium.dnd5e_classpack.spell.V7BV9skWjd87Ebgj]{隐形术 Invisibility}, @UUID[Compendium.dnd5e_classpack.spell.GNvrHluGdgqD06wZ]{浮空术 Levitate}, @UUID[Compendium.dnd5e_classpack.spell.IuzXxwP3EhWGhtXC]{防护善恶 Protection from Evil and Good}<br>外加下表中的相应法术</td></tr><tr><td>@UUID[Compendium.dnd5e_classpack.itempack.ckgkklow8YYSJ4IF]{奥莱姆竖琴Oiiamh harp}</td><td>传说</td><td>@UUID[Compendium.dnd5e_classpack.spell.MZ1jwLEJukFjSv1a]{困惑术 Confusion}, @UUID[Compendium.dnd5e_classpack.spell.GSuEN1IlQzaTq8Ws]{操控天气 Control Weather}, @UUID[Compendium.dnd5e_classpack.spell.zjYDXNUeJMtBikPd]{火焰风暴 Fire Storm}</td></tr></tbody></table>",
+      "value": "<p><em>（需吟游诗人同调）</em></p><p>    吟游诗人乐器是乐器中的精品，在各方面都优于普通乐器。这类乐器共有七种，每种都以一个传奇吟游诗人学院的名字命名。下表列出了每种乐器的稀有度、乐器间共通的法术以及每种乐器独有的法术。未与一件吟游诗人乐器同调的生物在尝试弹奏它时必须成功通过一次DC 15的感知豁免否则将受[[/damage 2d4 type=psychic]]的心灵伤害。</p><p>   你可以用一个动作演奏乐器并施展它的一个法术。一旦乐器被用来施展了某一法术，直到次日黎明前它都无法再被用来施展该法术。用乐器施展的法术使用你的法术豁免DC和施法关键属性。</p><p>    当你用乐器施展目标豁免失败则陷入魅惑的法术时，该目标的豁免具有劣势。你使用乐器施展的法术和以乐器为法器施展的法术都可以享受这个效果。</p><table><tbody><tr><th>乐器</th><th>稀有度</th><th>法术</th></tr><tr><td>全部</td><td>—</td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.N6gooaEP5pDVtJTV]{飞行术 Fly}, @UUID[Compendium.dnd5e_classpack.spell.Item.V7BV9skWjd87Ebgj]{隐形术 Invisibility}, @UUID[Compendium.dnd5e_classpack.spell.Item.GNvrHluGdgqD06wZ]{浮空术 Levitate}, @UUID[Compendium.dnd5e_classpack.spell.Item.IuzXxwP3EhWGhtXC]{防护善恶 Protection from Evil and Good}<br>外加下表中的相应法术</td></tr><tr><td>@UUID[Compendium.dnd5e_classpack.itempack.Item.ckgkklow8YYSJ4IF]{奥莱姆竖琴Oiiamh harp}</td><td>传说</td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.MZ1jwLEJukFjSv1a]{困惑术 Confusion}, @UUID[Compendium.dnd5e_classpack.spell.Item.GSuEN1IlQzaTq8Ws]{操控天气 Control Weather}, @UUID[Compendium.dnd5e_classpack.spell.Item.zjYDXNUeJMtBikPd]{火焰风暴 Fire Storm}</td></tr></tbody></table>",
       "chat": ""
     },
     "source": {
@@ -215,6 +254,398 @@
           }
         },
         "friendlySave": "default"
+      },
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "飞行术",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.N6gooaEP5pDVtJTV",
+          "level": 3,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell02000": {
+        "_id": "cpCastSpell02000",
+        "type": "cast",
+        "name": "隐形术",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.V7BV9skWjd87Ebgj",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell03000": {
+        "_id": "cpCastSpell03000",
+        "type": "cast",
+        "name": "浮空术",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.GNvrHluGdgqD06wZ",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell04000": {
+        "_id": "cpCastSpell04000",
+        "type": "cast",
+        "name": "防护善恶",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.IuzXxwP3EhWGhtXC",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell05000": {
+        "_id": "cpCastSpell05000",
+        "type": "cast",
+        "name": "困惑术",
+        "sort": 500000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.MZ1jwLEJukFjSv1a",
+          "level": 4,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell06000": {
+        "_id": "cpCastSpell06000",
+        "type": "cast",
+        "name": "操控天气",
+        "sort": 600000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.GSuEN1IlQzaTq8Ws",
+          "level": 8,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell07000": {
+        "_id": "cpCastSpell07000",
+        "type": "cast",
+        "name": "火焰风暴",
+        "sort": 700000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.zjYDXNUeJMtBikPd",
+          "level": 7,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
       }
     },
     "uses": {

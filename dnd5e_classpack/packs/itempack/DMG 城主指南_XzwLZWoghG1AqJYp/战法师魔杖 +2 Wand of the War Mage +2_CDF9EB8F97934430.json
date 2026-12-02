@@ -3,7 +3,43 @@
   "name": "战法师魔杖 +2 Wand of the War Mage +2",
   "type": "equipment",
   "img": "icons/weapons/staves/staff-engraved-red.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "b42aab378de0f521",
+      "name": "战法师魔杖 +2 Wand of the War Mage +2",
+      "img": "icons/weapons/staves/staff-engraved-red.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "bb6de71ac234aae9",
+            "key": "system.rolls.attack.spell.bonus",
+            "value": "+2",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "_key": "!items.effects!CDF9EB8F97934430.b42aab378de0f521"
+    }
+  ],
   "folder": "XzwLZWoghG1AqJYp",
   "flags": {
     "core": {},

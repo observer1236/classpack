@@ -30,7 +30,7 @@
       "max": "8",
       "recovery": [
         {
-          "period": "lr",
+          "period": "dawn",
           "type": "formula",
           "formula": "1d8"
         }
@@ -68,12 +68,69 @@
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
-        "type": "utility",
+        "type": "cast",
+        "name": "塔莎狂笑术",
+        "sort": 100000,
         "activation": {
           "type": "action",
           "value": 1,
           "condition": "",
-          "override": false
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.n9RjfSJ88RfFhO1T",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "防护法阵",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Vrzu8xpLMvOvOnx6",
+          "level": 3,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
         },
         "consumption": {
           "targets": [
@@ -81,153 +138,340 @@
               "type": "itemUses",
               "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "scaling": {}
             }
           ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": false
           },
-          "spellSlot": true
+          "spellSlot": false
         },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
-        },
-        "duration": {
-          "concentration": false,
-          "value": "",
-          "units": "inst",
-          "special": "",
-          "override": false,
-          "expiry": null
-        },
-        "effects": [],
-        "range": {
-          "units": "self",
-          "special": "",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
-          "affects": {
-            "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
-        },
-        "uses": {
-          "spent": 0,
-          "max": "",
-          "recovery": []
-        },
-        "roll": {
-          "formula": "",
-          "name": "",
-          "prompt": false,
-          "visible": false
-        },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
         "visibility": {
-          "level": {},
           "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell02000": {
+        "_id": "cpCastSpell02000",
+        "type": "cast",
+        "name": "魔魂壶",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
         },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "otherActivityId": null,
-        "macroData": {
-          "name": "",
-          "command": ""
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.SWopkvFFxAkCwG7W",
+          "level": 6,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
         },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "3",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
         },
-        "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "otherActivityAsParentType": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell03000": {
+        "_id": "cpCastSpell03000",
+        "type": "cast",
+        "name": "异界盟誓",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
         },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "rollAs": "target",
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": ""
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.XbVBvp0A6Nf7imnf",
+          "level": 6,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
         },
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "3",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
         },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell04000": {
+        "_id": "cpCastSpell04000",
+        "type": "cast",
+        "name": "异界誓缚",
+        "sort": 500000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
         },
-        "otherActivityAsParentType": true
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.PmucSbzqmGhwisuE",
+          "level": 5,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell05000": {
+        "_id": "cpCastSpell05000",
+        "type": "cast",
+        "name": "异界传送",
+        "sort": 600000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "目的地仅限深渊。",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.VveuAHLNPiAY0yd5",
+          "level": 7,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "3",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell06000": {
+        "_id": "cpCastSpell06000",
+        "type": "cast",
+        "name": "邪魔召唤术",
+        "sort": 700000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.5wQNcY6579h2jLeA",
+          "level": 6,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "3",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell07000": {
+        "_id": "cpCastSpell07000",
+        "type": "cast",
+        "name": "防护法阵（对邪魔）",
+        "sort": 800000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅用于对抗邪魔。",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Vrzu8xpLMvOvOnx6",
+          "level": 9,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell08000": {
+        "_id": "cpCastSpell08000",
+        "type": "cast",
+        "name": "异界誓缚（对邪魔）",
+        "sort": 900000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅用于对抗邪魔。",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.PmucSbzqmGhwisuE",
+          "level": 9,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "20"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
       }
     },
     "identifier": "demonomicon-of-iggwilv",
@@ -239,7 +483,43 @@
       "value": []
     }
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "cpDemonBookSave1",
+      "type": "base",
+      "name": "鞭笞邪魔",
+      "img": "icons/sundries/books/book-open-purple.webp",
+      "transfer": true,
+      "disabled": false,
+      "showIcon": 0,
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "system": {
+        "magical": true,
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        },
+        "changes": [
+          {
+            "_id": "cpSaveDisadv0001",
+            "key": "flags.midi-qol.grants.disadvantage.save.all",
+            "value": "target?.raceOrType === \"fiend\" && [\"magic-circle\", \"planar-binding\"].includes(workflow?.item?.system?.identifier)",
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      },
+      "_key": "!items.effects!7DLGGyA9GndUDof8.cpDemonBookSave1"
+    }
+  ],
   "flags": {
     "core": {},
     "midiProperties": {

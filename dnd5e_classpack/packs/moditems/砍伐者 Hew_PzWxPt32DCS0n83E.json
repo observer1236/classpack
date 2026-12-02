@@ -58,13 +58,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d10+1+@mod"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -74,15 +74,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d8+1+@mod"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -299,7 +299,8 @@
     "rarities": [],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_key": "!items!PzWxPt32DCS0n83E"
 }

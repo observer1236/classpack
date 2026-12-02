@@ -3,7 +3,53 @@
   "name": "契约掌控者权杖 +1 Rod of the Pact Keeper +1",
   "type": "weapon",
   "img": "icons/weapons/polearms/spear-hooked-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "44802cf51be29d40",
+      "name": "契约掌控者权杖 +1 Rod of the Pact Keeper +1",
+      "img": "icons/weapons/polearms/spear-hooked-blue.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "f3ee1d74d4f2876b",
+            "key": "attack",
+            "value": "1",
+            "type": "dnd5e.bonus",
+            "phase": "initial",
+            "priority": 100,
+            "conditions": "{\"k\":\"item.sourceItem\",\"v\":\"class:warlock\"}",
+            "replacement": ""
+          },
+          {
+            "_id": "c7181db69a4993c3",
+            "key": "flags.midi-qol.onUseMacroName",
+            "value": "ItemMacro,preSave",
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "_key": "!items.effects!KJlLi1voBR1aXaQs.44802cf51be29d40"
+    }
+  ],
   "folder": "XzwLZWoghG1AqJYp",
   "flags": {
     "core": {},
@@ -28,7 +74,16 @@
       "itemCondition": "",
       "effectCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "dae": {
+      "macro": {
+        "name": "契约掌控者权杖 +1 Rod of the Pact Keeper +1",
+        "type": "script",
+        "img": "icons/weapons/polearms/spear-hooked-blue.webp",
+        "scope": "global",
+        "command": "if (args[0].macroPass !== \"preSave\") return;\nconst activity = workflow.saveActivity;\nif (activity?.item.type !== \"spell\" || activity.item.system.classIdentifier !== \"warlock\" || !activity.save?.dc.calculation) return;\nactivity.save.dc.value += 1;"
+      }
+    }
   },
   "system": {
     "description": {

@@ -11,7 +11,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p>\n<p>你在使用此魔法武器进行的攻击和伤害骰上获得+2加值。</p>\n<p>九转夺命剑有[[/r 1d8+1]]发充能。当你用此剑对一名HP不足100的生物造成重击时，它必须通过一次DC15的体质豁免否则立刻因生命力被剑吸干而死（不死生物和构装生物免疫此能力）。如果该生物因此被杀，剑将消耗1发充能。用尽充能后，剑将失去这个特用。</p>\n<p><em>Foundry 注：这把长剑具有完整的9发充能。请根据需要调整。</em></p>",
+      "value": "<p><em>（需同调）</em></p>\n<p>你在使用此魔法武器进行的攻击和伤害骰上获得+2加值。</p>\n<p>九转夺命剑有[[/r 1d8+1]]发充能。当你用此剑对一名HP不足100的生物造成重击时，它必须通过一次[[/save activity=dnd5eactivity100]]{体质豁免}否则立刻因生命力被剑吸干而死（不死生物和构装生物免疫此能力）。如果该生物因此被杀，剑将消耗1发充能。用尽充能后，剑将失去这个特用。</p>",
       "chat": ""
     },
     "source": {
@@ -46,13 +46,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d10 +@mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -62,15 +62,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 +@mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -175,7 +175,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "2",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -468,7 +468,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "2"
   },
   "_stats": {
     "systemId": "dnd5e",

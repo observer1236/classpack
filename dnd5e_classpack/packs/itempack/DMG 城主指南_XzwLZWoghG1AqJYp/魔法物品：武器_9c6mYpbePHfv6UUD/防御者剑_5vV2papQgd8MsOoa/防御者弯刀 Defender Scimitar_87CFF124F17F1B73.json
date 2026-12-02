@@ -11,7 +11,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p>\n<p>你在使用此魔法武器进行的攻击和伤害骰上获得+3加值。</p>\n<p>你每回合第一次使用此剑攻击时，可以选择将此剑的加值全部或部分转移到你的AC上，而非用于本回合的任何攻击。例如，你可以将攻击和伤害骰上的加值降低到+1而在AC上获得+2加值。加值改变持续到你的下一回合开始。你必须握持此剑才能获得它提供的AC加值。</p>\n<p><em>**Foundry 注：刀剑的攻击与伤害加值已包含在内，如果使用者想要将其转化为AC加值，别忘了从中减去。</em></p>",
+      "value": "<p><em>（需同调）</em></p>\n<p>你在使用此魔法武器进行的攻击和伤害骰上获得+3加值。</p>\n<p>你每回合第一次使用此剑攻击时，可以选择将此剑的加值全部或部分转移到你的AC上，而非用于本回合的任何攻击。例如，你可以将攻击和伤害骰上的加值降低到+1而在AC上获得+2加值。加值改变持续到你的下一回合开始。你必须握持此剑才能获得它提供的AC加值。</p>",
       "chat": ""
     },
     "source": {
@@ -62,15 +62,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d6 + @mod +3"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -166,7 +166,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "3",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -284,7 +284,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "3"
   },
   "_stats": {
     "systemId": "dnd5e",

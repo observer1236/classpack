@@ -25,7 +25,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>这件 +1 硬头锤 mace是为晨曦之神洛山达 Lathander 麾下某位牧师订制的，曾是晨曦之主洛山达的祭司所有。其是由凡戴尔协定的魔法师与侏儒及矮人们共同完成的杰作。锤的头部由 坚实的黄铜制成，并塑形为旭日的样式。这把名为光明使者的武器可以依其持用者的指示变得如火炬般明亮。其散发光耀 时还可以对不死生物额外造成[[/r 1d6]]的光耀伤害。</p>",
+      "value": "<p>这件 +1 硬头锤 mace是为晨曦之神洛山达 Lathander 麾下某位牧师订制的，曾是晨曦之主洛山达的祭司所有。其是由凡戴尔协定的魔法师与侏儒及矮人们共同完成的杰作。锤的头部由 坚实的黄铜制成，并塑形为旭日的样式。这把名为光明使者的武器可以依其持用者的指示变得如火炬般明亮。其散发光耀 时还可以对不死生物额外造成[[/damage 1d6 type=radiant]]的光耀伤害。</p>",
       "chat": ""
     },
     "source": {
@@ -74,15 +74,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "bludgeoning"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d6+1+@mod"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -453,7 +453,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_key": "!items!EQRJpwKgpiDUnudq"
 }

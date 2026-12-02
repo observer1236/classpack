@@ -32,7 +32,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>戒指（需在夜晚的户外同调）</em></p><p>佩戴这枚戒指且在黑暗或昏暗照明环境下时，你可以随意施展@UUID[Compendium.dnd5e_classpack.spell.EytNGAyofbNy9Im9]{舞光术 Dancing Lights}和@UUID[Compendium.dnd5e_classpack.spell.rW5ZoeX4jjZw4hBO]{光亮术 Light}。利用戒指施法需要一个动作。</p><p>戒指还有6发充能，每天黎明时恢复[[/r 1d6]]发已消耗的充能。</p><p><strong>妖火。</strong>你可以用一个动作并消耗1发充能施展@UUID[Compendium.dnd5e_classpack.spell.sLkNbDcU39qcVt14]{妖火 Faerie Fire}。</p><p><strong>流星。</strong>你可以用一个动作并消耗1-3发充能。每1发充能将转化为一点光屑，从戒指中射出到60尺内你能看到的地点。光屑落点周围15尺范围内的每名生物都必须进行一次DC15的敏捷豁免，豁免失败受到[[/r 5d4]]火焰伤害，成功则减半。</p><p><strong>球状闪电。</strong>你可以用一个动作并消耗2发充能以创造1-4个3尺直径的闪电球。你创造的闪电球越多，单个闪电球的威力就越小。</p><p>闪电球将会出现在你周围120尺内未被占据的空间。它们将在你专注（如同专注于一个法术）期间持续存在，但至多不能超过1分钟。每个闪电球都为周围30尺提供昏暗照明。</p><p>以一个附赠动作，你可以将每个闪电球移动至多30尺，但不能离开你周围120尺的范围。当闪电球和某名除你以外的生物间距离不足5尺时，它将向该生物释放闪电然后消失。该生物必须进行一次DC15的敏捷豁免，失败则受到相应闪电伤害。单个闪电球的伤害如下表所示：</p><table><tbody><tr><td><strong>闪电球数量</strong></td><td><strong>单个闪电球伤害</strong></td></tr><tr><td>4\n</td><td>[[/r 2d4]]</td></tr><tr><td>3\n</td><td>[[/r 2d6]]</td></tr><tr><td>2\n</td><td>[[/r 5d4]]</td></tr><tr><td>1\n</td><td>[[/r 4d12]]</td></tr></tbody></table>",
+      "value": "<p><em>戒指（需在夜晚的户外同调）</em></p><p>佩戴这枚戒指且在黑暗或昏暗照明环境下时，你可以随意施展@UUID[Compendium.dnd5e_classpack.spell.Item.EytNGAyofbNy9Im9]{舞光术 Dancing Lights}和@UUID[Compendium.dnd5e_classpack.spell.Item.rW5ZoeX4jjZw4hBO]{光亮术 Light}。利用戒指施法需要一个动作。</p><p>戒指还有6发充能，每天黎明时恢复[[/r 1d6]]发已消耗的充能。</p><p><strong>妖火。</strong>你可以用一个动作并消耗1发充能施展@UUID[Compendium.dnd5e_classpack.spell.Item.sLkNbDcU39qcVt14]{妖火 Faerie Fire}。</p><p><strong>流星。</strong>你可以用一个动作并消耗1-3发充能。每1发充能将转化为一点光屑，从戒指中射出到60尺内你能看到的地点。光屑落点周围15尺范围内的每名生物都必须进行一次[[/save activity=dnd5eactivity000]]{敏捷豁免}，豁免失败受到[[/damage 5d4 type=fire]]火焰伤害，成功则减半。</p><p><strong>球状闪电。</strong>你可以用一个动作并消耗2发充能以创造1-4个3尺直径的闪电球。你创造的闪电球越多，单个闪电球的威力就越小。</p><p>闪电球将会出现在你周围120尺内未被占据的空间。它们将在你专注（如同专注于一个法术）期间持续存在，但至多不能超过1分钟。每个闪电球都为周围30尺提供昏暗照明。</p><p>以一个附赠动作，你可以将每个闪电球移动至多30尺，但不能离开你周围120尺的范围。当闪电球和某名除你以外的生物间距离不足5尺时，它将向该生物释放闪电然后消失。该生物必须进行一次DC15的敏捷豁免，失败则受到相应闪电伤害。单个闪电球的伤害如下表所示：</p><table><tbody><tr><td><strong>闪电球数量</strong></td><td><strong>单个闪电球伤害</strong></td></tr><tr><td>4\n</td><td>[[/r 2d4]]</td></tr><tr><td>3\n</td><td>[[/r 2d6]]</td></tr><tr><td>2\n</td><td>[[/r 5d4]]</td></tr><tr><td>1\n</td><td>[[/r 4d12]]</td></tr></tbody></table>",
       "chat": ""
     },
     "source": {
@@ -57,7 +57,13 @@
     "uses": {
       "max": "6",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d6"
+        }
+      ]
     },
     "armor": {
       "value": 0,
@@ -261,7 +267,132 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": "流星"
+      },
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "舞光术",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅能在黑暗或昏暗光照下使用。",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.EytNGAyofbNy9Im9",
+          "level": 0,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell02000": {
+        "_id": "cpCastSpell02000",
+        "type": "cast",
+        "name": "光亮术",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅能在黑暗或昏暗光照下使用。",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.rW5ZoeX4jjZw4hBO",
+          "level": 0,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell03000": {
+        "_id": "cpCastSpell03000",
+        "type": "cast",
+        "name": "妖火",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.sLkNbDcU39qcVt14",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
       }
     },
     "identifier": "ring-of-shooting-stars",

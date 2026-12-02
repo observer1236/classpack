@@ -50,7 +50,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p>\n<p>这件物品看起来像是一把长剑的剑柄。持握剑柄时，你可以用一个附赠动作展开或是解消这把剑完全由光构成的剑刃。展开剑刃的阳炎剑是一把具有灵巧属性的魔法长剑。如果你能熟练使用长剑或短剑，你也能熟练使用阳炎剑。</p>\n<p>你在使用阳炎剑进行的攻击和伤害骰上获得+2加值，但它造成光耀伤害而非挥砍伤害。被这把剑命中的不死生物额外受到[[/r 1d8]]光耀伤害。</p>\n<p>阳炎剑剑刃放出的光视为阳光，并提供15尺明亮照明和额外15尺昏暗照明。剑刃展开时，你可以用一个动作使明亮与昏暗照明半径各扩大或缩小5尺。照明范围上限为明亮和昏暗区域各扩大30尺，下限为各缩小10尺。</p>",
+      "value": "<p><em>（需同调）</em></p>\n<p>这件物品看起来像是一把长剑的剑柄。持握剑柄时，你可以用一个附赠动作展开或是解消这把剑完全由光构成的剑刃。展开剑刃的阳炎剑是一把具有灵巧属性的魔法长剑。如果你能熟练使用长剑或短剑，你也能熟练使用阳炎剑。</p>\n<p>你在使用阳炎剑进行的攻击和伤害骰上获得+2加值，但它造成光耀伤害而非挥砍伤害。被这把剑命中的不死生物额外受到[[/damage 1d8 type=radiant]]光耀伤害。</p>\n<p>阳炎剑剑刃放出的光视为阳光，并提供15尺明亮照明和额外15尺昏暗照明。剑刃展开时，你可以用一个动作使明亮与昏暗照明半径各扩大或缩小5尺。照明范围上限为明亮和昏暗区域各扩大30尺，下限为各缩小10尺。</p>",
       "chat": ""
     },
     "source": {
@@ -85,13 +85,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d10 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -101,15 +101,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [
           "radiant"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -205,7 +205,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "2",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -476,7 +476,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "2"
   },
   "_stats": {
     "systemId": "dnd5e",

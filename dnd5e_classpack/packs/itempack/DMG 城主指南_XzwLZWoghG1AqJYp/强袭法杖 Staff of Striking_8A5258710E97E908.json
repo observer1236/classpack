@@ -35,7 +35,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p>\n<p>该法杖可以用作一把魔法长棍，你在用它发动的攻击检定和伤害掷骰获得+3加值。</p>\n<p>法杖有10发充能。用它发动近战攻击并命中时，你可以消耗至多3发充能。每消耗1发充能，目标将受额外[[/r 1d6]]点力场伤害。</p>\n<p>法杖每天黎明时恢复[[/r 1d6+4]]发已消耗的充能。当充能耗尽时，骰一次[[/r d20]]。如果骰值为1，法杖将变为一把非魔法的长棍。</p>\n<p><em>Foundry 注：“其他公式”按钮已被设为1d6。需要的话，可用来计算额外力场伤害和黎明时的充能量（+4）。</em></p>",
+      "value": "<p><em>（需同调）</em></p>\n<p>该法杖可以用作一把魔法长棍，你在用它发动的攻击检定和伤害掷骰获得+3加值。</p>\n<p>法杖有10发充能。用它发动近战攻击并命中时，你可以消耗至多3发充能。每消耗1发充能，目标将受额外[[/damage 1d6 type=force]]点力场伤害。</p>\n<p>法杖每天黎明时恢复[[/r 1d6+4]]发已消耗的充能。当充能耗尽时，骰一次[[/r d20]]。如果骰值为1，法杖将变为一把非魔法的长棍。</p>",
       "chat": ""
     },
     "source": {
@@ -68,7 +68,7 @@
       "spent": 0,
       "recovery": [
         {
-          "period": "lr",
+          "period": "dawn",
           "type": "formula",
           "formula": "1d6+4"
         }
@@ -76,13 +76,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod +3"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -92,15 +92,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "bludgeoning"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d6 + @mod +3"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -205,7 +205,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "3",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -486,7 +486,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "3"
   },
   "_stats": {
     "systemId": "dnd5e",

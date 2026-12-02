@@ -25,7 +25,7 @@
   },
   "system": {
     "description": {
-      "value": "<blockquote>\n<h4><strong>元素武器Elemental Weapons </strong></h4>\n<p>领导邪恶元素教会的四位先知每人都拥有强大的元素武器。这些强大的物体被注入了邪恶元素亲王的本质。除了作为武器在战斗中明显的用处外，它们还可以作为钥匙，让先知们引导元素节点的力量，撕开两个位面之间的边界。武器也使持握兵器的人心生恶念，将恶人的本质显露出来。</p>\n</blockquote>\n<p><em>（需同调）</em></p>\n<p>风标是一把银色长矛，一颗黑暗蓝宝石镶嵌在它锋利尖端上缠绕着金银丝的表面。握着它闪亮的柄，这把武器给人以不真实的感觉，就像抓住了凉爽的、轻轻流动的微风。然而，这支矛上寄宿着邪恶气元素亲王延西冰的火花。</p>\n<p>你用这个魔法武器进行的攻击和伤害检定有+2加值。当你用它造成伤害时，目标会受到额外的[[/r 1d6]]闪电伤害。</p>\n<p><strong>气元素掌控Air Mastery</strong>。当你持握风标时，你可以获得以下好处：</p>\n<ul>\n<li>你可以流利地使用气族语。</li>\n<li>你对闪电伤害有抗性。</li>\n<li>你可以对气元素施放@UUID[Compendium.dnd5e_classpack.spell.f63uBXNvbalm1y7v]{支配怪物 Dominate Monster}(DC17)。一旦你如此做，风标就不能再次使用此能力，直到第二天黎明。</li>\n</ul>\n<p><strong>四重龙卷之歌Song of the Four Winds</strong>。当位于一个风元素节点内时，你可以执行一个名为“四重龙卷之歌”的仪式，使用风标制造一个气之毁灭法球(参见毁灭法球对仪式时间和成本的描述)。一旦你执行了这个仪式，风标就不能再被用于执行这个仪式，直到第二天黎明。</p>\n<p><strong>缺陷Flaw</strong>。风标使它的持用者变得反复无常和捉摸不定。当你与这把武器同调，你得到以下缺点：“我违背我的誓言和计划。责任和荣誉对我来说毫无意义。”</p>",
+      "value": "<blockquote>\n<h4><strong>元素武器Elemental Weapons </strong></h4>\n<p>领导邪恶元素教会的四位先知每人都拥有强大的元素武器。这些强大的物体被注入了邪恶元素亲王的本质。除了作为武器在战斗中明显的用处外，它们还可以作为钥匙，让先知们引导元素节点的力量，撕开两个位面之间的边界。武器也使持握兵器的人心生恶念，将恶人的本质显露出来。</p>\n</blockquote>\n<p><em>（需同调）</em></p>\n<p>风标是一把银色长矛，一颗黑暗蓝宝石镶嵌在它锋利尖端上缠绕着金银丝的表面。握着它闪亮的柄，这把武器给人以不真实的感觉，就像抓住了凉爽的、轻轻流动的微风。然而，这支矛上寄宿着邪恶气元素亲王延西冰的火花。</p>\n<p>你用这个魔法武器进行的攻击和伤害检定有+2加值。当你用它造成伤害时，目标会受到额外的[[/damage 1d6 type=lightning]]闪电伤害。</p>\n<p><strong>气元素掌控Air Mastery</strong>。当你持握风标时，你可以获得以下好处：</p>\n<ul>\n<li>你可以流利地使用气族语。</li>\n<li>你对闪电伤害有抗性。</li>\n<li>你可以对气元素施放@UUID[Compendium.dnd5e_classpack.spell.Item.f63uBXNvbalm1y7v]{支配怪物 Dominate Monster}(DC17)。一旦你如此做，风标就不能再次使用此能力，直到第二天黎明。</li>\n</ul>\n<p><strong>四重龙卷之歌Song of the Four Winds</strong>。当位于一个风元素节点内时，你可以执行一个名为“四重龙卷之歌”的仪式，使用风标制造一个气之毁灭法球(参见毁灭法球对仪式时间和成本的描述)。一旦你执行了这个仪式，风标就不能再被用于执行这个仪式，直到第二天黎明。</p>\n<p><strong>缺陷Flaw</strong>。风标使它的持用者变得反复无常和捉摸不定。当你与这把武器同调，你得到以下缺点：“我违背我的誓言和计划。责任和荣誉对我来说毫无意义。”</p>",
       "chat": ""
     },
     "source": {
@@ -58,13 +58,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod + 2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -74,15 +74,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "piercing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d6 + @mod + 2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -326,7 +326,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "2"
   },
   "_key": "!items!fdOEmGNGvYDVShkh"
 }

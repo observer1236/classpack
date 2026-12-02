@@ -7,7 +7,8 @@
   "folder": null,
   "sort": 0,
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "midi-qol": {}
   },
   "_stats": {
     "coreVersion": "14.368",
@@ -25,7 +26,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p>\n\n<p>这把骇人的黑色法杖其顶端是一只蜘蛛的造型。该法杖重 6 磅。你必须与之同调才能获得其增益和施展其内的法术。</p>\n<p>该法杖可以作为一把长棍持用。用其作武器攻击命中时， 它可以额外造成[[/r 1d6]]的毒素伤害。</p>\n<p>法杖有 10 发充能。持握法杖时，你可以用一个动作并消 耗 1 发或更多充能以施展以下法术之一(该法术必须在你的 职业法术列表内)：@UUID[Compendium.dnd5e_classpack.spell.FNDS75JLYFQy4WUq]{蛛行术 Spider Climb}(1 充能)或@UUID[Compendium.dnd5e_classpack.spell.oopuSIBsaXzQKw1Q]{蛛网术 Web} (2 充能，法术豁免 DC 15)。这些法术无需任何构材。</p>\n<p>法杖每天黄昏时恢复[[/r 1d6 + 4]]发已消耗的充能。当充能耗 尽时，骰一次[[/r d20]]。如果骰值为 1，则法杖被摧毁并化为尘埃。</p>",
+      "value": "<p><em>（需同调）</em></p>\n\n<p>这把骇人的黑色法杖其顶端是一只蜘蛛的造型。该法杖重 6 磅。你必须与之同调才能获得其增益和施展其内的法术。</p>\n<p>该法杖可以作为一把长棍持用。用其作武器攻击命中时， 它可以额外造成[[/damage 1d6 type=poison]]的毒素伤害。</p>\n<p>法杖有 10 发充能。持握法杖时，你可以用一个动作并消 耗 1 发或更多充能以施展以下法术之一(该法术必须在你的 职业法术列表内)：@UUID[Compendium.dnd5e_classpack.spell.Item.FNDS75JLYFQy4WUq]{蛛行术 Spider Climb}(1 充能)或@UUID[Compendium.dnd5e_classpack.spell.Item.oopuSIBsaXzQKw1Q]{蛛网术 Web} (2 充能，法术豁免 DC 15)。这些法术无需任何构材。</p>\n<p>法杖每天黄昏时恢复[[/r 1d6 + 4]]发已消耗的充能。当充能耗 尽时，骰一次[[/r d20]]。如果骰值为 1，则法杖被摧毁并化为尘埃。</p>",
       "chat": ""
     },
     "source": {
@@ -54,7 +55,13 @@
     "uses": {
       "max": "10",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "dusk",
+          "type": "formula",
+          "formula": "1d6+4"
+        }
+      ]
     },
     "damage": {
       "versatile": {
@@ -130,17 +137,7 @@
           "override": false
         },
         "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
+          "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
@@ -322,12 +319,30 @@
       },
       "dnd5eactivity300": {
         "_id": "dnd5eactivity300",
-        "type": "utility",
+        "type": "cast",
+        "name": "蛛行术",
+        "sort": 100000,
         "activation": {
           "type": "action",
           "value": 1,
           "condition": "",
-          "override": false
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.FNDS75JLYFQy4WUq",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
         },
         "consumption": {
           "targets": [
@@ -335,153 +350,74 @@
               "type": "itemUses",
               "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "scaling": {}
             }
           ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": false
           },
-          "spellSlot": true
+          "spellSlot": false
         },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
-        },
-        "duration": {
-          "concentration": false,
-          "value": "0",
-          "units": "inst",
-          "special": "",
-          "override": false,
-          "expiry": null
-        },
-        "effects": [],
-        "range": {
-          "units": "ft",
-          "special": "",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
-          "affects": {
-            "count": "0",
-            "type": "",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
-        },
-        "uses": {
-          "spent": 0,
-          "max": "",
-          "recovery": []
-        },
-        "roll": {
-          "formula": "1d6 + 4",
-          "name": "",
-          "prompt": false,
-          "visible": false
-        },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
         "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
+          "requireAttunement": true,
+          "requireMagic": true
         },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "otherActivityId": null,
-        "macroData": {
-          "name": "",
-          "command": ""
+        "flags": {
+          "dnd5e_classpack": {
+            "requiresClassSpell": true
+          }
+        }
+      },
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "蛛网术",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
         },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.oopuSIBsaXzQKw1Q",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "15",
+            "override": true
+          },
+          "spellbook": false
         },
-        "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "otherActivityAsParentType": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
         },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "rollAs": "target",
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": ""
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
         },
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
-        },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
-        },
-        "otherActivityAsParentType": true
+        "flags": {
+          "dnd5e_classpack": {
+            "requiresClassSpell": true
+          }
+        }
       }
     },
     "identifier": "spider-staff",

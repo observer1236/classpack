@@ -59,10 +59,10 @@
         "_id": "dnd5eactivity000",
         "type": "check",
         "activation": {
-          "type": "",
-          "value": null,
+          "type": "reaction",
+          "value": 1,
           "condition": "",
-          "override": false
+          "override": true
         },
         "consumption": {
           "targets": [],
@@ -70,7 +70,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -213,7 +213,271 @@
             "allow": false
           }
         },
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": "保护物件或建筑"
+      },
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "修复术",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.2LREP2D10afC4Y3V",
+          "level": 0,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell02000": {
+        "_id": "cpCastSpell02000",
+        "type": "cast",
+        "name": "鬼斧神工",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.u7JAeqMO5fYhTnMy",
+          "level": 4,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell03000": {
+        "_id": "cpCastSpell03000",
+        "type": "cast",
+        "name": "地动术",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.dFZbU4lhcBhzb9p4",
+          "level": 6,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell04000": {
+        "_id": "cpCastSpell04000",
+        "type": "cast",
+        "name": "穿墙术",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.EoIuyVnLAF4DyTO7",
+          "level": 5,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      "cpCastSpell05000": {
+        "_id": "cpCastSpell05000",
+        "type": "cast",
+        "name": "构装体召唤术",
+        "sort": 500000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.46SldCNyO92qIwfQ",
+          "level": 4,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
       }
     },
     "uses": {

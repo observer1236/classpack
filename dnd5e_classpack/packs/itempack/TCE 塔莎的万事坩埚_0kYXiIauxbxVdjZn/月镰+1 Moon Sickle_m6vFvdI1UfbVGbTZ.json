@@ -166,15 +166,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 4,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d4 + @mod +1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -269,7 +269,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "1",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -387,7 +387,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_stats": {
     "systemId": "dnd5e",

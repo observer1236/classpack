@@ -3,7 +3,72 @@
   "name": "吉兆弯刀 Luck Blade Scimitar",
   "type": "weapon",
   "img": "icons/magic/light/projectile-beam-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "cpLuckBladeBonus",
+      "name": "吉兆武器：幸运",
+      "img": "icons/magic/light/projectile-beam-yellow.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "showIcon": 0,
+      "flags": {},
+      "system": {
+        "magical": true,
+        "changes": [
+          {
+            "_id": "cpLuckBonus01000",
+            "key": "flags.midi-qol.optional.luck-blade-scimitar.attack.all",
+            "value": "reroll",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20
+          },
+          {
+            "_id": "cpLuckBonus02000",
+            "key": "flags.midi-qol.optional.luck-blade-scimitar.save.all",
+            "value": "reroll",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20
+          },
+          {
+            "_id": "cpLuckBonus03000",
+            "key": "flags.midi-qol.optional.luck-blade-scimitar.check.all",
+            "value": "reroll",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20
+          },
+          {
+            "_id": "cpLuckBonus04000",
+            "key": "flags.midi-qol.optional.luck-blade-scimitar.skill.all",
+            "value": "reroll",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20
+          },
+          {
+            "_id": "cpLuckBonus05000",
+            "key": "flags.midi-qol.optional.luck-blade-scimitar.label",
+            "value": "吉兆弯刀 · 幸运重掷",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20
+          },
+          {
+            "_id": "cpLuckBonus06000",
+            "key": "flags.midi-qol.optional.luck-blade-scimitar.count",
+            "value": "ActivityUses.identifier.luck-blade-scimitar.luck-blade-charge",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20
+          }
+        ]
+      },
+      "_key": "!items.effects!3C27744693718DEA.cpLuckBladeBonus"
+    }
+  ],
   "folder": "Q5y94XEwDa7BRNzn",
   "flags": {
     "core": {},
@@ -11,7 +76,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p><p>你用该魔法武器发动的攻击检定和伤害掷骰获得+1加值。只要带着这把剑，你进行豁免时还获得+1加值。</p><p><strong>幸运Luck。</strong>只要带着这把剑，它就会为你带来好运，使你可以重骰一次攻击检定、属性检定或豁免检定（无需动作）。而你必须接受重投后的结果。此后直到次日黎明前，该属性都无法再次启动。</p><p><strong>许愿Wish。</strong>这把剑有[[/r 1d4-1]]发充能。持握它时，你可以用一个动作并消耗一发充能施展@UUID[Compendium.dnd5e_classpack.spell.xjn6gjItpWpldE53]{祈愿术 Wish}。此后直到次日黎明前，该属性都无法再次启动。充能耗尽后，吉兆之刃也将失去这项属性。</p>",
+      "value": "<p><em>（需同调）</em></p><p>你用该魔法武器发动的攻击检定和伤害掷骰获得+1加值。只要带着这把剑，你进行豁免时还获得+1加值。</p><p><strong>幸运Luck。</strong>只要带着这把剑，它就会为你带来好运，使你可以重骰一次攻击检定、属性检定或豁免检定（无需动作）。而你必须接受重投后的结果。此后直到次日黎明前，该属性都无法再次启动。</p><p><strong>许愿Wish。</strong>这把剑有[[/r 1d4-1]]发充能。持握它时，你可以用一个动作并消耗一发充能施展@UUID[Compendium.dnd5e_classpack.spell.Item.xjn6gjItpWpldE53]{祈愿术 Wish}。此后直到次日黎明前，该属性都无法再次启动。充能耗尽后，吉兆之刃也将失去这项属性。</p>",
       "chat": ""
     },
     "source": {
@@ -40,7 +105,7 @@
       "reach": null
     },
     "uses": {
-      "max": "3",
+      "max": "0",
       "spent": 0,
       "recovery": []
     },
@@ -62,15 +127,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d6 +@mod +1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -114,17 +179,7 @@
           "override": false
         },
         "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
+          "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
@@ -171,12 +226,17 @@
         },
         "uses": {
           "spent": 0,
-          "max": "",
-          "recovery": []
+          "max": "1",
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
         },
         "attack": {
           "ability": "",
-          "bonus": "1",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -236,7 +296,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "luck-blade-charge",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -284,6 +344,72 @@
         "otherActivityUuid": "",
         "attackRollPerTarget": "default",
         "fumbleThreshold": 1
+      },
+      "cpLuckWish100000": {
+        "_id": "cpLuckWish100000",
+        "type": "cast",
+        "name": "祈愿术",
+        "sort": 200000,
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            },
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "value": "<p>消耗一发充能，直至次日黎明才能再次许愿。</p>",
+          "chatFlavor": ""
+        },
+        "uses": {
+          "spent": 0,
+          "max": "1",
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.xjn6gjItpWpldE53",
+          "level": 9,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        }
       }
     },
     "identifier": "luck-blade-scimitar",
@@ -294,7 +420,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_stats": {
     "systemId": "dnd5e",

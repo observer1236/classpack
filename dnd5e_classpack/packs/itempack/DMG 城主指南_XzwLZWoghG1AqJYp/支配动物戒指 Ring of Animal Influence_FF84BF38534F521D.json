@@ -60,7 +60,13 @@
     "uses": {
       "max": "3",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d3"
+        }
+      ]
     },
     "armor": {
       "value": 0,
@@ -93,12 +99,30 @@
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
-        "type": "save",
+        "type": "cast",
+        "name": "化兽为友",
+        "sort": 100000,
         "activation": {
           "type": "action",
           "value": 1,
           "condition": "",
-          "override": false
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.t09Fa4kTkkIgMoDu",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "13",
+            "override": true
+          }
         },
         "consumption": {
           "targets": [
@@ -106,166 +130,115 @@
               "type": "itemUses",
               "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "scaling": {}
             }
           ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": false
           },
-          "spellSlot": true
+          "spellSlot": false
         },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "恐惧术",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅影响锥形范围内智力不高于 3 的野兽。",
+          "override": true
         },
-        "duration": {
-          "concentration": false,
-          "value": "",
-          "units": "inst",
-          "special": "",
-          "override": false,
-          "expiry": null
-        },
-        "effects": [],
-        "range": {
-          "value": "30",
-          "units": "ft",
-          "special": "",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "cone",
-            "size": "30",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
-          "affects": {
-            "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
-        },
-        "uses": {
-          "spent": 0,
-          "max": "",
-          "recovery": []
-        },
-        "damage": {
-          "onSave": "half",
-          "parts": [],
-          "critical": {
-            "allow": false
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.wnJNHkm5kThiJixx",
+          "level": 3,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "13",
+            "override": true
           }
         },
-        "save": {
-          "ability": [
-            "wis"
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
           ],
-          "dc": {
-            "calculation": "",
-            "formula": "13"
+          "scaling": {
+            "allowed": false
           },
-          "visible": true
+          "spellSlot": false
         },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
         "visibility": {
-          "level": {},
           "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
+          "requireMagic": true
         },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "otherActivityId": null,
-        "macroData": {
-          "name": "",
-          "command": ""
+        "flags": {
+          "dnd5e_classpack": {
+            "manualAreaTargets": true
+          }
+        }
+      },
+      "cpCastSpell02000": {
+        "_id": "cpCastSpell02000",
+        "type": "cast",
+        "name": "动物交谈",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
         },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.3JUEqJSbgArlUBR5",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          }
         },
-        "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "otherActivityAsParentType": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
         },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "rollAs": "target",
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": ""
-        },
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
-        },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
-        },
-        "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "visibility": {
+          "requireAttunement": false,
+          "requireMagic": true
+        }
       }
     },
     "identifier": "ring-of-animal-influence",

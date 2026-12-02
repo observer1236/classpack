@@ -34,7 +34,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p><p>该法杖可以用作一把魔法长棍持用，你用它发动的攻击检定和伤害掷骰获得+2加值。法杖具有以下属性。使用法杖的某一属性后，直到第二天黎明前其该属性都无法再次启动。</p><p><strong>电闪Lightning。</strong>当你用这把法杖以近战攻击命中目标时，你可以令目标受额外[[/r 2d6]]点闪电伤害。</p><p><strong>雷鸣Thunder。</strong>当你用这把法杖以近战攻击命中目标时，你可以使法杖爆出一阵300尺内都清晰可闻的雷鸣。目标必须进行一次DC 17的敏捷豁免，失败则被震慑到你的下一回合结束。</p><p><strong>闪电击Lightning Strike。</strong>你可以用一个动作从法杖尖端射出一束宽5尺、长120尺的闪电。在闪电束路径上的生物必须进行一次DC 17的敏捷豁免，失败则受[[/r 9d6]]点闪电伤害，成功则伤害减半。</p><p><strong>雷霆Thinderclap。</strong>你可以用一个动作使法杖发出在600尺内都清晰可闻的刺耳雷鸣。你周围60尺除你以外的生物必须进行一次DC 17的体质豁免，失败则受[[/r 2d6]]点雷鸣伤害并耳聋1分钟。豁免成功的生物只受一半伤害且不会耳聋。</p><p><strong>雷电Thinder and Lightning。</strong>你可以用一个动作同时启动闪电击和雷霆两个特性。这样做不会消耗闪电击或雷霆的使用次数，只会消耗雷电的使用次数。</p>",
+      "value": "<p><em>（需同调）</em></p><p>该法杖可以用作一把魔法长棍持用，你用它发动的攻击检定和伤害掷骰获得+2加值。法杖具有以下属性。使用法杖的某一属性后，直到第二天黎明前其该属性都无法再次启动。</p><p><strong>电闪Lightning。</strong>当你用这把法杖以近战攻击命中目标时，你可以令目标受额外[[/damage 2d6 type=lightning]]点闪电伤害。</p><p><strong>雷鸣Thunder。</strong>当你用这把法杖以近战攻击命中目标时，你可以使法杖爆出一阵300尺内都清晰可闻的雷鸣。目标必须进行一次DC 17的敏捷豁免，失败则被震慑到你的下一回合结束。</p><p><strong>闪电击Lightning Strike。</strong>你可以用一个动作从法杖尖端射出一束宽5尺、长120尺的闪电。在闪电束路径上的生物必须进行一次DC 17的敏捷豁免，失败则受[[/damage 9d6 type=lightning]]点闪电伤害，成功则伤害减半。</p><p><strong>雷霆Thinderclap。</strong>你可以用一个动作使法杖发出在600尺内都清晰可闻的刺耳雷鸣。你周围60尺除你以外的生物必须进行一次DC 17的体质豁免，失败则受[[/damage 2d6 type=thunder]]点雷鸣伤害并耳聋1分钟。豁免成功的生物只受一半伤害且不会耳聋。</p><p><strong>雷电Thinder and Lightning。</strong>你可以用一个动作同时启动闪电击和雷霆两个特性。这样做不会消耗闪电击或雷霆的使用次数，只会消耗雷电的使用次数。</p>",
       "chat": ""
     },
     "source": {
@@ -69,13 +69,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -85,15 +85,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "bludgeoning"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d6 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -188,7 +188,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "2",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -306,7 +306,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "2"
   },
   "_stats": {
     "systemId": "dnd5e",

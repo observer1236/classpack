@@ -40,15 +40,15 @@
     },
     "damage": {
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 4,
         "bonus": "",
         "types": [
           "bludgeoning"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d4 +@mod +1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -247,7 +247,8 @@
     "attuned": false,
     "rarities": [
       "uncommon"
-    ]
+    ],
+    "magicalBonus": "1"
   },
   "_stats": {
     "systemId": "dnd5e",

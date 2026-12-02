@@ -38,7 +38,7 @@
       "spent": 0,
       "recovery": [
         {
-          "period": "lr",
+          "period": "dawn",
           "type": "formula",
           "formula": "1d4+1"
         }
@@ -75,12 +75,74 @@
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
-        "type": "save",
+        "type": "cast",
+        "name": "支配水元素",
         "activation": {
           "type": "action",
           "value": 1,
-          "condition": "",
-          "override": false
+          "condition": "仅能指定一名水元素。",
+          "override": true
+        },
+        "spell": {
+          "ability": "",
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.f63uBXNvbalm1y7v",
+          "level": 8,
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "17"
+          }
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "造水／枯水术",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "须在与此戒指同调期间参与杀死过一名水元素。",
+          "override": true
+        },
+        "spell": {
+          "ability": "",
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.V843ppI7fUmc5Gd6",
+          "level": 1,
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "17"
+          }
         },
         "consumption": {
           "targets": [
@@ -88,165 +150,157 @@
               "type": "itemUses",
               "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "scaling": {}
             }
           ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": false
           },
-          "spellSlot": true
+          "spellSlot": false
         },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
         },
-        "duration": {
-          "concentration": false,
-          "value": "",
-          "units": "inst",
-          "special": "",
-          "override": false,
-          "expiry": null
+        "sort": 100000
+      },
+      "cpCastSpell02000": {
+        "_id": "cpCastSpell02000",
+        "type": "cast",
+        "name": "操控水体",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "须在与此戒指同调期间参与杀死过一名水元素。",
+          "override": true
         },
-        "effects": [],
-        "range": {
-          "units": "self",
-          "special": "",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
-          "affects": {
-            "count": "0",
-            "type": "",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
-        },
-        "uses": {
-          "spent": 0,
-          "max": "",
-          "recovery": []
-        },
-        "damage": {
-          "onSave": "half",
-          "parts": [],
-          "critical": {
-            "allow": false
+        "spell": {
+          "ability": "",
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.9zy4xObdmQFW9VP7",
+          "level": 4,
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "17"
           }
         },
-        "save": {
-          "ability": [
-            "str"
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "3",
+              "scaling": {}
+            }
           ],
-          "dc": {
-            "calculation": "",
-            "formula": ""
+          "scaling": {
+            "allowed": false
           },
-          "visible": true
+          "spellSlot": false
         },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
         "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
+          "requireAttunement": true,
+          "requireMagic": true
         },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "otherActivityId": null,
-        "macroData": {
-          "name": "",
-          "command": ""
+        "sort": 200000
+      },
+      "cpCastSpell03000": {
+        "_id": "cpCastSpell03000",
+        "type": "cast",
+        "name": "冰风暴",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "须在与此戒指同调期间参与杀死过一名水元素。",
+          "override": true
         },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
+        "spell": {
+          "ability": "",
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.u2MG84qW8YLuECHa",
+          "level": 4,
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "17"
+          }
         },
-        "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "otherActivityAsParentType": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
         },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "rollAs": "target",
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": ""
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
         },
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
+        "sort": 300000
+      },
+      "cpCastSpell04000": {
+        "_id": "cpCastSpell04000",
+        "type": "cast",
+        "name": "冰墙术",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "须在与此戒指同调期间参与杀死过一名水元素。",
+          "override": true
         },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
+        "spell": {
+          "ability": "",
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.kZ9PSqGyiR7bGViM",
+          "level": 6,
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "17"
+          }
         },
-        "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "3",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "sort": 400000
       }
     },
     "identifier": "yuan-ring-of-water-elemental-command",

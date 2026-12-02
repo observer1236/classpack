@@ -74,15 +74,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 4,
         "bonus": "",
         "types": [
           "bludgeoning"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d4 + @mod +3"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -467,7 +467,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "3"
   },
   "_key": "!items!y13naXoQcHWud3un"
 }

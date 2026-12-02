@@ -29,13 +29,14 @@
       "effectCondition": "",
       "removeAttackDamageButtons": "default",
       "reactionCondition": "",
-      "otherCondition": ""
+      "otherCondition": "",
+      "onUseMacroName": "[postActiveEffects]ActivityMacro-cpHelmGems000001"
     },
     "dnd5e": {}
   },
   "system": {
     "description": {
-      "value": "<p><em>奇物（需同调）</em></p>\n<p>这顶耀眼的头盔上镶嵌着[[/r 1d10]]颗钻石、[[/r 2d10]]颗红宝石、[[/r 3d10]]颗火蛋白石和[[/r 4d10]]颗蛋白石。从头盔上摘下的宝石将化为尘埃。所有宝石都被摘下或摧毁后，此头盔将失去魔力。</p>\n<p>戴着这顶头盔时，你获得以下好处：</p>\n<ul>\n<li>你可以用一个动作并使用一颗相应的宝石施展下列法术之一（豁免DC18）： @UUID[Compendium.dnd5e_classpack.spell.uRF0L8no150cYca4]{昼明术 Daylight}（蛋白石）、@UUID[Compendium.dnd5e_classpack.spell.Uh3zcz4PO4DXP3Dj]{火球术 Fireball}（火蛋白石）、@UUID[Compendium.dnd5e_classpack.spell.oxvIiEKCQhht8JrO]{虹光喷射 Prismatic Spray}（钻石）、@UUID[Compendium.dnd5e_classpack.spell.agTzLRmgNSVghaGk]{火墙术 Wall of Fire}。施展法术后宝石被摧毁并消失。</li>\n<li>只要头盔上还有至少一颗钻石，当周围30尺内有不死生物存在时，头盔就会发出微光为30尺半径的范围提供昏暗照明。在此范围内开始其回合的不死生物将受到[[/r 1d6]]光耀伤害。</li>\n<li>只要头盔上还有至少一颗红宝石，你就对火焰伤害具有抗性。</li>\n<li>只要头盔上还有至少一颗火蛋白石，你就可以用一个动作说出命令字，使你手中的一把武器燃起火焰，提供10尺的明亮照明和额外10尺的昏暗照明。火焰对你和武器本身无害，但当你用该武器命中一次攻击时，受攻击的目标将额外受到[[/r 1d6]]火焰伤害。火焰将持续到你收起、扔掉武器或用一个附赠动作再次说出命令字。</li>\n</ul>\n<p>戴着头盔时，如果你因为对一个法术豁免失败而受到火焰伤害，投一个[[/r d20]]。如果你投出1，则宝石上剩余的宝石将迸射出光束。60尺范围内的每个生物都必须通过DC17的敏捷豁免否则被光束击中，受到与头盔上剩余宝石数量相等的光耀伤害。此后光辉头盔和所有宝石都被摧毁。</p>",
+      "value": "<p><em>奇物（需同调）</em></p>\n<p>这顶耀眼的头盔上镶嵌着[[/r 1d10]]颗钻石、[[/r 2d10]]颗红宝石、[[/r 3d10]]颗火蛋白石和[[/r 4d10]]颗蛋白石。从头盔上摘下的宝石将化为尘埃。所有宝石都被摘下或摧毁后，此头盔将失去魔力。</p>\n<p>戴着这顶头盔时，你获得以下好处：</p>\n<ul>\n<li>你可以用一个动作并使用一颗相应的宝石施展下列法术之一（豁免DC18）： @UUID[Compendium.dnd5e_classpack.spell.Item.uRF0L8no150cYca4]{昼明术 Daylight}（蛋白石）、@UUID[Compendium.dnd5e_classpack.spell.Item.Uh3zcz4PO4DXP3Dj]{火球术 Fireball}（火蛋白石）、@UUID[Compendium.dnd5e_classpack.spell.Item.oxvIiEKCQhht8JrO]{虹光喷射 Prismatic Spray}（钻石）、@UUID[Compendium.dnd5e_classpack.spell.Item.agTzLRmgNSVghaGk]{火墙术 Wall of Fire}。施展法术后宝石被摧毁并消失。</li>\n<li>只要头盔上还有至少一颗钻石，当周围30尺内有不死生物存在时，头盔就会发出微光为30尺半径的范围提供昏暗照明。在此范围内开始其回合的不死生物将受到[[/damage 1d6 type=radiant]]光耀伤害。</li>\n<li>只要头盔上还有至少一颗红宝石，你就对火焰伤害具有抗性。</li>\n<li>只要头盔上还有至少一颗火蛋白石，你就可以用一个动作说出命令字，使你手中的一把武器燃起火焰，提供10尺的明亮照明和额外10尺的昏暗照明。火焰对你和武器本身无害，但当你用该武器命中一次攻击时，受攻击的目标将额外受到[[/damage 1d6 type=fire]]火焰伤害。火焰将持续到你收起、扔掉武器或用一个附赠动作再次说出命令字。</li>\n</ul>\n<p>戴着头盔时，如果你因为对一个法术豁免失败而受到火焰伤害，投一个[[/r d20]]。如果你投出1，则宝石上剩余的宝石将迸射出光束。60尺范围内的每个生物都必须通过DC17的敏捷豁免否则被光束击中，受到与头盔上剩余宝石数量相等的光耀伤害。此后光辉头盔和所有宝石都被摧毁。</p>",
       "chat": ""
     },
     "source": {
@@ -90,7 +91,245 @@
     "properties": [
       "mgc"
     ],
-    "activities": {},
+    "activities": {
+      "cpHelmGems000001": {
+        "_id": "cpHelmGems000001",
+        "type": "utility",
+        "name": "掷定宝石",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "type": "",
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "prompt": false,
+          "override": false
+        },
+        "range": {
+          "units": "self"
+        },
+        "macroData": {
+          "name": "掷定宝石",
+          "command": "if (workflow.activity.id !== \"cpHelmGems000001\") return;\nconst helm = workflow.actor.items.get(workflow.item.id);\nconst gems = [\n  [\"cpHelmDiamond001\", \"钻石\", \"1d10\"],\n  [\"cpHelmRuby000001\", \"红宝石\", \"2d10\"],\n  [\"cpHelmFireOpal01\", \"火蛋白石\", \"3d10\"],\n  [\"cpHelmOpal000001\", \"蛋白石\", \"4d10\"]\n];\n\nif (gems.some(([id]) => Number(helm.system.activities.get(id).uses.max) > 0)) return;\nconst rolls = await Promise.all(gems.map(([, , formula]) => new Roll(formula).evaluate()));\nif (gems.some(([id]) => Number(helm.system.activities.get(id).uses.max) > 0)) return;\n\nconst counts = Object.fromEntries(gems.map(([id], index) => [\n  `system.activities.${id}.uses.max`, String(rolls[index].total)\n]));\nawait helm.update({ ...counts, \"system.activities.cpHelmGems000001.flags.dnd5e_classpack.hidden\": true });\nawait ChatMessage.create({\n  speaker: ChatMessage.getSpeaker({ actor: workflow.actor }),\n  flavor: \"光辉头盔\",\n  content: gems.map(([, name], index) => `${name} ${rolls[index].total} 颗`).join(\"　\"),\n  rolls\n});"
+        }
+      },
+      "cpHelmDiamond001": {
+        "_id": "cpHelmDiamond001",
+        "type": "cast",
+        "name": "虹光喷射（钻石）",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.oxvIiEKCQhht8JrO",
+          "ability": "",
+          "level": 7,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "save": "18"
+          }
+        },
+        "uses": {
+          "max": "0",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "cpHelmRuby000001": {
+        "_id": "cpHelmRuby000001",
+        "type": "cast",
+        "name": "火墙术（红宝石）",
+        "sort": 200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.agTzLRmgNSVghaGk",
+          "ability": "",
+          "level": 4,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "save": "18"
+          }
+        },
+        "uses": {
+          "max": "0",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "cpHelmFireOpal01": {
+        "_id": "cpHelmFireOpal01",
+        "type": "cast",
+        "name": "火球术（火蛋白石）",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Uh3zcz4PO4DXP3Dj",
+          "ability": "",
+          "level": 3,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "save": "18"
+          }
+        },
+        "uses": {
+          "max": "0",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "cpHelmOpal000001": {
+        "_id": "cpHelmOpal000001",
+        "type": "cast",
+        "name": "昼明术（蛋白石）",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.uRF0L8no150cYca4",
+          "ability": "",
+          "level": 3,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "save": "18"
+          }
+        },
+        "uses": {
+          "max": "0",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
     "identifier": "helm-of-brilliance",
     "attuned": false,
     "rarities": [

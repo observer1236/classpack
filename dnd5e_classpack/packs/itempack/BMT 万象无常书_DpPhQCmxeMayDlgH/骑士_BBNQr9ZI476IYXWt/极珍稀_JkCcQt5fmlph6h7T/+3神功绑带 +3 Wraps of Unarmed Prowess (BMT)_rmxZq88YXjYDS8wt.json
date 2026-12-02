@@ -92,7 +92,53 @@
     },
     "dnd5e": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "e5aba2151bb744d9",
+      "name": "+3神功绑带 +3 Wraps of Unarmed Prowess (BMT)",
+      "img": "icons/equipment/wrist/wrap-wide-cloth-gold-red.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "5dca1d70b69b56ea",
+            "key": "attack",
+            "value": "3",
+            "type": "dnd5e.bonus",
+            "phase": "initial",
+            "priority": 100,
+            "conditions": "{\"k\":\"item.identifier\",\"v\":\"unarmed-strike\"}",
+            "replacement": ""
+          },
+          {
+            "_id": "affa56cdd7377ed5",
+            "key": "damage",
+            "value": "3",
+            "type": "dnd5e.bonus",
+            "phase": "initial",
+            "priority": 100,
+            "conditions": "{\"k\":\"item.identifier\",\"v\":\"unarmed-strike\"}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "_key": "!items.effects!rmxZq88YXjYDS8wt.e5aba2151bb744d9"
+    }
+  ],
   "folder": "JkCcQt5fmlph6h7T",
   "_stats": {
     "compendiumSource": null,

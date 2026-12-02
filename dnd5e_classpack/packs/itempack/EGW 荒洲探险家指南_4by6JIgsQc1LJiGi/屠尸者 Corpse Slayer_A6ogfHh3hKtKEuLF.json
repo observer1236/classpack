@@ -34,7 +34,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>@UUID[Compendium.dnd5e_DMTools.homebrewrolltable.RollTable.g8BNIMuMUgrzoi0c]{任意武器}</p><p>你在使用该魔法武器发动攻击检定与伤害掷骰时获得<span class=\"1\">+1</span>加值。</p><p>你使用此武器发动攻击并命中一个不死生物时，该生物将额外受到<span class=\"1\">1d8</span>点伤害，伤害类型取决于武器本身的伤害类型。该生物将在你的下一个回合开始前，对引导神力：驱散不死生物的豁免骰具有劣势。</p>",
+      "value": "<p>任意武器</p><p>你在使用该魔法武器发动攻击检定与伤害掷骰时获得<span class=\"1\">+1</span>加值。</p><p>你使用此武器发动攻击并命中一个不死生物时，该生物将额外受到<span class=\"1\">1d8</span>点伤害，伤害类型取决于武器本身的伤害类型。该生物将在你的下一个回合开始前，对引导神力：驱散不死生物的豁免骰具有劣势。</p>",
       "chat": ""
     },
     "source": {
@@ -69,13 +69,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d10 + @mod +1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -85,15 +85,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod +1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -188,7 +188,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "1",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -459,7 +459,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_stats": {
     "systemId": "dnd5e",

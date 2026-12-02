@@ -3,7 +3,43 @@
   "name": "艾恩石（防护）Ioun Stone of Protection",
   "type": "equipment",
   "img": "icons/commodities/gems/gem-rough-ball-purple.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "9becb4e8a8315a16",
+      "name": "艾恩石（防护）Ioun Stone of Protection",
+      "img": "icons/commodities/gems/gem-rough-ball-purple.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "ab8c6f84ce139314",
+            "key": "system.attributes.ac.bonus",
+            "value": "+1",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "_key": "!items.effects!DA5B924AEA78B188.9becb4e8a8315a16"
+    }
+  ],
   "folder": "tBltNHvQID4vNcLI",
   "flags": {
     "core": {},

@@ -35,7 +35,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p>\n<p>你在使用此魔法武器进行的攻击和伤害骰上获得+3加值，并忽略挥砍抗性。</p>\n<p>当你命中一名有头生物并投出20时，你砍下该生物的一颗头。如果该生物无法在失去头的情况下生存，则它将死亡。</p>\n<p>免疫挥砍伤害、没有头、不需要头、有传奇动作或DM认为体型太大无法被斩首的生物免疫斩首效果，但额外受到[[/r 6d8]]挥砍伤害。</p>",
+      "value": "<p><em>（需同调）</em></p>\n<p>你在使用此魔法武器进行的攻击和伤害骰上获得+3加值，并忽略挥砍抗性。</p>\n<p>当你命中一名有头生物并投出20时，你砍下该生物的一颗头。如果该生物无法在失去头的情况下生存，则它将死亡。</p>\n<p>免疫挥砍伤害、没有头、不需要头、有传奇动作或DM认为体型太大无法被斩首的生物免疫斩首效果，但额外受到[[/damage 6d8 type=slashing]]挥砍伤害。</p>",
       "chat": ""
     },
     "source": {
@@ -86,15 +86,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 2,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "2d6 + @mod +3"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -190,7 +190,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "3",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -461,7 +461,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "3"
   },
   "_stats": {
     "systemId": "dnd5e",

@@ -25,7 +25,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需一名邪恶牧师或圣武士同调）</em></p>\n<p>神殿吞食者是一把属于残暴者阿克汗的战斧。</p>\n<p>你在使用神殿吞食者发动的攻击检定和伤害掷骰获得+3加值。 当你使用该武器命中一名生物并在攻击检定中掷出20时，该生物受到额外的[[/r 2d8]]点黯蚀伤害，并且你将获得与该黯蚀伤害相同数值的生命值。</p>",
+      "value": "<p><em>（需一名邪恶牧师或圣武士同调）</em></p>\n<p>神殿吞食者是一把属于残暴者阿克汗的战斧。</p>\n<p>你在使用神殿吞食者发动的攻击检定和伤害掷骰获得+3加值。 当你使用该武器命中一名生物并在攻击检定中掷出20时，该生物受到额外的[[/damage 2d8 type=necrotic]]点黯蚀伤害，并且你将获得与该黯蚀伤害相同数值的生命值。</p>",
       "chat": ""
     },
     "source": {
@@ -58,13 +58,13 @@
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 10,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d10+3+@mod"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -74,15 +74,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d8+3+@mod"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -454,7 +454,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "3"
   },
   "_key": "!items!ulGovU4EdFEZtxt4"
 }

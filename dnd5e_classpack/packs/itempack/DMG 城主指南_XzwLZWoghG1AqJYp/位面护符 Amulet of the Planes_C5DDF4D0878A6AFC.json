@@ -26,7 +26,8 @@
     "midi-qol": {
       "rollAttackPerTarget": "default",
       "itemCondition": "",
-      "effectCondition": ""
+      "effectCondition": "",
+      "onUseMacroName": "[postActiveEffects]ActivityMacro-cpAmuletCheck001"
     },
     "dnd5e": {}
   },
@@ -87,7 +88,107 @@
     "properties": [
       "mgc"
     ],
-    "activities": {},
+    "activities": {
+      "cpAmuletCheck001": {
+        "_id": "cpAmuletCheck001",
+        "type": "check",
+        "name": "位面护符",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "type": "",
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "prompt": false,
+          "override": false
+        },
+        "range": {
+          "units": "self"
+        },
+        "check": {
+          "ability": "int",
+          "associated": [],
+          "dc": {
+            "calculation": "",
+            "formula": "15"
+          },
+          "visible": true
+        },
+        "macroData": {
+          "name": "位面护符",
+          "command": "if (workflow.activity.id !== \"cpAmuletCheck001\" || !workflow.saveResults?.length) return;\n\nif (workflow.saves.size) {\n  await workflow.item.system.activities.get(\"cpAmuletShift001\").use();\n} else if (workflow.failedSaves.size) {\n  const roll = await new Roll(\"1d100\").evaluate();\n  const destination = roll.total <= 60 ? \"所指定位面内的随机地点\" : \"随机位面\";\n  await roll.toMessage({\n    speaker: ChatMessage.getSpeaker({ actor: workflow.actor }),\n    flavor: `位面护符：你和 15 尺内的生物及物体被传送至${destination}。`\n  });\n}"
+        }
+      },
+      "cpAmuletShift001": {
+        "_id": "cpAmuletShift001",
+        "type": "cast",
+        "name": "异界传送",
+        "sort": 100000,
+        "activation": {
+          "type": "special",
+          "value": null,
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "midiProperties": {
+          "automationOnly": true
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.VveuAHLNPiAY0yd5",
+          "ability": "",
+          "level": 7,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "save": ""
+          }
+        },
+        "flags": {
+          "dnd5e_classpack": {
+            "hiddenSpellActivity": "dnd5eactivity100"
+          }
+        }
+      }
+    },
     "identifier": "amulet-of-the-planes",
     "attuned": false,
     "rarities": [

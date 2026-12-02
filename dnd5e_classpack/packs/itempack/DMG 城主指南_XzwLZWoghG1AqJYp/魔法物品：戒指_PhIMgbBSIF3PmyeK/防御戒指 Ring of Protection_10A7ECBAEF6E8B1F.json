@@ -3,7 +3,53 @@
   "name": "防御戒指 Ring of Protection",
   "type": "equipment",
   "img": "icons/equipment/finger/ring-cabochon-silver-gold-red.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "e41f745d3781998b",
+      "name": "防御戒指 Ring of Protection",
+      "img": "icons/equipment/finger/ring-cabochon-silver-gold-red.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "d3ca90c0a36aff6f",
+            "key": "system.attributes.ac.bonus",
+            "value": "+1",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "f75a37b4fad084a8",
+            "key": "system.rolls.ability.save.bonus",
+            "value": "+1",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "_key": "!items.effects!10A7ECBAEF6E8B1F.e41f745d3781998b"
+    }
+  ],
   "folder": "PhIMgbBSIF3PmyeK",
   "flags": {
     "core": {},

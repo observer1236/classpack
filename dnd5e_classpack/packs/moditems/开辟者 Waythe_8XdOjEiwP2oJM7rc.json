@@ -25,7 +25,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需同调）</em></p>\n<p>这把独一无二的巨剑的前一位所有者是个高位的云巨人cloud giant。你用该魔法武器发动的攻击检定和伤害掷骰具+1 加值。你用它击中一个种类为“巨人giant”的生物时，目标生物将受额外的[[/r 2d6]]的挥砍伤害，且必须成功通过一次DC 15 的力量豁免，否则陷入倒地状态。</p>\n<p>这把剑还能实现@UUID[Compendium.dnd5e_classpack.itempack.04362F9153D7CAED]{侦敌魔杖 Wand of Enemy Detection}的效果。它在每日黎明时恢复所有已消耗充能，且不会在充能耗尽时被摧毁。</p>\n<p><strong>智能Sentience</strong>。开辟者是一把中立善良的智能魔法武器。它的智力为12，感知2，魅力14。它听觉和黑暗视觉的感官范围是120 尺。这把武器能够说、读和理解巨人语及通用语，同时还能够与持用者通过心灵感应进行交流。</p>\n<p><strong>个性Personality</strong>。这把剑信奉自由，认为人们可以自由选择他们觉得合适的生活方式。他会护卫自己的朋友，而且还乐意与志同道合的持有者成为朋友。（善良阵营角色只需 1 分钟便能与之完成同调。）开辟者英勇无畏，甚至有些莽撞，因而会建议大胆地采取行动。它很可能会与邪恶或胆小的持用者进行产生冲突。</p>",
+      "value": "<p><em>（需同调）</em></p>\n<p>这把独一无二的巨剑的前一位所有者是个高位的云巨人cloud giant。你用该魔法武器发动的攻击检定和伤害掷骰具+1 加值。你用它击中一个种类为“巨人giant”的生物时，目标生物将受额外的[[/damage 2d6 type=slashing]]的挥砍伤害，且必须成功通过一次[[/save activity=dnd5eactivity100]]{力量豁免}，否则陷入&amp;Reference[condition=prone apply=false]{倒地}状态。</p>\n<p>这把剑还能实现@UUID[Compendium.dnd5e_classpack.itempack.Item.04362F9153D7CAED]{侦敌魔杖 Wand of Enemy Detection}的效果。它在每日黎明时恢复所有已消耗充能，且不会在充能耗尽时被摧毁。</p>\n<p><strong>智能Sentience</strong>。开辟者是一把中立善良的智能魔法武器。它的智力为12，感知2，魅力14。它听觉和黑暗视觉的感官范围是120 尺。这把武器能够说、读和理解巨人语及通用语，同时还能够与持用者通过心灵感应进行交流。</p>\n<p><strong>个性Personality</strong>。这把剑信奉自由，认为人们可以自由选择他们觉得合适的生活方式。他会护卫自己的朋友，而且还乐意与志同道合的持有者成为朋友。（善良阵营角色只需 1 分钟便能与之完成同调。）开辟者英勇无畏，甚至有些莽撞，因而会建议大胆地采取行动。它很可能会与邪恶或胆小的持用者进行产生冲突。</p>",
       "chat": ""
     },
     "source": {
@@ -74,15 +74,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 2,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "2d6+1+@mod"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -647,7 +647,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_key": "!items!8XdOjEiwP2oJM7rc"
 }

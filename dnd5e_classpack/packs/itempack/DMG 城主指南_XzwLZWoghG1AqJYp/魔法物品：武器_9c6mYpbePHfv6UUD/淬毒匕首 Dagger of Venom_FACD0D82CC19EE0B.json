@@ -39,7 +39,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>你在使用此魔法武器进行的攻击和伤害骰上获得+1加值。</p>\n<p>你可以用一个动作使匕首涂上毒液。毒液存在1分钟，或直到你用这把武器成功命中某名生物。该生物必须进行一次DC15的体质豁免，否则受到[[/r 2d10]]毒素伤害并中毒一分钟。直到次日黎明前，匕首的这个特性都无法再次启动。</p>",
+      "value": "<p>你在使用此魔法武器进行的攻击和伤害骰上获得+1加值。</p>\n<p>你可以用一个动作使匕首涂上毒液。毒液存在1分钟，或直到你用这把武器成功命中某名生物。该生物必须进行一次[[/save activity=dnd5eactivity100]]{体质豁免}，否则受到[[/damage 2d10 type=poison]]毒素伤害并中毒一分钟。直到次日黎明前，匕首的这个特性都无法再次启动。</p>",
       "chat": ""
     },
     "source": {
@@ -71,7 +71,7 @@
       "max": "1",
       "recovery": [
         {
-          "period": "day",
+          "period": "dawn",
           "type": "recoverAll"
         }
       ],
@@ -95,15 +95,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 4,
         "bonus": "",
         "types": [
           "piercing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d4 + @mod +1"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -211,7 +211,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "1",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -670,7 +670,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "1"
   },
   "_stats": {
     "systemId": "dnd5e",

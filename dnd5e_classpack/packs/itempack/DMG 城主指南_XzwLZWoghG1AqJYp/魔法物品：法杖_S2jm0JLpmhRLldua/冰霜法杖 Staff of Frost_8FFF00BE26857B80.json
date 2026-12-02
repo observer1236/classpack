@@ -68,7 +68,7 @@
       "spent": 0,
       "recovery": [
         {
-          "period": "lr",
+          "period": "dawn",
           "type": "formula",
           "formula": "1d6+4"
         }
@@ -137,7 +137,8 @@
           "level": 1,
           "properties": [
             "vocal",
-            "somatic"
+            "somatic",
+            "material"
           ],
           "spellbook": true,
           "ability": ""
@@ -290,7 +291,8 @@
           "level": 4,
           "properties": [
             "vocal",
-            "somatic"
+            "somatic",
+            "material"
           ],
           "spellbook": true,
           "ability": ""
@@ -442,6 +444,8 @@
           },
           "level": 6,
           "properties": [
+            "vocal",
+            "somatic",
             "material"
           ],
           "spellbook": true,
@@ -594,6 +598,8 @@
           },
           "level": 5,
           "properties": [
+            "vocal",
+            "somatic",
             "material"
           ],
           "spellbook": true,
@@ -613,9 +619,10 @@
           "spellSlot": true,
           "targets": [
             {
-              "type": "activityUses",
+              "type": "itemUses",
               "value": "5",
-              "scaling": {}
+              "scaling": {},
+              "target": ""
             }
           ]
         },

@@ -3,7 +3,43 @@
   "name": "贤者法杖 Staff of the Magi",
   "type": "weapon",
   "img": "icons/weapons/staves/staff-engraved-red.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "2f93a7bfc549623e",
+      "name": "贤者法杖 Staff of the Magi",
+      "img": "icons/weapons/staves/staff-engraved-red.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "37901cecc7b1d0ab",
+            "key": "system.rolls.attack.spell.bonus",
+            "value": "+2",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "_key": "!items.effects!AA2BAB3B70D52372.2f93a7bfc549623e"
+    }
+  ],
   "folder": "XzwLZWoghG1AqJYp",
   "flags": {
     "core": {},
@@ -35,7 +71,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需术士、魔导士或法师同调）</em></p><p>贤者法杖是一把魔法长棍，你在使用它进行的攻击和伤害骰上获得+3加值。持握它时，你在法术攻击骰上获得+2加值。</p><p>法杖有50发充能，且每天黎明时恢复[[/r 4d6+2]]发已消耗的充能。当充能耗尽时，投一个[[/r d20]]。如果投骰结果为20，法杖恢复[[/r 1d12+1]]发充能。</p><p><strong>法术吸收。</strong>持握这把法杖时，你在对抗法术的豁免上具有优势。当另一名生物施展仅以你为目标的法术时，你可以用反应以法杖吸收该法术。在消除法术的同时，法杖还会获得等同于该法术环数的充能数。但如果吸收法术后法杖的充能数超过50，它将爆炸，视为启动了复仇打击（见下）。</p><p><strong>法术。</strong>持握这把法杖时，你可以用一个动作并消耗若干充能从法杖施展下列法术之一（使用你自身的施法属性和豁免DC）： @UUID[Compendium.dnd5e_classpack.spell.TEZY0aYJtnuU4FlW]{炽焰法球 Flaming Sphere}（2发）、@UUID[Compendium.dnd5e_classpack.spell.V7BV9skWjd87Ebgj]{隐形术 Invisibility}（2发）、@UUID[Compendium.dnd5e_classpack.spell.VC9nFuUxF7yptXK5]{敲击术 Knock}（2发）、@UUID[Compendium.dnd5e_classpack.spell.oopuSIBsaXzQKw1Q]{蛛网术 Web}（2发）、@UUID[Compendium.dnd5e_classpack.spell.as6xgBANCbyoWPXX]{解除魔法 Dispel Magic}（3发）、@UUID[Compendium.dnd5e_classpack.spell.u2MG84qW8YLuECHa]{冰风暴 Ice Storm}（4发）、@UUID[Compendium.dnd5e_classpack.spell.agTzLRmgNSVghaGk]{火墙术 Wall of Fire}（4发）、@UUID[Compendium.dnd5e_classpack.spell.EoIuyVnLAF4DyTO7]{穿墙术 Passwall}（5发）、@UUID[Compendium.dnd5e_classpack.spell.MTNfEcCXSJZ2m2nG]{心灵遥控 Telekinesis}（5发）、@UUID[Compendium.dnd5e_classpack.spell.D57cmKWEk3wx8iJf]{召唤元素生物 Conjure Elemental}（7发）、@UUID[Compendium.dnd5e_classpack.spell.Uh3zcz4PO4DXP3Dj]{火球术 Fireball}（视同使用7环法术位，7发）、@UUID[Compendium.dnd5e_classpack.spell.dHg72reVMXYFu4lR]{闪电束 Lightning Bolt}（视同使用7环法术位，7发）、@UUID[Compendium.dnd5e_classpack.spell.VveuAHLNPiAY0yd5]{异界传送 Plane Shift}（7发）。</p><p>你还可以用一个动作从法杖随意施展下列法术：@UUID[Compendium.dnd5e_classpack.spell.Xdu0aGdkaf36cmvR]{秘法锁 Arcane Lock}、@UUID[Compendium.dnd5e_classpack.spell.cGO3m3Xu4mtPegr4]{侦测魔法 Detect Magic}、@UUID[Compendium.dnd5e_classpack.spell.1bUnNgI45qffE1P9]{变巨/缩小术 Enlarge/Reduce}、@UUID[Compendium.dnd5e_classpack.spell.rW5ZoeX4jjZw4hBO]{光亮术 Light}、@UUID[Compendium.dnd5e_classpack.spell.H5gghxp0hfT3BAlC]{法师之手 Mage Hand}、@UUID[Compendium.dnd5e_classpack.spell.IuzXxwP3EhWGhtXC]{防护善恶 Protection from Evil and Good}。</p><p><strong>复仇打击。</strong>你可以用一个动作在自己的膝盖上或坚固的表面上折断这把法杖，释放复仇性的打击。法杖将毁灭并产生一场以其为中心半径30尺的爆炸，释放其剩余的所有魔力。</p><p>你有50%的概率被传送到某个随机位面以避开爆炸。如果你未被传送，则你将受16×法杖剩余充能数点力场伤害。爆炸范围内的其他生物必须进行一次DC 17的敏捷豁免。豁免失败的生物根据它距离爆炸中心的距离承受伤害，如下表所示。豁免成功的生物伤害减半。</p><table><tbody><tr><td><strong>与爆炸中心的距离</strong></td><td><strong>伤害</strong></td></tr><tr><td>0尺或更近</td><td>8*法杖剩余充能数</td></tr><tr><td>11-20尺</td><td>6*法杖剩余充能数</td></tr><tr><td>21-30尺</td><td>4*法杖剩余充能数</td></tr></tbody></table>",
+      "value": "<p><em>（需术士、魔导士或法师同调）</em></p><p>贤者法杖是一把魔法长棍，你在使用它进行的攻击和伤害骰上获得+2加值。持握它时，你在法术攻击骰上获得+2加值。</p><p>法杖有50发充能，且每天黎明时恢复[[/r 4d6+2]]发已消耗的充能。当充能耗尽时，投一个[[/r d20]]。如果投骰结果为20，法杖恢复[[/r 1d12+1]]发充能。</p><p><strong>法术吸收。</strong>持握这把法杖时，你在对抗法术的豁免上具有优势。当另一名生物施展仅以你为目标的法术时，你可以用反应以法杖吸收该法术。在消除法术的同时，法杖还会获得等同于该法术环数的充能数。但如果吸收法术后法杖的充能数超过50，它将爆炸，视为启动了复仇打击（见下）。</p><p><strong>法术。</strong>持握这把法杖时，你可以用一个动作并消耗若干充能从法杖施展下列法术之一（使用你自身的施法属性和豁免DC）： @UUID[Compendium.dnd5e_classpack.spell.TEZY0aYJtnuU4FlW]{炽焰法球 Flaming Sphere}（2发）、@UUID[Compendium.dnd5e_classpack.spell.V7BV9skWjd87Ebgj]{隐形术 Invisibility}（2发）、@UUID[Compendium.dnd5e_classpack.spell.VC9nFuUxF7yptXK5]{敲击术 Knock}（2发）、@UUID[Compendium.dnd5e_classpack.spell.oopuSIBsaXzQKw1Q]{蛛网术 Web}（2发）、@UUID[Compendium.dnd5e_classpack.spell.as6xgBANCbyoWPXX]{解除魔法 Dispel Magic}（3发）、@UUID[Compendium.dnd5e_classpack.spell.u2MG84qW8YLuECHa]{冰风暴 Ice Storm}（4发）、@UUID[Compendium.dnd5e_classpack.spell.agTzLRmgNSVghaGk]{火墙术 Wall of Fire}（4发）、@UUID[Compendium.dnd5e_classpack.spell.EoIuyVnLAF4DyTO7]{穿墙术 Passwall}（5发）、@UUID[Compendium.dnd5e_classpack.spell.MTNfEcCXSJZ2m2nG]{心灵遥控 Telekinesis}（5发）、@UUID[Compendium.dnd5e_classpack.spell.D57cmKWEk3wx8iJf]{召唤元素生物 Conjure Elemental}（7发）、@UUID[Compendium.dnd5e_classpack.spell.Uh3zcz4PO4DXP3Dj]{火球术 Fireball}（视同使用7环法术位，7发）、@UUID[Compendium.dnd5e_classpack.spell.dHg72reVMXYFu4lR]{闪电束 Lightning Bolt}（视同使用7环法术位，7发）、@UUID[Compendium.dnd5e_classpack.spell.VveuAHLNPiAY0yd5]{异界传送 Plane Shift}（7发）。</p><p>你还可以用一个动作从法杖随意施展下列法术：@UUID[Compendium.dnd5e_classpack.spell.Xdu0aGdkaf36cmvR]{秘法锁 Arcane Lock}、@UUID[Compendium.dnd5e_classpack.spell.cGO3m3Xu4mtPegr4]{侦测魔法 Detect Magic}、@UUID[Compendium.dnd5e_classpack.spell.1bUnNgI45qffE1P9]{变巨/缩小术 Enlarge/Reduce}、@UUID[Compendium.dnd5e_classpack.spell.rW5ZoeX4jjZw4hBO]{光亮术 Light}、@UUID[Compendium.dnd5e_classpack.spell.H5gghxp0hfT3BAlC]{法师之手 Mage Hand}、@UUID[Compendium.dnd5e_classpack.spell.IuzXxwP3EhWGhtXC]{防护善恶 Protection from Evil and Good}。</p><p><strong>复仇打击。</strong>你可以用一个动作在自己的膝盖上或坚固的表面上折断这把法杖，释放复仇性的打击。法杖将毁灭并产生一场以其为中心半径30尺的爆炸，释放其剩余的所有魔力。</p><p>你有50%的概率被传送到某个随机位面以避开爆炸。如果你未被传送，则你将受16×法杖剩余充能数点力场伤害。爆炸范围内的其他生物必须进行一次DC 17的敏捷豁免。豁免失败的生物根据它距离爆炸中心的距离承受伤害，如下表所示。豁免成功的生物伤害减半。</p><table><tbody><tr><td><strong>与爆炸中心的距离</strong></td><td><strong>伤害</strong></td></tr><tr><td>10尺或更近</td><td>8*法杖剩余充能数</td></tr><tr><td>11-20尺</td><td>6*法杖剩余充能数</td></tr><tr><td>21-30尺</td><td>4*法杖剩余充能数</td></tr></tbody></table>",
       "chat": ""
     },
     "source": {
@@ -68,21 +104,21 @@
       "spent": 40,
       "recovery": [
         {
-          "period": "lr",
+          "period": "dawn",
           "type": "formula",
-          "formula": "1d12+1"
+          "formula": "4d6+2"
         }
       ]
     },
     "damage": {
       "versatile": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 8,
         "bonus": "",
         "types": [],
         "custom": {
-          "enabled": true,
-          "formula": "1d8 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -92,15 +128,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 1,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "bludgeoning"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "1d6 + @mod +2"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -143,17 +179,7 @@
           "override": false
         },
         "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
+          "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
@@ -205,7 +231,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "2",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -314,168 +340,839 @@
         "attackRollPerTarget": "default",
         "fumbleThreshold": 1
       },
-      "dnd5eactivity300": {
-        "_id": "dnd5eactivity300",
-        "type": "utility",
+      "cpCastSpell01000": {
+        "_id": "cpCastSpell01000",
+        "type": "cast",
+        "name": "炽焰法球",
+        "sort": 200000,
         "activation": {
           "type": "action",
           "value": 1,
           "condition": "",
-          "override": false
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.TEZY0aYJtnuU4FlW",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
         },
         "consumption": {
           "targets": [
             {
               "type": "itemUses",
               "target": "",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "value": "2",
+              "scaling": {}
             }
           ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": false
           },
-          "spellSlot": true
+          "spellSlot": false
         },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
-        },
-        "duration": {
-          "concentration": false,
-          "value": "",
-          "units": "inst",
-          "special": "",
-          "override": false,
-          "expiry": null
-        },
-        "effects": [],
-        "range": {
-          "units": "ft",
-          "special": "",
-          "override": false
-        },
-        "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
-          "affects": {
-            "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
-        },
-        "uses": {
-          "spent": 0,
-          "max": "",
-          "recovery": []
-        },
-        "roll": {
-          "formula": "4d6 +2",
-          "name": "",
-          "prompt": false,
-          "visible": false
-        },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
         "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell02000": {
+        "_id": "cpCastSpell02000",
+        "type": "cast",
+        "name": "隐形术",
+        "sort": 300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
         },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "otherActivityId": null,
-        "macroData": {
-          "name": "",
-          "command": ""
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.V7BV9skWjd87Ebgj",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
         },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
         },
-        "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "otherActivityAsParentType": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell03000": {
+        "_id": "cpCastSpell03000",
+        "type": "cast",
+        "name": "敲击术",
+        "sort": 400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
         },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "rollAs": "target",
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": ""
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.VC9nFuUxF7yptXK5",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
         },
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
         },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell04000": {
+        "_id": "cpCastSpell04000",
+        "type": "cast",
+        "name": "蛛网术",
+        "sort": 500000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
         },
-        "otherActivityAsParentType": true
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.oopuSIBsaXzQKw1Q",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell05000": {
+        "_id": "cpCastSpell05000",
+        "type": "cast",
+        "name": "解除魔法",
+        "sort": 600000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.as6xgBANCbyoWPXX",
+          "level": 3,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "3",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell06000": {
+        "_id": "cpCastSpell06000",
+        "type": "cast",
+        "name": "冰风暴",
+        "sort": 700000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.u2MG84qW8YLuECHa",
+          "level": 4,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "4",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell07000": {
+        "_id": "cpCastSpell07000",
+        "type": "cast",
+        "name": "火墙术",
+        "sort": 800000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.agTzLRmgNSVghaGk",
+          "level": 4,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "4",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell08000": {
+        "_id": "cpCastSpell08000",
+        "type": "cast",
+        "name": "穿墙术",
+        "sort": 900000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.EoIuyVnLAF4DyTO7",
+          "level": 5,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "5",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell09000": {
+        "_id": "cpCastSpell09000",
+        "type": "cast",
+        "name": "心灵遥控",
+        "sort": 1000000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.MTNfEcCXSJZ2m2nG",
+          "level": 5,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "5",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell10000": {
+        "_id": "cpCastSpell10000",
+        "type": "cast",
+        "name": "元素咒唤术",
+        "sort": 1100000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.D57cmKWEk3wx8iJf",
+          "level": 5,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "7",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell11000": {
+        "_id": "cpCastSpell11000",
+        "type": "cast",
+        "name": "火球术",
+        "sort": 1200000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Uh3zcz4PO4DXP3Dj",
+          "level": 7,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "7",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": true,
+            "max": "1"
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell12000": {
+        "_id": "cpCastSpell12000",
+        "type": "cast",
+        "name": "闪电束",
+        "sort": 1300000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.dHg72reVMXYFu4lR",
+          "level": 7,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "7",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": true,
+            "max": "1"
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell13000": {
+        "_id": "cpCastSpell13000",
+        "type": "cast",
+        "name": "异界传送",
+        "sort": 1400000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.VveuAHLNPiAY0yd5",
+          "level": 7,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "7",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell14000": {
+        "_id": "cpCastSpell14000",
+        "type": "cast",
+        "name": "秘法锁",
+        "sort": 1500000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Xdu0aGdkaf36cmvR",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell15000": {
+        "_id": "cpCastSpell15000",
+        "type": "cast",
+        "name": "侦测魔法",
+        "sort": 1600000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.cGO3m3Xu4mtPegr4",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell16000": {
+        "_id": "cpCastSpell16000",
+        "type": "cast",
+        "name": "变巨/缩小术",
+        "sort": 1700000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.1bUnNgI45qffE1P9",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell17000": {
+        "_id": "cpCastSpell17000",
+        "type": "cast",
+        "name": "光亮术",
+        "sort": 1800000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.rW5ZoeX4jjZw4hBO",
+          "level": 0,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell18000": {
+        "_id": "cpCastSpell18000",
+        "type": "cast",
+        "name": "法师之手",
+        "sort": 1900000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.H5gghxp0hfT3BAlC",
+          "level": 0,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
+      },
+      "cpCastSpell19000": {
+        "_id": "cpCastSpell19000",
+        "type": "cast",
+        "name": "防护善恶",
+        "sort": 2000000,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.IuzXxwP3EhWGhtXC",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireMagic": true
+        }
       }
     },
     "identifier": "staff-of-the-magi",
@@ -486,7 +1183,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "2"
   },
   "_stats": {
     "systemId": "dnd5e",

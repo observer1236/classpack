@@ -3,7 +3,53 @@
   "name": "射手护腕 Bracers of Archery",
   "type": "equipment",
   "img": "icons/equipment/wrist/bracer-studded-leather-steel.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "2a9d4fc38ec13fc5",
+      "name": "射手护腕 Bracers of Archery",
+      "img": "icons/equipment/wrist/bracer-studded-leather-steel.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "e99b23fc47120aa9",
+            "key": "damage",
+            "value": "2",
+            "type": "dnd5e.bonus",
+            "phase": "initial",
+            "priority": 100,
+            "conditions": "{\"k\":\"item.type.baseItem\",\"v\":\"longbow\"}",
+            "replacement": ""
+          },
+          {
+            "_id": "847a74b627a88cc7",
+            "key": "damage",
+            "value": "2",
+            "type": "dnd5e.bonus",
+            "phase": "initial",
+            "priority": 100,
+            "conditions": "{\"k\":\"item.type.baseItem\",\"v\":\"shortbow\"}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "_key": "!items.effects!75C48F54816EE884.2a9d4fc38ec13fc5"
+    }
+  ],
   "folder": "XzwLZWoghG1AqJYp",
   "flags": {
     "core": {},

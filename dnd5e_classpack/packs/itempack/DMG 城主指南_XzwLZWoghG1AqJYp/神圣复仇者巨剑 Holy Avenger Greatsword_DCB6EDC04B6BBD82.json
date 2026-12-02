@@ -11,7 +11,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>（需圣武士同调）</em></p>\n<p>你用此魔法武器发动的攻击检定和伤害掷骰获得+3加值。当你用此剑命中邪魔或不死生物时，该生物将受额外[[/r 2d10]]点光耀伤害。</p>\n<p>持握此剑时，它在你周围产生10尺半径的灵光。你和灵光范围内其他友方生物为对抗法术和其他魔法效应而作的豁免检定具有优势。如果你的圣武士等级达到或超过17级，则灵光的半径增加到30尺。</p>",
+      "value": "<p><em>（需圣武士同调）</em></p>\n<p>你用此魔法武器发动的攻击检定和伤害掷骰获得+3加值。当你用此剑命中邪魔或不死生物时，该生物将受额外[[/damage 2d10 type=radiant]]点光耀伤害。</p>\n<p>持握此剑时，它在你周围产生10尺半径的灵光。你和灵光范围内其他友方生物为对抗法术和其他魔法效应而作的豁免检定具有优势。如果你的圣武士等级达到或超过17级，则灵光的半径增加到30尺。</p>",
       "chat": ""
     },
     "source": {
@@ -62,15 +62,15 @@
         "modifiers": []
       },
       "base": {
-        "number": null,
-        "denomination": null,
+        "number": 2,
+        "denomination": 6,
         "bonus": "",
         "types": [
           "slashing"
         ],
         "custom": {
-          "enabled": true,
-          "formula": "2d6 + @mod + 3"
+          "enabled": false,
+          "formula": ""
         },
         "scaling": {
           "mode": "",
@@ -166,7 +166,7 @@
         },
         "attack": {
           "ability": "",
-          "bonus": "3",
+          "bonus": "",
           "critical": {
             "threshold": null
           },
@@ -437,7 +437,8 @@
     ],
     "crew": {
       "value": []
-    }
+    },
+    "magicalBonus": "3"
   },
   "_stats": {
     "systemId": "dnd5e",

@@ -3,11 +3,66 @@
   "name": "契约掌控者权杖 +2 Rod of the Pact Keeper +2",
   "type": "weapon",
   "img": "icons/weapons/polearms/spear-hooked-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "ad7c86c08c0f63e4",
+      "name": "契约掌控者权杖 +2 Rod of the Pact Keeper +2",
+      "img": "icons/weapons/polearms/spear-hooked-blue.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "e157684dcc7ab615",
+            "key": "attack",
+            "value": "2",
+            "type": "dnd5e.bonus",
+            "phase": "initial",
+            "priority": 100,
+            "conditions": "{\"k\":\"item.sourceItem\",\"v\":\"class:warlock\"}",
+            "replacement": ""
+          },
+          {
+            "_id": "2db7ed503e83db89",
+            "key": "flags.midi-qol.onUseMacroName",
+            "value": "ItemMacro,preSave",
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "_key": "!items.effects!SKWYc90B3t4lNZa8.ad7c86c08c0f63e4"
+    }
+  ],
   "folder": "XzwLZWoghG1AqJYp",
   "flags": {
     "core": {},
-    "dnd5e": {}
+    "dnd5e": {},
+    "dae": {
+      "macro": {
+        "name": "契约掌控者权杖 +2 Rod of the Pact Keeper +2",
+        "type": "script",
+        "img": "icons/weapons/polearms/spear-hooked-blue.webp",
+        "scope": "global",
+        "command": "if (args[0].macroPass !== \"preSave\") return;\nconst activity = workflow.saveActivity;\nif (activity?.item.type !== \"spell\" || activity.item.system.classIdentifier !== \"warlock\" || !activity.save?.dc.calculation) return;\nactivity.save.dc.value += 2;"
+      }
+    }
   },
   "system": {
     "description": {
