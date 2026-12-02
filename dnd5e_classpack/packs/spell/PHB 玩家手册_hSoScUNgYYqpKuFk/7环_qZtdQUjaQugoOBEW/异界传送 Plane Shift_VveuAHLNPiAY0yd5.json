@@ -89,6 +89,44 @@
       "mgc"
     ],
     "activities": {
+      "cpShiftWilling01": {
+        "_id": "cpShiftWilling01",
+        "type": "utility",
+        "name": "自愿同行",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true
+        },
+        "range": {
+          "units": "touch",
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "willing",
+            "count": "8",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "type": "",
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "prompt": true,
+          "override": true
+        }
+      },
       "dnd5eactivity100": {
         "_id": "dnd5eactivity100",
         "type": "save",
@@ -121,16 +159,20 @@
           "units": "self"
         },
         "target": {
-          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
           "template": {
-            "contiguous": false,
+            "type": "",
             "units": "ft",
+            "contiguous": false,
             "stationary": false
           },
-          "affects": {
-            "choice": false
-          },
-          "override": false
+          "prompt": true,
+          "override": true
         },
         "uses": {
           "spent": 0,
@@ -240,7 +282,8 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": "放逐非自愿生物"
       }
     },
     "identifier": "plane-shift",

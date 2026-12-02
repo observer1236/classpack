@@ -78,15 +78,15 @@
           "template": {
             "count": "",
             "contiguous": false,
-            "type": "",
-            "size": "",
+            "type": "radius",
+            "size": "30",
             "width": "",
             "height": "",
             "units": "ft",
             "stationary": false
           },
           "affects": {
-            "count": "30",
+            "count": "",
             "type": "creature",
             "choice": false,
             "special": ""
@@ -119,7 +119,7 @@
         "sort": 0,
         "name": "",
         "img": "",
-        "useConditionText": "[\"beast\",\"plant\"].includes(typeOrRace)",
+        "useConditionText": "",
         "behaviors": [],
         "flags": {},
         "visibility": {
@@ -133,7 +133,7 @@
         "otherActivityId": null,
         "macroData": {
           "name": "",
-          "command": ""
+          "command": "const targets = workflow.targets.documents.filter(target =>\n  [\"beast\", \"plant\"].includes(target.actor?.system.details.type?.value) && MidiQOL.canSee(workflow.token, target)\n);\nif (targets.length !== workflow.targets.count) await dnd5eClasspack.updateTargets(targets, game.user, workflow);\n"
         },
         "ignoreTraits": {
           "idi": false,
@@ -156,7 +156,7 @@
           "forceDamageDialog": "default",
           "confirmTargets": "default",
           "autoTargetType": "any",
-          "autoTargetAction": "default",
+          "autoTargetAction": "always",
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
@@ -320,7 +320,8 @@
       "effectCondition": "",
       "removeAttackDamageButtons": "default",
       "reactionCondition": "",
-      "otherCondition": ""
+      "otherCondition": "",
+      "onUseMacroName": "[postPreambleComplete]ActivityMacro-dnd5eactivity000"
     },
     "dnd5e": {},
     "chris-premades": {}

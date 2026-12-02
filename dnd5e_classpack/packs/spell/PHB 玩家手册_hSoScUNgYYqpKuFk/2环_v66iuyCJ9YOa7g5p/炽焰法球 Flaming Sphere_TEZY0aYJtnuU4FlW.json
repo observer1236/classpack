@@ -12,7 +12,8 @@
       "itemCondition": "",
       "effectCondition": "",
       "reactionCondition": "",
-      "otherCondition": ""
+      "otherCondition": "",
+      "onUseMacroName": "[preItemRoll]ActivityMacro"
     },
     "midiProperties": {
       "confirmTargets": "always",
@@ -40,7 +41,7 @@
   "effects": [],
   "system": {
     "description": {
-      "value": "<p>一个直径 5 尺的球状火焰显现在施法距离内你指定的一处未占据空间，并在法术持续时间内维持存在。任何生物在火球周围 5 尺内结束其回合时必须进行一次[[/save activity=8FeLgI16840MQgwt]]{敏捷豁免}。豁免失败者将受到 [[/damage 2d6 type=fire]]{2d6} 点火焰伤害，豁免成功则伤害减半。</p><p>你可以用一个附赠动作将火球移动 30 尺。如果你将火球推向某生物，则该生物必须进行抵抗火球伤害的豁免，而火球在该回合内停止移动。</p><p>移动火球时，你可以指引它越过不高于 5 尺的障碍，或者越过不宽过 10 尺的陷坑。火球将点燃任何未被着装或携带的可燃物件，并向其周围散发出半径 20 尺的明亮光照，以及该范围外 20 尺的微光光照。</p><p><strong>升环施法效应。</strong>使用三环或更高法术位施展该法术时，你使用的法术位每比二环高一环，其伤害就增加 1d6。</p>",
+      "value": "<p>一个直径 5 尺的球状火焰显现在施法距离内你指定的一处未占据空间，并在法术持续时间内维持存在。任何生物在火球周围 5 尺内结束其回合时必须进行一次[[/save ability=dex]]{敏捷豁免}。豁免失败者将受到 [[/damage 2d6 type=fire]]{2d6} 点火焰伤害，豁免成功则伤害减半。</p><p>你可以用一个附赠动作将火球移动 30 尺。如果你将火球推向某生物，则该生物必须进行抵抗火球伤害的豁免，而火球在该回合内停止移动。</p><p>移动火球时，你可以指引它越过不高于 5 尺的障碍，或者越过不宽过 10 尺的陷坑。火球将点燃任何未被着装或携带的可燃物件，并向其周围散发出半径 20 尺的明亮光照，以及该范围外 20 尺的微光光照。</p><p><strong>升环施法效应。</strong>使用三环或更高法术位施展该法术时，你使用的法术位每比二环高一环，其伤害就增加 1d6。</p>",
       "chat": ""
     },
     "source": {
@@ -67,8 +68,8 @@
       "template": {
         "units": "ft",
         "contiguous": false,
-        "type": "sphere",
-        "size": "5",
+        "type": "",
+        "size": "",
         "count": "",
         "stationary": false
       }
@@ -114,7 +115,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": false
+          "spellSlot": true
         },
         "description": {
           "chatFlavor": "",
@@ -260,15 +261,15 @@
           "prompt": true
         },
         "sort": 0,
-        "name": "",
+        "name": "召唤炽焰法球",
         "midiProperties": {
-          "automationOnly": true,
+          "automationOnly": false,
           "ignoreTraits": [],
           "triggeredActivityId": "none",
           "triggeredActivityConditionText": "",
           "triggeredActivityTargets": "targets",
           "triggeredActivityRollAs": "self",
-          "confirmTargets": "default",
+          "confirmTargets": "never",
           "autoTargetType": "any",
           "autoTargetAction": "default",
           "otherActivityCompatible": true,
@@ -290,14 +291,15 @@
           "magicDamage": false,
           "noConcentrationCheck": false,
           "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+          "autoCEEffects": "default",
+          "followUp": false
         },
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
         "macroData": {
-          "name": "",
-          "command": ""
+          "name": "创建灼热区域／移动炽焰法球",
+          "command": "if (workflow.activity.id === \"dnd5eactivity000\") {\n  const cast = workflow.activity;\n  let summonHook;\n  const cleanupHook = Hooks.on(\"midi-qol.postCleanup\", ended => {\n    if (ended !== workflow) return;\n    Hooks.off(\"dnd5e.postSummon\", summonHook);\n    Hooks.off(\"midi-qol.postCleanup\", cleanupHook);\n  });\n  summonHook = Hooks.on(\"dnd5e.postSummon\", async (activity, _profile, tokens) => {\n    if (activity.uuid !== cast.uuid) return;\n    Hooks.off(\"dnd5e.postSummon\", summonHook);\n    Hooks.off(\"midi-qol.postCleanup\", cleanupHook);\n    for (const sphere of tokens) {\n      const scene = sphere.parent;\n      const fire = [...sphere.actor.items].flatMap(item => [...(item.system.activities ?? [])])\n        .find(action => action.identifier === \"flaming-sphere-fire\");\n      if (!fire) continue;\n      const radius = dnd5e.utils.convertLength(5, \"ft\", { to: scene.grid.units || \"ft\", legacy: false }).value;\n      const { x, y, width, height, shape } = sphere._source;\n      const regionData = {\n        name: \"炽焰法球\",\n        attachment: { token: sphere.id },\n        shapes: [{\n          type: \"emanation\",\n          base: { type: \"token\", x, y, width, height, shape },\n          gridBased: true,\n          radius: radius * scene.dimensions.distancePixels\n        }],\n        locked: true,\n        visibility: CONST.REGION_VISIBILITY.LAYER_UNLOCKED,\n        flags: { dnd5e: { activity: cast.uuid, item: cast.item.uuid } }\n      };\n      const behavior = {\n        type: \"midi-qol.regionActivity\",\n        name: \"炽焰法球：回合结束\",\n        system: {\n          sourceItemUuid: fire.item.uuid,\n          sourceActorUuid: sphere.actor.uuid,\n          rules: [{ trigger: \"turnEnd\", action: \"useActivity\", targetUuid: fire.uuid }],\n          dispositionFilter: 0,\n          excludeSource: true,\n          oncePerTurn: true,\n          activationEntry: false\n        }\n      };\n      try {\n        if (game.user.isGM) {\n          await scene.createEmbeddedDocuments(\"Region\", [{ ...regionData, behaviors: [behavior] }]);\n        } else {\n          const [region] = await scene.createEmbeddedDocuments(\"Region\", [regionData]);\n          const created = await MidiQOL.socket().executeAsGM(\"setupRegion\", { regionUuid: region.uuid, behaviors: [behavior] });\n          if (!created?.length) throw new Error(\"Midi 未能添加区域行为\");\n        }\n      } catch (error) {\n        Hooks.onError(\"Classpack#flamingSphere\", error, { msg: \"炽焰法球：无法创建伤害区域。\", log: \"error\", notify: \"warn\" });\n      }\n    }\n  });\n  return;\n}\n\nif (workflow.activity.id !== \"cpSphereMove0000\") return;\nconst sphere = workflow.tokenDocument;\nif (!sphere || (!game.user.isGM && !sphere.canUserModify(game.user, \"update\"))) {\n  ui.notifications.warn(\"请在场景中控制炽焰法球。\");\n  return false;\n}\nconst spell = await fromUuid(workflow.actor.getFlag(\"dnd5e\", \"summon.origin\"));\nconst caster = spell?.actor;\nif (!caster || !MidiQOL.getConcentrationEffect(caster, spell)) return false;\nif (caster.inCombat && MidiQOL.hasUsedBonusAction(caster)) {\n  ui.notifications.warn(\"施法者已经使用了附赠动作。\");\n  return false;\n}\n\nconst scene = sphere.parent;\nconst units = { to: scene.grid.units || \"ft\", legacy: false };\nconst moveRange = dnd5e.utils.convertLength(30, \"ft\", units).value;\nconst ramRange = dnd5e.utils.convertLength(5, \"ft\", units).value;\nconst targets = Array.from(workflow.targets.documents);\nconst target = targets.length === 1 ? targets[0] : null;\nconst placement = await classpack.teleport([sphere], null, {\n  range: moveRange,\n  checkCollision: true,\n  avoidOccupied: true,\n  commit: ([{ x, y, elevation }]) => scene.moveTokens({\n    [sphere.id]: {\n      destination: { x, y, elevation, action: \"classpackForced\" },\n      autoRotate: false,\n      showRuler: false\n    }\n  }, { method: \"api\", animate: true })\n});\nif (placement?.movement?.[sphere.id] !== true) return false;\nif (caster.inCombat) await MidiQOL.setBonusActionUsed(caster);\n\nif (!target || target.id === sphere.id) return;\nconst distance = MidiQOL.computeDistance(sphere, target, { wallsBlock: true, includeCover: false });\nif (distance < 0 || distance > ramRange) return;\nconst ram = await foundry.applications.api.DialogV2.confirm({\n  window: { title: \"炽焰法球\" },\n  content: `<p>撞击 ${foundry.utils.escapeHTML(target.name)}？</p>`\n});\nif (!ram) return;\nconst save = workflow.item.system.activities.find(activity => activity.identifier === \"flaming-sphere-fire\");\nawait MidiQOL.completeActivityUse(save, {\n  consume: false,\n  midiOptions: {\n    targetUuids: [target.uuid],\n    ignoreUserTargets: true,\n    workflowOptions: { targetConfirmation: \"none\", noProvokeReaction: true }\n  }\n}, { configure: false }, { create: true });\n"
         },
         "ignoreTraits": {
           "idi": false,
@@ -346,162 +348,6 @@
           "animationIntensity": 5
         },
         "friendlySummon": false
-      },
-      "8FeLgI16840MQgwt": {
-        "type": "save",
-        "_id": "8FeLgI16840MQgwt",
-        "sort": 0,
-        "activation": {
-          "type": "action",
-          "value": null,
-          "override": false
-        },
-        "consumption": {
-          "scaling": {
-            "allowed": false
-          },
-          "spellSlot": true,
-          "targets": []
-        },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
-        },
-        "duration": {
-          "units": "inst",
-          "concentration": false,
-          "override": false,
-          "expiry": null
-        },
-        "effects": [],
-        "range": {
-          "override": false,
-          "units": "self"
-        },
-        "target": {
-          "template": {
-            "contiguous": false,
-            "units": "ft",
-            "stationary": false
-          },
-          "affects": {
-            "choice": false
-          },
-          "override": false,
-          "prompt": true
-        },
-        "uses": {
-          "spent": 0,
-          "recovery": [],
-          "max": ""
-        },
-        "damage": {
-          "parts": [],
-          "critical": {
-            "allow": false
-          },
-          "onSave": "half"
-        },
-        "save": {
-          "ability": [
-            "dex"
-          ],
-          "dc": {
-            "calculation": "spellcasting",
-            "formula": ""
-          },
-          "visible": true
-        },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "macroData": {
-          "name": "",
-          "command": ""
-        },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
-        },
-        "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "otherActivityAsParentType": true,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
-        },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": "",
-          "rollAs": "target"
-        },
-        "otherActivityId": "",
-        "name": "",
-        "img": "",
-        "visibility": {
-          "level": {
-            "min": null,
-            "max": null
-          },
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
-        },
-        "behaviors": [],
-        "flags": {},
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
-        },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
-        },
-        "otherActivityAsParentType": true,
-        "friendlySave": "default"
       }
     },
     "identifier": "flaming-sphere",

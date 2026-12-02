@@ -638,8 +638,8 @@
     "actorLink": false,
     "appendNumber": false,
     "prependAdjective": false,
-    "width": 0.5,
-    "height": 0.5,
+    "width": 1,
+    "height": 1,
     "texture": {
       "src": "icons/magic/fire/orb-vortex.webp",
       "anchorX": 0.5,
@@ -666,10 +666,10 @@
       "priority": 0,
       "alpha": 0.5,
       "angle": 360,
-      "bright": 0,
+      "bright": 20,
       "color": null,
       "coloration": 1,
-      "dim": 0,
+      "dim": 40,
       "attenuation": 0.5,
       "luminosity": 0.5,
       "saturation": 0,
@@ -726,27 +726,68 @@
   },
   "items": [
     {
-      "name": "火焰伤害 二环",
+      "name": "炽焰法球",
       "type": "feat",
       "_id": "WvLxKcKQiieObgUj",
       "img": "systems/dnd5e/icons/svg/items/feature.svg",
       "system": {
         "activities": {
+          "cpSphereMove0000": {
+            "_id": "cpSphereMove0000",
+            "type": "utility",
+            "name": "移动／撞击",
+            "activation": {
+              "type": "bonus",
+              "value": 1,
+              "override": true
+            },
+            "sort": -100000,
+            "consumption": {
+              "spellSlot": false,
+              "targets": [],
+              "scaling": {
+                "allowed": false
+              }
+            },
+            "range": {
+              "units": "ft",
+              "value": "30",
+              "override": true
+            },
+            "duration": {
+              "units": "inst",
+              "concentration": false,
+              "override": true
+            },
+            "target": {
+              "affects": {
+                "type": "",
+                "count": "",
+                "choice": false
+              },
+              "prompt": false,
+              "override": true
+            },
+            "midiProperties": {
+              "identifier": "flaming-sphere-move",
+              "confirmTargets": "never"
+            }
+          },
           "GFq78Wv37iVDmHfO": {
             "type": "save",
             "_id": "GFq78Wv37iVDmHfO",
             "sort": 0,
             "activation": {
-              "type": "action",
+              "type": "special",
               "value": null,
-              "override": false,
+              "override": true,
               "condition": ""
             },
             "consumption": {
               "scaling": {
                 "allowed": false
               },
-              "spellSlot": true,
+              "spellSlot": false,
               "targets": []
             },
             "description": {
@@ -761,8 +802,8 @@
             },
             "effects": [],
             "range": {
-              "override": false,
-              "units": "touch",
+              "override": true,
+              "units": "any",
               "special": ""
             },
             "target": {
@@ -774,10 +815,11 @@
               },
               "affects": {
                 "choice": false,
-                "type": ""
+                "type": "creature",
+                "count": "1"
               },
               "override": false,
-              "prompt": true
+              "prompt": false
             },
             "uses": {
               "spent": 0,
@@ -839,12 +881,12 @@
               "triggeredActivityConditionText": "",
               "triggeredActivityTargets": "targets",
               "triggeredActivityRollAs": "self",
-              "confirmTargets": "default",
+              "confirmTargets": "never",
               "autoTargetType": "any",
               "autoTargetAction": "default",
               "automationOnly": false,
               "otherActivityCompatible": true,
-              "identifier": "",
+              "identifier": "flaming-sphere-fire",
               "displayActivityName": false,
               "rollMode": "default",
               "chooseEffects": false,
@@ -865,14 +907,8 @@
               "autoCEEffects": "default"
             },
             "isOverTimeFlag": false,
-            "overTimeProperties": {
-              "saveRemoves": true,
-              "preRemoveConditionText": "",
-              "postRemoveConditionText": "",
-              "rollAs": "target"
-            },
             "otherActivityId": "",
-            "name": "",
+            "name": "火焰伤害",
             "img": "",
             "behaviors": [],
             "flags": {},
@@ -952,7 +988,8 @@
           "itemCondition": "",
           "reactionCondition": "",
           "otherCondition": "",
-          "effectCondition": ""
+          "effectCondition": "",
+          "onUseMacroName": "[preItemRoll]ActivityMacro|Compendium.dnd5e_classpack.spell.Item.TEZY0aYJtnuU4FlW.Activity.dnd5eactivity000"
         },
         "midiProperties": {
           "autoFailFriendly": false,
@@ -961,7 +998,8 @@
           "magiceffect": false,
           "noConcentrationCheck": false,
           "toggleEffect": false,
-          "ignoreTotalCover": false
+          "ignoreTotalCover": false,
+          "concentration": false
         },
         "dnd5e": {
           "riders": {
@@ -1084,7 +1122,11 @@
     "default": 0,
     "WqWGW8MuBm7BNHxt": 3
   },
-  "flags": {},
+  "flags": {
+    "midi-qol": {
+      "neverTarget": true
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,

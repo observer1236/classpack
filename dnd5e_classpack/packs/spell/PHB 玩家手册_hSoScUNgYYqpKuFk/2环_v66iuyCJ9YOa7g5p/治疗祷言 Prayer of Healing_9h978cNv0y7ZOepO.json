@@ -25,7 +25,8 @@
       "itemCondition": "",
       "effectCondition": "",
       "reactionCondition": "",
-      "otherCondition": ""
+      "otherCondition": "",
+      "onUseMacroName": "[postPreambleComplete]ActivityMacro-dnd5eactivity000"
     },
     "dnd5e": {}
   },
@@ -157,12 +158,12 @@
           "modifiers": []
         },
         "sort": 0,
-        "useConditionText": "!['construct', 'undead'].includes(typeOrRace)",
+        "useConditionText": "",
         "useConditionReason": "目标是构装生物/不死生物",
         "effectConditionText": "",
         "macroData": {
           "name": "",
-          "command": ""
+          "command": "const targets = workflow.targets.documents.filter(({ actor }) =>\n  actor && ![\"construct\", \"undead\"].includes(actor.system.details.type?.value)\n);\nif (targets.length !== workflow.targets.count) await dnd5eClasspack.updateTargets(targets, game.user, workflow);\n"
         },
         "ignoreTraits": {
           "idi": false,

@@ -23,7 +23,7 @@
       "offHandWeapon": false,
       "magicdam": false,
       "magiceffect": false,
-      "concentration": false,
+      "concentration": true,
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
@@ -36,9 +36,9 @@
       "name": "困惑术 Confusion",
       "origin": null,
       "duration": {
-        "value": 10,
-        "units": "rounds",
-        "expiry": "turnStart",
+        "value": 1,
+        "units": "minutes",
+        "expiry": null,
         "expired": false
       },
       "disabled": false,
@@ -55,7 +55,8 @@
           "stackable": "noneName",
           "durationExpression": "",
           "macroRepeat": "none",
-          "specialDuration": []
+          "specialDuration": [],
+          "expiryMode": "delete"
         }
       },
       "tint": "#ffffff",
@@ -70,15 +71,46 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "img": "icons/magic/air/wind-vortex-swirl-purple.webp",
+      "img": "systems/dnd5e/icons/svg/statuses/no-reactions.svg",
       "type": "base",
       "system": {
-        "changes": [],
+        "changes": [
+          {
+            "_id": "cpConfuseReact01",
+            "key": "flags.midi-qol.actions.reactionsMax",
+            "value": "0",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "cpConfuseStart01",
+            "key": "flags.midi-qol.OverTime",
+            "value": "turn=start, label=困惑术：回合行为, macro=[postActiveEffects]ActivityMacro|Compendium.dnd5e_classpack.spell.Item.MZ1jwLEJukFjSv1a.Activity.dnd5eactivity000, allowIncapacitated=true",
+            "priority": 20,
+            "type": "custom",
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "cpConfuseEnd0001",
+            "key": "flags.midi-qol.OverTime",
+            "value": "turn=end, label=困惑术：结束豁免, saveAbility=wis, saveDC=@activity.save.dc.value, saveMagic=true, saveCount=1-, allowIncapacitated=true",
+            "priority": 20,
+            "type": "custom",
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": "origin"
+          }
+        ],
         "origin": {
           "actor": null,
           "behavior": null,
           "effect": null,
-          "item": "Compendium.dnd5e_classpack.spell.Item.MZ1jwLEJukFjSv1a",
+          "item": null,
           "message": null
         },
         "conditions": "{}",
@@ -233,8 +265,8 @@
         "useConditionReason": "",
         "effectConditionText": "",
         "macroData": {
-          "name": "",
-          "command": ""
+          "name": "困惑术：回合行为",
+          "command": "const target = workflow.targets.documents[0];\nconst actor = target.actor;\nconst behavior = await new Roll(\"1d10\").evaluate();\nconst rolls = [behavior];\nlet instruction;\n\nif (behavior.total === 1) {\n  const direction = await new Roll(\"1d8\").evaluate();\n  rolls.push(direction);\n  const directions = [\"北\", \"东北\", \"东\", \"东南\", \"南\", \"西南\", \"西\", \"西北\"];\n  instruction = `本回合不能执行动作，须用尽移动力向${directions[direction.total - 1]}方移动。`;\n} else if (behavior.total <= 6) {\n  instruction = \"本回合不能移动或执行动作。\";\n} else if (behavior.total <= 8) {\n  const units = { to: target.parent.grid.units || \"ft\", legacy: false };\n  const toSceneUnits = (distance, from = \"ft\") => dnd5e.utils.convertLength(distance, from, units).value;\n  let reach = toSceneUnits(5);\n  for (const item of actor.items) {\n    if (item.type === \"weapon\" && actor.type === \"character\" && !item.system.equipped) continue;\n    for (const activity of item.system.activities ?? []) {\n      if (activity.attack?.type.value !== \"melee\" || activity.effectiveActivationType !== \"action\") continue;\n      const weaponReach = item.system.range?.reach;\n      if (weaponReach) reach = Math.max(reach, toSceneUnits(weaponReach, item.system.range.units || \"ft\"));\n    }\n  }\n\n  const reachable = MidiQOL.findNearby(null, target, reach, { includeIncapacitated: true })\n    .filter(token => token.document.level === target.level && !token.actor.statuses.has(\"dead\"));\n  if (reachable.length) {\n    let choice = 0;\n    if (reachable.length > 1) {\n      const selection = await new Roll(`1d${reachable.length}`).evaluate();\n      rolls.push(selection);\n      choice = selection.total - 1;\n    }\n    const victim = foundry.utils.escapeHTML(reachable[choice].name);\n    instruction = `用本回合的动作对 ${victim} 发动一次近战攻击。`;\n  } else {\n    instruction = \"触及范围内没有可用近战攻击的生物，本回合什么也不做。\";\n  }\n} else {\n  instruction = \"本回合正常行动，仍然无法反应。\";\n}\n\nawait ChatMessage.create({\n  speaker: ChatMessage.getSpeaker({ token: target }),\n  flavor: `<strong>困惑术</strong><p>${instruction}</p>`,\n  rolls\n});\n"
         },
         "ignoreTraits": {
           "idi": false,
@@ -274,14 +306,7 @@
           "skipConcentrationCheck": false,
           "autoCEEffects": "default"
         },
-        "isOverTimeFlag": true,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": "",
-          "turnChoice": "end",
-          "rollAs": "target"
-        },
+        "isOverTimeFlag": false,
         "otherActivityId": "",
         "name": "",
         "img": "",

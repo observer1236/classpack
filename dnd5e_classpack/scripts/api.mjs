@@ -89,10 +89,18 @@ const api = {
 
   /**
    * Set targets on the local client, or on another user's client via socketlib.
+   * Pass a Midi workflow to update its targets as well.
    */
-  updateTargets: async function (tokens, user = game.user) {
-    const list = Array.isArray(tokens) || tokens instanceof Set ? tokens : [tokens];
-    const ids = Array.from(list).map(token => token?.id ?? token);
+  updateTargets: async function (tokens, user = game.user, workflow) {
+    tokens = tokens?.documents ?? tokens;
+    let list = Array.isArray(tokens) || tokens instanceof Set ? tokens : [tokens];
+    if (workflow) {
+      const resolved = await Promise.all(Array.from(list, resolveToken));
+      workflow.targets = new Set(resolved.filter(Boolean));
+      if (workflow.workflowOptions.ignoreUserTargets) return;
+      list = workflow.targets.documents;
+    }
+    const ids = Array.from(list, token => token?.id ?? token);
 
     let targetUser = typeof user === "string" ? game.users.get(user) : user;
     if (!targetUser) targetUser = game.user;

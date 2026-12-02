@@ -10,7 +10,8 @@
       "itemCondition": "",
       "effectCondition": "",
       "reactionCondition": "",
-      "otherCondition": ""
+      "otherCondition": "",
+      "onUseMacroName": "[postActiveEffects]ItemMacro"
     },
     "midiProperties": {
       "confirmTargets": "always",
@@ -26,7 +27,16 @@
       "ignoreTotalCover": false
     },
     "dnd5e": {},
-    "chris-premades": {}
+    "chris-premades": {},
+    "dae": {
+      "macro": {
+        "name": "众星冠冕Crown of Stars",
+        "type": "script",
+        "img": "icons/magic/light/projectiles-star-purple.webp",
+        "scope": "global",
+        "command": "const namespace = \"dnd5e_classpack\";\nconst effectFlag = \"crownOfStarsEffect\";\nconst activityId = \"cpCrownStar00001\";\nconst activityPath = `system.activities.${activityId}`;\n\nif (args[0] === \"off\") {\n  const spell = await fromUuid(macroItem.uuid);\n  const effectId = args.at(-1).efData?._id;\n  if (!effectId || spell?.getFlag(namespace, effectFlag) !== effectId) return;\n  const attack = spell.system.activities.get(activityId);\n  await spell.update({\n    [`${activityPath}.uses.spent`]: Number(attack.uses.max),\n    [`${activityPath}.flags.${namespace}.hidden`]: true,\n    [`flags.${namespace}.-=${effectFlag}`]: null\n  });\n  return;\n}\n\nif (args[0].macroPass !== \"postActiveEffects\") return;\nconst actor = workflow.actor;\nconst spell = actor.items.get(workflow.item.id);\nif (workflow.activity.identifier === \"crown-of-stars\") {\n  const effect = actor.effects.find(effect => effect.system.origin?.message === workflow.itemCardUuid);\n  if (!effect) return;\n  const level = workflow.spellLevel ?? spell.system.level;\n  await spell.update({\n    [`${activityPath}.uses.max`]: String(7 + 2 * Math.max(0, level - 7)),\n    [`${activityPath}.uses.spent`]: 0,\n    [`${activityPath}.flags.${namespace}.hidden`]: false,\n    [`flags.${namespace}.${effectFlag}`]: effect.id\n  });\n  return;\n}\n\nif (workflow.activity.identifier !== \"crown-of-stars-attack\") return;\nconst effect = actor.effects.get(spell.getFlag(namespace, effectFlag));\nif (!effect) return;\nconst remaining = spell.system.activities.get(activityId).uses.value;\nif (remaining <= 0) {\n  await effect.delete();\n} else if (remaining <= 3 && effect.system.changes.some(change => change.key === \"token.light.bright\")) {\n  const changes = effect.toObject().system.changes\n    .filter(change => change.key !== \"token.light.bright\")\n    .map(change => change.key === \"token.light.dim\" ? { ...change, value: 30 } : change);\n  await effect.update({ \"system.changes\": changes });\n}"
+      }
+    }
   },
   "img": "icons/magic/light/projectiles-star-purple.webp",
   "effects": [
@@ -40,12 +50,32 @@
       "system": {
         "changes": [
           {
-            "key": "macro.createItem",
-            "value": "Compendium.dnd5e_classpack.itempack.Item.WBUEPq06qZAEMpgE",
+            "_id": "cpCrownBright001",
+            "key": "token.light.bright",
+            "value": 30,
+            "type": "upgrade",
+            "phase": "initial",
             "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "cpCrownDim000001",
+            "key": "token.light.dim",
+            "value": 60,
+            "type": "upgrade",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "cpCrownMacro0001",
+            "key": "macro.itemMacro",
+            "value": "",
             "type": "custom",
             "phase": "initial",
-            "_id": "qoT4FpYlHxcXETqy",
+            "priority": 20,
             "conditions": "{}",
             "replacement": ""
           }
@@ -257,7 +287,7 @@
           "autoTargetAction": "default",
           "automationOnly": false,
           "otherActivityCompatible": true,
-          "identifier": "",
+          "identifier": "crown-of-stars",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -285,7 +315,7 @@
           "rollAs": "target"
         },
         "otherActivityId": "none",
-        "name": "",
+        "name": "创造光点",
         "img": "",
         "behaviors": [],
         "flags": {},
@@ -318,6 +348,195 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true
+      },
+      "cpCrownStar00001": {
+        "type": "attack",
+        "_id": "cpCrownStar00001",
+        "sort": 100000,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "override": true,
+          "concentration": false
+        },
+        "effects": [],
+        "range": {
+          "units": "ft",
+          "value": "120",
+          "override": true
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "type": "",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false,
+            "type": "creatureOrObject",
+            "count": "1",
+            "special": ""
+          },
+          "override": true,
+          "prompt": true
+        },
+        "uses": {
+          "max": "7",
+          "spent": 7,
+          "recovery": []
+        },
+        "attack": {
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          },
+          "ability": "",
+          "bonus": ""
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": false,
+          "parts": [
+            {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "number": 4,
+              "denomination": 12,
+              "bonus": "",
+              "types": [
+                "radiant"
+              ],
+              "modifiers": [],
+              "scaling": {}
+            }
+          ]
+        },
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "identifier": "crown-of-stars-attack",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "never",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "otherActivityAsParentType": true,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": "",
+          "rollAs": "target"
+        },
+        "otherActivityId": "",
+        "attackMode": "",
+        "ammunition": "",
+        "otherActivityUuid": "",
+        "name": "发射光点",
+        "img": "icons/magic/symbols/star-yellow.webp",
+        "behaviors": [],
+        "flags": {
+          "dnd5e_classpack": {
+            "hidden": true
+          }
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "attackRollPerTarget": "default",
+        "fumbleThreshold": 1
       }
     },
     "identifier": "crown-of-stars",
