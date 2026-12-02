@@ -188,8 +188,7 @@ async function applyResult(result, { feature, token, userId }) {
       break;
     }
     case "sorceryPoints":
-      return caster.items.find(item => item.type === "feat" && item.system.identifier === "sorcery-points"
-        && item.system.source?.rules === "2014")?.update({ "system.uses.spent": 0 });
+      return caster.identifiedItems.get("feat:font-of-magic")?.first()?.update({ "system.uses.spent": 0 });
   }
 }
 

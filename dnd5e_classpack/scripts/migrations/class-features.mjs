@@ -211,6 +211,164 @@ async function updateReferences(item, assertWriter) {
   }
 }
 
+const fontOfMagicUuid = phb + "NOMp4AVrFi5GaTCb";
+const legacySorceryPointsUuid = phb + "Q3AW3csi2dBTMvPm";
+const elementalAffinityUuid = phb + "U5Qd4JBsnqhBC4Vv";
+const fontOfMagicTarget = "feat:font-of-magic";
+const legacyAffinitySelector = `const points = actor.items.find(item => item.system.identifier === "sorcery-points"
+  || item._stats?.compendiumSource?.endsWith(".Q3AW3csi2dBTMvPm"));`;
+const affinitySelector = 'const points = actor.identifiedItems.get("feat:font-of-magic")?.first();';
+
+export async function mergeSorceryPoints(actor, getTemplate, assertWriter) {
+  const items = actor.items.contents;
+  const features = items.filter(item => item.type === "feat");
+  const fonts = features.filter(item => item.system.identifier === "font-of-magic");
+  const classpackFonts = fonts.filter(item => source(item) === fontOfMagicUuid);
+  const otherFonts = fonts.filter(item => source(item) !== fontOfMagicUuid);
+  const [classpackFont] = classpackFonts;
+  const [otherFont] = otherFonts;
+  const isCprFont = source(otherFont ?? {})?.startsWith("Compendium.chris-premades.")
+    || otherFont?.flags.cat?.automation?.source === "chris-premades";
+  const oldPools = features.filter(item => item.system.identifier === "sorcery-points" && item.system.source?.rules !== "2024"
+    && (source(item) === legacySorceryPointsUuid || item.id === "Q3AW3csi2dBTMvPm"));
+  if (!oldPools.length && !classpackFont && !isCprFont) return;
+  if (fonts.some(item => item.system.source?.rules === "2024") || oldPools.length > 1
+    || classpackFonts.length > 1 || otherFonts.length > 1 || (classpackFont && otherFont && !isCprFont)) {
+    throw new Error("发现多份术法点资源，需要先确认要保留的魔力泉涌。");
+  }
+  const [oldPool] = oldPools;
+  const retired = [oldPool, otherFont && classpackFont].filter(Boolean);
+  if (retired.some(item => item.effects.size || spellOrMacro(item) || usesAsSource(actor, item)
+    || Object.keys(item.toObject(true).system.advancement ?? {}).length)) {
+    throw new Error("旧术法点或重复的魔力泉涌含自定义自动化或效应，需要手动合并。");
+  }
+  if (oldPool?.system.activities.size) throw new Error("旧术法点含自定义行动，需要手动合并。");
+  let template;
+  if (!fonts.length || (classpackFont && otherFont)) {
+    template = await getTemplate();
+    if (!template) throw new Error("找不到 Classpack 的魔力泉涌。");
+  }
+  if (classpackFont && otherFont && !equal(classpackFont.toObject(true).system.activities, template.system.activities)) {
+    throw new Error("两份魔力泉涌包含不同的自定义行动，需要手动合并。");
+  }
+
+  let pool = otherFont ?? classpackFont;
+  if (!pool) {
+    const {_id, _key, ...data} = structuredClone(template);
+    data._stats.compendiumSource = fontOfMagicUuid;
+    data.flags.dnd5e ??= {};
+    data.flags.dnd5e.sourceId = fontOfMagicUuid;
+    assertWriter();
+    [pool] = await actor.createEmbeddedDocuments("Item", [data]);
+    if (!pool) throw new Error("无法创建魔力泉涌。");
+  }
+
+  const retiredIds = new Set(retired.map(item => item.id));
+  const retiredSources = new Set([legacySorceryPointsUuid]);
+  if (retired.includes(classpackFont)) retiredSources.add(fontOfMagicUuid);
+  const uses = pool.toObject(true).system.uses;
+  const oldUses = oldPool?.toObject(true).system.uses;
+  const spent = Math.max(uses.spent ?? 0, ...retired.map(item => {
+    const uses = item.toObject(true).system.uses;
+    return uses.max ? uses.spent ?? 0 : 0;
+  }));
+  const poolPatch = {_id: pool.id};
+  if (oldPool || classpackFont) {
+    if (!uses.max) poolPatch["system.uses.max"] = oldUses?.max || "@classes.sorcerer.levels";
+    if (!uses.recovery.length) poolPatch["system.uses.recovery"] = [{period: "lr", type: "recoverAll"}];
+  }
+  if (spent !== (uses.spent ?? 0)) poolPatch["system.uses.spent"] = spent;
+  const previousGrant = [classpackFont, oldPool].find(item => item?.flags.dnd5e?.advancementOrigin);
+  if (previousGrant && !pool.flags.dnd5e?.advancementOrigin) {
+    const {advancementOrigin, advancementRoot} = previousGrant.flags.dnd5e;
+    poolPatch["flags.dnd5e.advancementOrigin"] = advancementOrigin;
+    if (advancementRoot) poolPatch["flags.dnd5e.advancementRoot"] = advancementRoot;
+  }
+
+  const updates = [poolPatch];
+  for (const item of items) {
+    if (retiredIds.has(item.id)) continue;
+    const original = item.toObject(true);
+    const patch = item === pool ? poolPatch : {_id: item.id};
+    for (const activity of Object.values(original.system.activities ?? {})) {
+      const targets = activity.consumption?.targets;
+      if (!targets?.some(isRetiredCost)) continue;
+      patch[`system.activities.${activity._id}.consumption.targets`] = targets.map(target =>
+        isRetiredCost(target) ? {...target, target: fontOfMagicTarget} : target);
+    }
+    if (item.type === "class" && item.system.identifier === "sorcerer") {
+      for (const advancement of Object.values(original.system.advancement ?? {})) {
+        if (advancement.type !== "ItemGrant") continue;
+        const prefix = advancementPath + advancement._id;
+        const entries = advancement.configuration.items;
+        const legacyGrant = entries.find(entry => canonical(entry.uuid) === legacySorceryPointsUuid);
+        if (legacyGrant) {
+          const remaining = entries.filter(entry => canonical(entry.uuid) !== legacySorceryPointsUuid);
+          if (!remaining.some(entry => canonical(entry.uuid) === fontOfMagicUuid)) {
+            remaining.push({...legacyGrant, uuid: fontOfMagicUuid});
+          }
+          patch[prefix + ".configuration.items"] = remaining;
+        }
+        const added = advancement.value?.added ?? {};
+        for (const [id, uuid] of Object.entries(added)) {
+          if (id === pool.id || (!retiredIds.has(id) && canonical(uuid) !== legacySorceryPointsUuid)) continue;
+          patch[prefix + ".value.added.-=" + id] = null;
+          if (!added[pool.id]) patch[prefix + ".value.added." + pool.id] = source(pool) ?? fontOfMagicUuid;
+        }
+      }
+    }
+    if (source(item) === elementalAffinityUuid) {
+      const command = original.flags?.dae?.macro?.command;
+      if (command?.includes(legacyAffinitySelector)) {
+        patch["flags.dae.macro.command"] = command.replace(legacyAffinitySelector, affinitySelector);
+      }
+    }
+    if (patch !== poolPatch && Object.keys(patch).length > 1) updates.push(patch);
+  }
+
+  const patches = updates.filter(patch => Object.keys(patch).length > 1);
+  if (patches.length) {
+    assertWriter();
+    const saved = await actor.updateEmbeddedDocuments("Item", patches);
+    if (saved.length !== patches.length) throw new Error("术法点消耗引用未完整保存。");
+  }
+  if (retired.length) {
+    const favorites = favoritesUpdate(actor, retired.map(item => ({
+      paid: item.id, destination: pool.id, entry: {paidAction: pool.system.activities.contents[0]?.id}
+    })));
+    if (favorites) {
+      assertWriter();
+      await actor.update({"system.favorites": favorites});
+    }
+    assertWriter();
+    await actor.deleteEmbeddedDocuments("Item", [...retiredIds]);
+  }
+
+  function isRetiredCost(target) {
+    return target.type === "itemUses" && (retiredSources.has(canonical(target.target)) || retiredIds.has(target.target));
+  }
+}
+
+export async function migrateSorceryPointsOnReady() {
+  if (game.users.activeGM?.id !== game.user.id || game.release?.generation !== 14
+    || game.system.id !== "dnd5e" || !/^6\.1\./.test(game.system.version)) return;
+  const assertWriter = () => {
+    if (game.users.activeGM?.id !== game.user.id) throw new Error("当前 active GM 已改变");
+  };
+  let template;
+  const getTemplate = () => template ??= fromUuid(fontOfMagicUuid).then(item => item?.toObject(true));
+  for (const actor of actorsForFeatureMigration()) {
+    if (game.users.activeGM?.id !== game.user.id) return;
+    if (!actor.items.some(item => item.type === "feat"
+      && ["sorcery-points", "font-of-magic"].includes(item.system.identifier))) continue;
+    try {
+      await mergeSorceryPoints(actor, getTemplate, assertWriter);
+    } catch (error) {
+      log("warn", `术法点迁移失败（${actor.name}）`, error);
+    }
+  }
+}
+
 export function registerClassFeatureMigrationSetting() {
   game.settings.register(MODULE_ID, SETTING, {name: "职业特性迁移", scope: "world", config: false, type: Object, default: {}});
 }
