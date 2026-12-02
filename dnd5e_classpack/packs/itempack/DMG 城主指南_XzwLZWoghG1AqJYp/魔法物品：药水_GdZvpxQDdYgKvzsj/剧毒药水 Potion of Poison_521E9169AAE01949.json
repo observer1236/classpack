@@ -38,7 +38,7 @@
   },
   "system": {
     "description": {
-      "value": "<p><em>这种药水看起来、闻起来和尝起来都和@UUID[Compendium.dnd5e_classpack.itempack.001CB94F5D09877A]{治疗药水 Potion of Healing}或其他增益药水差不多。</em></p>\n<p>但实际上，它是用幻术伪装过的毒药。@UUID[Compendium.dnd5e_classpack.spell.tyshE8ZcV1Xniej3]{鉴定术 Identify}可以发现它的本质。</p>\n<p>饮用此药水后，你受到[[/r 3d6]]毒素伤害并且必须通过一次DC13的体质豁免否则中毒。中毒期间每次你的回合开始时，你受到[[/r 3d6]]毒素伤害。每次你的回合结束时你可以再次尝试豁免。如果豁免成功，你在接下来的回合中受到的毒素伤害减少[[/r 1d6]]。当毒素伤害降低至0时，毒药效果消失。</p>",
+      "value": "<p><em>这种药水看起来、闻起来和尝起来都和@UUID[Compendium.dnd5e_classpack.itempack.Item.001CB94F5D09877A]{治疗药水 Potion of Healing}或其他增益药水差不多。</em></p>\n<p>但实际上，它是用幻术伪装过的毒药。@UUID[Compendium.dnd5e_classpack.spell.Item.tyshE8ZcV1Xniej3]{鉴定术 Identify}可以发现它的本质。</p>\n<p>饮用此药水后，你受到[[/damage 3d6 type=poison]]毒素伤害并且必须通过一次[[/save activity=dnd5eactivity000]]{体质豁免}否则中毒。中毒期间每次你的回合开始时，你受到[[/damage 3d6 type=poison]]毒素伤害。每次你的回合结束时你可以再次尝试豁免。如果豁免成功，你在接下来的回合中受到的毒素伤害减少[[/r 1d6]]。当毒素伤害降低至0时，毒药效果消失。</p>",
       "chat": ""
     },
     "source": {

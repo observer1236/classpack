@@ -629,7 +629,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "[[/r 1d6]]只由 DM 操控的呋噜怪（Flumph）出现在距你 60ft.内的未被占据空间，并因你而陷入恐慌。它们将在 1 分钟后消失不见。",
+      "description": "[[/r 1d6]]只由 DM 操控的呋噜怪（Flumph）出现在距你 60ft.内的未被占据空间，并因你而陷入&amp;Reference[condition=frightened apply=false]{恐慌}。它们将在 1 分钟后消失不见。",
       "name": "",
       "_key": "!tables.results!H1gj354134YePQDp.p1UE97hpVYAY2Pw4"
     },
@@ -695,7 +695,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "你变成一棵盆栽，状态持续至你下一回合开始。作为盆栽时，你陷入失能状态，并具有所有伤害类型的易伤。如果你的生命值降至 0，则你的花盆被打碎，而你恢复原形。",
+      "description": "你变成一棵盆栽，状态持续至你下一回合开始。作为盆栽时，你陷入&amp;Reference[condition=incapacitated apply=false]{失能}状态，并具有所有伤害类型的易伤。如果你的生命值降至 0，则你的花盆被打碎，而你恢复原形。",
       "name": "",
       "_key": "!tables.results!H1gj354134YePQDp.MJwDLVBkyHRODP73"
     },
@@ -1126,7 +1126,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "你因最近的生物而陷入恐慌，直至你的下一回合结束。",
+      "description": "你因最近的生物而陷入&amp;Reference[condition=frightened apply=false]{恐慌}，直至你的下一回合结束。",
       "name": "",
       "_key": "!tables.results!H1gj354134YePQDp.cJO5RkOpc0IGN7Zw"
     },
@@ -1160,7 +1160,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "你身边 30ft.内所有生物在下一分钟内进入隐形。一旦其施法或攻击则结束其隐形状态。",
+      "description": "你身边 30ft.内所有生物在下一分钟内进入&amp;Reference[condition=invisible apply=false]{隐形}。一旦其施法或攻击则结束其隐形状态。",
       "name": "",
       "_key": "!tables.results!H1gj354134YePQDp.qQNhdk48OT1E4r4A"
     },
@@ -1262,7 +1262,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "下 1 分钟内，你发出 30ft.半径的明亮光照。任何在你周边5尺范围内结束其回合的生物将陷入目盲，并持续至其下一回合结束。",
+      "description": "下 1 分钟内，你发出 30ft.半径的明亮光照。任何在你周边5尺范围内结束其回合的生物将陷入&amp;Reference[condition=blinded apply=false]{目盲}，并持续至其下一回合结束。",
       "name": "",
       "_key": "!tables.results!H1gj354134YePQDp.Jwd5mxUH9D89ZwZt"
     },
@@ -1503,7 +1503,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "description": "下 1 分钟内，你进入隐形，且其他生物无法听见你的声音。你一旦施法或攻击则隐形结束。",
+      "description": "下 1 分钟内，你进入&amp;Reference[condition=invisible apply=false]{隐形}，且其他生物无法听见你的声音。你一旦施法或攻击则隐形结束。",
       "name": "",
       "_key": "!tables.results!H1gj354134YePQDp.rF2nPSVS32tRyVm9"
     },
