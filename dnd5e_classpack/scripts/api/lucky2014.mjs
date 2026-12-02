@@ -10,7 +10,8 @@ export function registerLucky2014(api) {
     sourceUuids: ['Compendium.dnd5e_classpack.feats-all.Item.Zxh8VEiQwezfcnvk'], names: ['幸运', '幸运 Lucky', 'Lucky'],
     uses: { max: '3', recovery: [{ period: 'lr', type: 'recoverAll' }] }
   });
-  const enabled = () => game.modules.get('midi-qol')?.active && game.settings.get(MODULE_ID, setting) === true;
+  const midiActive = () => game.modules.get('midi-qol')?.active === true;
+  const enabled = () => midiActive() && game.settings.get(MODULE_ID, setting) === true;
   const selectionStrategy = (context, spender) => game.settings.get(MODULE_ID, 'lucky2014AutomaticSelection') === true
     ? (context.type === 'attack' && spender.actor.uuid !== context.actor.uuid ? 'lowest' : 'highest') : null;
   const failuresOnly = () => game.settings.get(MODULE_ID, 'lucky2014FailuresOnly') === true;
@@ -49,6 +50,7 @@ export function registerLucky2014(api) {
     }
   });
   function registerSettings() {
+    if (!midiActive()) return;
     game.settings.register(MODULE_ID, setting, {
       name: '幸运专长（2014）自动化', hint: '自动匹配2014版幸运并在检定结算前询问和选骰。更改后刷新客户端。',
       scope: 'world', config: true, type: Boolean, default: true, requiresReload: true
@@ -66,9 +68,9 @@ export function registerLucky2014(api) {
   let installed = false;
   const resolving = new WeakSet();
   function install() {
-    if (installed) return false;
+    if (installed || !midiActive()) return false;
     Hooks.on('midi-qol.hitsChecked', async workflow => {
-      if (!failuresOnly() || !enabled() || !api.rolls.installed || !api.rollInterventions.installed
+      if (!enabled() || !failuresOnly() || !api.rolls.installed || !api.rollInterventions.installed
         || workflow.readOnly || workflow.aborted || !workflow.attackRoll || resolving.has(workflow)
         || workflow.attackRoll.options.classpackInterventions?.[id]) return;
       // Midi 14.6.9 sets include undrawn targets through documents; older sets contain Tokens.

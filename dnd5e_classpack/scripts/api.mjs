@@ -19,7 +19,6 @@
 
 import { canUpdateToken, firstOwner, log, MODULE_ID, SOCKET_NAME, registerHandlebarsHelpers, resolveOriginPoint, resolveToken, resolveUserId, toSocketSafeOptions } from "./api/utils.mjs";
 import { ClasspackDialogApp } from "./api/dialog-app.mjs";
-import { isCPRIntegrationEnabled, registerCPRIntegration } from "./integrations/cpr.mjs";
 import { registerImportedAutomation, installImportedSpellUse, prepareImportedItem } from "./integrations/imported-automation.mjs";
 import { ClasspackCrosshairs } from "./api/crosshairs.mjs";
 import { ClasspackTeleport } from "./api/teleport.mjs";
@@ -238,7 +237,6 @@ Hooks.once("socketlib.ready", () => {
 
   const registered = [];
   for (const [name, fn] of Object.entries(socketFunctions)) {
-    if (name.startsWith("cprTimed") && !isCPRIntegrationEnabled()) continue;
     api.socket.register(name, fn);
     registered.push(name);
   }
@@ -268,4 +266,3 @@ Hooks.once("ready", () => {
 
 globalThis.dnd5eClasspack = api;
 globalThis.classpack = api;
-registerCPRIntegration(api);

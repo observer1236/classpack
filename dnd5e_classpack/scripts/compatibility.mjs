@@ -45,9 +45,14 @@ export function inspectCompatibility() {
 
 export function checkCompatibility() {
   const report = inspectCompatibility();
-  for (const issue of report.issues) console.warn(`[${MODULE_ID}] ${issue.severity}: ${issue.message}`);
-  if (report.issues.length && game.user.isGM) {
-    ui.notifications.warn(`ClassPack 兼容检查：${report.issues.map(issue => issue.message).join(" ")}`);
+  const warnings = report.issues.filter(issue => issue.severity === "ERROR" || report.modules[issue.id]?.active);
+  for (const issue of report.issues) {
+    const message = `[${MODULE_ID}] ${issue.severity}: ${issue.message}`;
+    if (warnings.includes(issue)) console.warn(message);
+    else console.info(message);
+  }
+  if (warnings.length && game.user.isGM) {
+    ui.notifications.warn(`ClassPack 兼容检查：${warnings.map(issue => issue.message).join(" ")}`);
   }
   return report;
 }
