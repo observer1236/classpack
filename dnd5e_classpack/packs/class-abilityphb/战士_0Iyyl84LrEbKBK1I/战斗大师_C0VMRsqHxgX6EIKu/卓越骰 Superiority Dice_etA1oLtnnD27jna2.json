@@ -4,7 +4,7 @@
   "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
   "system": {
     "description": {
-      "value": "<p>你拥有四个d8卓越骰。卓越骰一经使用即消耗，完成短休或长休后恢复。你的卓越骰在第7和第15级时各增加一粒。</p>",
+      "value": "<p>你拥有四个d8卓越骰。卓越骰一经使用即消耗，完成短休或长休后恢复。你的卓越骰在第7和第15级时各增加一粒。</p><p>战技专家和卓越技巧各为这个共享池增加一枚卓越骰。</p>",
       "chat": ""
     },
     "source": {
@@ -18,10 +18,14 @@
     "cover": null,
     "crewed": false,
     "uses": {
-      "max": "floor((@classes.fighter.levels+1)/8)+4",
+      "max": "@scale.battle-master.superiority-dice-count",
       "recovery": [
         {
           "period": "sr",
+          "type": "recoverAll"
+        },
+        {
+          "period": "lr",
           "type": "recoverAll"
         }
       ],
@@ -110,7 +114,7 @@
           "recovery": []
         },
         "roll": {
-          "formula": "@scale.battle-master.superiority-die",
+          "formula": "@scale.superiority-dice.superiority-die",
           "name": "",
           "prompt": false,
           "visible": false
@@ -118,7 +122,29 @@
         "sort": 0,
         "img": null,
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "macros": {
+              "roll": [
+                {
+                  "source": "chris-premades",
+                  "identifier": "attackRider",
+                  "rules": "all"
+                }
+              ]
+            },
+            "genericConfig": {
+              "chris-premades": {
+                "attackRider": {
+                  "ownsTag": "maneuver",
+                  "bonus": "@scale.superiority-dice.superiority-die",
+                  "attackType": "weaponAttack",
+                  "useActivityCosts": true
+                }
+              }
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -204,10 +230,64 @@
       }
     },
     "identifier": "superiority-dice",
-    "advancement": {},
+    "advancement": {
+      "SuperiorityDie01": {
+        "_id": "SuperiorityDie01",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "superiority-die",
+          "type": "dice",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "0": {
+              "number": 1,
+              "faces": 6,
+              "modifiers": []
+            }
+          }
+        },
+        "value": {},
+        "title": "卓越骰骰型",
+        "icon": null
+      }
+    },
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "ClasspackCPRDie1",
+      "_key": "!items.effects!etA1oLtnnD27jna2.ClasspackCPRDie1",
+      "name": "卓越骰骰型",
+      "type": "base",
+      "img": "icons/skills/melee/weapons-crossed-swords-yellow.webp",
+      "transfer": true,
+      "disabled": false,
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "showIcon": 0,
+      "system": {
+        "changes": [
+          {
+            "_id": "CPRSuperiorDie01",
+            "key": "flags.chris-premades.superiorityDie",
+            "value": "@scale.superiority-dice.superiority-die",
+            "priority": 30,
+            "type": "override",
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "folder": "C0VMRsqHxgX6EIKu",
   "flags": {
     "midiProperties": {
@@ -236,7 +316,18 @@
     },
     "core": {},
     "dnd5e": {},
-    "chris-premades": {}
+    "chris-premades": {},
+    "cat": {
+      "macros": {
+        "item": [
+          {
+            "source": "chris-premades",
+            "identifier": "martial-adept-pool",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "ownership": {
     "default": 0,

@@ -25,7 +25,28 @@
     "requirements": "牧人之环等级 2",
     "activities": {},
     "identifier": "speech-of-the-woods",
-    "advancement": {},
+    "advancement": {
+      "SpeechOfWoods001": {
+        "_id": "SpeechOfWoods001",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:exotic:sylvan"
+          ],
+          "choices": []
+        },
+        "level": 0,
+        "value": {
+          "chosen": []
+        },
+        "hint": "",
+        "name": "",
+        "img": null,
+        "flags": {}
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -66,16 +87,6 @@
       "type": "base",
       "system": {
         "changes": [
-          {
-            "key": "system.traits.languages.value",
-            "value": "sylvan",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "Ia0ACVmw0xKY4D0X",
-            "conditions": "{}",
-            "replacement": ""
-          },
           {
             "key": "system.traits.languages.custom",
             "value": ";与野兽交流",

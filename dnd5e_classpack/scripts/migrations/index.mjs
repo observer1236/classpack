@@ -1,4 +1,5 @@
 import {catalog} from "./catalog.mjs";
+import {registerClassFeatureMigrationSetting, classFeatureMigrationPending} from "./class-features.mjs";
 import {registerMercyActivities, mercyMigrationPending} from "./way-of-mercy.mjs";
 import {registerPsiWarriorMigrationSetting, psiWarriorMigrationPending} from "./psi-warrior.mjs";
 import {equal, fieldState, renameReferences, provenance, evaluateTargets} from "./patches.mjs";
@@ -17,6 +18,7 @@ let running = false;
 export function registerMigrationSettings() {
   registerPsiWarriorMigrationSetting();
   registerMercyActivities();
+  registerClassFeatureMigrationSetting();
   game.settings.register(MODULE_ID, LEGACY, {name: "new-icon → spell 迁移标记", scope: "world", config: false, type: Boolean, default: false});
   game.settings.register(MODULE_ID, VERSION, {name: "ClassPack 世界迁移版本", scope: "world", config: false, type: Number, default: 0});
 }
@@ -127,6 +129,7 @@ export async function checkWorldMigrations() {
   report.pending = registry.filter(m=>m.version>report.versionBefore);
   report.psiWarrior = {pending: psiWarriorMigrationPending()};
   report.wayOfMercy = {pending: mercyMigrationPending()};
+  report.classFeatures = {pending: classFeatureMigrationPending()};
   report.legacy = {pending:!report.legacyMarkerBefore,operations:legacy.map(publicOperation)};
   report.semantic = {confirmed:semantic.confirmed,unchanged:semantic.unchanged,groups:semantic.groups.map(g=>({...g,operations:g.operations.map(publicOperation)}))};
   report.reviews = semantic.reviews;

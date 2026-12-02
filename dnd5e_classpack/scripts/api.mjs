@@ -33,6 +33,8 @@ import { checkCompatibility, isCompatibleVersion } from "./compatibility.mjs";
 import { registerMigrationSettings, worldMigrations } from "./migrations/index.mjs";
 import { migratePsiWarriorOnReady } from "./migrations/psi-warrior.mjs";
 import { migrateMercyOnReady } from "./migrations/way-of-mercy.mjs";
+import { migrateClassFeaturesOnReady } from "./migrations/class-features.mjs";
+import { registerSuperiorityPool } from "./api/superiority-dice.mjs";
 
 import { createAutomationRegistry } from "./api/automations.mjs";
 import { createResourceApi } from "./api/resources.mjs";
@@ -260,7 +262,8 @@ Hooks.once("ready", () => {
       api.rollInterventions.refreshActors();
     }
   } catch (error) { log("error", "Roll automation initialization failed:", error); }
-  void migratePsiWarriorOnReady().then(migrateMercyOnReady);
+  registerSuperiorityPool();
+  void migratePsiWarriorOnReady().then(migrateMercyOnReady).then(migrateClassFeaturesOnReady);
   Hooks.callAll("dnd5eClasspackReady", api);
 });
 

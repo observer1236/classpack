@@ -25,7 +25,28 @@
     "requirements": "圣武士等级 3",
     "activities": {},
     "identifier": "divine-health",
-    "advancement": {},
+    "advancement": {
+      "DivineHealth0001": {
+        "_id": "DivineHealth0001",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "ci:diseased"
+          ],
+          "choices": []
+        },
+        "level": 0,
+        "value": {
+          "chosen": []
+        },
+        "hint": "",
+        "name": "",
+        "img": null,
+        "flags": {}
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -38,69 +59,7 @@
     },
     "properties": []
   },
-  "effects": [
-    {
-      "_id": "FN0Kzt8nCsszk0oQ",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.class-abilityphb.SmQiBIv2W4VpQAFU",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得疾病免疫",
-      "img": "icons/magic/life/cross-worn-green.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.ci.value",
-            "value": "diseased",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "KL4XZXQ5y1z4o9ck",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!SmQiBIv2W4VpQAFU.FN0Kzt8nCsszk0oQ"
-    }
-  ],
+  "effects": [],
   "folder": "w0ZwAIAMmfHw8zKQ",
   "sort": 22300000,
   "flags": {

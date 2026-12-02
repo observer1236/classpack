@@ -25,7 +25,30 @@
     "requirements": "武僧等级 10",
     "activities": {},
     "identifier": "purity-of-body",
-    "advancement": {},
+    "advancement": {
+      "PurityOfBody0001": {
+        "_id": "PurityOfBody0001",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "ci:poisoned",
+            "ci:diseased",
+            "di:poison"
+          ],
+          "choices": []
+        },
+        "level": 0,
+        "value": {
+          "chosen": []
+        },
+        "hint": "",
+        "name": "",
+        "img": null,
+        "flags": {}
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -38,140 +61,7 @@
     },
     "properties": []
   },
-  "effects": [
-    {
-      "_id": "FHnkmEZC4iDQOz5J",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.class-abilityphb.zHBeMUAN5CalT1YJ",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得中毒、疾病免疫",
-      "img": "systems/dnd5e/icons/svg/trait-condition-immunities.svg",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.ci.value",
-            "value": "poisoned",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "9V0YCNo5Zsdgt2mh",
-            "conditions": "{}",
-            "replacement": ""
-          },
-          {
-            "key": "system.traits.ci.value",
-            "value": "diseased",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "Ur4RoCER3yluaJwx",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!zHBeMUAN5CalT1YJ.FHnkmEZC4iDQOz5J"
-    },
-    {
-      "_id": "ajsIFE0cZBdGOeNt",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.class-abilityphb.zHBeMUAN5CalT1YJ",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得毒素免疫",
-      "img": "systems/dnd5e/icons/svg/trait-condition-immunities.svg",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.di.value",
-            "value": "poison",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "ykW60vLyWVLdJGEv",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!zHBeMUAN5CalT1YJ.ajsIFE0cZBdGOeNt"
-    }
-  ],
+  "effects": [],
   "folder": "LZv0MyoipwotvWwr",
   "sort": 44100000,
   "flags": {

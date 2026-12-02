@@ -23,7 +23,28 @@
     "requirements": "",
     "activities": {},
     "identifier": "constructed-resilience",
-    "advancement": {},
+    "advancement": {
+      "ConstructTrait01": {
+        "_id": "ConstructTrait01",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "dr:poison"
+          ],
+          "choices": []
+        },
+        "level": 0,
+        "value": {
+          "chosen": []
+        },
+        "hint": "",
+        "name": "",
+        "img": null,
+        "flags": {}
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -56,84 +77,7 @@
   },
   "img": "icons/commodities/tech/gear-wheels-double-steel.webp",
   "_id": "Ue4OoKyujXvJ6hru",
-  "effects": [
-    {
-      "name": "构装体耐力(机关人)",
-      "img": "icons/magic/defensive/armor-shield-barrier-steel.webp",
-      "origin": null,
-      "_id": "zPJ7gSM1omrQxctB",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.dr.value",
-            "value": "poison",
-            "priority": 20,
-            "type": "add",
-            "phase": "initial",
-            "_id": "m7PLkJVT4maYOPBz",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "rider": {
-          "statuses": []
-        },
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": "Compendium.dnd5e_classpack.racial-traits.Item.Ue4OoKyujXvJ6hru",
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false
-      },
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "description": "",
-      "tint": "#ffffff",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "flags": {
-        "dae": {
-          "disableCondition": "",
-          "disableIncapacitated": false,
-          "stackable": "multi",
-          "showIcon": false,
-          "durationExpression": "",
-          "specialDuration": []
-        },
-        "dnd5e": {
-          "riders": {}
-        },
-        "core": {
-          "overlay": false
-        }
-      },
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": 1756027197115,
-        "modifiedTime": 1756027313616,
-        "lastModifiedBy": "sPF2dtZDreDpJaW6",
-        "exportSource": null
-      },
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!Ue4OoKyujXvJ6hru.zPJ7gSM1omrQxctB"
-    }
-  ],
+  "effects": [],
   "ownership": {
     "default": 0
   },

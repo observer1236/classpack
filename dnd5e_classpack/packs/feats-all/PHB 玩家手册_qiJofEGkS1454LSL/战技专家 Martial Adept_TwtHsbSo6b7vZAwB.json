@@ -3,7 +3,44 @@
   "name": "战技专家 Martial Adept",
   "type": "feat",
   "img": "icons/skills/melee/sword-winged-holy-orange.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "SuperiorityPlus1",
+      "_key": "!items.effects!TwtHsbSo6b7vZAwB.SuperiorityPlus1",
+      "name": "战技专家 Martial Adept",
+      "img": "icons/skills/melee/sword-winged-holy-orange.webp",
+      "type": "enchantment",
+      "transfer": false,
+      "disabled": false,
+      "showIcon": 0,
+      "statuses": [],
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "flags": {
+        "dnd5e_classpack": {
+          "superiorityBonus": true
+        }
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "SuperiorityMax01",
+            "key": "system.uses.max",
+            "value": "{} + 1",
+            "type": "override",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "folder": "qiJofEGkS1454LSL",
   "sort": 200000,
   "flags": {
@@ -151,6 +188,28 @@
         "value": {},
         "level": 0,
         "flags": {},
+        "hint": ""
+      },
+      "SuperiorityAdd01": {
+        "_id": "SuperiorityAdd01",
+        "type": "ModifyItem",
+        "configuration": {
+          "changes": [
+            {
+              "_id": "SuperiorityPlus1",
+              "uuid": null,
+              "identifiers": [
+                "feat:superiority-dice"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "modified": []
+        },
+        "level": 0,
+        "name": "卓越骰上限 +1",
+        "icon": null,
         "hint": ""
       }
     },

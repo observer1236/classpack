@@ -346,7 +346,28 @@
       }
     },
     "identifier": "druidic",
-    "advancement": {},
+    "advancement": {
+      "DruidicTrait0001": {
+        "_id": "DruidicTrait0001",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "languages:druidic"
+          ],
+          "choices": []
+        },
+        "level": 0,
+        "value": {
+          "chosen": []
+        },
+        "hint": "",
+        "name": "",
+        "img": null,
+        "flags": {}
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -357,69 +378,7 @@
     },
     "properties": []
   },
-  "effects": [
-    {
-      "_id": "hgSQIaP85fybg8QK",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.class-abilityphb.OGIREDqYEX5P0Xdh",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "习得德鲁伊语",
-      "img": "icons/magic/nature/leaf-rune-glow-green.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.languages.value",
-            "value": "druidic",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "orNEaeULZsVhKcB2",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!OGIREDqYEX5P0Xdh.hgSQIaP85fybg8QK"
-    }
-  ],
+  "effects": [],
   "folder": "S1JbqBQfZF0Zg7W9",
   "sort": 19400000,
   "flags": {

@@ -15,13 +15,8 @@
     },
     "cover": null,
     "uses": {
-      "max": "1",
-      "recovery": [
-        {
-          "period": "sr",
-          "type": "recoverAll"
-        }
-      ],
+      "max": "",
+      "recovery": [],
       "spent": 0
     },
     "type": {
@@ -31,7 +26,30 @@
     "requirements": "战士等级 1，勇士等级 10；或战斗学徒专长",
     "activities": {},
     "identifier": "fighting-style-superior-technique",
-    "advancement": {},
+    "advancement": {
+      "SuperiorityAdd01": {
+        "_id": "SuperiorityAdd01",
+        "type": "ModifyItem",
+        "configuration": {
+          "changes": [
+            {
+              "_id": "SuperiorityPlus1",
+              "uuid": null,
+              "identifiers": [
+                "feat:superiority-dice"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "modified": []
+        },
+        "level": 0,
+        "name": "卓越骰上限 +1",
+        "icon": null,
+        "hint": ""
+      }
+    },
     "crewed": false,
     "enchant": {},
     "prerequisites": {
@@ -45,7 +63,44 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "SuperiorityPlus1",
+      "_key": "!items.effects!XDsHOwUjo6dJSK4b.SuperiorityPlus1",
+      "name": "战斗风格：卓越技巧 Fighting Style: Superior Technique",
+      "img": "icons/skills/melee/strike-sword-blood-red.webp",
+      "type": "enchantment",
+      "transfer": false,
+      "disabled": false,
+      "showIcon": 0,
+      "statuses": [],
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "flags": {
+        "dnd5e_classpack": {
+          "superiorityBonus": true
+        }
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "SuperiorityMax01",
+            "key": "system.uses.max",
+            "value": "{} + 1",
+            "type": "override",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "folder": "ezLB4uo7NUdfXJf9",
   "sort": 28900000,
   "flags": {
