@@ -11,12 +11,13 @@
       "chat": ""
     },
     "source": {
-      "custom": "PHB",
+      "custom": "FTD",
       "revision": 1,
-      "rules": "2014"
+      "rules": "2014",
+      "book": "FTD"
     },
     "uses": {
-      "max": "1",
+      "max": "@prof",
       "recovery": [
         {
           "period": "lr",
@@ -34,9 +35,9 @@
         "_id": "dnd5eactivity000",
         "type": "save",
         "activation": {
-          "type": "action",
-          "value": 0,
-          "condition": "",
+          "type": "special",
+          "value": null,
+          "condition": "使用攻击动作时，代替其中一次攻击。",
           "override": false
         },
         "consumption": {
@@ -55,7 +56,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -111,8 +112,8 @@
                 "cold"
               ],
               "custom": {
-                "enabled": false,
-                "formula": ""
+                "enabled": true,
+                "formula": "@scale.dragonborn-chromatic.breath-weapon"
               },
               "scaling": {
                 "mode": "whole",
@@ -131,8 +132,8 @@
             "dex"
           ],
           "dc": {
-            "calculation": "spellcasting",
-            "formula": ""
+            "calculation": "",
+            "formula": "8 + @abilities.con.mod + @prof"
           },
           "visible": true
         },
@@ -222,7 +223,8 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": "吐息武器"
       }
     },
     "identifier": "chromatic-ancestry-white",

@@ -67,17 +67,7 @@
               "sort": 0
             },
             {
-              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.uzaCkaQgLxMqWM1t",
-              "optional": false,
-              "sort": 0
-            },
-            {
               "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.UIujnHJPzuKDLIAR",
-              "optional": false,
-              "sort": 0
-            },
-            {
-              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.yTHrUY7iIC7umc0W",
               "optional": false,
               "sort": 0
             }
@@ -182,34 +172,6 @@
         "img": null,
         "flags": {}
       },
-      "2f4dkpTYlhOgRgxu": {
-        "_id": "2f4dkpTYlhOgRgxu",
-        "type": "Trait",
-        "configuration": {
-          "mode": "default",
-          "allowReplacements": false,
-          "grants": [],
-          "choices": [
-            {
-              "count": 1,
-              "pool": [
-                "dr:fire",
-                "dr:cold",
-                "dr:acid",
-                "dr:lightning"
-              ]
-            }
-          ]
-        },
-        "level": 0,
-        "value": {
-          "chosen": []
-        },
-        "hint": "你的龙族血统为你带来相应伤害类型的伤害抗性。",
-        "name": "",
-        "img": null,
-        "flags": {}
-      },
       "fASMyMxkpAhG2sR4": {
         "type": "Trait",
         "configuration": {
@@ -236,6 +198,27 @@
         "img": null,
         "flags": {},
         "hint": ""
+      },
+      "2b8714f5ced0fd10": {
+        "_id": "2b8714f5ced0fd10",
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.yTHrUY7iIC7umc0W",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "level": 5,
+        "flags": {},
+        "hint": "",
+        "name": "金属龙吐息武器"
       }
     },
     "movement": {
