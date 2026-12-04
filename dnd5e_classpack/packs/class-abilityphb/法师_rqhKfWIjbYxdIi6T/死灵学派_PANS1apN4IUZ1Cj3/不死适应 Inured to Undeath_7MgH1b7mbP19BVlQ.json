@@ -25,7 +25,24 @@
     "requirements": "死灵学派等级 10",
     "activities": {},
     "identifier": "inured-to-undeath",
-    "advancement": {},
+    "advancement": {
+      "wy2PX09OdMcFfOsZ": {
+        "name": "",
+        "type": "Trait",
+        "_id": "wy2PX09OdMcFfOsZ",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [],
+          "grants": [
+            "dr:necrotic"
+          ],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -40,65 +57,88 @@
   },
   "effects": [
     {
-      "_id": "W678BdcJZzGZyi3M",
+      "name": "不死适应 Inured to Undeath",
+      "img": "icons/magic/death/undead-skeleton-lich-armor.webp",
+      "system": {
+        "magical": false,
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.7MgH1b7mbP19BVlQ",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [
+          {
+            "key": "flags.midi-qol.onUseMacroName",
+            "type": "custom",
+            "value": "ItemMacro,preTargetDamageApplication",
+            "phase": "initial",
+            "_id": "nsWomwFCKiJpv3kD",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.hp.tempmax",
+            "type": "add",
+            "value": 0,
+            "phase": "initial",
+            "_id": "xMIlc57x0t4pFSYE",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": 100
+          }
+        ],
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "_id": "NXPhQcq3Pv5PhEGj",
       "disabled": false,
+      "start": null,
       "duration": {
         "value": null,
         "units": "seconds",
         "expiry": null,
         "expired": false
       },
-      "origin": "Compendium.dnd5e_classpack.class-abilityphb.7MgH1b7mbP19BVlQ",
-      "transfer": true,
-      "flags": {},
+      "description": "",
+      "origin": "Compendium.dnd5e_classpack.class-abilityphb.Item.7MgH1b7mbP19BVlQ",
       "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
       "_stats": {
-        "coreVersion": "14.368",
+        "coreVersion": "14.371",
         "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
+        "systemVersion": "6.1.2",
+        "createdTime": 1796391329662,
+        "modifiedTime": 1796391431660,
+        "lastModifiedBy": "dvg25zW2MvzsvMOU",
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null
       },
-      "name": "获得黯蚀抗性",
-      "img": "icons/magic/death/undead-skeleton-lich-armor.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.dr.value",
-            "value": "necrotic",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "AtlYoLPlHIGBytEW",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!7MgH1b7mbP19BVlQ.W678BdcJZzGZyi3M"
+      "_key": "!items.effects!7MgH1b7mbP19BVlQ.NXPhQcq3Pv5PhEGj"
     }
   ],
   "folder": "PANS1apN4IUZ1Cj3",
@@ -130,6 +170,35 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "dae": {
+      "macro": {
+        "name": "不死适应 Inured to Undeath",
+        "img": "icons/magic/death/undead-skeleton-lich-armor.webp",
+        "type": "script",
+        "scope": "global",
+        "command": "const damageItem = workflow.damageItem;\nconst maximum = damageItem.calculatedDamages.filter(part => part.type === \"maximum\");\nif (!maximum.length) return;\n\nconst reduction = maximum.reduce((total, part) => total + Math.max(part.value, 0), 0);\nif (reduction > 0) {\n  MidiQOL.modifyDamageBy({\n    damageItem,\n    type: \"maximum\",\n    value: -reduction,\n    reason: macroItem.name\n  });\n}\n\ndamageItem.damages = [\n  ...damageItem.damages.filter(part => part.type !== \"maximum\"),\n  ...maximum.filter(part => part.value < 0)\n];",
+        "author": "dvg25zW2MvzsvMOU",
+        "ownership": {
+          "default": 3
+        },
+        "_id": null,
+        "approver": null,
+        "folder": null,
+        "sort": 0,
+        "flags": {},
+        "_stats": {
+          "coreVersion": "14.371",
+          "systemId": "dnd5e",
+          "systemVersion": "6.1.2",
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      }
     }
   },
   "_stats": {

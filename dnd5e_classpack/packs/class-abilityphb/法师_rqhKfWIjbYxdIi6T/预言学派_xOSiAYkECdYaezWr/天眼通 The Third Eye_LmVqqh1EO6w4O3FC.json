@@ -9,7 +9,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p> 第10级起，你可以用你的动作增强你的感知能力。使用此特性时，你选择以下增益其中之一并获得之。其效应将持续至你陷入&Reference[condition=incapacitated apply=false]{失能}状态，或直至你开始一次短休或长休为之。你必须完成一次休息才能再次使用该特性。</p>\n<p> <strong><em>黑暗视觉</em></strong><strong><em>Darkvision</em></strong><strong><em>。</em></strong>你获得60尺的黑暗视觉。</p>\n<p> <strong><em>以太视界</em></strong><strong><em>Ethereal Sight</em></strong><strong><em>。</em></strong>你可以看到自身周边60尺范围内的以太位面。</p>\n<p> <strong><em>高等理解力</em></strong><strong><em>Greater Comprehension</em></strong><strong><em>。</em></strong>你可以读懂任何语言。</p>\n<p> <strong><em>识破隐形</em></strong><strong><em>See Invisibility</em></strong><strong><em>。</em></strong>你可以看到距离你10尺内，且处在你视线内的隐形生物或物件。</p>",
+      "value": "<p>第10级起，你可以用你的动作增强你的感知能力。使用此特性时，你选择以下增益其中之一并获得之。其效应将持续至你陷入&amp;Reference[condition=incapacitated apply=false]{失能}状态，或直至你开始一次短休或长休为止。你必须完成一次休息才能再次使用该特性。</p><p><em><strong>黑暗视觉Darkvision。</strong></em>你获得60尺的黑暗视觉。</p><p><em><strong>以太视界Ethereal Sight。</strong></em>你可以看到自身周边60尺范围内的以太位面。</p><p><em><strong>高等理解力Greater Comprehension。</strong></em>你可以读懂任何语言。</p><p><em><strong>识破隐形See Invisibility。</strong></em>你可以看到距离你10尺内，且处在你视线内的隐形生物或物件。</p>",
       "chat": ""
     },
     "source": {
@@ -46,12 +46,9 @@
           "targets": [
             {
               "type": "itemUses",
-              "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "target": "",
+              "scaling": {}
             }
           ],
           "scaling": {
@@ -75,22 +72,34 @@
           {
             "_id": "NHJgwC81Wo7djXAP",
             "uuid": null,
-            "level": {}
+            "level": {
+              "min": null,
+              "max": null
+            }
           },
           {
             "_id": "BPdEZhURm9u6b1l9",
             "uuid": null,
-            "level": {}
+            "level": {
+              "min": null,
+              "max": null
+            }
           },
           {
             "_id": "wpYbM59GO6Qky61H",
             "uuid": null,
-            "level": {}
+            "level": {
+              "min": null,
+              "max": null
+            }
           },
           {
             "_id": "LQkOybEAjuLsMc61",
             "uuid": null,
-            "level": {}
+            "level": {
+              "min": null,
+              "max": null
+            }
           }
         ],
         "range": {
@@ -130,19 +139,23 @@
           "visible": false
         },
         "sort": 0,
-        "img": null,
+        "img": "",
         "behaviors": [],
         "flags": {},
         "visibility": {
-          "level": {},
+          "level": {
+            "min": null,
+            "max": null
+          },
           "requireAttunement": false,
           "requireIdentification": false,
-          "requireMagic": false
+          "requireMagic": false,
+          "identifier": ""
         },
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
+        "otherActivityId": "",
         "macroData": {
           "name": "",
           "command": ""
@@ -175,7 +188,7 @@
           "identifier": "",
           "displayActivityName": false,
           "rollMode": "default",
-          "chooseEffects": false,
+          "chooseEffects": true,
           "toggleEffect": false,
           "ignoreFullCover": false,
           "removeChatButtons": "default",
@@ -214,7 +227,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "name": ""
       }
     },
     "identifier": "the-third-eye",
@@ -272,7 +286,7 @@
       "duration": {
         "value": null,
         "units": "seconds",
-        "expiry": null,
+        "expiry": "shortRest",
         "expired": false
       },
       "description": "",
@@ -291,7 +305,9 @@
           "showIcon": false,
           "durationExpression": "",
           "macroRepeat": "none",
-          "specialDuration": []
+          "specialDuration": [],
+          "applicationMode": "default",
+          "expiryMode": "default"
         },
         "dnd5e": {
           "riders": {}
@@ -324,7 +340,18 @@
       "_id": "BPdEZhURm9u6b1l9",
       "type": "base",
       "system": {
-        "changes": [],
+        "changes": [
+          {
+            "key": "token.detectionModes.etherealSight.range",
+            "type": "upgrade",
+            "value": 60,
+            "phase": "initial",
+            "_id": "4KzufWq6sRcsW1H7",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
         "rider": {
           "statuses": []
         },
@@ -342,7 +369,7 @@
       "duration": {
         "value": null,
         "units": "seconds",
-        "expiry": null,
+        "expiry": "shortRest",
         "expired": false
       },
       "description": "",
@@ -361,7 +388,9 @@
           "showIcon": false,
           "durationExpression": "",
           "macroRepeat": "none",
-          "specialDuration": []
+          "specialDuration": [],
+          "applicationMode": "default",
+          "expiryMode": "default"
         },
         "dnd5e": {
           "riders": {}
@@ -423,7 +452,7 @@
       "duration": {
         "value": null,
         "units": "seconds",
-        "expiry": null,
+        "expiry": "shortRest",
         "expired": false
       },
       "description": "",
@@ -442,7 +471,9 @@
           "showIcon": false,
           "durationExpression": "",
           "macroRepeat": "none",
-          "specialDuration": []
+          "specialDuration": [],
+          "applicationMode": "default",
+          "expiryMode": "default"
         },
         "dnd5e": {
           "riders": {}
@@ -468,14 +499,25 @@
       "_key": "!items.effects!LmVqqh1EO6w4O3FC.wpYbM59GO6Qky61H"
     },
     {
-      "name": "天眼通",
+      "name": "识破隐形See Invisibility",
       "img": "icons/magic/perception/third-eye-blue-red.webp",
       "origin": null,
       "transfer": false,
       "_id": "LQkOybEAjuLsMc61",
       "type": "base",
       "system": {
-        "changes": [],
+        "changes": [
+          {
+            "key": "token.detectionModes.seeInvisibility",
+            "type": "upgrade",
+            "value": 10,
+            "phase": "initial",
+            "_id": "WVdQ6tXpvxn62ssz",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
         "origin": {
           "actor": null,
           "behavior": null,
@@ -493,14 +535,32 @@
       "duration": {
         "value": null,
         "units": "seconds",
-        "expiry": null,
+        "expiry": "shortRest",
         "expired": false
       },
       "description": "",
       "tint": "#ffffff",
       "statuses": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dae": {
+          "enableCondition": "",
+          "disableCondition": "",
+          "stackable": "noneName",
+          "applicationMode": "default",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "selfTarget": false,
+          "selfTargetAlways": false,
+          "dontApply": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,

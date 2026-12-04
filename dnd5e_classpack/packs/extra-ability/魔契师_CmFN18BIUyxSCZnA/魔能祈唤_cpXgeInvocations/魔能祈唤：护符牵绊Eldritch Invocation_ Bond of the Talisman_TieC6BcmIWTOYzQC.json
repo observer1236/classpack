@@ -1,11 +1,11 @@
 {
-  "_id": "8ELKR6Qzmagy4RYK",
-  "name": "魔能祈唤：符令责斥Eldritch Invocation: Rebuke of the Talisman",
+  "_id": "TieC6BcmIWTOYzQC",
+  "name": "魔能祈唤：护符牵绊Eldritch Invocation: Bond of the Talisman",
   "type": "feat",
-  "img": "icons/magic/nature/beam-hand-leaves-green.webp",
+  "img": "icons/magic/lightning/orb-ball-purple.webp",
   "system": {
     "description": {
-      "value": "<p>当该护符的佩戴者被一个位于你30尺以内你可见的攻击者命中时，你可以使用你的反应来对该攻击者造成等同于你熟练加值的心灵伤害，并将其推离护符佩戴者至多10尺距离。</p>",
+      "value": "<p>当除你以外的人佩戴你的护身符时，只要你们存在于同一位面，你可以用一个动作将你传送至它们周围未占据空间内。佩戴该护身符的人也能做同样的事，用他们的动作来传送到你身边。该传送能力可使用的次数等于你的熟练加值，且所有已消耗的次数会在你完成一次长休之后完全恢复。</p>",
       "chat": ""
     },
     "source": {
@@ -15,27 +15,42 @@
     },
     "cover": null,
     "uses": {
-      "max": "",
-      "spent": null,
-      "recovery": []
+      "max": "@prof",
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ],
+      "spent": 0
     },
     "type": {
       "value": "class",
       "subtype": "eldritchInvocation"
     },
-    "requirements": "符之魔契",
+    "requirements": "魔契师等级 12，符之魔契",
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
-        "type": "damage",
+        "type": "utility",
         "activation": {
-          "type": "reaction",
+          "type": "action",
           "value": 1,
-          "condition": "",
+          "condition": "存在于同一位面。",
           "override": false
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
           "scaling": {
             "allowed": false,
             "max": ""
@@ -84,31 +99,11 @@
           "max": "",
           "recovery": []
         },
-        "damage": {
-          "critical": {
-            "allow": false,
-            "bonus": ""
-          },
-          "parts": [
-            {
-              "number": null,
-              "denomination": null,
-              "bonus": "",
-              "types": [
-                "psychic"
-              ],
-              "custom": {
-                "enabled": true,
-                "formula": "@prof"
-              },
-              "scaling": {
-                "mode": "whole",
-                "number": null,
-                "formula": ""
-              },
-              "modifiers": []
-            }
-          ]
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
         },
         "sort": 0,
         "img": null,
@@ -194,15 +189,16 @@
           "animationType": "",
           "animationSpeed": 5,
           "animationIntensity": 5
-        }
+        },
+        "otherActivityAsParentType": true
       }
     },
-    "identifier": "rebuke-of-the-talisman",
+    "identifier": "bond-of-the-talisman",
     "advancement": {},
     "crewed": false,
     "enchant": {},
     "prerequisites": {
-      "level": null,
+      "level": 12,
       "repeatable": false,
       "items": [
         "feat:pact-of-the-talisman",
@@ -214,8 +210,8 @@
     ]
   },
   "effects": [],
-  "folder": "CmFN18BIUyxSCZnA",
-  "sort": 11300000,
+  "folder": "cpXgeInvocations",
+  "sort": 4800000,
   "flags": {
     "dnd5e": {},
     "midi-qol": {
@@ -244,11 +240,11 @@
     "systemId": "dnd5e",
     "systemVersion": "6.0.5",
     "createdTime": null,
-    "modifiedTime": 1757420910468,
+    "modifiedTime": 1757352473207,
     "lastModifiedBy": "WqWGW8MuBm7BNHxt",
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
   },
-  "_key": "!items!8ELKR6Qzmagy4RYK"
+  "_key": "!items!TieC6BcmIWTOYzQC"
 }

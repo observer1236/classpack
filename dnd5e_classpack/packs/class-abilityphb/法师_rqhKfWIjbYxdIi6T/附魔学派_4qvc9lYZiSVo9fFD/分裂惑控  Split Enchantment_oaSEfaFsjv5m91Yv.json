@@ -38,7 +38,82 @@
       "trait"
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "分裂惑控  Split Enchantment",
+      "img": "icons/magic/control/energy-stream-link-large-teal.webp",
+      "system": {
+        "magical": false,
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.oaSEfaFsjv5m91Yv",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [
+          {
+            "key": "flags.midi-qol.onUseMacroName",
+            "type": "custom",
+            "value": "ItemMacro,preTargeting",
+            "phase": "initial",
+            "_id": "6PkyTJw5MRjZczf6",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "_id": "kf5DHg4PBO9Phiz6",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": "Compendium.dnd5e_classpack.class-abilityphb.Item.oaSEfaFsjv5m91Yv",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796395944475,
+        "modifiedTime": 1796395964306,
+        "lastModifiedBy": "dvg25zW2MvzsvMOU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!oaSEfaFsjv5m91Yv.kf5DHg4PBO9Phiz6"
+    }
+  ],
   "folder": "4qvc9lYZiSVo9fFD",
   "sort": 36800000,
   "flags": {
@@ -68,6 +143,35 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "dae": {
+      "macro": {
+        "name": "分裂惑控  Split Enchantment",
+        "img": "icons/magic/control/energy-stream-link-large-teal.webp",
+        "type": "script",
+        "scope": "global",
+        "command": "if (args[0].macroPass !== \"preTargeting\") return;\n\nconst { item: spell, activity } = workflow;\nif (spell.type !== \"spell\" || spell.system.school !== \"enc\" || spell.system.level < 1) return;\nif (activity.isRider || activity.target.template.type || spell.identifier === \"silvery-barbs\") return;\nif (![\"creature\", \"ally\", \"enemy\", \"willing\"].includes(activity.target.affects.type)) return;\nif (Number(activity.target.affects.count) !== 1) return;\n\nconst activityTarget = activity.toObject().target;\nconst target = activityTarget.override ? activityTarget : spell.toObject().system.target;\n\nactivity.updateSource({\n  target: {\n    ...target,\n    override: true,\n    affects: {\n      ...target.affects,\n      count: `max(2, (${target.affects.count}))`\n    }\n  }\n});\nactivity.prepareFinalData();\nworkflow.workflowOptions.targetConfirmation = \"always\";",
+        "author": "dvg25zW2MvzsvMOU",
+        "ownership": {
+          "default": 3
+        },
+        "_id": null,
+        "approver": null,
+        "folder": null,
+        "sort": 0,
+        "flags": {},
+        "_stats": {
+          "coreVersion": "14.371",
+          "systemId": "dnd5e",
+          "systemVersion": "6.1.2",
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      }
     }
   },
   "_stats": {

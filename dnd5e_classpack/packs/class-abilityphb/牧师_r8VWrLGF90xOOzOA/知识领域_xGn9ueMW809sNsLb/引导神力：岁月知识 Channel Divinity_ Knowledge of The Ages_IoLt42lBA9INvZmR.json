@@ -230,9 +230,39 @@
       "effectCondition": "",
       "removeAttackDamageButtons": "default",
       "reactionCondition": "",
-      "otherCondition": ""
+      "otherCondition": "",
+      "onUseMacroName": "[postActiveEffects]ItemMacro"
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "dae": {
+      "macro": {
+        "name": "引导神力：岁月知识 Channel Divinity: Knowledge of The Ages",
+        "img": "icons/sundries/documents/document-sealed-red-yellow.webp",
+        "type": "script",
+        "scope": "global",
+        "command": "if (args[0].macroPass !== \"postActiveEffects\" || workflow.aborted) return;\n\nconst caster = workflow.actor;\nconst feature = workflow.item;\nconst { skills, tools, vehicleTypes } = CONFIG.DND5E;\n\nconst options = [\n  ...Object.entries(skills).map(([id, skill]) => ({\n    value: `skills.${id}`,\n    label: `技能 · ${skill.label}`\n  })),\n  ...Object.keys({ ...tools, ...vehicleTypes }).map(id => ({\n    value: `tools.${id}`,\n    label: `工具 · ${dnd5e.utils.keyLabel(id, { trait: \"tool\" })}`\n  }))\n].sort((a, b) => a.label.localeCompare(b.label, game.i18n.lang));\n\nconst selected = await dnd5eClasspack.dialogUtils.selectDialog(\n  feature.name,\n  \"<p>选择一项技能或工具，获得其熟练项 10 分钟。</p>\",\n  { label: \"熟练项\", options: { options } }\n);\nif (!selected) return;\n\nconst [group, id] = selected.split(\".\");\nconst label = group === \"skills\"\n  ? skills[id].label\n  : dnd5e.utils.keyLabel(id, { trait: \"tool\" });\n\nconst changes = [{\n  key: `system.${group}.${id}.value`,\n  value: 1,\n  type: \"upgrade\",\n  phase: \"initial\",\n  priority: 20\n}];\n\nconst defaultAbility = group === \"tools\" ? tools[id]?.ability : undefined;\nif (defaultAbility && defaultAbility !== \"int\" && !caster.toObject().system.tools?.[id]) {\n  changes.push({\n    key: `system.tools.${id}.ability`,\n    value: defaultAbility,\n    type: \"override\",\n    phase: \"initial\",\n    priority: 20\n  });\n}\n\nconst existing = caster.effects.find(effect =>\n  effect.getFlag(\"dnd5e_classpack\", \"knowledgeOfTheAges\")\n);\nconst data = {\n  name: `岁月知识：${label}`,\n  img: feature.img,\n  disabled: false,\n  start: CONFIG.ActiveEffect.documentClass.getEffectStart(),\n  duration: { value: 600, units: \"seconds\", expiry: null, expired: false },\n  system: { changes, origin: { item: feature.uuid } }\n};\n\nif (existing) await existing.update(data);\nelse await caster.createEmbeddedDocuments(\"ActiveEffect\", [{\n  ...data,\n  type: \"base\",\n  transfer: false,\n  flags: { dnd5e_classpack: { knowledgeOfTheAges: true } }\n}]);",
+        "author": "dvg25zW2MvzsvMOU",
+        "ownership": {
+          "default": 3
+        },
+        "_id": null,
+        "approver": null,
+        "folder": null,
+        "sort": 0,
+        "flags": {},
+        "_stats": {
+          "coreVersion": "14.371",
+          "systemId": "dnd5e",
+          "systemVersion": "6.1.2",
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      }
+    }
   },
   "ownership": {
     "default": 0

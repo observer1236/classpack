@@ -22,7 +22,7 @@
       "spent": null,
       "recovery": []
     },
-    "requirements": "死灵宗族等级 10",
+    "requirements": "死灵宗主等级 10",
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
@@ -197,7 +197,24 @@
       }
     },
     "identifier": "necrotic-husk",
-    "advancement": {},
+    "advancement": {
+      "lDbRHoPcyzgV2MXB": {
+        "name": "",
+        "type": "Trait",
+        "_id": "lDbRHoPcyzgV2MXB",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [],
+          "grants": [
+            "dr:necrotic"
+          ],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},

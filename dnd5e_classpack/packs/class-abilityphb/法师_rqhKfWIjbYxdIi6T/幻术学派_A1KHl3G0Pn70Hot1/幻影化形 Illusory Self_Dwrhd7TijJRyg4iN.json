@@ -245,8 +245,8 @@
       },
       "disabled": false,
       "duration": {
-        "value": null,
-        "units": "seconds",
+        "value": 1,
+        "units": "turns",
         "expiry": null,
         "expired": false
       },
@@ -268,7 +268,9 @@
           "macroRepeat": "none",
           "specialDuration": [
             "isAttacked"
-          ]
+          ],
+          "applicationMode": "default",
+          "expiryMode": "default"
         },
         "dnd5e": {
           "riders": {}

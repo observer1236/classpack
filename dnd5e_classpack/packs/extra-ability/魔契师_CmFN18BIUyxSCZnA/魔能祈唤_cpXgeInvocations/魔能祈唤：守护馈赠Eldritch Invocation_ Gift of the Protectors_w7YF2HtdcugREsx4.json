@@ -1,11 +1,11 @@
 {
-  "_id": "TieC6BcmIWTOYzQC",
-  "name": "魔能祈唤：护符牵绊Eldritch Invocation: Bond of the Talisman",
+  "_id": "w7YF2HtdcugREsx4",
+  "name": "魔能祈唤：守护馈赠Eldritch Invocation: Gift of the Protectors",
   "type": "feat",
-  "img": "icons/magic/lightning/orb-ball-purple.webp",
+  "img": "icons/magic/control/silhouette-hold-change-blue.webp",
   "system": {
     "description": {
-      "value": "<p>当除你以外的人佩戴你的护身符时，只要你们存在于同一位面，你可以用一个动作将你传送至它们周围未占据空间内。佩戴该护身符的人也能做同样的事，用他们的动作来传送到你身边。该传送能力可使用的次数等于你的熟练加值，且所有已消耗的次数会在你完成一次长休之后完全恢复。</p>",
+      "value": "<p>一张新的书页出现在你的影之书中。在你的允许之下，一个生物可以使用一个动作来将他的名字写在这一页上，这一页能包括的名字数量等于你的熟练加值。</p>\n<p> 当一个名字在这一页上的生物生命值降为0，但是没有立刻死亡时，这个生物的生命值魔法性的变为1点。当这个魔法效应被触发后，该效应无法再被任何生物触发，直到你完成一次长休。</p>\n<p> 你也可以使用一个动作，触摸书页上的一条名字，魔法性的消除它。</p>",
       "chat": ""
     },
     "source": {
@@ -15,20 +15,20 @@
     },
     "cover": null,
     "uses": {
-      "max": "@prof",
+      "max": "1",
+      "spent": 1,
       "recovery": [
         {
           "period": "lr",
           "type": "recoverAll"
         }
-      ],
-      "spent": 0
+      ]
     },
     "type": {
       "value": "class",
       "subtype": "eldritchInvocation"
     },
-    "requirements": "魔契师等级 12，符之魔契",
+    "requirements": "魔契师等级 9，书之魔契",
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
@@ -36,7 +36,7 @@
         "activation": {
           "type": "action",
           "value": 1,
-          "condition": "存在于同一位面。",
+          "condition": "",
           "override": false
         },
         "consumption": {
@@ -193,16 +193,15 @@
         "otherActivityAsParentType": true
       }
     },
-    "identifier": "bond-of-the-talisman",
+    "identifier": "gift-of-the-protectors",
     "advancement": {},
     "crewed": false,
     "enchant": {},
     "prerequisites": {
-      "level": 12,
+      "level": 9,
       "repeatable": false,
       "items": [
-        "feat:pact-of-the-talisman",
-        "feat:-pact-of-the-talisman"
+        "feat:pact-of-the-tome"
       ]
     },
     "properties": [
@@ -210,8 +209,8 @@
     ]
   },
   "effects": [],
-  "folder": "CmFN18BIUyxSCZnA",
-  "sort": 26500000,
+  "folder": "cpXgeInvocations",
+  "sort": 5100000,
   "flags": {
     "dnd5e": {},
     "midi-qol": {
@@ -240,11 +239,11 @@
     "systemId": "dnd5e",
     "systemVersion": "6.0.5",
     "createdTime": null,
-    "modifiedTime": 1757352473207,
+    "modifiedTime": 1757352531275,
     "lastModifiedBy": "WqWGW8MuBm7BNHxt",
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
   },
-  "_key": "!items!TieC6BcmIWTOYzQC"
+  "_key": "!items!w7YF2HtdcugREsx4"
 }

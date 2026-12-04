@@ -42,12 +42,9 @@
           "targets": [
             {
               "type": "itemUses",
-              "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "target": "",
+              "scaling": {}
             }
           ],
           "scaling": {
@@ -87,7 +84,7 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "space",
             "choice": false,
             "special": ""
           },
@@ -106,19 +103,56 @@
           "visible": false
         },
         "sort": 0,
-        "img": null,
+        "img": "",
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "genericConfig": {
+              "chris-premades": {
+                "teleport": {
+                  "targets": "self",
+                  "range": "30",
+                  "rangeFromRoll": false,
+                  "requireSight": true,
+                  "companions": 0,
+                  "companionRange": 5,
+                  "companionPlacement": 0,
+                  "companionMaxSize": false,
+                  "visitedThisTurn": false,
+                  "antimagicReaim": true,
+                  "excludeUser": false,
+                  "animation": {
+                    "source": "chris-premades",
+                    "identifier": "mistyStep"
+                  }
+                }
+              }
+            },
+            "macros": {
+              "roll": [
+                {
+                  "source": "chris-premades",
+                  "identifier": "teleport",
+                  "rules": "all"
+                }
+              ]
+            }
+          }
+        },
         "visibility": {
-          "level": {},
+          "level": {
+            "min": null,
+            "max": null
+          },
           "requireAttunement": false,
           "requireIdentification": false,
-          "requireMagic": false
+          "requireMagic": false,
+          "identifier": ""
         },
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
+        "otherActivityId": "",
         "macroData": {
           "name": "",
           "command": ""
@@ -148,7 +182,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "benign-transposition-teleport",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -190,6 +224,199 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
+        "otherActivityAsParentType": true,
+        "name": "传送"
+      },
+      "nFZZ8ZKH4bAIh1gi": {
+        "type": "utility",
+        "name": "换位",
+        "_id": "nFZZ8ZKH4bAIh1gi",
+        "img": "",
+        "sort": 100000,
+        "activation": {
+          "type": "action",
+          "override": false,
+          "condition": ""
+        },
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": "",
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": false
+        },
+        "effects": [],
+        "flags": {
+          "cat": {
+            "genericConfig": {
+              "chris-premades": {
+                "teleport": {
+                  "targets": "swap",
+                  "range": "",
+                  "rangeFromRoll": false,
+                  "requireSight": true,
+                  "companions": 0,
+                  "companionRange": 5,
+                  "companionPlacement": 0,
+                  "companionMaxSize": false,
+                  "visitedThisTurn": false,
+                  "antimagicReaim": false,
+                  "excludeUser": false,
+                  "animation": {
+                    "source": "chris-premades",
+                    "identifier": "mistyStep"
+                  }
+                }
+              }
+            },
+            "macros": {
+              "roll": [
+                {
+                  "source": "chris-premades",
+                  "identifier": "teleport",
+                  "rules": "all"
+                }
+              ]
+            }
+          }
+        },
+        "range": {
+          "units": "ft",
+          "override": false,
+          "special": "",
+          "value": "30"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft",
+            "type": ""
+          },
+          "affects": {
+            "choice": false,
+            "type": "willing",
+            "count": "1",
+            "special": ""
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false,
+          "identifier": ""
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "",
+          "formula": ""
+        },
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": "none",
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "followUp": false,
+          "followUpTargets": "default",
+          "followUpCondition": "",
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "benign-transposition-swap",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "targetMustBeSeen": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default",
+          "statuses": []
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "moveDistance": 0,
+          "moveDirection": "away",
+          "moveTiming": "start",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
         "otherActivityAsParentType": true
       }
     },
@@ -209,7 +436,82 @@
       "mgc"
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "王车易位 Benign Transposition",
+      "img": "icons/magic/movement/portal-vortex-orange.webp",
+      "system": {
+        "magical": true,
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.HgAQFcV5JFxGLmKf",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [
+          {
+            "key": "flags.midi-qol.onUseMacroName",
+            "type": "custom",
+            "value": "ItemMacro,postActiveEffects",
+            "phase": "initial",
+            "_id": "26aNQLo2eNWGLaez",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "_id": "8fFif9MqK2ABapai",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": "Compendium.dnd5e_classpack.class-abilityphb.Item.HgAQFcV5JFxGLmKf",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796389203923,
+        "modifiedTime": 1796389235883,
+        "lastModifiedBy": "dvg25zW2MvzsvMOU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!HgAQFcV5JFxGLmKf.8fFif9MqK2ABapai"
+    }
+  ],
   "folder": "BeYHSJYDpX0jVWUn",
   "sort": 15200000,
   "flags": {
@@ -229,7 +531,8 @@
       "itemCondition": "",
       "reactionCondition": "",
       "otherCondition": "",
-      "effectCondition": ""
+      "effectCondition": "",
+      "onUseMacroName": "[postActiveEffects]ItemMacro,[preItemRoll]ItemMacro"
     },
     "midiProperties": {
       "autoFailFriendly": false,
@@ -239,6 +542,35 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "dae": {
+      "macro": {
+        "name": "王车易位 Benign Transposition",
+        "img": "icons/magic/movement/portal-vortex-orange.webp",
+        "type": "script",
+        "scope": "global",
+        "command": "if (workflow.aborted) return;\n\nconst pass = args[0].macroPass;\nconst feature = macroItem;\nconst isFeature = workflow.item.uuid === feature.uuid;\n\nif (!isFeature) {\n  if (pass !== \"postActiveEffects\") return;\n  const spell = workflow.item;\n  const level = workflow.castData?.castLevel ?? spell.system.level;\n  if (spell.type === \"spell\" && spell.system.school === \"con\" && level >= 1 && feature.system.uses.spent) {\n    await feature.update({ \"system.uses.spent\": 0 });\n  }\n  return;\n}\n\nconst activity = workflow.activity;\nconst selfTeleport = activity.identifier === \"benign-transposition-teleport\";\nconst swap = activity.identifier === \"benign-transposition-swap\";\nif (!selfTeleport && !swap) return;\n\nconst caster = workflow.token?.document;\n\nif (pass === \"preItemRoll\" && swap) {\n  if (!caster) return false;\n\n  const [target, extraTarget] = workflow.targets.documents;\n  if (!target?.actor || extraTarget || target === caster || ![\"sm\", \"med\"].includes(target.actor.system.traits.size)) {\n    ui.notifications.warn(\"请选择一个小型或中型生物作为换位目标。\");\n    return false;\n  }\n  return;\n}\n\nif (pass === \"postActiveEffects\" && selfTeleport && caster) {\n  const cprTeleport = game.modules.get(\"cat\")?.active && globalThis.cat?.utils && game.modules.get(\"chris-premades\")?.active\n    && activity.flags.cat?.macros?.roll?.some(({ source, identifier }) => source === \"chris-premades\" && identifier === \"teleport\");\n  if (cprTeleport) return;\n\n  const classpack = globalThis.dnd5eClasspack;\n  const token = workflow.token;\n  const scene = caster.parent;\n  const range = game.dnd5e.utils.convertLength(Number(activity.range.value), activity.range.units, {\n    to: scene.grid.units, legacy: false\n  }).value;\n  const origin = caster.getCenterPoint();\n  await classpack.teleport(token, null, {\n    range,\n    avoidOccupied: true,\n    validityFunctions: [point => {\n      const level = scene.levels.get(caster.level);\n      if (CONFIG.Canvas.polygonBackends.sight.testCollision(origin, point, { type: \"sight\", mode: \"any\", level })) return false;\n      if (!scene.tokenVision || !caster.sight.enabled) return true;\n      const vision = token.vision;\n      if (!vision) return false;\n      const config = canvas.visibility._createVisibilityTestConfig([\n        { x: point.x, y: point.y, elevation: point.elevation + 0.01 }\n      ], { tolerance: 0 });\n      return [\"basicSight\", \"lightPerception\"].some(id => {\n        const mode = caster.detectionModes[id];\n        return mode && CONFIG.Canvas.detectionModes[id].testVisibility(vision, mode, config);\n      });\n    }]\n  });\n}",
+        "author": "dvg25zW2MvzsvMOU",
+        "ownership": {
+          "default": 3
+        },
+        "_id": null,
+        "approver": null,
+        "folder": null,
+        "sort": 0,
+        "flags": {},
+        "_stats": {
+          "coreVersion": "14.371",
+          "systemId": "dnd5e",
+          "systemVersion": "6.1.2",
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      }
     }
   },
   "_stats": {

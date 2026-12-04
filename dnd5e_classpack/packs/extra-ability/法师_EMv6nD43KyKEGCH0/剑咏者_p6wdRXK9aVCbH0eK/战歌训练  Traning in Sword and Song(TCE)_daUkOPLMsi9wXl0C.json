@@ -25,7 +25,80 @@
     "requirements": "剑咏者等级 2",
     "activities": {},
     "identifier": "training-in-sword-and-song",
-    "advancement": {},
+    "advancement": {
+      "DYAq6n97arUa5Qft": {
+        "name": "",
+        "type": "Trait",
+        "_id": "DYAq6n97arUa5Qft",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [],
+          "grants": [
+            "armor:lgt"
+          ],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      },
+      "LQDnmeKusIWM8vWE": {
+        "name": "选择一项自选的单手近战武器熟练项",
+        "type": "Trait",
+        "_id": "LQDnmeKusIWM8vWE",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "weapon:sim:club",
+                "weapon:sim:dagger",
+                "weapon:sim:handaxe",
+                "weapon:sim:javelin",
+                "weapon:sim:lighthammer",
+                "weapon:sim:mace",
+                "weapon:sim:quarterstaff",
+                "weapon:sim:sickle",
+                "weapon:sim:spear",
+                "weapon:mar:battleaxe",
+                "weapon:mar:flail",
+                "weapon:mar:longsword",
+                "weapon:mar:morningstar",
+                "weapon:mar:rapier",
+                "weapon:mar:scimitar",
+                "weapon:mar:shortsword",
+                "weapon:mar:trident",
+                "weapon:mar:warpick",
+                "weapon:mar:warhammer",
+                "weapon:mar:whip"
+              ]
+            }
+          ],
+          "grants": [],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      },
+      "vpI7aS4iKz2VTx6p": {
+        "name": "",
+        "type": "Trait",
+        "_id": "vpI7aS4iKz2VTx6p",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [],
+          "grants": [
+            "skills:prf"
+          ],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -36,130 +109,7 @@
     },
     "properties": []
   },
-  "effects": [
-    {
-      "_id": "zWgM4eZOp0UEduvH",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.extra-ability.daUkOPLMsi9wXl0C",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得简易护甲熟练",
-      "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.armorProf.value",
-            "value": "lgt",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "8dPzhOY0UXI6Pj8H",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!daUkOPLMsi9wXl0C.zWgM4eZOp0UEduvH"
-    },
-    {
-      "_id": "vgkYx93TA1zgt66e",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.extra-ability.daUkOPLMsi9wXl0C",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得表演熟练",
-      "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.skills.prf.value",
-            "value": 1,
-            "priority": null,
-            "type": "upgrade",
-            "phase": "initial",
-            "_id": "glKzH7hKKlNhibSJ",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!daUkOPLMsi9wXl0C.vgkYx93TA1zgt66e"
-    }
-  ],
+  "effects": [],
   "folder": "p6wdRXK9aVCbH0eK",
   "sort": 33800000,
   "flags": {

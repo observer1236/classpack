@@ -9,7 +9,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p> 第14级起，被你用咒法系法术召唤出来或创造出来的生物都将具有30点临时生命值。</p>",
+      "value": "<p>第14级起，被你用咒法系法术召唤出来或创造出来的生物都将具有30点临时生命值。</p>",
       "chat": ""
     },
     "source": {
@@ -40,7 +40,82 @@
       "trait"
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "强韧召唤 Durable Summons",
+      "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+      "system": {
+        "magical": false,
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.OrjrCoFkRfkWUOmM",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [
+          {
+            "key": "flags.midi-qol.onUseMacroName",
+            "type": "custom",
+            "value": "ItemMacro,postActiveEffects",
+            "phase": "initial",
+            "_id": "GwdvzHz9LPJqqvAJ",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "_id": "ZpGC9JdctwxUlMpH",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": "Compendium.dnd5e_classpack.class-abilityphb.Item.OrjrCoFkRfkWUOmM",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796390354409,
+        "modifiedTime": 1796390370084,
+        "lastModifiedBy": "dvg25zW2MvzsvMOU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!OrjrCoFkRfkWUOmM.ZpGC9JdctwxUlMpH"
+    }
+  ],
   "folder": "BeYHSJYDpX0jVWUn",
   "sort": 19700000,
   "flags": {
@@ -70,6 +145,35 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "dae": {
+      "macro": {
+        "name": "强韧召唤 Durable Summons",
+        "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+        "type": "script",
+        "scope": "global",
+        "command": "if (args[0].macroPass !== \"postActiveEffects\") return;\n\nif (workflow.activity?.type !== \"summon\") return;\n\nconst source = workflow.item;\nif (source?.type !== \"spell\" || source.system.school !== \"con\") return;\n\nfor (const tokenDoc of workflow.summonedCreatures ?? []) {\n    const summon = tokenDoc.actor;\n    if (!summon) continue;\n\n    const current = summon.system.attributes.hp.temp ?? 0;\n    if (current >= 30) continue;\n\n    await summon.update({\n        \"system.attributes.hp.temp\": 30\n    });\n}",
+        "author": "dvg25zW2MvzsvMOU",
+        "ownership": {
+          "default": 3
+        },
+        "_id": null,
+        "approver": null,
+        "folder": null,
+        "sort": 0,
+        "flags": {},
+        "_stats": {
+          "coreVersion": "14.371",
+          "systemId": "dnd5e",
+          "systemVersion": "6.1.2",
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      }
     }
   },
   "_stats": {

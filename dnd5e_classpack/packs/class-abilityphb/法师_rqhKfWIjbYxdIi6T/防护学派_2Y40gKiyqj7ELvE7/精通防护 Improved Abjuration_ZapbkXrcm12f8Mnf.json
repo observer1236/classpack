@@ -40,7 +40,82 @@
       "trait"
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "精通防护 Improved Abjuration",
+      "img": "icons/magic/symbols/rune-sigil-horned-blue.webp",
+      "system": {
+        "magical": false,
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.ZapbkXrcm12f8Mnf",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [
+          {
+            "key": "flags.midi-qol.onUseMacroName",
+            "type": "custom",
+            "value": "ItemMacro,preItemRoll",
+            "phase": "initial",
+            "_id": "qZ8Ylg4dfsr91m9d",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "_id": "fisUfTxZP598fioS",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": "Compendium.dnd5e_classpack.class-abilityphb.Item.ZapbkXrcm12f8Mnf",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796394140735,
+        "modifiedTime": 1796396367163,
+        "lastModifiedBy": "dvg25zW2MvzsvMOU",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!ZapbkXrcm12f8Mnf.fisUfTxZP598fioS"
+    }
+  ],
   "folder": "2Y40gKiyqj7ELvE7",
   "sort": 27200000,
   "flags": {
@@ -70,6 +145,35 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "dae": {
+      "macro": {
+        "name": "精通防护 Improved Abjuration",
+        "img": "icons/magic/symbols/rune-sigil-horned-blue.webp",
+        "type": "script",
+        "scope": "global",
+        "command": "if (args[0].macroPass !== \"preItemRoll\") return;\n\nconst { actor: caster, item: spell, activity: checkActivity } = workflow;\n\nif (spell.type !== \"spell\" || spell.system.school !== \"abj\") return;\nif (checkActivity.type !== \"check\" || checkActivity.target.affects.type !== \"self\") return;\nif (checkActivity.check.associated.size) return;\n\nif (spell.identifier === \"counterspell\"\n  && checkActivity.identifier === \"syntheticCheck\"\n  && game.modules.get(\"gambits-premades\")?.active) return;\n\nconst ability = checkActivity.check.ability === \"spellcasting\"\n  ? checkActivity.spellcastingAbility\n  : checkActivity.check.ability;\nif (!ability) return;\n\nconst currentProficiency = caster.system.abilities[ability].check.prof.flat;\nconst bonus = caster.system.attributes.prof - currentProficiency;\nconst existingBonus = checkActivity.check.bonus;\n\ncheckActivity.updateSource({\n  \"check.ability\": ability,\n  \"check.bonus\": bonus > 0\n    ? [existingBonus, `${bonus}[精通防护]`].filter(Boolean).join(\" + \")\n    : existingBonus\n});\ncheckActivity.prepareFinalData();",
+        "author": "dvg25zW2MvzsvMOU",
+        "ownership": {
+          "default": 3
+        },
+        "_id": null,
+        "approver": null,
+        "folder": null,
+        "sort": 0,
+        "flags": {},
+        "_stats": {
+          "coreVersion": "14.371",
+          "systemId": "dnd5e",
+          "systemVersion": "6.1.2",
+          "createdTime": null,
+          "modifiedTime": null,
+          "lastModifiedBy": null,
+          "compendiumSource": null,
+          "duplicateSource": null,
+          "exportSource": null
+        }
+      }
     }
   },
   "_stats": {

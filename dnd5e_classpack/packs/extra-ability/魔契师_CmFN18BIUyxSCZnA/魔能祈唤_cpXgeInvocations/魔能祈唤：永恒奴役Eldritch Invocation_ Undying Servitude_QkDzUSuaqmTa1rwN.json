@@ -1,11 +1,11 @@
 {
-  "_id": "w7YF2HtdcugREsx4",
-  "name": "魔能祈唤：守护馈赠Eldritch Invocation: Gift of the Protectors",
+  "_id": "QkDzUSuaqmTa1rwN",
+  "name": "魔能祈唤：永恒奴役Eldritch Invocation: Undying Servitude",
   "type": "feat",
-  "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+  "img": "icons/magic/death/skull-poison-green.webp",
   "system": {
     "description": {
-      "value": "<p>一张新的书页出现在你的影之书中。在你的允许之下，一个生物可以使用一个动作来将他的名字写在这一页上，这一页能包括的名字数量等于你的熟练加值。</p>\n<p> 当一个名字在这一页上的生物生命值降为0，但是没有立刻死亡时，这个生物的生命值魔法性的变为1点。当这个魔法效应被触发后，该效应无法再被任何生物触发，直到你完成一次长休。</p>\n<p> 你也可以使用一个动作，触摸书页上的一条名字，魔法性的消除它。</p>",
+      "value": "<p>你可以在不消耗法术位的情况下使用<u><em>@UUID[Compendium.dnd5e_classpack.spell.Item.xYpJGRI4xcMa41kO]{活化死尸}animate dead</em></u> 。每当你这么做时，你不能再次以这种形式使用该法术直到你完成一次长休。</p>",
       "chat": ""
     },
     "source": {
@@ -16,109 +16,87 @@
     "cover": null,
     "uses": {
       "max": "1",
-      "spent": 1,
       "recovery": [
         {
           "period": "lr",
           "type": "recoverAll"
         }
-      ]
+      ],
+      "spent": 0
     },
     "type": {
       "value": "class",
       "subtype": "eldritchInvocation"
     },
-    "requirements": "魔契师等级 9，书之魔契",
+    "requirements": "魔契师等级 5",
     "activities": {
-      "dnd5eactivity000": {
-        "_id": "dnd5eactivity000",
-        "type": "utility",
+      "lUNN88c1QOpN4tJ0": {
+        "type": "cast",
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.xYpJGRI4xcMa41kO",
+          "challenge": {
+            "override": false
+          },
+          "level": 3,
+          "properties": [],
+          "spellbook": true,
+          "ability": ""
+        },
+        "_id": "lUNN88c1QOpN4tJ0",
+        "sort": 0,
         "activation": {
           "type": "action",
-          "value": 1,
-          "condition": "",
+          "value": null,
           "override": false
         },
         "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
           "targets": [
             {
               "type": "itemUses",
-              "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "target": "",
+              "scaling": {}
             }
-          ],
-          "scaling": {
-            "allowed": false,
-            "max": ""
-          },
-          "spellSlot": true
+          ]
         },
         "description": {
           "chatFlavor": "",
           "value": ""
         },
         "duration": {
-          "concentration": false,
           "units": "inst",
-          "special": "",
+          "concentration": false,
           "override": false,
           "expiry": null
         },
-        "effects": [],
         "range": {
           "units": "self",
-          "special": "",
           "override": false
         },
         "target": {
           "template": {
-            "count": "",
             "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
             "units": "ft",
             "stationary": false
           },
           "affects": {
-            "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
+            "choice": false
           },
-          "prompt": true,
-          "override": false
+          "override": false,
+          "prompt": true
         },
         "uses": {
           "spent": 0,
-          "max": "",
-          "recovery": []
-        },
-        "roll": {
-          "formula": "",
-          "name": "",
-          "prompt": false,
-          "visible": false
-        },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
-        "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": true
+          "recovery": [],
+          "max": ""
         },
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
         "macroData": {
           "name": "",
           "command": ""
@@ -136,24 +114,24 @@
           "triggeredActivityConditionText": "",
           "triggeredActivityTargets": "targets",
           "triggeredActivityRollAs": "self",
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "confirmTargets": "default",
+          "confirmTargets": "never",
           "autoTargetType": "any",
           "autoTargetAction": "default",
           "automationOnly": false,
           "otherActivityCompatible": true,
-          "otherActivityAsParentType": true,
           "identifier": "",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
           "toggleEffect": false,
           "ignoreFullCover": false,
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "otherActivityAsParentType": true,
           "removeChatButtons": "default",
           "magicEffect": false,
           "magicDamage": false,
@@ -164,10 +142,21 @@
         "isOverTimeFlag": false,
         "overTimeProperties": {
           "saveRemoves": true,
-          "rollAs": "target",
           "preRemoveConditionText": "",
-          "postRemoveConditionText": ""
+          "postRemoveConditionText": "",
+          "rollAs": "target"
         },
+        "name": "",
+        "img": "",
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": true
+        },
+        "otherActivityId": null,
         "regionBehavior": {
           "enabled": false,
           "dispositionFilter": -1,
@@ -189,28 +178,25 @@
           "animationType": "",
           "animationSpeed": 5,
           "animationIntensity": 5
-        },
-        "otherActivityAsParentType": true
+        }
       }
     },
-    "identifier": "gift-of-the-protectors",
+    "identifier": "undying-servitude",
     "advancement": {},
     "crewed": false,
     "enchant": {},
     "prerequisites": {
-      "level": 9,
+      "level": 5,
       "repeatable": false,
-      "items": [
-        "feat:pact-of-the-tome"
-      ]
+      "items": []
     },
     "properties": [
       "mgc"
     ]
   },
   "effects": [],
-  "folder": "CmFN18BIUyxSCZnA",
-  "sort": 49400000,
+  "folder": "cpXgeInvocations",
+  "sort": 5300000,
   "flags": {
     "dnd5e": {},
     "midi-qol": {
@@ -239,11 +225,11 @@
     "systemId": "dnd5e",
     "systemVersion": "6.0.5",
     "createdTime": null,
-    "modifiedTime": 1757352531275,
+    "modifiedTime": 1757352591945,
     "lastModifiedBy": "WqWGW8MuBm7BNHxt",
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
   },
-  "_key": "!items!w7YF2HtdcugREsx4"
+  "_key": "!items!QkDzUSuaqmTa1rwN"
 }
