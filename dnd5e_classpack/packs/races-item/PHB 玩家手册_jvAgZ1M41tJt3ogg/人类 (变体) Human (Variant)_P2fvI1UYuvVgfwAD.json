@@ -30,7 +30,7 @@
             "wis": 0,
             "cha": 0
           },
-          "cap": 2,
+          "cap": 1,
           "locked": [],
           "recommendation": null
         },
@@ -38,10 +38,10 @@
           "type": "asi"
         },
         "level": 0,
-        "name": "",
+        "name": "属性值提升",
         "img": null,
         "flags": {},
-        "hint": ""
+        "hint": "选择两项不同属性，各加 1。"
       },
       "dNSrZePZHz2qwVpi": {
         "_id": "dNSrZePZHz2qwVpi",
@@ -105,40 +105,10 @@
           "chosen": []
         },
         "level": 0,
-        "name": "",
+        "name": "自选技能",
         "img": null,
         "flags": {},
-        "hint": ""
-      },
-      "qM4GP02GUrHfYbon": {
-        "_id": "qM4GP02GUrHfYbon",
-        "type": "ItemChoice",
-        "configuration": {
-          "choices": {
-            "0": {
-              "count": 1,
-              "replacement": false
-            }
-          },
-          "allowDrops": true,
-          "type": "feat",
-          "pool": [],
-          "spell": null,
-          "restriction": {
-            "type": "feat",
-            "list": [],
-            "school": []
-          },
-          "sorting": "a"
-        },
-        "value": {
-          "added": {},
-          "replaced": {}
-        },
-        "hint": "你获得一项自选的专长。",
-        "name": "专长",
-        "img": null,
-        "flags": {}
+        "hint": "选择一项技能，获得其熟练项。"
       },
       "fa576c6d08dee268": {
         "_id": "fa576c6d08dee268",
@@ -151,7 +121,7 @@
               "replacement": false
             }
           },
-          "allowDrops": false,
+          "allowDrops": true,
           "type": "feat",
           "pool": [
             {
@@ -336,7 +306,7 @@
         "value": {},
         "level": 0,
         "flags": {},
-        "hint": ""
+        "hint": "选择一项专长。"
       }
     },
     "movement": {

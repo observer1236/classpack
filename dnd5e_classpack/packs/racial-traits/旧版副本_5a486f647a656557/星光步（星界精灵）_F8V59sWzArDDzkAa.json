@@ -1,10 +1,10 @@
 {
-  "name": "铸订成功（自动侏儒）",
+  "name": "星光步（星界精灵）",
   "type": "feat",
-  "img": "icons/commodities/tech/stopwatch.webp",
+  "img": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp",
   "system": {
     "description": {
-      "value": "<p>你能在你的攻击检定，属性检定，或豁免检定中添加一个d4，你能在看到d20的结果后但该次检定还未结束前这样做。你能使用本特性次数与你的熟练值相同，当你完成一次长休后，你恢复所有已使用的次数。</p>",
+      "value": "<p>使用一个附赠动作，你能魔法地传送到30尺内一处你可见且未被占据的空间里。你能使用本特质的次数与你的熟练值相同，当你完成一次长休后，你恢复所有已使用的次数。</p>",
       "chat": ""
     },
     "source": {
@@ -28,14 +28,14 @@
       "value": "race",
       "subtype": ""
     },
-    "requirements": "自动侏儒",
+    "requirements": "星界精灵",
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
         "type": "utility",
         "activation": {
-          "type": "action",
-          "value": 0,
+          "type": "bonus",
+          "value": 1,
           "condition": "",
           "override": false
         },
@@ -78,8 +78,8 @@
           "template": {
             "count": "",
             "contiguous": false,
-            "type": "",
-            "size": "",
+            "type": "radius",
+            "size": "30",
             "width": "",
             "height": "",
             "units": "ft",
@@ -100,7 +100,7 @@
           "recovery": []
         },
         "roll": {
-          "formula": "d4",
+          "formula": "",
           "name": "",
           "prompt": false,
           "visible": false
@@ -193,7 +193,7 @@
         "otherActivityAsParentType": true
       }
     },
-    "identifier": "built-for-success",
+    "identifier": "starlight-step",
     "advancement": {},
     "enchant": {},
     "prerequisites": {
@@ -205,11 +205,28 @@
   },
   "effects": [],
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "midi-qol": {
+      "rollAttackPerTarget": "default",
+      "removeAttackDamageButtons": "default",
+      "itemCondition": "",
+      "reactionCondition": "",
+      "otherCondition": "",
+      "effectCondition": ""
+    },
+    "midiProperties": {
+      "autoFailFriendly": false,
+      "autoSaveFriendly": false,
+      "magicdam": false,
+      "magiceffect": false,
+      "noConcentrationCheck": false,
+      "toggleEffect": false,
+      "ignoreTotalCover": false
+    }
   },
-  "_id": "mIavYiP5q4mT1Yi3",
-  "folder": "vrHj9Eyxruq9pirg",
-  "sort": 31800000,
+  "_id": "F8V59sWzArDDzkAa",
+  "folder": "5a486f647a656557",
+  "sort": 17300000,
   "ownership": {
     "default": 0
   },
@@ -218,11 +235,11 @@
     "systemVersion": "6.0.5",
     "coreVersion": "14.368",
     "createdTime": null,
-    "modifiedTime": 1756544420586,
-    "lastModifiedBy": "sPF2dtZDreDpJaW6",
+    "modifiedTime": 1757945342130,
+    "lastModifiedBy": "WqWGW8MuBm7BNHxt",
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null
   },
-  "_key": "!items!mIavYiP5q4mT1Yi3"
+  "_key": "!items!F8V59sWzArDDzkAa"
 }

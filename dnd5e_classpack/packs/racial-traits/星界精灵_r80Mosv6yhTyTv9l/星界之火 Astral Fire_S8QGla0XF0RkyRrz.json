@@ -30,7 +30,7 @@
       "a6d1715f5ab0de5f": {
         "_id": "a6d1715f5ab0de5f",
         "type": "ItemChoice",
-        "name": "选择施法属性",
+        "name": "选择戏法和施法属性",
         "configuration": {
           "choices": {
             "0": {
@@ -39,26 +39,39 @@
             }
           },
           "allowDrops": false,
-          "type": "feat",
+          "type": "spell",
           "pool": [
             {
-              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.732406d25350a141",
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.EytNGAyofbNy9Im9",
               "sort": 0
             },
             {
-              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.aaca6365b375a082",
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.rW5ZoeX4jjZw4hBO",
               "sort": 1
             },
             {
-              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.e158b2c68d2834ac",
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.yu8LatUOZ08ORwSU",
               "sort": 2
             }
           ],
-          "spell": null,
+          "spell": {
+            "ability": [
+              "int",
+              "wis",
+              "cha"
+            ],
+            "method": "innate",
+            "prepared": 0,
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            }
+          },
           "restriction": {
-            "type": "race",
+            "type": "",
             "subtype": "",
-            "level": "",
+            "level": "0",
             "list": [],
             "school": []
           },
@@ -126,7 +139,7 @@
     "lastModifiedBy": "qKmljmeCDhGDkX2L",
     "exportSource": null
   },
-  "folder": "AP5ZapRplnSiGrEi",
+  "folder": "r80Mosv6yhTyTv9l",
   "sort": 300000,
   "_key": "!items!S8QGla0XF0RkyRrz"
 }
