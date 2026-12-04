@@ -1093,7 +1093,7 @@
             "fumbleThreshold": 1
           }
         },
-        "identifier": "-bites",
+        "identifier": "bite",
         "container": null,
         "attuned": false,
         "ammunition": {},
@@ -1130,7 +1130,11 @@
     }
   ],
   "effects": [],
-  "flags": {},
+  "flags": {
+    "cat": {
+      "identifier": "swarm-of-rats"
+    }
+  },
   "_stats": {
     "coreVersion": "14.368",
     "systemId": "dnd5e",
