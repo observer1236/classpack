@@ -39,7 +39,71 @@
   },
   "img": "icons/creatures/abilities/paw-print-tan.webp",
   "_id": "9GJpBMNMTTknOXzw",
-  "effects": [],
+  "effects": [
+    {
+      "name": "野性直觉",
+      "img": "icons/creatures/abilities/paw-print-tan.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "71d0e6de1d36abe7",
+      "_key": "!items.effects!9GJpBMNMTTknOXzw.71d0e6de1d36abe7",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.label",
+            "value": "野性直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "f44ab3d52cf76f45",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "380b18f38416657f",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.activation",
+            "value": "(check => (check?.skill === \"ani\" && check.ability === \"wis\") || (check?.skill === \"nat\" && check.ability === \"int\"))(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "c2e0d346944578eb",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.skill.ani",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "7438f3209cfd5245",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.skill.nat",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "4301afdbd621017a",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "ownership": {
     "default": 0
   },

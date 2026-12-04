@@ -39,7 +39,71 @@
   },
   "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
   "_id": "cle92xm6Tcye68RF",
-  "effects": [],
+  "effects": [
+    {
+      "name": "永远热情好客",
+      "img": "icons/skills/social/diplomacy-handshake-yellow.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "cb1e21b0574fc8fa",
+      "_key": "!items.effects!cle92xm6Tcye68RF.cb1e21b0574fc8fa",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.ever-hospitable.label",
+            "value": "永远热情好客",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "e2813d6ba1d9fddd",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.ever-hospitable.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "3c56886c6ad18baa",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.ever-hospitable.activation",
+            "value": "(check => (check?.skill === \"per\" && check.ability === \"cha\") || [\"brewer\",\"cook\"].includes(check?.tool))(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "13f511afaf673063",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.ever-hospitable.skill.per",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "41d9615a384604cf",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.ever-hospitable.check.all",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "caefd74c82e0ac82",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "ownership": {
     "default": 0
   },

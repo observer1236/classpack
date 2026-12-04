@@ -7,7 +7,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p>当你进行感知（医疗）检定时，你能掷一个d4，并把结果加到属性检定的结果上。</p>",
+      "value": "<p>当你进行感知（医疗）检定或使用草药工具进行属性检定时，你能掷一个d4，并把结果加到属性检定的结果上。</p>",
       "chat": ""
     },
     "source": {
@@ -39,7 +39,71 @@
   },
   "img": "icons/tools/medical/bandages-gauze.webp",
   "_id": "H4RjkkWLROWEkNBv",
-  "effects": [],
+  "effects": [
+    {
+      "name": "医疗直觉",
+      "img": "icons/tools/medical/bandages-gauze.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "8695be276fdf6b14",
+      "_key": "!items.effects!H4RjkkWLROWEkNBv.8695be276fdf6b14",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.medical-intuition.label",
+            "value": "医疗直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "971d768d38b04b3d",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.medical-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "ec69d41160f3bba6",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.medical-intuition.activation",
+            "value": "(check => (check?.skill === \"med\" && check.ability === \"wis\") || check?.tool === \"herb\")(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "530b7b5c7c12c7a9",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.medical-intuition.skill.med",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "c6e8d6d9bbf0f4b0",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.medical-intuition.check.all",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "643049c5428b1bb5",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "ownership": {
     "default": 0
   },

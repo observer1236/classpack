@@ -39,7 +39,71 @@
   },
   "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
   "_id": "jQhSTcjNnicIKeqG",
-  "effects": [],
+  "effects": [
+    {
+      "name": "狡诈直觉",
+      "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "383d7af3a2d9b8b3",
+      "_key": "!items.effects!jQhSTcjNnicIKeqG.383d7af3a2d9b8b3",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.cunning-intuition.label",
+            "value": "狡诈直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "a32f4749f7a4d49d",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.cunning-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "a52c44b85de89f05",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.cunning-intuition.activation",
+            "value": "(check => (check?.skill === \"prf\" && check.ability === \"cha\") || (check?.skill === \"ste\" && check.ability === \"dex\"))(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "52290825a095e826",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.cunning-intuition.skill.prf",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "192e85ca0b5b2828",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.cunning-intuition.skill.ste",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "b6d1f164a0db0ad0",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "ownership": {
     "default": 0
   },

@@ -39,7 +39,71 @@
   },
   "img": "icons/skills/trades/academics-scribe-quill-gray.webp",
   "_id": "8fiF6ZzbJFEoPUU2",
-  "effects": [],
+  "effects": [
+    {
+      "name": "天才抄写员",
+      "img": "icons/skills/trades/academics-scribe-quill-gray.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "77f43949e1755b52",
+      "_key": "!items.effects!8fiF6ZzbJFEoPUU2.77f43949e1755b52",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.gifted-scribe.label",
+            "value": "天才抄写员",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "1babfcedde1a184f",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.gifted-scribe.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "e7e77e98eb9874e2",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.gifted-scribe.activation",
+            "value": "(check => (check?.skill === \"his\" && check.ability === \"int\") || check?.tool === \"calligrapher\")(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "34ff4e90906036a1",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.gifted-scribe.skill.his",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "dcbd59409647a3a1",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.gifted-scribe.check.all",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "2d019dca6aadbc02",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "ownership": {
     "default": 0
   },

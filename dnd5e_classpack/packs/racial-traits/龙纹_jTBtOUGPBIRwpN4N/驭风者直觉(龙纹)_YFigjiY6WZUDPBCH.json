@@ -39,7 +39,71 @@
   },
   "img": "icons/tools/navigation/sextant-steel-blue.webp",
   "_id": "YFigjiY6WZUDPBCH",
-  "effects": [],
+  "effects": [
+    {
+      "name": "驭风者直觉",
+      "img": "icons/tools/navigation/sextant-steel-blue.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "7d4700cb9cb3d1d6",
+      "_key": "!items.effects!YFigjiY6WZUDPBCH.7d4700cb9cb3d1d6",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.label",
+            "value": "驭风者直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "91d1dc91b1659556",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "e4e718b7f91994df",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.activation",
+            "value": "(check => (check?.skill === \"acr\" && check.ability === \"dex\") || check?.tool === \"navg\")(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "8907c69cefe3659c",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.skill.acr",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "8ac5b110587abe15",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.check.all",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "6a90023cdf2272ca",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "ownership": {
     "default": 0
   },

@@ -7,7 +7,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p>当你用工匠工具进行属性检定时，你能掷一个d4，并把结果加到属性检定的结果上。</p>",
+      "value": "<p>当你进行奥秘检定或使用工匠工具进行属性检定时，你能掷一个d4，并把结果加到属性检定的结果上。</p>",
       "chat": ""
     },
     "source": {
@@ -39,7 +39,71 @@
   },
   "img": "icons/tools/smithing/anvil.webp",
   "_id": "nOgy9I0CwVB0cjTU",
-  "effects": [],
+  "effects": [
+    {
+      "name": "工匠直觉",
+      "img": "icons/tools/smithing/anvil.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "9c88b83ecd77e65f",
+      "_key": "!items.effects!nOgy9I0CwVB0cjTU.9c88b83ecd77e65f",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.artisans-intuition.label",
+            "value": "工匠直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "7d21423ec0e36ec6",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.artisans-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "0e48b09d867bfb19",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.artisans-intuition.activation",
+            "value": "(check => (check?.skill === \"arc\") || [\"alchemist\",\"brewer\",\"calligrapher\",\"carpenter\",\"cartographer\",\"cobbler\",\"cook\",\"glassblower\",\"jeweler\",\"leatherworker\",\"mason\",\"painter\",\"potter\",\"smith\",\"tinker\",\"weaver\",\"woodcarver\"].includes(check?.tool))(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "68ad18583ac706c6",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.artisans-intuition.skill.arc",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "9cdff9cd346b0e51",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.artisans-intuition.check.all",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "dd5541bbc6e69375",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "ownership": {
     "default": 0
   },

@@ -39,7 +39,71 @@
   },
   "img": "icons/creatures/abilities/paw-print-orange.webp",
   "_id": "subBhnHYGGA3cmsP",
-  "effects": [],
+  "effects": [
+    {
+      "name": "猎人直觉",
+      "img": "icons/creatures/abilities/paw-print-orange.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "2f45beaf1efec7ac",
+      "_key": "!items.effects!subBhnHYGGA3cmsP.2f45beaf1efec7ac",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.hunters-intuition.label",
+            "value": "猎人直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "99649e052b5d03cd",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.hunters-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "69e168d45fb73505",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.hunters-intuition.activation",
+            "value": "(check => (check?.skill === \"prc\" && check.ability === \"wis\") || (check?.skill === \"sur\" && check.ability === \"wis\"))(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "962ad97a32136a40",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.hunters-intuition.skill.prc",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "0c210b4181bdea8a",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.hunters-intuition.skill.sur",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "0c5d556a5eb747c5",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
   "ownership": {
     "default": 0
   },
