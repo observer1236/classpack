@@ -1,0 +1,108 @@
+{
+  "name": "贪欢者 (MPMM)",
+  "type": "feat",
+  "_id": "DkROqidwbpi21Tty",
+  "img": "icons/magic/control/control-influence-crown-yellow.webp",
+  "system": {
+    "description": {
+      "value": "<p>作为狂欢的化身，你拥有表演和游说技能的熟练项，并且你拥有一项自选乐器的熟练项。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "MPMM",
+      "page": "",
+      "custom": "MPMM/MOT",
+      "license": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "cover": null,
+    "crewed": false,
+    "uses": {
+      "max": "",
+      "spent": null,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "properties": [],
+    "requirements": "半羊人",
+    "activities": {},
+    "identifier": "reveler",
+    "advancement": {
+      "14945f7241d75a9b": {
+        "_id": "14945f7241d75a9b",
+        "type": "Trait",
+        "name": "熟练项",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "skills:prf",
+            "skills:per"
+          ],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:music:*"
+              ]
+            }
+          ]
+        },
+        "value": {},
+        "level": 0,
+        "flags": {},
+        "hint": ""
+      }
+    },
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    }
+  },
+  "effects": [],
+  "folder": "EFsiWY6uhS8dcENA",
+  "sort": 3400000,
+  "ownership": {
+    "default": 0,
+    "krICnnplyRFIq4Sm": 3
+  },
+  "flags": {
+    "midiProperties": {
+      "confirmTargets": "always",
+      "autoFailFriendly": false,
+      "autoSaveFriendly": false,
+      "critOther": false,
+      "offHandWeapon": false,
+      "magicdam": false,
+      "magiceffect": false,
+      "concentration": false,
+      "noConcentrationCheck": false,
+      "toggleEffect": false,
+      "ignoreTotalCover": false
+    },
+    "midi-qol": {
+      "rollAttackPerTarget": "always",
+      "itemCondition": "",
+      "effectCondition": ""
+    },
+    "dnd5e": {}
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.5",
+    "coreVersion": "14.368",
+    "createdTime": 1713006585242,
+    "modifiedTime": 1756544420586,
+    "lastModifiedBy": "sPF2dtZDreDpJaW6",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!DkROqidwbpi21Tty"
+}
