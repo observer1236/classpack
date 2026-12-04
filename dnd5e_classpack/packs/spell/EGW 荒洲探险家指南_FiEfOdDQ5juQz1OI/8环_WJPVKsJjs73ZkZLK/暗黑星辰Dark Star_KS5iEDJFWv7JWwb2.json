@@ -63,124 +63,83 @@
     {
       "name": "暗黑星辰Dark Star",
       "img": "icons/magic/light/projectiles-star-purple.webp",
-      "origin": null,
-      "transfer": false,
-      "_id": "nkmHVJFyqP5tl5VD",
-      "type": "base",
       "system": {
-        "changes": [
-          {
-            "key": "flags.midi-qol.fail.spell.vocal",
-            "value": "+1",
-            "priority": 20,
-            "type": "add",
-            "phase": "initial",
-            "_id": "Dbi3nCGN9D2dpbKM",
-            "conditions": "{}",
-            "replacement": ""
-          },
-          {
-            "key": "system.traits.di.value",
-            "value": "thunder",
-            "priority": 20,
-            "type": "add",
-            "phase": "initial",
-            "_id": "O2k62Z2BzJoOVoAO",
-            "conditions": "{}",
-            "replacement": ""
-          },
-          {
-            "key": "flags.midi-qol.OverTime",
-            "value": "turn=start, label=暗黑星辰Dark Star, saveAbility=con, saveDC=@attributes.spell.dc, saveMagic=true, damageRoll=8d10, damageType=force, saveDamage=halfdamage, rollMode=publicroll, allowIncapacitated=true, saveCount=0",
-            "priority": 20,
-            "type": "add",
-            "phase": "initial",
-            "_id": "deO4S4H1HjWnLlq0",
-            "conditions": "{}",
-            "replacement": "origin"
-          }
-        ],
-        "rider": {
-          "statuses": []
-        },
         "origin": {
+          "item": "Compendium.dnd5e_classpack.spell.Item.KS5iEDJFWv7JWwb2",
           "actor": null,
           "behavior": null,
           "effect": null,
-          "item": "Compendium.dnd5e_classpack.spell.Item.KS5iEDJFWv7JWwb2",
           "message": null
         },
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "type": "add",
+            "value": "thunder",
+            "phase": "initial",
+            "_id": "i74PVgF5vrkFk5mA",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          },
+          {
+            "key": "flags.midi-qol.fail.spell.vocal",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "_id": "VDPAAG0yrqiDTRwW",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
         "conditions": "{}",
-        "magical": true
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
       },
+      "transfer": false,
+      "_id": "lBqaA17N4whN8odm",
+      "type": "base",
       "disabled": false,
+      "start": null,
       "duration": {
-        "value": 1,
-        "units": "minutes",
+        "value": null,
+        "units": "seconds",
         "expiry": null,
         "expired": false
       },
       "description": "",
+      "origin": null,
       "tint": "#ffffff",
       "statuses": [
         "silenced",
         "deafened"
       ],
+      "showIcon": 1,
+      "folder": null,
       "sort": 0,
       "flags": {
         "dae": {
           "enableCondition": "",
           "disableCondition": "",
+          "stackable": "noneName",
+          "applicationMode": "default",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
           "disableIncapacitated": false,
           "selfTarget": false,
           "selfTargetAlways": false,
           "dontApply": false,
-          "stackable": "noneName",
-          "showIcon": false,
-          "durationExpression": "",
-          "specialDuration": [],
-          "macroRepeat": "none",
-          "applicationMode": "dnd5e"
-        },
-        "dnd5e": {
-          "riders": {}
+          "specialDuration": []
         },
         "core": {
           "overlay": false
-        },
-        "ActiveAuras": {
-          "isAura": true,
-          "aura": "All",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": true,
-          "hostile": false,
-          "onlyOnce": true,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": 1756709376000,
-        "modifiedTime": 1786655400906,
-        "lastModifiedBy": "TEhQZHmGMOcY5c4a",
-        "exportSource": null
-      },
-      "showIcon": 2,
-      "start": null,
-      "folder": null,
-      "_key": "!items.effects!KS5iEDJFWv7JWwb2.nkmHVJFyqP5tl5VD"
+      "_key": "!items.effects!KS5iEDJFWv7JWwb2.lBqaA17N4whN8odm"
     }
   ],
   "system": {
@@ -273,24 +232,7 @@
           "override": false,
           "expiry": null
         },
-        "effects": [
-          {
-            "_id": "nkmHVJFyqP5tl5VD",
-            "uuid": null,
-            "level": {},
-            "_stats": {
-              "compendiumSource": null,
-              "duplicateSource": null,
-              "coreVersion": "14.368",
-              "systemId": "dnd5e",
-              "systemVersion": "6.0.5",
-              "createdTime": 1756709376000,
-              "modifiedTime": 1786655400906,
-              "lastModifiedBy": "TEhQZHmGMOcY5c4a",
-              "exportSource": null
-            }
-          }
-        ],
+        "effects": [],
         "range": {
           "override": false,
           "units": "self"
@@ -373,8 +315,41 @@
         },
         "otherActivityId": "none",
         "img": null,
-        "behaviors": [],
-        "flags": {},
+        "behaviors": [
+          {
+            "type": "difficultTerrain",
+            "_id": "9Etd1Hbc1C4eisCu",
+            "config": {
+              "types": []
+            },
+            "level": {}
+          }
+        ],
+        "flags": {
+          "cat": {
+            "placed": {
+              "region": {
+                "effects": [
+                  "lBqaA17N4whN8odm"
+                ],
+                "activities": [
+                  {
+                    "id": "2HhIn7KxqKBHnk2e",
+                    "triggers": [
+                      "enter",
+                      "turnStart"
+                    ],
+                    "disposition": "all",
+                    "oncePerTurn": false
+                  }
+                ],
+                "visibility": {
+                  "magicalDarkness": true
+                }
+              }
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -404,6 +379,196 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true
+      },
+      "2HhIn7KxqKBHnk2e": {
+        "type": "save",
+        "name": "",
+        "_id": "2HhIn7KxqKBHnk2e",
+        "img": "",
+        "sort": 100000,
+        "activation": {
+          "type": "",
+          "override": true,
+          "condition": ""
+        },
+        "behaviors": [],
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": false,
+          "targets": []
+        },
+        "description": {
+          "value": "",
+          "chatFlavor": ""
+        },
+        "duration": {
+          "units": "inst",
+          "expiry": null,
+          "concentration": false,
+          "override": true
+        },
+        "effects": [],
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "range": {
+          "units": "self",
+          "override": true,
+          "special": ""
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "stationary": false,
+            "units": "ft",
+            "type": ""
+          },
+          "affects": {
+            "choice": false,
+            "type": ""
+          },
+          "override": true,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "damage": {
+          "onSave": "half",
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "number": 8,
+              "denomination": 10,
+              "bonus": "",
+              "modifiers": [],
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 1
+              }
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true,
+          "bonus": ""
+        },
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": "none",
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "followUp": false,
+          "followUpTargets": "default",
+          "followUpCondition": "",
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": true,
+          "otherActivityCompatible": false,
+          "otherActivityAsParentType": true,
+          "identifier": "",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "targetMustBeSeen": false,
+          "removeChatButtons": "default",
+          "magicEffect": true,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default",
+          "statuses": []
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "moveDistance": 0,
+          "moveDirection": "away",
+          "moveTiming": "start",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "friendlySave": "default"
       }
     },
     "identifier": "dark-star",
