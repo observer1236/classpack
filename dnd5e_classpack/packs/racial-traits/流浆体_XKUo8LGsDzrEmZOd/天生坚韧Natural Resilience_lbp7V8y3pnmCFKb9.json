@@ -1,0 +1,96 @@
+{
+  "name": "天生坚韧Natural Resilience",
+  "type": "feat",
+  "img": "icons/skills/melee/unarmed-punch-fist.webp",
+  "system": {
+    "description": {
+      "value": "<p>你对强酸和毒素伤害具有抗性，你在对抗中毒的豁免检定中具有优势。</p><p>You have resistance to acid and poison damage, and you have advantage on saving throws against being &amp;Reference[condition=poisoned].</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "AAG",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "cover": null,
+    "crewed": false,
+    "uses": {
+      "max": "",
+      "spent": null,
+      "recovery": []
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "浆人Plasmoid",
+    "activities": {},
+    "identifier": "natural-resilience",
+    "advancement": {
+      "efc2db5341fd3eb2": {
+        "_id": "efc2db5341fd3eb2",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "dr:acid",
+            "dr:poison"
+          ],
+          "choices": []
+        },
+        "name": "强酸与毒素伤害抗性",
+        "level": 0,
+        "value": {},
+        "flags": {},
+        "hint": ""
+      }
+    },
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": []
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e": {},
+    "midi-qol": {
+      "rollAttackPerTarget": "default",
+      "removeAttackDamageButtons": "default",
+      "itemCondition": "",
+      "reactionCondition": "",
+      "otherCondition": "",
+      "effectCondition": ""
+    },
+    "midiProperties": {
+      "autoFailFriendly": false,
+      "autoSaveFriendly": false,
+      "magicdam": false,
+      "magiceffect": false,
+      "noConcentrationCheck": false,
+      "toggleEffect": false,
+      "ignoreTotalCover": false
+    }
+  },
+  "_id": "lbp7V8y3pnmCFKb9",
+  "folder": "XKUo8LGsDzrEmZOd",
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.5",
+    "coreVersion": "14.368",
+    "createdTime": null,
+    "modifiedTime": 1754670436536,
+    "lastModifiedBy": "qKmljmeCDhGDkX2L",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!lbp7V8y3pnmCFKb9"
+}

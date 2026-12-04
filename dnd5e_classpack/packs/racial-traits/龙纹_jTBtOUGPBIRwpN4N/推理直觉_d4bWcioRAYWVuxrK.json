@@ -1,0 +1,124 @@
+{
+  "name": "推理直觉",
+  "type": "feat",
+  "system": {
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<div>当你进行智力（调查）或感知（洞悉）检定时，你能够掷一个d4，将结果加到你的属性检定结果中。</div>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "requirements": "",
+    "activities": {},
+    "identifier": "deductive-intuition",
+    "advancement": {},
+    "cover": null,
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd5e": {}
+  },
+  "img": "icons/magic/perception/orb-eye-scrying.webp",
+  "_id": "d4bWcioRAYWVuxrK",
+  "effects": [
+    {
+      "name": "推理直觉",
+      "img": "icons/magic/perception/orb-eye-scrying.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "6ba4b24817b76f05",
+      "_key": "!items.effects!d4bWcioRAYWVuxrK.6ba4b24817b76f05",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.deductive-intuition.label",
+            "value": "推理直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "81e43a61b54c8fac",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.deductive-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "27361d0d9561a8f0",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.deductive-intuition.activation",
+            "value": "(check => (check?.skill === \"inv\" && check.ability === \"int\") || (check?.skill === \"ins\" && check.ability === \"wis\"))(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "841b23c9598896fd",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.deductive-intuition.skill.inv",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "35865fd329cba7fd",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.deductive-intuition.skill.ins",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "3d31535dd3aa6f69",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "folder": "jTBtOUGPBIRwpN4N",
+  "sort": 28400000,
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.5",
+    "coreVersion": "14.368",
+    "createdTime": null,
+    "modifiedTime": 1757945155404,
+    "lastModifiedBy": "WqWGW8MuBm7BNHxt",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!d4bWcioRAYWVuxrK"
+}

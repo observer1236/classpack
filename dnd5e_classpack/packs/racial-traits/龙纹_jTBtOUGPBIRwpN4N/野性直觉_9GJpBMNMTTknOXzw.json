@@ -1,0 +1,124 @@
+{
+  "name": "野性直觉",
+  "type": "feat",
+  "system": {
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>当你进行感知（驯养动物）或智力（自然）检定时，你能掷一个d4，并把结果加到属性检定的结果上。</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "requirements": "",
+    "activities": {},
+    "identifier": "wild-intuition",
+    "advancement": {},
+    "cover": null,
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd5e": {}
+  },
+  "img": "icons/creatures/abilities/paw-print-tan.webp",
+  "_id": "9GJpBMNMTTknOXzw",
+  "effects": [
+    {
+      "name": "野性直觉",
+      "img": "icons/creatures/abilities/paw-print-tan.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "71d0e6de1d36abe7",
+      "_key": "!items.effects!9GJpBMNMTTknOXzw.71d0e6de1d36abe7",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.label",
+            "value": "野性直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "f44ab3d52cf76f45",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "380b18f38416657f",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.activation",
+            "value": "(check => (check?.skill === \"ani\" && check.ability === \"wis\") || (check?.skill === \"nat\" && check.ability === \"int\"))(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "c2e0d346944578eb",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.skill.ani",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "7438f3209cfd5245",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.wild-intuition.skill.nat",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "4301afdbd621017a",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "folder": "jTBtOUGPBIRwpN4N",
+  "sort": 14900000,
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.5",
+    "coreVersion": "14.368",
+    "createdTime": null,
+    "modifiedTime": 1757945155404,
+    "lastModifiedBy": "WqWGW8MuBm7BNHxt",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!9GJpBMNMTTknOXzw"
+}

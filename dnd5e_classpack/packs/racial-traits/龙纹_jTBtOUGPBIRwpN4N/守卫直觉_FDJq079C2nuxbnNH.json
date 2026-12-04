@@ -1,0 +1,124 @@
+{
+  "name": "守卫直觉",
+  "type": "feat",
+  "system": {
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>当你进行智力（调查）检定或使用盗贼工具进行属性检定时，你能掷一个d4，并把结果加到属性检定的结果上。</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "requirements": "",
+    "activities": {},
+    "identifier": "warders-intuition",
+    "advancement": {},
+    "cover": null,
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd5e": {}
+  },
+  "img": "icons/magic/perception/hand-eye-black.webp",
+  "_id": "FDJq079C2nuxbnNH",
+  "effects": [
+    {
+      "name": "守卫直觉",
+      "img": "icons/magic/perception/hand-eye-black.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "6571da970dc5c0aa",
+      "_key": "!items.effects!FDJq079C2nuxbnNH.6571da970dc5c0aa",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.warders-intuition.label",
+            "value": "守卫直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "fcece2047b736649",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.warders-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "4fee7f8c362d36c6",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.warders-intuition.activation",
+            "value": "(check => (check?.skill === \"inv\" && check.ability === \"int\") || check?.tool === \"thief\")(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "1da94153b31eac7a",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.warders-intuition.skill.inv",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "d755355e0997de62",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.warders-intuition.check.all",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "8f656d26390c750a",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "folder": "jTBtOUGPBIRwpN4N",
+  "sort": 17500000,
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.5",
+    "coreVersion": "14.368",
+    "createdTime": null,
+    "modifiedTime": 1757945155404,
+    "lastModifiedBy": "WqWGW8MuBm7BNHxt",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!FDJq079C2nuxbnNH"
+}

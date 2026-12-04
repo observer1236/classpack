@@ -1,0 +1,124 @@
+{
+  "name": "驭风者直觉",
+  "type": "feat",
+  "system": {
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>当你进行敏捷（体操）检定或任何使用领航工具的属性检定时，你能掷一个d4，并把结果加到属性检定的结果上。</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "requirements": "",
+    "activities": {},
+    "identifier": "windwrights-intuition",
+    "advancement": {},
+    "cover": null,
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd5e": {}
+  },
+  "img": "icons/tools/navigation/sextant-steel-blue.webp",
+  "_id": "YFigjiY6WZUDPBCH",
+  "effects": [
+    {
+      "name": "驭风者直觉",
+      "img": "icons/tools/navigation/sextant-steel-blue.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "7d4700cb9cb3d1d6",
+      "_key": "!items.effects!YFigjiY6WZUDPBCH.7d4700cb9cb3d1d6",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.label",
+            "value": "驭风者直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "91d1dc91b1659556",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "e4e718b7f91994df",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.activation",
+            "value": "(check => (check?.skill === \"acr\" && check.ability === \"dex\") || check?.tool === \"navg\")(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "8907c69cefe3659c",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.skill.acr",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "8ac5b110587abe15",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.windwrights-intuition.check.all",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "6a90023cdf2272ca",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "folder": "jTBtOUGPBIRwpN4N",
+  "sort": 26000000,
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.5",
+    "coreVersion": "14.368",
+    "createdTime": null,
+    "modifiedTime": 1757945155404,
+    "lastModifiedBy": "WqWGW8MuBm7BNHxt",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!YFigjiY6WZUDPBCH"
+}

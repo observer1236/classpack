@@ -1,0 +1,124 @@
+{
+  "name": "哨兵直觉",
+  "type": "feat",
+  "system": {
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>当你进行感知（洞悉）或感知（察觉）检定时，你能掷一个d4，并把结果加到属性检定的结果上。</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "revision": 1,
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "requirements": "",
+    "activities": {},
+    "identifier": "sentinels-intuition",
+    "advancement": {},
+    "cover": null,
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "properties": []
+  },
+  "flags": {
+    "dnd5e": {}
+  },
+  "img": "icons/magic/perception/eye-ringed-glow-angry-small-teal.webp",
+  "_id": "X7SECczP7XZAJchD",
+  "effects": [
+    {
+      "name": "哨兵直觉",
+      "img": "icons/magic/perception/eye-ringed-glow-angry-small-teal.webp",
+      "type": "base",
+      "transfer": true,
+      "disabled": false,
+      "_id": "668bae1a2107d123",
+      "_key": "!items.effects!X7SECczP7XZAJchD.668bae1a2107d123",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.optional.sentinels-intuition.label",
+            "value": "哨兵直觉",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "e55094ad8a106062",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.sentinels-intuition.count",
+            "value": "every",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "f4f9ea2114756276",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.sentinels-intuition.activation",
+            "value": "(check => (check?.skill === \"ins\" && check.ability === \"wis\") || (check?.skill === \"prc\" && check.ability === \"wis\"))(options?.messageData?.system)",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "d93ac38883df3b8c",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.sentinels-intuition.skill.ins",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "a4d83afbb7bc3f9f",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.optional.sentinels-intuition.skill.prc",
+            "value": "+1d4",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "dd4bdd64d8162d1a",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      }
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "folder": "jTBtOUGPBIRwpN4N",
+  "sort": 25500000,
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.5",
+    "coreVersion": "14.368",
+    "createdTime": null,
+    "modifiedTime": 1757945155404,
+    "lastModifiedBy": "WqWGW8MuBm7BNHxt",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!X7SECczP7XZAJchD"
+}
