@@ -38,21 +38,26 @@
       },
       "Iv8iVuKzpVvSodez": {
         "_id": "Iv8iVuKzpVvSodez",
-        "type": "ItemGrant",
+        "type": "ItemChoice",
         "configuration": {
-          "items": [
+          "choices": {
+            "3": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "spell",
+          "pool": [
             {
-              "optional": true,
               "uuid": "Compendium.dnd5e_classpack.spell.Item.Q6muyDarRcXMcuKv",
               "sort": 0
             },
             {
-              "optional": true,
               "uuid": "Compendium.dnd5e_classpack.spell.Item.9utDFSqFjS9QRpNw",
-              "sort": 0
+              "sort": 1
             }
           ],
-          "optional": false,
           "spell": {
             "uses": {
               "max": "",
@@ -65,9 +70,17 @@
             "method": "innate",
             "prepared": 0
           },
+          "restriction": {
+            "level": "0",
+            "list": [],
+            "school": []
+          },
           "sorting": "m"
         },
-        "value": {},
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
         "level": 3,
         "hint": "",
         "name": "巨人之力",

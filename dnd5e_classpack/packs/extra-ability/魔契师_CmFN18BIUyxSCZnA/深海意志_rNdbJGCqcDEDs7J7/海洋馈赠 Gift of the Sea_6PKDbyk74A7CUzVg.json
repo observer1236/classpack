@@ -1,0 +1,110 @@
+{
+  "folder": "rNdbJGCqcDEDs7J7",
+  "name": "海洋馈赠 Gift of the Sea",
+  "type": "feat",
+  "_id": "6PKDbyk74A7CUzVg",
+  "img": "icons/magic/water/bubbles-air-water-blue.webp",
+  "system": {
+    "activities": {},
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": ""
+    },
+    "advancement": {},
+    "description": {
+      "value": "<p>你获得40尺游泳速度，并可以在水下呼吸。</p>",
+      "chat": ""
+    },
+    "identifier": "gift-of-the-sea",
+    "source": {
+      "revision": 1,
+      "rules": "2014",
+      "custom": "TCE",
+      "book": "TCE"
+    },
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "items": [],
+      "repeatable": false,
+      "level": null
+    },
+    "properties": [],
+    "requirements": "深海意志等级 1",
+    "type": {
+      "value": "",
+      "subtype": ""
+    }
+  },
+  "effects": [
+    {
+      "name": "海洋馈赠",
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {},
+      "_id": "a64d8a8f26b308fa",
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "tint": "#ffffff",
+      "_stats": {},
+      "img": "icons/magic/water/bubbles-air-water-blue.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.speeds.swim",
+            "value": 40,
+            "priority": 20,
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "eec1b814080dad84",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Item.6PKDbyk74A7CUzVg",
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!6PKDbyk74A7CUzVg.a64d8a8f26b308fa"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796397923379,
+    "modifiedTime": 1796398833880,
+    "lastModifiedBy": "dvg25zW2MvzsvMOU",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!6PKDbyk74A7CUzVg"
+}
