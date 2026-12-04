@@ -1,4 +1,5 @@
 import {catalog} from "./catalog.mjs";
+import {migrateCompendiumReferences, placementOperations} from "./compendium-placement.mjs";
 import {registerClassFeatureMigrationSetting, classFeatureMigrationPending} from "./class-features.mjs";
 import {registerMercyActivities, mercyMigrationPending} from "./way-of-mercy.mjs";
 import {registerPsiWarriorMigrationSetting, psiWarriorMigrationPending} from "./psi-warrior.mjs";
@@ -7,12 +8,18 @@ import {equal, fieldState, renameReferences, provenance, evaluateTargets} from "
 const MODULE_ID = "dnd5e_classpack";
 const VERSION = "migrationVersion";
 const LEGACY = "newIconToSpellMigrated";
+const STARTUP_VERSION = "startupMigrationVersion";
 const ROOTS = ["actors", "items", "journal", "macros", "tables", "scenes", "playlists", "folders"];
 export const registry = Object.freeze([
   {version: 1, id: "new-icon-to-spell"},
-  {version: 2, id: "fvtt14-dnd6-reviewed-fields"}
+  {version: 2, id: "fvtt14-dnd6-reviewed-fields"},
+  {version: 3, id: "compendium-feature-placement"}
 ]);
-const bySource = new Map(catalog.entries.map(e=>[e.source,e]));
+const bySource = new Map(catalog.entries.map(entry => [entry.source, entry]));
+for (const entry of catalog.entries) {
+  const current = migrateCompendiumReferences(entry.source);
+  if (!bySource.has(current)) bySource.set(current, entry);
+}
 let running = false;
 
 export function registerMigrationSettings() {
@@ -20,6 +27,7 @@ export function registerMigrationSettings() {
   registerMercyActivities();
   registerClassFeatureMigrationSetting();
   game.settings.register(MODULE_ID, LEGACY, {name: "new-icon → spell 迁移标记", scope: "world", config: false, type: Boolean, default: false});
+  game.settings.register(MODULE_ID, STARTUP_VERSION, {scope: "world", config: false, type: Number, default: 0});
   game.settings.register(MODULE_ID, VERSION, {name: "ClassPack 世界迁移版本", scope: "world", config: false, type: Number, default: 0});
 }
 function currentVersion() {
@@ -27,15 +35,24 @@ function currentVersion() {
   if (!Number.isInteger(value) || value < 0 || value > registry.at(-1).version) throw new Error("无法识别世界迁移版本，请保留原设置并检查模块版本。");
   return value;
 }
+function supportsWorldMigrations() {
+  return Number(game.release?.generation) === 14 && game.system?.id === "dnd5e" && /^6\.[01]\./.test(game.system.version);
+}
 function requireEnvironment() {
   if (!game.user?.isGM) throw new Error("只有 GM 可以检查或迁移世界。");
-  if (Number(game.release?.generation) !== 14 || game.system?.id !== "dnd5e" || !/^6\.[01]\./.test(game.system.version)) {
-    throw new Error("世界迁移需要 FVTT 14 和 dnd5e 6.0.x 或 6.1.x。");
-  }
+  if (!supportsWorldMigrations()) throw new Error("世界迁移需要 FVTT 14 和 dnd5e 6.0.x 或 6.1.x。");
+}
+function isActiveGM() {
+  if (!game.user?.isGM || !game.users) return false;
+  const activeGM = game.users.activeGM ?? [...game.users].filter(user => user.isGM && user.active)
+    .sort((a, b) => a.id.localeCompare(b.id))[0];
+  return activeGM?.id === game.user.id;
 }
 function requireWriter() {
-  const activeGM = game.users.activeGM ?? [...game.users].filter(u=>u.isGM && u.active).sort((a,b)=>a.id.localeCompare(b.id))[0];
-  if (activeGM?.id !== game.user.id) throw new Error("请由当前 active GM 执行，避免多个 GM 同时迁移。");
+  if (!isActiveGM()) throw new Error("请由当前 active GM 执行，避免多个 GM 同时迁移。");
+}
+function startupVersion() {
+  return game.settings.get(MODULE_ID, STARTUP_VERSION) ?? 0;
 }
 function documents() {
   const result = [], seen = new Set();
@@ -119,27 +136,32 @@ async function writeOperation(operation, report) {
 function reportBase(mode) {
   return {mode,createdAt:new Date().toISOString(),world:game.world.id,core:game.version,system:game.system.version,
     module:game.modules.get(MODULE_ID)?.version,versionBefore:currentVersion(),versionAfter:currentVersion(),
-    legacyMarkerBefore:game.settings.get(MODULE_ID,LEGACY),registry,writes:[],writeAttempts:[],errors:[],reviews:[],deferred:catalog.deferred};
+    legacyMarkerBefore:game.settings.get(MODULE_ID,LEGACY),startupVersion:startupVersion(),
+    registry,writes:[],writeAttempts:[],errors:[],reviews:[],deferred:catalog.deferred};
 }
 export async function checkWorldMigrations() {
   requireEnvironment();
   const report = reportBase("check"), docs = documents();
   const legacy = legacyOperations(docs), semantic = semanticGroups(docs);
   report.documentsScanned = docs.length;
-  report.pending = registry.filter(m=>m.version>report.versionBefore);
+  const placementPending = report.versionBefore < 3 && report.startupVersion < 3;
+  report.pending = registry.filter(m => m.version > report.versionBefore && (m.version !== 3 || placementPending));
   report.psiWarrior = {pending: psiWarriorMigrationPending()};
   report.wayOfMercy = {pending: mercyMigrationPending()};
   report.classFeatures = {pending: classFeatureMigrationPending()};
   report.legacy = {pending:!report.legacyMarkerBefore,operations:legacy.map(publicOperation)};
   report.semantic = {confirmed:semantic.confirmed,unchanged:semantic.unchanged,groups:semantic.groups.map(g=>({...g,operations:g.operations.map(publicOperation)}))};
   report.reviews = semantic.reviews;
+  const placement = placementOperations(docs);
+  report.placement = {pending: placementPending, operations: placementPending ? placement.operations.map(publicOperation) : [],
+    previouslyGranted: placement.previouslyGranted};
   report.worldDocumentsWritten = 0;
   return report;
 }
-export async function runWorldMigrations() {
+async function applyWorldMigrations(mode) {
   requireEnvironment(); requireWriter();
   if (running) throw new Error("迁移已在当前客户端运行。");
-  const report = reportBase("migrate");
+  const report = reportBase(mode);
   running = true;
   try {
     if (report.versionBefore < 1 || !report.legacyMarkerBefore) {
@@ -164,8 +186,44 @@ export async function runWorldMigrations() {
         requireWriter(); await game.settings.set(MODULE_ID,VERSION,2); report.versionAfter = 2;
       }
     }
+    if (report.versionBefore < 3 && !report.errors.length) {
+      if (report.startupVersion < 3) {
+        const placement = placementOperations(documents());
+        report.placement = {operations: placement.operations.length, previouslyGranted: placement.previouslyGranted};
+        for (const operation of placement.operations) {
+          try {await writeOperation(operation,report);}
+          catch (e) {report.errors.push({uuid:operation.document.uuid,message:e.message});}
+        }
+      }
+      if (report.versionAfter >= 2 && !report.errors.length) {
+        requireWriter(); await game.settings.set(MODULE_ID,VERSION,3); report.versionAfter = 3;
+      }
+    }
+    if (mode === "startup" && !report.errors.length) {
+      // A successful startup pass may still have custom fields awaiting manual review.
+      requireWriter();
+      await game.settings.set(MODULE_ID, STARTUP_VERSION, registry.at(-1).version);
+    }
   } catch (e) {report.errors.push({message:e.message});}
   finally {running = false; report.worldDocumentsWritten = report.writes.length; report.complete = report.versionAfter === registry.at(-1).version;}
   return report;
 }
+export function runWorldMigrations() {
+  return applyWorldMigrations("migrate");
+}
+
+export async function migrateWorldOnReady() {
+  if (running || !supportsWorldMigrations() || !isActiveGM()) return;
+  try {
+    const latest = registry.at(-1).version;
+    const version = currentVersion();
+    if (startupVersion() >= latest || (version === latest && game.settings.get(MODULE_ID, LEGACY))) return;
+    const report = await applyWorldMigrations("startup");
+    if (report.errors.length) console.error(`${MODULE_ID} | 世界迁移失败`, report.errors);
+    return report;
+  } catch (error) {
+    console.error(`${MODULE_ID} | 世界迁移失败`, error);
+  }
+}
+
 export const worldMigrations = Object.freeze({check:checkWorldMigrations,run:runWorldMigrations,registry});

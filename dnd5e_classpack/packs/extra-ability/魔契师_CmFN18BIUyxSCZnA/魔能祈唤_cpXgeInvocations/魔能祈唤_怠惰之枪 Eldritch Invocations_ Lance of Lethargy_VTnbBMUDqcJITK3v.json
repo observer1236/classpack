@@ -1,0 +1,83 @@
+{
+  "_id": "VTnbBMUDqcJITK3v",
+  "name": "魔能祈唤: 怠惰之枪 Eldritch Invocations: Lance of Lethargy",
+  "type": "feat",
+  "img": "icons/magic/water/bubbles-air-water-light.webp",
+  "system": {
+    "description": {
+      "value": "<p>每个你的回合一次，当你用<u><em>@UUID[Compendium.dnd5e_classpack.spell.Item.DREvt1bRjuglegTh]{魔能爆}eldritch blast</em></u>击中一个生物时，你可以使目标的速度降低10尺，持续直至你的下个回合结束。</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "XGE",
+      "revision": 1,
+      "rules": "2014",
+      "book": "XGE"
+    },
+    "cover": null,
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": "eldritchInvocation"
+    },
+    "requirements": "习得戏法魔能爆eldritch blast",
+    "activities": {},
+    "identifier": "lance-of-lethargy",
+    "advancement": {},
+    "crewed": false,
+    "enchant": {},
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "spell:eldritch-blast"
+      ]
+    },
+    "properties": [
+      "mgc"
+    ]
+  },
+  "effects": [],
+  "folder": "cpXgeInvocations",
+  "sort": 3100000,
+  "flags": {
+    "dnd5e": {},
+    "midi-qol": {
+      "rollAttackPerTarget": "default",
+      "removeAttackDamageButtons": "default",
+      "itemCondition": "",
+      "reactionCondition": "",
+      "otherCondition": "",
+      "effectCondition": ""
+    },
+    "midiProperties": {
+      "autoFailFriendly": false,
+      "autoSaveFriendly": false,
+      "magicdam": false,
+      "magiceffect": false,
+      "noConcentrationCheck": false,
+      "toggleEffect": false,
+      "ignoreTotalCover": false
+    },
+    "chris-premades": {}
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.368",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.5",
+    "createdTime": null,
+    "modifiedTime": 1757263932110,
+    "lastModifiedBy": "WqWGW8MuBm7BNHxt",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!VTnbBMUDqcJITK3v"
+}

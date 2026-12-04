@@ -19,30 +19,34 @@ export function updateField(path, state) {
   const parts = path.split("."), key = parts.pop();
   return {[parts.length ? `${parts.join(".")}.-=${key}` : `-=${key}`]: null};
 }
-export function renameReferences(value, prefix = "", updates = {}) {
+export function renameReferences(value) {
+  return referenceUpdates(value, text => text.split(OLD).join(NEW));
+}
+export function referenceUpdates(value, rewrite, prefix = "", updates = {}) {
   if (typeof value === "string") {
-    if (value.includes(OLD)) updates[prefix] = value.split(OLD).join(NEW);
+    const migrated = rewrite(value);
+    if (migrated !== value) updates[prefix] = migrated;
   } else if (Array.isArray(value)) {
     // Arrays are compared and patched as a field, never via numeric dot paths.
-    const migrated = value.map(v => replaceTree(v));
+    const migrated = value.map(v => replaceTree(v, rewrite));
     if (!equal(value, migrated)) updates[prefix] = migrated;
   } else if (value && typeof value === "object") {
     if (prefix && Object.keys(value).some(k=>k.includes(".") || k.startsWith("-="))) {
-      const migrated = replaceTree(value);
+      const migrated = replaceTree(value, rewrite);
       if (!equal(value,migrated)) updates[prefix] = migrated;
       return updates;
     }
     for (const [key, entry] of Object.entries(value)) {
       if (key.includes(".") || key.startsWith("-=")) continue;
-      renameReferences(entry, prefix ? `${prefix}.${key}` : key, updates);
+      referenceUpdates(entry, rewrite, prefix ? `${prefix}.${key}` : key, updates);
     }
   }
   return updates;
 }
-function replaceTree(v) {
-  if (typeof v === "string") return v.split(OLD).join(NEW);
-  if (Array.isArray(v)) return v.map(replaceTree);
-  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k,v])=>[k,replaceTree(v)]));
+function replaceTree(v, rewrite) {
+  if (typeof v === "string") return rewrite(v);
+  if (Array.isArray(v)) return v.map(value => replaceTree(value, rewrite));
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k,v])=>[k,replaceTree(v, rewrite)]));
   return v;
 }
 export function provenance(data, kind = "Item") {
