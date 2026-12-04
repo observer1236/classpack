@@ -3,7 +3,88 @@
   "name": "银光锐语 Silvery Barbs",
   "type": "spell",
   "img": "icons/magic/control/modfiy-luck-fortune-gray.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "sbAdvantage00001",
+      "name": "银光锐语：优势",
+      "img": "icons/magic/control/modfiy-luck-fortune-gray.webp",
+      "type": "base",
+      "origin": null,
+      "disabled": false,
+      "duration": {
+        "value": 60,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.advantage.attack.all",
+            "value": "1",
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.advantage.ability.check.all",
+            "value": "1",
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "flags.midi-qol.advantage.ability.save.all",
+            "value": "1",
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.spell.Item.SRXFuIkZsIJecpSi"
+        },
+        "magical": true,
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "cat": {
+          "identifier": "silvery-barbs-advantage",
+          "macros": {
+            "tool": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "silvery-barbs-advantage",
+                "rules": "2014"
+              }
+            ]
+          }
+        },
+        "dae": {
+          "specialDuration": [
+            "1Attack",
+            "1Check",
+            "1Save"
+          ]
+        }
+      },
+      "_key": "!items.effects!SRXFuIkZsIJecpSi.sbAdvantage00001"
+    }
+  ],
   "folder": "Bzd5FontA1rTmZ9x",
   "sort": 600000,
   "flags": {
@@ -28,7 +109,59 @@
       "removeAttackDamageButtons": "default",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "silvery-barbs",
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "silvery-barbs",
+            "rules": "2014"
+          }
+        ],
+        "check": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "silvery-barbs",
+            "rules": "2014"
+          }
+        ],
+        "skill": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "silvery-barbs",
+            "rules": "2014"
+          }
+        ],
+        "save": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "silvery-barbs",
+            "rules": "2014"
+          }
+        ],
+        "tool": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "silvery-barbs",
+            "rules": "2014"
+          }
+        ],
+        "called": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "silvery-barbs",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "version": "6.1.1",
+        "rules": "2014"
+      }
+    }
   },
   "system": {
     "description": {
@@ -127,7 +260,8 @@
             "stationary": false
           },
           "affects": {
-            "choice": false
+            "choice": false,
+            "type": "self"
           },
           "override": false
         },

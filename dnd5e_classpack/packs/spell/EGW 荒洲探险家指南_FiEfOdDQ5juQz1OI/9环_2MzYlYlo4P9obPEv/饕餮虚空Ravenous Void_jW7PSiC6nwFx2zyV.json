@@ -29,10 +29,68 @@
       "toggleEffect": false,
       "ignoreTotalCover": false
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "ravenous-void",
+      "automation": {
+        "source": "classpack-automation",
+        "version": "6.1.1",
+        "rules": "2014"
+      }
+    }
   },
   "img": "icons/magic/air/wind-vortex-swirl-purple.webp",
-  "effects": [],
+  "effects": [
+    {
+      "_id": "rvRestraint00001",
+      "name": "饕餮虚空：束缚",
+      "img": "icons/magic/air/wind-vortex-swirl-purple.webp",
+      "type": "base",
+      "origin": null,
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.OverTime",
+            "value": "turn=start, label=挣脱饕餮虚空, rollType=check, saveAbility=str, saveDC=@attributes.spell.dc, saveCount=1-, actionSave=dialog",
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": "origin"
+          }
+        ],
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.spell.Item.jW7PSiC6nwFx2zyV"
+        },
+        "magical": true,
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [
+        "restrained"
+      ],
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "stackable": "noneName",
+          "applicationMode": "dnd5e"
+        }
+      },
+      "_key": "!items.effects!jW7PSiC6nwFx2zyV.rvRestraint00001"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p>你以施法距离内你可见的一点为源点创造一个半径20尺的毁灭性球形力场。在法术持续时间内，球形力场与其100尺范围内的空间视为&amp;Reference[rule=difficultterrain]{困难地形}，且完全处于力场内的未被着装与携带的非魔法物件会被摧毁。</p><p>当力场出现时或者在你的每回合开始时，力场的100尺范围内未被着装的物件将被直直拉向力场的中心，并在距离力场中心最近的未占据空间停止。</p><p>当一个生物在力场的100尺范围内开始其回合时，其必须进行一个力量豁免，若失败则将被直直拉向力场的中心，并在距离力场中心最近的未占据空间停止。一个在当前回合内第一次进入力场的生物或在力场内开始其回合的生物会受到5d10点力场伤害并且被&amp;Reference[condition=restrained apply=false]{束缚}，直到其离开力场范围。若力场位于空中，那么被束缚的生物将会在力场中悬浮。一个生物能以其动作进行一个对抗你的法术豁免DC的力量检定，若成功则能解除其自己或者另一个在其触及范围内的力场内的生物的束缚状态。若一个生物的HP被该法术降低至0，他与他身上携带的所有非魔法物件都会被湮灭。</p>",
@@ -99,7 +157,7 @@
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
-        "type": "save",
+        "type": "utility",
         "activation": {
           "type": "action",
           "value": null,
@@ -145,42 +203,6 @@
           "max": "",
           "recovery": []
         },
-        "damage": {
-          "onSave": "half",
-          "parts": [
-            {
-              "number": 5,
-              "denomination": 10,
-              "bonus": "",
-              "types": [
-                "force"
-              ],
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "scaling": {
-                "mode": "",
-                "number": null,
-                "formula": ""
-              },
-              "modifiers": []
-            }
-          ],
-          "critical": {
-            "allow": false
-          }
-        },
-        "save": {
-          "ability": [
-            "str"
-          ],
-          "dc": {
-            "calculation": "spellcasting",
-            "formula": ""
-          },
-          "visible": true
-        },
         "sort": 0,
         "useConditionText": "",
         "useConditionReason": "",
@@ -202,9 +224,9 @@
           "triggeredActivityConditionText": "",
           "triggeredActivityTargets": "targets",
           "triggeredActivityRollAs": "self",
-          "confirmTargets": "default",
+          "confirmTargets": "never",
           "autoTargetType": "any",
-          "autoTargetAction": "default",
+          "autoTargetAction": "none",
           "automationOnly": false,
           "otherActivityCompatible": true,
           "identifier": "",
@@ -237,7 +259,36 @@
         "otherActivityId": "",
         "img": null,
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "placed": {
+              "region": {
+                "macros": [
+                  {
+                    "source": "dnd5e_classpack",
+                    "identifier": "ravenous-void-region",
+                    "rules": "2014"
+                  }
+                ],
+                "effects": [],
+                "activities": [
+                  {
+                    "id": "rvDamage20260001",
+                    "triggers": [
+                      "enter",
+                      "passedThrough",
+                      "turnStart"
+                    ],
+                    "disposition": "all",
+                    "excludeCaster": false,
+                    "oncePerTurn": true,
+                    "dependentEffects": false
+                  }
+                ]
+              }
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -267,7 +318,325 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": "放置饕餮虚空"
+      },
+      "rvSave2026Base01": {
+        "_id": "rvSave2026Base01",
+        "type": "save",
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "prompt": false,
+          "template": {
+            "type": ""
+          },
+          "affects": {
+            "type": ""
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "sort": 100000,
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "confirmTargets": "never",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": true,
+          "otherActivityCompatible": false,
+          "identifier": "",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "otherActivityAsParentType": true,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": "",
+          "rollAs": "target"
+        },
+        "otherActivityId": "",
+        "img": null,
+        "behaviors": [],
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "friendlySave": "default",
+        "name": "牵引豁免"
+      },
+      "rvDamage20260001": {
+        "_id": "rvDamage20260001",
+        "type": "damage",
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "effects": [
+          {
+            "_id": "rvRestraint00001",
+            "uuid": null,
+            "level": {}
+          }
+        ],
+        "range": {
+          "units": "self",
+          "override": true
+        },
+        "target": {
+          "override": true,
+          "prompt": false,
+          "template": {
+            "type": ""
+          },
+          "affects": {
+            "type": ""
+          }
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 5,
+              "denomination": 10,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "sort": 200000,
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "((token) =>\n  !!token?.actor &&\n  token.parent.regions.some(region =>\n    region.flags.cat?.activities?.some(entry => entry.uuid === activity.uuid) && token.testInsideRegion(region)\n  ) &&\n  !token.actor.effects.some(effect =>\n    effect.statuses.has(\"restrained\") &&\n    (effect.system?.origin?.activity ?? effect.flags.dae?.activity ?? effect.flags.cat?.activityUuid) === activity.uuid\n  )\n)(targetUuid ? fromUuidSync(targetUuid, { strict: false }) : undefined)",
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "confirmTargets": "never",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": true,
+          "otherActivityCompatible": false,
+          "identifier": "",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "otherActivityAsParentType": true,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": "",
+          "rollAs": "target"
+        },
+        "otherActivityId": "",
+        "img": null,
+        "behaviors": [],
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "friendlySave": "default",
+        "name": "饕餮虚空：5d10 力场伤害"
       }
     },
     "identifier": "ravenous-void",
