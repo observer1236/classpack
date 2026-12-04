@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -113,7 +113,19 @@
         "sort": 0,
         "img": null,
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "macros": {
+              "called": [
+                {
+                  "source": "dnd5e_classpack",
+                  "identifier": "deflecting-shroud",
+                  "rules": "2014"
+                }
+              ]
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -213,7 +225,15 @@
   "folder": "ZwjeHULFPeYGXJgZ",
   "sort": 10600000,
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "deflecting-shroud",
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

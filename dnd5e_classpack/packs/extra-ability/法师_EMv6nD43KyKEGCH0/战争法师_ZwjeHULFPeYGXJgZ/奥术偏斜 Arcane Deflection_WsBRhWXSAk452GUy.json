@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -54,7 +54,7 @@
         },
         "effects": [
           {
-            "_id": "EytF6xOIMMBfP5wv",
+            "_id": "ArcaneCantripAE1",
             "uuid": null,
             "level": {},
             "_stats": {
@@ -109,9 +109,28 @@
         "sort": 0,
         "name": "",
         "img": "",
-        "useConditionText": "reaction === 'isHit'",
+        "useConditionText": "false",
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "macros": {
+              "roll": [
+                {
+                  "source": "dnd5e_classpack",
+                  "identifier": "arcane-deflection",
+                  "rules": "2014"
+                }
+              ],
+              "save": [
+                {
+                  "source": "dnd5e_classpack",
+                  "identifier": "arcane-deflection",
+                  "rules": "2014"
+                }
+              ]
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -242,7 +261,7 @@
         "conditions": "{}",
         "magical": true
       },
-      "disabled": false,
+      "disabled": true,
       "duration": {
         "value": null,
         "units": "seconds",
@@ -332,7 +351,7 @@
         "conditions": "{}",
         "magical": true
       },
-      "disabled": false,
+      "disabled": true,
       "duration": {
         "value": null,
         "units": "seconds",
@@ -376,6 +395,84 @@
       "showIcon": 1,
       "folder": null,
       "_key": "!items.effects!WsBRhWXSAk452GUy.a71ymVW9ujVvAQhg"
+    },
+    {
+      "name": "奥术偏斜：只能施展戏法",
+      "img": "icons/magic/defensive/shield-hex-purple.webp",
+      "origin": null,
+      "_id": "ArcaneCantripAE1",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.fail.spell.all",
+            "value": "activity.item.system.level > 0",
+            "priority": 20,
+            "type": "override",
+            "phase": "initial",
+            "_id": "GtGHuPgfi4N9P0qW",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "rider": {
+          "statuses": []
+        },
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.extra-ability.Item.WsBRhWXSAk452GUy",
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": true
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "targetEnd",
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "disableIncapacitated": false,
+          "stackable": "noneName",
+          "showIcon": false,
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "specialDuration": [],
+          "applicationMode": "dnd5e"
+        },
+        "dnd5e": {
+          "riders": {}
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.368",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.5",
+        "createdTime": 1757311264113,
+        "modifiedTime": 1757422309609,
+        "lastModifiedBy": "WqWGW8MuBm7BNHxt",
+        "exportSource": null
+      },
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!WsBRhWXSAk452GUy.ArcaneCantripAE1"
     }
   ],
   "folder": "ZwjeHULFPeYGXJgZ",
@@ -398,6 +495,14 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "identifier": "arcane-deflection",
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
     }
   },
   "_stats": {

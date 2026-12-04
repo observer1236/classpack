@@ -23,7 +23,13 @@
       "recovery": [
         {
           "period": "lr",
-          "type": "recoverAll"
+          "type": "formula",
+          "formula": "@item.uses.spent - @item.uses.max + 1"
+        },
+        {
+          "period": "sr",
+          "type": "formula",
+          "formula": "max(0, @item.uses.spent - @item.uses.max + 1)"
         }
       ]
     },
@@ -48,13 +54,22 @@
                 "mode": "",
                 "formula": ""
               }
+            },
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
             }
           ],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -85,8 +100,8 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
-            "type": "",
+            "count": "1",
+            "type": "creatureOrObject",
             "choice": false,
             "special": ""
           },
@@ -95,8 +110,13 @@
         },
         "uses": {
           "spent": 0,
-          "max": "",
-          "recovery": []
+          "max": "1",
+          "recovery": [
+            {
+              "period": "turn",
+              "type": "recoverAll"
+            }
+          ]
         },
         "damage": {
           "critical": {
@@ -227,7 +247,31 @@
   "folder": "ZwjeHULFPeYGXJgZ",
   "sort": 21900000,
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "power-surge",
+      "automation": {
+        "source": "classpack-automation",
+        "version": "1.0.0",
+        "rules": "2014"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "power-surge",
+            "rules": "2014"
+          }
+        ],
+        "called": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "power-surge",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

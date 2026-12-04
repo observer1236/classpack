@@ -1,8 +1,6 @@
 async function placeRavenousVoid({ document: inner }) {
   const cast = cat.utils.regionUtils.getActivity(inner);
-  const save = cast?.item?.system.activities.find(
-    activity => activity.type === "save" && activity.name === "牵引豁免"
-  );
+  const save = cast?.item?.system.activities.find(activity => activity.type === "save");
   if (!inner || !save) return ui.notifications.warn("找不到内圈或「牵引豁免」活动。");
 
   const scene = inner.parent;

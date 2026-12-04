@@ -20,7 +20,7 @@ export function registerSilveryBarbs() {
           (tokenUtils.isWithinDistance(token, rolledToken, 60) && tokenUtils.canSee(token, rolledToken)));
       if (!caster) return false;
 
-      const activity = spell.system.activities.get("dnd5eactivity000");
+      const activity = spell.system.activities.find(activity => activity.type === "utility");
       const template = spell.effects.find(effect => effect.flags.cat?.identifier === advantageId);
       if (!activity || !template || !await succeeded()) return false;
 

@@ -9,7 +9,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p>       第6级起，一个身处你周边30尺范围内你能看见的生物对你发动攻击检定时，你可以用你的反应来偏转本次攻击，前提是必须有另一生物在本次攻击的攻击范围内。攻击者必须进行一次对抗你法师法术豁免DC的[[/save activity=dnd5eactivity000]]{感知豁免}。豁免失败则攻击者必须转而攻击距离他最近的生物(不包括你或他自身)。如果有多个目标离他的距离相等且都为最近,则攻击者可以从中自选一个攻击对象。如果攻击者豁免成功，则你将无法对这个生物在使用该特性，直至你完成一次长休。</p>\n<p>       你必须在攻击确认命中与否前使用该特性。而免疫&amp;Reference[condition=charmed apply=false]{魅惑}的生物也同样免疫该特性。</p>",
+      "value": "<p>       第6级起，一个身处你周边30尺范围内你能看见的生物对你发动攻击检定时，你可以用你的反应来偏转本次攻击，前提是必须有另一生物在本次攻击的攻击范围内。攻击者必须进行一次对抗你法师法术豁免DC的[[/save activity=dnd5eactivity000]]{感知豁免}。豁免失败则攻击者必须转而攻击距离他最近的生物(不包括你或他自身)。如果有多个目标离他的距离相等且都为最近,则攻击者可以从中自选一个攻击对象。如果攻击者豁免成功，则你将无法对这个生物在使用该特性，直至你完成一次长休。</p><p>       你必须在攻击确认命中与否前使用该特性。而免疫&amp;Reference[condition=charmed apply=false]{魅惑}的生物也同样免疫该特性。</p>",
       "chat": ""
     },
     "source": {
@@ -18,7 +18,7 @@
       "rules": "2014"
     },
     "uses": {
-      "max": "1",
+      "max": "",
       "spent": 0,
       "recovery": []
     },
@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -54,9 +54,10 @@
         },
         "effects": [],
         "range": {
-          "units": "spec",
+          "value": "30",
+          "units": "ft",
           "special": "",
-          "override": false
+          "override": true
         },
         "target": {
           "template": {
@@ -95,7 +96,7 @@
             "wis"
           ],
           "dc": {
-            "calculation": "spellcasting",
+            "calculation": "int",
             "formula": ""
           },
           "visible": true
@@ -104,14 +105,26 @@
         "name": "",
         "img": "",
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "macros": {
+              "roll": [
+                {
+                  "source": "dnd5e_classpack",
+                  "identifier": "instinctive-charm",
+                  "rules": "2014"
+                }
+              ]
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "false",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -144,7 +157,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "instinctive-charm-save",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -188,151 +201,6 @@
         },
         "otherActivityAsParentType": true,
         "friendlySave": "default"
-      },
-      "3NeVLZdhjX3v1fPC": {
-        "type": "utility",
-        "_id": "3NeVLZdhjX3v1fPC",
-        "sort": 0,
-        "activation": {
-          "type": "reaction",
-          "value": null,
-          "override": false,
-          "condition": ""
-        },
-        "consumption": {
-          "scaling": {
-            "allowed": false
-          },
-          "spellSlot": true,
-          "targets": []
-        },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
-        },
-        "duration": {
-          "units": "inst",
-          "concentration": false,
-          "override": false,
-          "expiry": null
-        },
-        "effects": [],
-        "range": {
-          "override": false,
-          "units": "self",
-          "special": ""
-        },
-        "target": {
-          "template": {
-            "contiguous": false,
-            "units": "ft",
-            "type": "",
-            "stationary": false
-          },
-          "affects": {
-            "choice": false,
-            "type": ""
-          },
-          "override": false,
-          "prompt": true
-        },
-        "uses": {
-          "spent": 0,
-          "recovery": [],
-          "max": ""
-        },
-        "roll": {
-          "prompt": false,
-          "visible": false,
-          "name": "",
-          "formula": ""
-        },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "macroData": {
-          "name": "",
-          "command": ""
-        },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
-        },
-        "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "otherActivityAsParentType": true,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
-        },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": "",
-          "rollAs": "target"
-        },
-        "otherActivityId": "豁免",
-        "name": "",
-        "img": "",
-        "behaviors": [],
-        "flags": {},
-        "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
-        },
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
-        },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
-        },
-        "otherActivityAsParentType": true
       }
     },
     "identifier": "instinctive-charm",
@@ -349,7 +217,58 @@
       "mgc"
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "直觉魅惑 Instinctive Charm",
+      "img": "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+      "origin": null,
+      "type": "base",
+      "_id": "instinctCharmAE1",
+      "system": {
+        "changes": [
+          {
+            "key": "flags.midi-qol.onUseMacroName",
+            "value": "ItemMacro,isAttacked",
+            "priority": 20,
+            "type": "custom",
+            "phase": "initial",
+            "_id": "instinctCharmMU1",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "rider": {
+          "statuses": []
+        },
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.as3ge4MyQw6ppNFD",
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "start": null,
+      "showIcon": 0,
+      "folder": null,
+      "_key": "!items.effects!as3ge4MyQw6ppNFD.instinctCharmAE1"
+    }
+  ],
   "folder": "4qvc9lYZiSVo9fFD",
   "sort": 27900000,
   "flags": {
@@ -379,6 +298,32 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "identifier": "instinctive-charm",
+      "macros": {
+        "rest": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "instinctive-charm",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    },
+    "dae": {
+      "macro": {
+        "name": "直觉魅惑 Instinctive Charm",
+        "img": "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+        "type": "script",
+        "scope": "global",
+        "command": "if (args[0].macroPass !== \"isAttacked\") return;\n\nconst activity = macroItem.system.activities.find(activity => activity.identifier === \"instinctive-charm-save\");\nif (!activity) return;\n\nconst catBinding = activity.flags.cat?.macros?.roll?.find(binding =>\n  binding.source === \"dnd5e_classpack\" && binding.identifier === \"instinctive-charm\" && binding.rules === \"2014\"\n);\nif (catBinding && game.modules.get(\"cat\")?.active && globalThis.cat?.lib.constants.macros.getFnMacros(\n  catBinding.source, catBinding.rules, catBinding.identifier, \"roll\", \"targetAttackRoll\"\n)) return;\n\nconst defender = tokenDocument;\n\nconst MODULE_ID = \"dnd5e_classpack\";\nconst IMMUNITY_FLAG = \"instinctiveCharmImmunity\";\nconst DISTANCE_OPTIONS = { wallsBlock: false, includeCover: false };\n\nconst attacker = workflow.tokenDocument;\nconst actor = defender?.actor;\nif (MidiQOL.configSettings().autoCheckSaves === \"none\") return;\nif (workflow.aborted || !attacker?.actor || !actor || attacker === defender || !workflow.targets.has(defender)) return;\nif (attacker.actor.system.traits?.ci?.value.has(\"charmed\")) return;\nconst immunityKey = `${IMMUNITY_FLAG}.${attacker.actor.uuid.replaceAll(\".\", \"%2E\")}`;\nif (actor.getFlag(MODULE_ID, immunityKey)) return;\nif (actor.effects.some(effect => effect.getFlag(MODULE_ID, IMMUNITY_FLAG) === attacker.actor.uuid)) return;\n\nif (MidiQOL.hasUsedReaction(actor) || MidiQOL.checkIncapacitated(actor, false)) return;\nconst range = game.dnd5e.utils.convertLength(30, \"ft\", { to: defender.parent.grid.units, legacy: false }).value;\nif (!MidiQOL.checkDistance(defender, attacker, range, DISTANCE_OPTIONS)) return;\nif (!MidiQOL.canSee(defender, attacker, { forceVision: true })) return;\n\nconst distanceDigits = game.settings.get(\"dnd5e\", \"metricLengthUnits\") ? 1 : 0;\nlet nearestDistance = Infinity;\nlet nearest = [];\n\nfor (const target of attacker.parent.tokens) {\n  if (target === attacker || target === defender || ![\"character\", \"npc\"].includes(target.actor?.type)) continue;\n  if (MidiQOL.checkDefeated(target.actor)) continue;\n\n  const range = MidiQOL.checkActivityRange(workflow.activity, attacker, [target], false);\n  if (range.result === \"fail\") continue;\n\n  const distance = MidiQOL.getDistance(attacker, target, DISTANCE_OPTIONS);\n  if (!Number.isFinite(distance) || distance < 0 || distance > nearestDistance + 1e-6) continue;\n  if (range.result === \"dis\" && Number(distance.toFixed(distanceDigits)) > (range.longRange || range.range)) continue;\n  if (distance < nearestDistance - 1e-6) {\n    nearestDistance = distance;\n    nearest = [];\n  }\n  nearest.push(target);\n}\nif (!nearest.length) return;\n\nconst { dialogUtils, firstOwner } = dnd5eClasspack;\nconst userId = firstOwner(actor, true);\nconst item = activity.item;\nconst confirmed = await dialogUtils.confirm(item.name, \"使用反应，尝试偏转这次攻击？\", { userId });\nif (!confirmed || MidiQOL.hasUsedReaction(actor)) return;\n\nconst workflowOptions = { targetConfirmation: \"none\", ignoreUserTargets: true };\nconst save = await MidiQOL.completeActivityUse(activity, {\n  consume: { spellSlot: false },\n  midiOptions: { targetUuids: [attacker.uuid], asUser: userId, workflowData: true, workflowOptions }\n}, { configure: false });\n\nif (!save || save.aborted) return;\nif (save.saves?.has(attacker)) {\n  if (actor.isOwner) await actor.setFlag(MODULE_ID, immunityKey, true);\n  else await MidiQOL.socket().executeAsGM(\"updateActor\", {\n    actorUuid: actor.uuid,\n    updates: { [`flags.${MODULE_ID}.${immunityKey}`]: true }\n  });\n  return;\n}\nif (!save.failedSaves?.has(attacker)) return;\n\nconst target = nearest.length === 1 ? nearest[0] : (\n  await dialogUtils.selectDocumentDialog(item.name, \"选择一个距离你最近的生物，作为这次攻击的新目标。\", nearest, {\n    userId: firstOwner(attacker.actor, true)\n  }) ?? nearest[0]\n);\nworkflow.setTargets([...workflow.targets.documents.filter(current => current !== defender), target]);\nawait workflow.activity.setupCanSeeSense({ workflow });"
+      }
     }
   },
   "_stats": {
