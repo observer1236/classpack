@@ -57,7 +57,7 @@
     "target": {
       "affects": {
         "type": "creature",
-        "count": "3",
+        "count": "@item.level + 1",
         "choice": false,
         "special": ""
       },
