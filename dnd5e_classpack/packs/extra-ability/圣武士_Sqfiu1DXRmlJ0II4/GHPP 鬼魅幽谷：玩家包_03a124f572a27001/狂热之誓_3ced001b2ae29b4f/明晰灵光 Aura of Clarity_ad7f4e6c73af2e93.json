@@ -1,0 +1,106 @@
+{
+  "_id": "ad7f4e6c73af2e93",
+  "name": "明晰灵光 Aura of Clarity",
+  "type": "feat",
+  "folder": "3ced001b2ae29b4f",
+  "img": "icons/magic/control/buff-flight-wings-runes-red-yellow.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>第7级起，你与友方生物在你身边10尺内不会被目盲。提供该增益时你必须保持意识清醒。另外，你选择的生物和物件处于灵光范围内时无法受益于隐形。\n<br>第18级起，灵光的作用范围扩展至30尺。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "狂热之誓 Oath of Zeal 7级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "d4ac5c65e74603eb": {
+        "_id": "d4ac5c65e74603eb",
+        "type": "utility",
+        "name": "明晰灵光 Aura of Clarity",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "你保持意识清醒时生效。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "@scale.oath-of-zeal.clarity-radius"
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "oath-of-zeal-aura-of-clarity",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!ad7f4e6c73af2e93"
+}

@@ -1,0 +1,190 @@
+{
+  "_id": "f61d9d006b718ba1",
+  "name": "猎巫打击 Witch Hunter's Strike",
+  "type": "feat",
+  "folder": "374a3a8e1e28f359",
+  "img": "icons/skills/melee/hand-grip-sword-strike-orange.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>第1级起，当你用武器命中一个生物时，你可以对其额外造成1d8点力场伤害。如果该生物正处于法术专注，则变为对其造成2d8力场伤害。如果该生物因此次攻击失去专注，则你获得等同于力场伤害的临时生命。你可以使用该特性的次数等于你的感知调整值（至少为一次）。而你将在完成一次长休后重新恢复所有的使用次数。\n<br>第14级起，伤害提升至基础2d8和专注3d8。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "审判领域 Inquisition Domain 1级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "max(1, @abilities.wis.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "d83c0dac692a9e15": {
+        "_id": "d83c0dac692a9e15",
+        "type": "damage",
+        "name": "猎巫打击",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "以武器命中",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.inquisition-domain.witch-hunter-strike"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "4897469276a3e11c": {
+        "_id": "4897469276a3e11c",
+        "type": "damage",
+        "name": "猎巫打击（目标正在专注）",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "以武器命中专注中的目标",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.inquisition-domain.witch-hunter-concentration"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "inquisition-domain-witch-hunters-strike",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!f61d9d006b718ba1"
+}

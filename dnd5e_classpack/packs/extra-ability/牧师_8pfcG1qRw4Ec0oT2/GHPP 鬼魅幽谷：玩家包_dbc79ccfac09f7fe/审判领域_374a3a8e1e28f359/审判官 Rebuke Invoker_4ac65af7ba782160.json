@@ -1,0 +1,157 @@
+{
+  "_id": "4ac65af7ba782160",
+  "name": "审判官 Rebuke Invoker",
+  "type": "feat",
+  "folder": "374a3a8e1e28f359",
+  "img": "icons/magic/death/hand-dirt-undead-zombie.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>第6级起，当60尺内有生物施展一个法术，你可以用一个反应迫使该目标进行一个体质豁免，豁免失败则受到（法术环位等级)*d8+你的感知调整值的力场伤害，成功则伤害减半。戏法被视作一环法术（1d8)。\n<br>你可以使用该特性的次数等于你的感知调整值（至少为一次）。而你将在完成一次长休后重新恢复所有的使用次数。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "审判领域 Inquisition Domain 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "max(1, @abilities.wis.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "9eeb940e298eb04a": {
+        "_id": "9eeb940e298eb04a",
+        "type": "save",
+        "name": "审判官 Rebuke Invoker",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "60尺内有生物施展法术。缩放值选该法术的环阶，戏法选 1。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": true,
+            "max": "9"
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "wis",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "bonus": "@abilities.wis.mod",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 1,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "half",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "inquisition-domain-rebuke-invoker",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!4ac65af7ba782160"
+}

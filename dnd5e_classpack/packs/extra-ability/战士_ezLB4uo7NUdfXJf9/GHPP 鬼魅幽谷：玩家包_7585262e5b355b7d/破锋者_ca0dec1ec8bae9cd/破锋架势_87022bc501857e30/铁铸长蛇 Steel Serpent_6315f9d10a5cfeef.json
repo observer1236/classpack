@@ -1,0 +1,84 @@
+{
+  "_id": "6315f9d10a5cfeef",
+  "name": "铁铸长蛇 Steel Serpent",
+  "type": "feat",
+  "folder": "87022bc501857e30",
+  "img": "icons/consumables/potions/round-decorated-snake-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p> 你将你的重心前移，准备像毒蛇一样出击。处于此架势期间，在你的回合内你的触及范围增加5尺。\n<br>第18级后，即使不在你的回合内，你的触及范围也会增加。\n\n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "32dc99bd4c4f47c5": {
+        "_id": "32dc99bd4c4f47c5",
+        "type": "utility",
+        "name": "切换至此架势",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "需要已习得此架势；也可在投掷先攻时选择。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "blade-breaker-steel-serpent",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!6315f9d10a5cfeef"
+}

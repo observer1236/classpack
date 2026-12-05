@@ -1,0 +1,120 @@
+{
+  "_id": "f20f820ca92d9093",
+  "name": "沉默魔杖 Wand of Silence",
+  "type": "equipment",
+  "folder": "9347ce14a2d7a2ee",
+  "img": "icons/weapons/wands/wand-gem-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>魔杖，非普通（需施法者同调）</em><br>这根魔杖具有7发充能。持握这根魔杖期间，你可以用动作并消耗1发充能以施展法术@UUID[Compendium.dnd5e_classpack.spell.Item.K8KLs8zFHqBZittr]{沉默术 Silence}（豁免DC15）。每日黎明时分，魔杖恢复1d6+1发已消耗的充能。若你消耗了魔杖的最后一发充能，骰一次d20。如果骰值为1，魔杖将化为灰烬而毁灭。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "wand",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "required",
+    "attuned": false,
+    "rarities": [
+      "uncommon"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "b7d56e08e8280530": {
+        "_id": "b7d56e08e8280530",
+        "type": "cast",
+        "name": "沉默术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.K8KLs8zFHqBZittr",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "15"
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "7",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d6 + 1"
+        }
+      ]
+    },
+    "identifier": "wand-of-silence",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!f20f820ca92d9093"
+}

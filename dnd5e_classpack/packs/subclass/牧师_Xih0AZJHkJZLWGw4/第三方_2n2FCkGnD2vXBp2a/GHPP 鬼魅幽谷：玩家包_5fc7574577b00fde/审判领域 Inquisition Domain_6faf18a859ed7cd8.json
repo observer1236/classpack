@@ -1,0 +1,368 @@
+{
+  "_id": "6faf18a859ed7cd8",
+  "name": "审判领域 Inquisition Domain",
+  "type": "subclass",
+  "folder": "5fc7574577b00fde",
+  "img": "icons/skills/melee/sword-winged-holy-orange.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>审判领域反映了多元宇宙的秩序力量与邪恶魔法的对抗——至少在某些神看来是这样的。只有神的意志才是纯粹而正义的。由于神秘的魔法强大到足以挑战神，因此，审判领域的神，如<strong>至高大天使艾普露斯Arch \nSeraph Empyreus</strong> \n   \n，要求使用魔法的凡人受到控制。大多数狂热分子都希望根除所有不可控的魔法使用者，即使无法消灭这些施法者，他们也会义无反顾的发起攻势。</p><p><strong>审判领域法术</strong>\n</p><table>\n<tbody><tr><th><strong>牧师等级</strong></th><td><strong>法术</strong></td></tr>\n<tr><th>1st\t</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.cGO3m3Xu4mtPegr4]{侦测魔法 Detect Magic}，@UUID[Compendium.dnd5e_classpack.spell.Item.tyshE8ZcV1Xniej3]{鉴定术 Identify} </td></tr>\n<tr><th>3rd</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.AYqzOw6GE7NT3FhJ]{识破隐形 See Invisibility}，@UUID[Compendium.dnd5e_classpack.spell.Item.K8KLs8zFHqBZittr]{沉默术 Silence} </td></tr>\n<tr><th>5th</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.as6xgBANCbyoWPXX]{解除魔法 Dispel Magic}，@UUID[Compendium.dnd5e_classpack.spell.Item.ewDH2w8w2yLSM021]{移除诅咒 Remove Curse}  </td></tr>\n<tr><th>7th</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.uF6bn9CQaLwvmxwv]{秘法眼 Arcane Eye}，@UUID[Compendium.dnd5e_classpack.spell.Item.s9CC5wvKMHq42hPY]{生物定位术 Locate Creature}  </td></tr>\n<tr><th>9th</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.Zwe287Drdl1TkG8e]{造物术 Creation}，@UUID[Compendium.dnd5e_classpack.spell.Item.ZQnZLHUxTFdRi2ig]{圣居 Hallow}</td></tr></tbody></table><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.844a6be79daef26a]{额外熟练 Bonus Proficiencies}</h3><p>第1级起，你获得军用武器和重甲的熟练。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.f61d9d006b718ba1]{猎巫打击 Witch Hunter's Strike}</h3><p>第1级起，当你用武器命中一个生物时，你可以对其额外造成1d8点力场伤害。如果该生物正处于法术专注，则变为对其造成2d8力场伤害。如果该生物因此次攻击失去专注，则你获得等同于力场伤害的临时生命。你可以使用该特性的次数等于你的感知调整值（至少为一次）。而你将在完成一次长休后重新恢复所有的使用次数。\n<br>第14级起，伤害提升至基础2d8和专注3d8。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.467e18fae94268d5]{引导神力：术法护盾 Spell Shield}</h3><p>第2级起，你可以使用引导神力特性赋予你的队友抵御奥术伤害的能力。以一个附赠动作，你展示你的圣徽，选择一名30尺内的生物（可以是你自己），该生物获得1d10+你的牧师等级的临时生命值。具有该临时生命期间，其具有对法术伤害的抗性，且其对抗法术和其他魔法效应时进行的豁免检定具有优势。该生物在1小时后失去剩余的临时生命值。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.4ac65af7ba782160]{审判官 Rebuke Invoker}</h3><p>第6级起，当60尺内有生物施展一个法术，你可以用一个反应迫使该目标进行一个体质豁免，豁免失败则受到（法术环位等级)*d8+你的感知调整值的力场伤害，成功则伤害减半。戏法被视作一环法术（1d8)。\n<br>你可以使用该特性的次数等于你的感知调整值（至少为一次）。而你将在完成一次长休后重新恢复所有的使用次数。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.a9106f6501951603]{神圣打击 Divine Strike}</h3><p>第8级起，你获得为你武器注入秩序神力的能力。每个你的回合一次，当你的武器攻击命中一名生物时，额外造成1d8力场伤害。\n<br>第14级起，伤害提升至2d8。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.18ee2aec77754124]{神之守护 Supernal Safeguard}</h3><p>第17级起，当你使用术法护盾时，你可以选择至多等于你感知调整值数量的生物（至少2名）而非一名生物。</p>",
+      "chat": ""
+    },
+    "classIdentifier": "cleric",
+    "advancement": {
+      "1ffe07655ba2e3d5": {
+        "_id": "1ffe07655ba2e3d5",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "witch-hunter-strike",
+          "type": "dice",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "number": 1,
+              "faces": 8,
+              "modifiers": []
+            },
+            "14": {
+              "number": 2,
+              "faces": 8,
+              "modifiers": []
+            }
+          }
+        },
+        "value": {},
+        "name": "猎巫打击额外伤害"
+      },
+      "9e2d640e481cd1c4": {
+        "_id": "9e2d640e481cd1c4",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "witch-hunter-concentration",
+          "type": "dice",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "1": {
+              "number": 2,
+              "faces": 8,
+              "modifiers": []
+            },
+            "14": {
+              "number": 3,
+              "faces": 8,
+              "modifiers": []
+            }
+          }
+        },
+        "value": {},
+        "name": "猎巫打击对专注目标额外伤害"
+      },
+      "0a8970bf872c1678": {
+        "_id": "0a8970bf872c1678",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "divine-strike",
+          "type": "dice",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "8": {
+              "number": 1,
+              "faces": 8,
+              "modifiers": []
+            },
+            "14": {
+              "number": 2,
+              "faces": 8,
+              "modifiers": []
+            }
+          }
+        },
+        "value": {},
+        "name": "神圣打击额外伤害"
+      },
+      "28aea8dd7bfff27f": {
+        "_id": "28aea8dd7bfff27f",
+        "type": "ItemGrant",
+        "level": 1,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.cGO3m3Xu4mtPegr4",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.tyshE8ZcV1Xniej3",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "审判领域法术"
+      },
+      "87c9d94b181d7392": {
+        "_id": "87c9d94b181d7392",
+        "type": "ItemGrant",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.AYqzOw6GE7NT3FhJ",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.K8KLs8zFHqBZittr",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "审判领域法术"
+      },
+      "4b2c4eb010f9039f": {
+        "_id": "4b2c4eb010f9039f",
+        "type": "ItemGrant",
+        "level": 5,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.as6xgBANCbyoWPXX",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.ewDH2w8w2yLSM021",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "审判领域法术"
+      },
+      "3781a084ae863b75": {
+        "_id": "3781a084ae863b75",
+        "type": "ItemGrant",
+        "level": 7,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.uF6bn9CQaLwvmxwv",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.s9CC5wvKMHq42hPY",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "审判领域法术"
+      },
+      "b002ad18cc849181": {
+        "_id": "b002ad18cc849181",
+        "type": "ItemGrant",
+        "level": 9,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.Zwe287Drdl1TkG8e",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.ZQnZLHUxTFdRi2ig",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "审判领域法术"
+      },
+      "8ff4a905ee7a6f48": {
+        "_id": "8ff4a905ee7a6f48",
+        "type": "Trait",
+        "level": 1,
+        "configuration": {
+          "grants": [
+            "weapon:mar",
+            "armor:hvy"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {}
+      },
+      "d6b63e0c0eebdde2": {
+        "_id": "d6b63e0c0eebdde2",
+        "type": "ItemGrant",
+        "level": 1,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.844a6be79daef26a",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.f61d9d006b718ba1",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "151952692f0d6449": {
+        "_id": "151952692f0d6449",
+        "type": "ItemGrant",
+        "level": 2,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.467e18fae94268d5",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "fa55aac4f7466cf5": {
+        "_id": "fa55aac4f7466cf5",
+        "type": "ItemGrant",
+        "level": 6,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.4ac65af7ba782160",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "eee4d9df6657af55": {
+        "_id": "eee4d9df6657af55",
+        "type": "ItemGrant",
+        "level": 8,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.a9106f6501951603",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      },
+      "5e73277fc90d46c5": {
+        "_id": "5e73277fc90d46c5",
+        "type": "ItemGrant",
+        "level": 17,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.18ee2aec77754124",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {}
+    },
+    "identifier": "inquisition-domain",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!6faf18a859ed7cd8"
+}

@@ -1,0 +1,149 @@
+{
+  "_id": "7e9d3051355e22f4",
+  "name": "唤醒骸骨 Stir the Bones",
+  "type": "feat",
+  "folder": "f39bf220740d76f2",
+  "img": "icons/magic/death/hand-undead-skeleton-fire-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>到达第6级时，你习得法术@UUID[Compendium.dnd5e_classpack.spell.Item.xYpJGRI4xcMa41kO]{活化死尸 Animate Dead}，其对你来说视为吟游诗人法术，且不计入你的吟游诗人已知法术数量。当你给予某名生物一枚诗人激励骰时，选择等同于你熟练加值个身处你周围60尺范围内的、受你操控的亡灵。每名所选生物都将获得一枚<strong>挽歌骰Dirge \ndie</strong>，如果生物的挽歌骰在10分钟内未被消耗掉，该挽歌骰会自动消失。挽歌骰的使用时机方式方法均与你的诗人激励骰相同。此外，你还可以作为给予激励骰同一个附赠动作的一部分，对所有受你操控的亡灵下达精神指令。<br>如果一名受你操控的亡灵将挽歌骰用在了一次攻击检定上，那么若它此次攻击检定命中，它还能将骰值加入到此次攻击的伤害掷骰中。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "安魂学院 College of Requiems 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "80ef779222bffcfb": {
+        "_id": "80ef779222bffcfb",
+        "type": "utility",
+        "name": "发放挽歌骰",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "作为发放诗人激励同一个附赠动作的一部分",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "@prof",
+            "choice": false,
+            "special": "你所控制的亡灵"
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "26b5f0c2e1bcd2ca": {
+        "_id": "26b5f0c2e1bcd2ca",
+        "type": "utility",
+        "name": "投掷挽歌骰",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "挽歌骰",
+          "formula": "@scale.bard.inspiration",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "identifier": "college-of-requiems-stir-the-bones",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!7e9d3051355e22f4"
+}

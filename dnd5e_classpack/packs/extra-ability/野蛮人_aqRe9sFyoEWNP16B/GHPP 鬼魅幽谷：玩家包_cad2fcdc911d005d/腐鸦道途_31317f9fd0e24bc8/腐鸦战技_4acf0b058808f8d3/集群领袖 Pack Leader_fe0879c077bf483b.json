@@ -1,0 +1,94 @@
+{
+  "_id": "fe0879c077bf483b",
+  "name": "集群领袖 Pack Leader",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/creatures/abilities/wolf-heads-swirl-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（1点）</strong></p><p>当一名敌对生物在你5尺内被攻击时，你能够以反应消耗1点战技点对其发动一次近战攻击。若你如此做，此次触发攻击具有优势。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "57db45c92010a5df": {
+        "_id": "57db45c92010a5df",
+        "type": "utility",
+        "name": "集群领袖 Pack Leader",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-pack-leader",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!fe0879c077bf483b"
+}

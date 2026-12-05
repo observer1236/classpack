@@ -1,0 +1,155 @@
+{
+  "_id": "c4399533ce032e8a",
+  "name": "奥术之油 Arcane Oil",
+  "type": "consumable",
+  "folder": "b9cb33e5131f8b7d",
+  "img": "icons/consumables/potions/bottle-bulb-corked-labeled-blue.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>药水，珍稀</em><br>这种物质是将包裹<strong><u>夏卡洛努斯Xakalonus</u></strong>大脑的那些果冻蒸馏所制成的。以一个动作，你可以将一份奥术之油涂抹覆盖在一把武器或20发弹药上。<br>如果被涂抹的物件是非魔法性的，则接下来1分钟内，你用涂抹武器或弹药发动的攻击检定与其伤害掷骰具有+2加值。<br>如果被涂抹的物件是魔法性的，则不会有上述的加值——取而代之的是，接下来1分钟内，你对<strong><u>赫拉普特农Hraptnon</u></strong>发动的攻击均可对其造成整额*的伤害。<br>（译注：大致意思是“无视那个生物免疫于‘魔法武器造成的钝击、穿刺、挥砍’的能力”）</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "potion",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "",
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "4f8e1f2a33e04a1c": {
+        "_id": "4f8e1f2a33e04a1c",
+        "type": "enchant",
+        "name": "涂抹非魔法武器",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "7d5d625c00b940d1",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "riders": {
+              "activity": [],
+              "effect": [],
+              "item": []
+            },
+            "uuid": null
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "enchant": {
+          "self": false
+        },
+        "restrictions": {
+          "allowMagical": false,
+          "categories": [],
+          "properties": [],
+          "type": "weapon"
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "identifier": "arcane-oil",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [
+    {
+      "_id": "7d5d625c00b940d1",
+      "type": "enchantment",
+      "name": "涂抹非魔法武器",
+      "img": "icons/consumables/potions/bottle-bulb-corked-labeled-blue.webp",
+      "disabled": true,
+      "transfer": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "c438e556a63557ed",
+            "key": "system.magicalBonus",
+            "value": "2",
+            "type": "override",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": true
+      },
+      "description": "",
+      "flags": {},
+      "statuses": [],
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": null
+      },
+      "_key": "!items.effects!c4399533ce032e8a.7d5d625c00b940d1"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!c4399533ce032e8a"
+}

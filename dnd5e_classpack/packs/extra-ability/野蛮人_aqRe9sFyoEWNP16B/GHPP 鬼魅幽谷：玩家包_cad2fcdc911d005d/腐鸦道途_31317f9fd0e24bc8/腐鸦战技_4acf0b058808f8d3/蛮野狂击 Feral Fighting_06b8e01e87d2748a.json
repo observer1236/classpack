@@ -1,0 +1,94 @@
+{
+  "_id": "06b8e01e87d2748a",
+  "name": "蛮野狂击 Feral Fighting",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/consumables/meat/claw-crab-lobster-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（1点）</strong></p><p>你能够以附赠动作消耗1点战技点，发动野兽般的狂暴一击。当你如此做时，你对一名生物发动一次徒手打击。命中时，你可以改为投掷1d8而非你徒手打击本来的伤害骰。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "5c5739cd8d0dfe9b": {
+        "_id": "5c5739cd8d0dfe9b",
+        "type": "utility",
+        "name": "蛮野狂击 Feral Fighting",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-feral-fighting",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!06b8e01e87d2748a"
+}

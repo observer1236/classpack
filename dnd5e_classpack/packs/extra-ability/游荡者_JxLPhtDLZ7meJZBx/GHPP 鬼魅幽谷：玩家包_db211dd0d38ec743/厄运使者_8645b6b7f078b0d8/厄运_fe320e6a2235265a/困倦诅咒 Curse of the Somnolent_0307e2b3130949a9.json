@@ -1,0 +1,94 @@
+{
+  "_id": "0307e2b3130949a9",
+  "name": "困倦诅咒 Curse of the Somnolent",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/creatures/abilities/wolf-howl-moon-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（3点）</strong></p><p>以一个动作，你可以消耗3灾厄点，令被你邪眼所标记的生物会变得昏昏欲睡。投一个等于你这一职业等级数量的d10，再加上15。如果该生物当前生命值小于结果，则其陷入失能。目标会10分钟后醒来，或者如果其受到伤害，另一个生物使用一个动作唤醒它，它也会提前醒来。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "c0131227659b2613": {
+        "_id": "c0131227659b2613",
+        "type": "utility",
+        "name": "困倦诅咒 Curse of the Somnolent",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "3",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-somnolent",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!0307e2b3130949a9"
+}

@@ -1,0 +1,107 @@
+{
+  "_id": "1cc8f910e9b22b91",
+  "name": "厄运 Misfortunist",
+  "type": "feat",
+  "folder": "8645b6b7f078b0d8",
+  "img": "icons/equipment/finger/ring-band-skull-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>在3级起，你学会能够为被你的邪眼标记的生物带来厄运：\n<br><strong>厄运Misfortunes。</strong> \n你学会两种你选择的厄运，详见下文的“厄运”部分。你在9级、13级和17级时学会一种额外的厄运。当你结束一次长休时，你可以将一种你掌握的厄运换成另一种。<br><strong>灾厄点Jinx \nPoints。</strong> \n 你具有3个灾厄点，当你使用其中一个灾厄点时，直到你再次获得它为止，你无法再次使用。你在结束一次短休或长休后重获消耗的灾厄点。\n<br>你在13级时额外获得两个灾厄点。\n<br><strong>豁免Saving \nThrows。</strong> 你的邪眼，以及你的一部分厄运需要目标进行对抗其效应的豁免。豁免DC计算方式如下：</p><p><strong>厄运豁免DC</strong>=8+你的熟练加值+你的魅力调整值</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "@scale.misfortune-bringer.jinx-points",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "8b4087ed8987581a": {
+        "_id": "8b4087ed8987581a",
+        "type": "utility",
+        "name": "偷窃幸运：恢复 1 灾厄点",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "以偷窃幸运移除优势后使用一次。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-min(1, @item.uses.spent)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "rogue",
+          "level": {
+            "min": 9,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-misfortunist",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!1cc8f910e9b22b91"
+}

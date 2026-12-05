@@ -1,0 +1,84 @@
+{
+  "_id": "a514b5bedb8f4ea0",
+  "name": "破锋架势 Stance of The Blade Breaker",
+  "type": "feat",
+  "folder": "ca0dec1ec8bae9cd",
+  "img": "icons/weapons/swords/greatsword-crossguard-barbed.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>第3级破锋者特性\n<br></em>你的军事训练允许你从下面的列表中选择一个战斗姿势。你在第7，第10和第15 级时会获得一个额外的姿势。\n<br>你投掷先攻时，你可以选择摆出一个你已知的架势。你也可以以一个附赠动作在你已知的架势中进行切换。\n\n<br><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.cdb5da2a52636d13]{精钢沉牛 Adamantine Bull}。</strong> 你半蹲在地，紧握武器，随时准备冲撞来犯之敌。在这种架势下，当一个体型小于等于你的生物对你进行近战武器攻击时。以一个反应，你可以将其推离，目标必须进行一次力量豁免，如果豁免失败，目标将会被推离5尺远。\n<br>第18级后，目标将被推离10尺远。\n\n<br><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.544f5e6c53b8f2a4]{铁血刑者 lron Punisher}。</strong> 你将你的武器高高举起，准备如刽子手的利斧一般将你的兵刃斩下，但这也让你更容易受到攻击。处于此架势期间你的<br>所有近战武器攻击具有优势。同时，所有对你发动的攻击检定也将具有优势。\n<br>第18级后，你的近战武器攻击会额外造成2d6点伤害。\n\n<br><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.6315f9d10a5cfeef]{铁铸长蛇 Steel Serpent}。</strong> 你将你的重心前移，准备像毒蛇一样出击。处于此架势期间，在你的回合内你的触及范围增加5尺。\n<br>第18级后，即使不在你的回合内，你的触及范围也会增加。\n\n<br><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.320433b57fd82aa2]{轻灵秘银 Weightless Mithral}。</strong> 你将你的重心转移至脚部，哪怕是最轻微的刺激都能瞬间激起你的反应。处于此架势期间你的敏捷豁免具有优势。\n<br>第18级后，你可以以一个附赠动作执行回避动作。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9af5f0374af0b151": {
+        "_id": "9af5f0374af0b151",
+        "type": "utility",
+        "name": "破锋架势 Stance of The Blade Breaker",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "切换为另一种已知的架势",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "blade-breaker-stance-of-the-blade-breaker",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!a514b5bedb8f4ea0"
+}

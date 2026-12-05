@@ -1,0 +1,134 @@
+{
+  "_id": "4d1a9235ea938cd3",
+  "name": "衰弱诅咒 Curse of the Debilitated",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/consumables/meat/heart-organ-realistic-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（1点）</strong></p><p>当一个被你的邪眼标记的生物受到伤害时，你可以使用你的反应并消耗1灾厄点投掷1d12，该生物受到等于结果的暗蚀伤害，并且其生命值上限降低相同数值。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "7798b5c5b3288d21": {
+        "_id": "7798b5c5b3288d21",
+        "type": "damage",
+        "name": "衰弱诅咒 Curse of the Debilitated",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 12,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-debilitated",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!4d1a9235ea938cd3"
+}

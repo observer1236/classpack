@@ -1,0 +1,135 @@
+{
+  "_id": "cdb5da2a52636d13",
+  "name": "精钢沉牛 Adamantine Bull",
+  "type": "feat",
+  "folder": "87022bc501857e30",
+  "img": "icons/equipment/chest/vest-bulletproof-improvised-steel.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p> 你半蹲在地，紧握武器，随时准备冲撞来犯之敌。在这种架势下，当一个体型小于等于你的生物对你进行近战武器攻击时。以一个反应，你可以将其推离，目标必须进行一次力量豁免，如果豁免失败，目标将会被推离5尺远。\n<br>第18级后，目标将被推离10尺远。\n\n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "6e3d47443c5caac8": {
+        "_id": "6e3d47443c5caac8",
+        "type": "utility",
+        "name": "切换至此架势",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "需要已习得此架势；也可在投掷先攻时选择。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "ac155627279f2da1": {
+        "_id": "ac155627279f2da1",
+        "type": "utility",
+        "name": "推离攻击者",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "体型不超过你的生物对你进行近战武器攻击。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "先按原文裁定力量豁免，失败时才推离。",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "roll": {
+          "name": "推离距离（尺）",
+          "formula": "@scale.blade-breaker.bull-push",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "identifier": "blade-breaker-adamantine-bull",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!cdb5da2a52636d13"
+}

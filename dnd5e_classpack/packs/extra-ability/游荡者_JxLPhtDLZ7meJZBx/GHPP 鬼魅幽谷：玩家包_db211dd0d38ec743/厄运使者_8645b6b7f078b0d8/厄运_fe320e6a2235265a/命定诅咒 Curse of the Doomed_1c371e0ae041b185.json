@@ -1,0 +1,94 @@
+{
+  "_id": "1c371e0ae041b185",
+  "name": "命定诅咒 Curse of the Doomed",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/magic/fire/dagger-rune-enchant-blue-gray.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（1点）</strong></p><p>当你对被你邪眼标记的生物的攻击未命中时，你可以使用你的反应消耗1灾厄点作为同一动作的一部分对其进行一次额外的武器攻击。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "0f5a5ac5703c2fcf": {
+        "_id": "0f5a5ac5703c2fcf",
+        "type": "utility",
+        "name": "命定诅咒 Curse of the Doomed",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-doomed",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!1c371e0ae041b185"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "22ecd7dceabd7def",
+  "name": "血猎犬嗅 Snout of the Bloodhound",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/consumables/fruit/berry-gray-dogwood-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（1点）</strong></p><p>你花费1分钟并消耗1点战技点强化感官感知周遭环境，提升你的嗅觉、视觉和听觉，持续1小时。强化期间，你获得以下增益：</p><ul>\n  <li>\n你进行感知（察觉）和感知（求生）检定时具有优势。\n  </li><li>\n你进行先攻掷骰时加入熟练加值。\n  </li><li>\n你对抗隐身生物进行的攻击检定不具有劣势。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "93321460e02c39b0": {
+        "_id": "93321460e02c39b0",
+        "type": "utility",
+        "name": "血猎犬嗅 Snout of the Bloodhound",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-snout-of-the-bloodhound",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!22ecd7dceabd7def"
+}

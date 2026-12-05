@@ -1,0 +1,90 @@
+{
+  "_id": "862cac7658a74042",
+  "name": "血澄丹府 Blooded Clarity",
+  "type": "feat",
+  "folder": "ca0dec1ec8bae9cd",
+  "img": "icons/skills/wounds/injury-eyes-blood-red-pink.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>第18级破锋者特性\n<br></em>当你负伤时，你的感官会得到增强，注意力也会更加集中。当你的生命值不足生命值上限的一半时，你每回合进行的第一次攻击检定或豁免检定具有d10加值。另外，你使用战技消耗战技点时将少消耗1点（至多减为1点）。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker 18级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "a1861196a96e2683": {
+        "_id": "a1861196a96e2683",
+        "type": "utility",
+        "name": "血澄丹府 Blooded Clarity",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "生命值低于一半时，每回合第一次攻击检定或豁免检定。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "血澄丹府加值",
+          "formula": "1d10",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "identifier": "blade-breaker-blooded-clarity",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!862cac7658a74042"
+}

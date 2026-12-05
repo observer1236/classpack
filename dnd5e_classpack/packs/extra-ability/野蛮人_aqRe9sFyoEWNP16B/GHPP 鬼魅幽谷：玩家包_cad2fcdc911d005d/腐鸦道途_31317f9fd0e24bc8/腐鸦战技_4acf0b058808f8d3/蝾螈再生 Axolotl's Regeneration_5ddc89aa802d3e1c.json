@@ -1,0 +1,180 @@
+{
+  "_id": "5ddc89aa802d3e1c",
+  "name": "蝾螈再生 Axolotl's Regeneration",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/creatures/eyes/lizard-single-slit-blue.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（2或6点）</strong></p><p>你能够以附赠动作消耗2或6点战技点再生你的身躯。当你如此做时，你恢复1d12+体质调整值的生命值。若你消耗了6点，你还会再生一个你选择的失去的肢体或器官。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "65e5e043f34fec01": {
+        "_id": "65e5e043f34fec01",
+        "type": "heal",
+        "name": "蝾螈再生 Axolotl's Regeneration（2点）",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "healing": {
+          "number": 1,
+          "denomination": 12,
+          "bonus": "@abilities.con.mod",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      },
+      "bd571a149021e3f6": {
+        "_id": "bd571a149021e3f6",
+        "type": "heal",
+        "name": "蝾螈再生 Axolotl's Regeneration（6点）",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "6",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "healing": {
+          "number": 1,
+          "denomination": 12,
+          "bonus": "@abilities.con.mod",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-axolotls-regeneration",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!5ddc89aa802d3e1c"
+}

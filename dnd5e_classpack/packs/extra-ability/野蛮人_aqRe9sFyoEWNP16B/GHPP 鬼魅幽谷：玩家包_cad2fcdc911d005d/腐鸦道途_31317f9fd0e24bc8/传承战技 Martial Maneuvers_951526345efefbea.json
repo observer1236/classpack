@@ -1,0 +1,59 @@
+{
+  "_id": "951526345efefbea",
+  "name": "传承战技 Martial Maneuvers",
+  "type": "feat",
+  "folder": "31317f9fd0e24bc8",
+  "img": "icons/creatures/claws/claw-talons-yellow-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>你已习得古传奇英雄的武技传承，如今能施展某些独特战技。施展战技需消耗对应战技点。\n\n<br>你知晓三种自选战技，详见后文列表。你在第6、第10和第13级时均习得一种额外的新战技。每当你习得新战技时，你还可以将一种已知战技替换为另一种你可学习的战技。\n\n<br><strong>战技点Maneuver Points。</strong>召唤古传奇英雄之力绝非易事，你的战技点数量代表着你驾驭此道的能力极限。你的野蛮人职业等级决定你的战技点总数，具体数值请参照下方腐鸦道途表中的战技点栏。当你完成长休时，你重获所有已消耗的战技点。\n\n<br><strong>战技运用Using \nManeuvers。</strong>你每个回合可以使用一项战技。使用部分战技需维持专注（如同施法专注）或满足特定条件。部分战技会迫使目标进行豁免检定以抵抗其效应。</p><p><strong>传承战技豁免DC</strong>= 8 + 你的熟练加值 + 你的体质调整值</p>\n<p><strong>腐鸦道途Path of the Carrion Raven</strong>\n</p><table>\n<tbody><tr><th>野蛮人等级</th><th>战技点</th><th>已知战技</th></tr>\n<tr><td>3级</td><td>6</td><td>3</td></tr>\n<tr><td>4级</td><td>8</td><td>3</td></tr>\n<tr><td>5级</td><td>10</td><td>3</td></tr>\n<tr><td>6级</td><td>12</td><td>4</td></tr>\n<tr><td>7级</td><td>14</td><td>4</td></tr>\n<tr><td>8级</td><td>16</td><td>4</td></tr>\n<tr><td>9级</td><td>18</td><td>4</td></tr>\n<tr><td>10级</td><td>20</td><td>5</td></tr>\n<tr><td>11级</td><td>22</td><td>5</td></tr>\n<tr><td>12级</td><td>24</td><td>5</td></tr>\n<tr><td>13级</td><td>26</td><td>5</td></tr>\n<tr><td>14级</td><td>28</td><td>6</td></tr>\n<tr><td>15级</td><td>30</td><td>6</td></tr>\n<tr><td>16级</td><td>32</td><td>6</td></tr>\n<tr><td>17级</td><td>34</td><td>6</td></tr>\n<tr><td>18级</td><td>36</td><td>6</td></tr>\n<tr><td>19级</td><td>38</td><td>6</td></tr>\n<tr><td>20级</td><td>40</td><td>6</td></tr></tbody></table>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "@scale.path-of-the-carrion-raven.maneuver-points",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {},
+    "identifier": "path-of-the-carrion-raven-martial-maneuvers",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!951526345efefbea"
+}

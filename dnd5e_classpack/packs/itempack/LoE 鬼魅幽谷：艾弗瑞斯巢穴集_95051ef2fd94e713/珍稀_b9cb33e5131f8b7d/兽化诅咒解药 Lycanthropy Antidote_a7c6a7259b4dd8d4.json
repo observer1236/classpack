@@ -1,0 +1,104 @@
+{
+  "_id": "a7c6a7259b4dd8d4",
+  "name": "兽化诅咒解药 Lycanthropy Antidote",
+  "type": "consumable",
+  "folder": "b9cb33e5131f8b7d",
+  "img": "icons/consumables/potions/potion-vial-corked-labeled-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>药水，珍稀<br></em>这瓶银色的药水，以<strong><u>血狼Fzeg</u></strong>的血液制成，其中看起来有着许多红色的小颗粒。喝下这瓶液体能解除饮用者身上的狼人兽化诅咒。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "potion",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "",
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "bffa48c0bc209b82": {
+        "_id": "bffa48c0bc209b82",
+        "type": "utility",
+        "name": "饮用解药",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "identifier": "lycanthropy-antidote",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!a7c6a7259b4dd8d4"
+}

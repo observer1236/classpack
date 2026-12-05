@@ -1,0 +1,107 @@
+{
+  "_id": "ffc0d13a1d776b68",
+  "name": "判罪之瞳 Inquisitor's Eye",
+  "type": "feat",
+  "folder": "3ced001b2ae29b4f",
+  "img": "icons/skills/ranged/target-bullseye-arrow-white.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>\n \n \n  你可以用引导神力提升你的感知，发现隐藏的堕落与渎职行为。以一个附赠动作，在随后的10分钟内，你在智力（调查），感知（洞悉）和感知（察觉）检定上获得优势，且你无法被突袭。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "狂热之誓 Oath of Zeal 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "38792674d8a772f1": {
+        "_id": "38792674d8a772f1",
+        "type": "utility",
+        "name": "判罪之瞳 Inquisitor's Eye",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity-paladin",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "identifier": "oath-of-zeal-inquisitors-eye",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!ffc0d13a1d776b68"
+}

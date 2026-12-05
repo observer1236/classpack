@@ -1,0 +1,94 @@
+{
+  "_id": "c3f3fbad1abec6d4",
+  "name": "笨拙诅咒 Curse of the Clumsy",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/equipment/feet/boots-armored-banded-steel.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（3点）</strong></p><p>当一个被你的邪眼标记的生物移动5尺及以上时，你可以使用你的反应并消耗3灾厄点来让该生物倒地并且直到其回合结束速度降低为0。当你这么做后，该生物不再被你的邪眼所标记。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "d39f2ee27c3ac904": {
+        "_id": "d39f2ee27c3ac904",
+        "type": "utility",
+        "name": "笨拙诅咒 Curse of the Clumsy",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "3",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-clumsy",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!c3f3fbad1abec6d4"
+}

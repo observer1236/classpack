@@ -1,0 +1,130 @@
+{
+  "_id": "a80f162593127202",
+  "name": "吞食意识 Consume Mind",
+  "type": "spell",
+  "folder": "a81aab834ab3b46a",
+  "img": "icons/skills/wounds/anatomy-organ-brain-pink-red.webp",
+  "sort": 0,
+  "system": {
+    "level": 4,
+    "school": "nec",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "hour",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一盎司其他生物大脑的一部分，必须是新鲜的或由魔法保存的",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>四环 死灵（牧师、魔契师、法师）</em> \n<br><strong>施法时间：</strong>1动作<br><strong>施法距离：</strong>自身<br><strong>法术成分：</strong>V、S、M（一盎司其他生物大脑的一部分，必须是新鲜的或由魔法保存的）<br><strong>持续时间：</strong>1小时<br>你食用从其他生物尸体上获取的大脑，以此获取它的记忆与知识。这具尸体必须具有大脑且不能是亡灵。如果尸体死亡超过了3天（且没有被加以保存），此法术将立刻失败。<br>在法术结束前，你可以尝试去回想一件该生物知晓的重要事实——家族历史、过往事件、建筑物的结构、各种密码、该生物死亡时的细节、以及其他类似的信息。此时，你必须用你的施法属性进行一次属性检定，DC等同于该尸体生前的智力属性值，只有检定成功才能回想起一条重要事实。<br>一旦施法者进行了该检定，不论是否成功，它都无法再次尝试回想重要事实。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "3516102d4f9d775f": {
+        "_id": "3516102d4f9d775f",
+        "type": "utility",
+        "name": "吞食意识 Consume Mind",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "consume-mind",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!a80f162593127202"
+}

@@ -1,0 +1,139 @@
+{
+  "_id": "aea7b0798c501d00",
+  "name": "拨动心弦 Pluck the Heartstrings",
+  "type": "feat",
+  "folder": "f39bf220740d76f2",
+  "img": "icons/consumables/meat/heart-organ-realistic-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>自3级起，你获得用你的诗人激励去拨动它人“生命之弦”的能力。持有你的诗人激励骰的生物的武器攻击造成伤害时，它可以选择消耗并投掷这枚激励骰，并对攻击目标造成等同于投值的暗蚀伤害。<br>此外，当一名持有你的诗人激励骰的、活的生物的生命值被降至0时，它可以用反应消耗这颗激励骰，改为降至1生命值。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "安魂学院 College of Requiems 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "87e4b3abc11fb576": {
+        "_id": "87e4b3abc11fb576",
+        "type": "damage",
+        "name": "消耗激励骰：暗蚀伤害",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "持有你的诗人激励骰的生物以武器攻击造成伤害时",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.bard.inspiration"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "0565de553aa9ba6c": {
+        "_id": "0565de553aa9ba6c",
+        "type": "utility",
+        "name": "消耗激励骰：保留 1 点生命值",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "持有你的诗人激励骰的活物生命值降至 0 时，由该生物使用反应。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "college-of-requiems-pluck-the-heartstrings",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!aea7b0798c501d00"
+}

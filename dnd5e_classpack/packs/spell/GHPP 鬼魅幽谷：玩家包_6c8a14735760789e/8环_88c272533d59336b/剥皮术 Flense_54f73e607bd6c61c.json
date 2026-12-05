@@ -1,0 +1,225 @@
+{
+  "_id": "54f73e607bd6c61c",
+  "name": "剥皮术 Flense",
+  "type": "spell",
+  "folder": "88c272533d59336b",
+  "img": "icons/skills/melee/strike-blade-claw-red.webp",
+  "sort": 0,
+  "system": {
+    "level": 8,
+    "school": "nec",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一把手术刀",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>八环 死灵（牧师、法师）\n<br></em><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、S、M（一把手术刀）\n<br><strong>持续时间：</strong>专注，至多10分钟\n<br>你以施法距离一可见生物为目标，使用死灵之力割开它身上的皮肤。你对该生物进行一次远程法术攻击。被命中的目标必须通过一次体质豁免，否则会受到8d6暗蚀伤害，成功时伤害减半。在持续时间内的每个回合中，你都可以使用动作迫使同一目标再次进行体质豁免，并重复伤害。如果目标离开了法术范围，目标的生命值降为0，或目标对你而言被全身掩护，法术也会终止。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "798fae27050bef14": {
+        "_id": "798fae27050bef14",
+        "type": "attack",
+        "name": "剥皮术 Flense",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "spell",
+            "value": "ranged"
+          }
+        }
+      },
+      "8b0cf94cd7a937b9": {
+        "_id": "8b0cf94cd7a937b9",
+        "type": "save",
+        "name": "命中后及后续的体质豁免",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 8,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "half",
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "flense",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!54f73e607bd6c61c"
+}

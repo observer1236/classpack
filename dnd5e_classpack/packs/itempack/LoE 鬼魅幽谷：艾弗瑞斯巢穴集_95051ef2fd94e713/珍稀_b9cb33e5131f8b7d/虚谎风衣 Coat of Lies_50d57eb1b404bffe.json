@@ -1,0 +1,135 @@
+{
+  "_id": "50d57eb1b404bffe",
+  "name": "虚谎风衣 Coat of Lies",
+  "type": "equipment",
+  "folder": "b9cb33e5131f8b7d",
+  "img": "icons/equipment/chest/coat-collared-red-gold.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>奇物，珍稀（需施法者同调）</em><br>这套风衣由无数惨遭<strong><u>谎言收割者Harvester</u></strong>之手的受害者的舌头编织而成，它能为你的AC提供+1加值，并使你的魅力（欺瞒）检定获得优势。<br>此外，每日3次，以一个附赠动作，你可以激活这套斗篷*上的魔法。那之后，直到你下个回合开始前，你施展下一个法术时，可以不需要任何言语与姿势成分。<br>  （译注：这里原文就写的是斗篷Cloak，而不是风衣Coat）</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "clothing",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "required",
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "d276e2495405965c": {
+        "_id": "d276e2495405965c",
+        "type": "utility",
+        "name": "虚谎风衣",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "day",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "identifier": "coat-of-lies",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [
+    {
+      "_id": "fa47fede2d06e311",
+      "type": "base",
+      "name": "AC +1",
+      "img": "icons/equipment/chest/coat-collared-red-gold.webp",
+      "disabled": false,
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "_id": "652e9a76586cbaf9",
+            "key": "system.attributes.ac.bonus",
+            "value": "1",
+            "type": "add",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": true
+      },
+      "description": "",
+      "flags": {},
+      "statuses": [],
+      "_key": "!items.effects!50d57eb1b404bffe.fa47fede2d06e311"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!50d57eb1b404bffe"
+}

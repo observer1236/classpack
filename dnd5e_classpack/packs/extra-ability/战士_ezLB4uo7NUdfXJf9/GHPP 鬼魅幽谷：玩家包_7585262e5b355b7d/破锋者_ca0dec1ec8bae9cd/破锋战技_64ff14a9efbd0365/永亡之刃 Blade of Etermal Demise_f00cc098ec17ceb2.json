@@ -1,0 +1,94 @@
+{
+  "_id": "f00cc098ec17ceb2",
+  "name": "永亡之刃 Blade of Etermal Demise",
+  "type": "feat",
+  "folder": "64ff14a9efbd0365",
+  "img": "icons/magic/defensive/shield-barrier-blades-teal.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（3点）</strong></p><p>以一个动作，你可以消耗3点战技点宣言一个生物并为你的武器注入魔法。在接下来的8小时内，该武器是魔法性的。如果它对你所宣言的生物造成伤害，它将同时降低目标的生命值上限。生命值上限的损失将会持续至目标完成一次长休为止。如果宣言生物因该武器造成的伤害死亡，只要该武器与目标保持接触，目标便不能通过魔法复活。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "03f9225e34c19be6": {
+        "_id": "03f9225e34c19be6",
+        "type": "utility",
+        "name": "永亡之刃 Blade of Etermal Demise",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:blade-breaker-martial-maneuvers",
+              "value": "max(1, 3 - @scale.blade-breaker.maneuver-discount)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "blade-breaker-blade-of-etermal-demise",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!f00cc098ec17ceb2"
+}

@@ -1,0 +1,121 @@
+{
+  "_id": "a0d66296acc06cbd",
+  "name": "偷窃幸运 Steal Luck",
+  "type": "feat",
+  "folder": "8645b6b7f078b0d8",
+  "img": "icons/equipment/hand/glove-ring-leather-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>9级起，当30尺内一个你可见的生物进行一次具有优势的属性检定、攻击检定或豁免检定时，你可以使用你的反应从这次掷骰中消去优势。如果你这么做，你恢复一个已经消耗的灾厄点。当你使用这一特性后，直到完成一次短休或长休为止，你无法再次使用。\n<br>17级起，你可以使用这项特性3次，在完成一次短休或长休后，你获得所有消耗的使用次数。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer 9级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "@scale.misfortune-bringer.steal-luck-uses",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "7cee3c6a742b488c": {
+        "_id": "7cee3c6a742b488c",
+        "type": "utility",
+        "name": "偷窃幸运 Steal Luck",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-steal-luck",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!a0d66296acc06cbd"
+}

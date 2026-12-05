@@ -1,0 +1,94 @@
+{
+  "_id": "bfb61cf19c5e9eb9",
+  "name": "灾疫诅咒 Curse of the Plagued",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/consumables/plants/milkweed-stem-serrated-leaves-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（1点）</strong></p><p><em>   \n<br></em>当一个被你邪眼标记的生物恢复生命值时，你可以使用你的反应并消耗1灾厄点让其恢复的生命值减半。当你这么做之后，直到下个回合开始，该生物无法恢复生命值。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "bf061fe3df159cf1": {
+        "_id": "bf061fe3df159cf1",
+        "type": "utility",
+        "name": "灾疫诅咒 Curse of the Plagued",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-plagued",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!bfb61cf19c5e9eb9"
+}

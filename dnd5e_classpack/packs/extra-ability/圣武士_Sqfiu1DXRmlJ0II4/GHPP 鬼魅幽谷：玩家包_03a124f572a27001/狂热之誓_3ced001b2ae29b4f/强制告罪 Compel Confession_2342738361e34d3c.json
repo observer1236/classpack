@@ -1,0 +1,168 @@
+{
+  "_id": "2342738361e34d3c",
+  "name": "强制告罪 Compel Confession",
+  "type": "feat",
+  "folder": "3ced001b2ae29b4f",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow-white.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>第15级起， \n你可以无需消耗法术位地施展@UUID[Compendium.dnd5e_classpack.spell.Item.T4zFq0zTHnzZeO9t]{诚实之域 zone of truth}。你以此特性施展法术时，豁免成功的生物在受影响区域内开始其回合时将受到1d4心灵伤害。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "狂热之誓 Oath of Zeal 15级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "b8c6ea0733b67d4c": {
+        "_id": "b8c6ea0733b67d4c",
+        "type": "cast",
+        "name": "强制告罪",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.T4zFq0zTHnzZeO9t",
+          "level": 2,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "0550a09ebaa4da19": {
+        "_id": "0550a09ebaa4da19",
+        "type": "damage",
+        "name": "强制告罪：成功豁免者回合开始时",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 4,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "oath-of-zeal-compel-confession",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!2342738361e34d3c"
+}

@@ -1,0 +1,148 @@
+{
+  "_id": "00b3a03f16fd8479",
+  "name": "销身遁形 Fade Away",
+  "type": "feat",
+  "folder": "ace655b16aa5d412",
+  "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>在你的回合内，以一个动作，你可以自物质领域中销身并遁入以太位面。在你维持销身遁形期间，你无法与物质位面进行互动，而物质位面中的效应，包括法术及生物，亦无法与你相互影响。然而，你仍可照常走动与聆听，并且能够以灰色的画面看见一切。<br> \n该效应持续1分钟，或在你使用附赠动作结束效应时提前结束。该效应结束时，你于物质位面中，距你所消失的地方最近的未占据空间中重现。此特质一经使用，直至完成长休你都无法再次使用。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "无形之灵 The Disembodied",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "4ba11aa5c8200761": {
+        "_id": "4ba11aa5c8200761",
+        "type": "utility",
+        "name": "销身遁形",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        }
+      },
+      "cb914e197601a372": {
+        "_id": "cb914e197601a372",
+        "type": "utility",
+        "name": "提前结束销身遁形",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        }
+      }
+    },
+    "identifier": "the-disembodied-fade-away",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!00b3a03f16fd8479"
+}

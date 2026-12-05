@@ -1,0 +1,94 @@
+{
+  "_id": "9b65300e99715461",
+  "name": "钢风铁雨 lron Tempest",
+  "type": "feat",
+  "folder": "64ff14a9efbd0365",
+  "img": "icons/equipment/shield/heater-wooden-sword-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（4点）</strong></p><p>以一个动作，你可以消耗4点战技点对一个生物进行一次武器攻击。直到你的回合结束前，你的武器攻击命中时将额外造成2d6点伤害。同时你可以进行次数等同于你熟练加值的额外攻击，但每次额外攻击都须指定不同的目标。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "d3d668b1c90de194": {
+        "_id": "d3d668b1c90de194",
+        "type": "utility",
+        "name": "钢风铁雨 lron Tempest",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:blade-breaker-martial-maneuvers",
+              "value": "max(1, 4 - @scale.blade-breaker.maneuver-discount)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "blade-breaker-lron-tempest",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!9b65300e99715461"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "a7ffb722af2f68dc",
+  "name": "鹰击长空 Falcon's Glide",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/consumables/drinks/tea-jug-glowing-brown-pink.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（1点）</strong></p><p>当你坠落时，你能够以反应消耗1点战技点，使你的坠落速度降至每轮60尺，持续1分钟。若你在持续时间内着陆，你不会受到坠落伤害。此外，此战技持续时间内每个你的回合中，以一个附赠动作，你可以额外消耗1点战技点获得30尺飞行速度，持续至你的这个回合结束。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "60572dc2c01482b2": {
+        "_id": "60572dc2c01482b2",
+        "type": "utility",
+        "name": "鹰击长空 Falcon's Glide",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-falcons-glide",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!a7ffb722af2f68dc"
+}

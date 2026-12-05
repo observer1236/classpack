@@ -1,0 +1,197 @@
+{
+  "_id": "62ec1be1df037ef4",
+  "name": "痉挛术 Wrack",
+  "type": "spell",
+  "folder": "549ce4aa440053cd",
+  "img": "icons/skills/wounds/injury-body-pain-gray.webp",
+  "sort": 0,
+  "system": {
+    "level": 2,
+    "school": "nec",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一段磨损的麻花绳",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>二环 \n死灵（牧师）<br></em><strong>施法时间：</strong>1动作<br><strong>施法距离：</strong>30尺<br><strong>法术成分：</strong>V、S、M（一段磨损的麻花绳）<br><strong>持续时间：</strong>专注，至多1分钟<br>选择施法距离内的一个你可见的生物，其必须通过一次体质豁免。豁免失败将因肌肉痉挛而承受持续的疼痛。在法术持续时间内，受术生物的速度减半，发动的攻击检定均具有劣势。在每个受术生物的回合结束时，它可以再进行一次体质豁免。直至豁免成功后结束该生物身上的此效应。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "01b6fccedd687d4f": {
+        "_id": "01b6fccedd687d4f",
+        "type": "save",
+        "name": "痉挛术 Wrack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      },
+      "ef8ce90579e9ec6f": {
+        "_id": "ef8ce90579e9ec6f",
+        "type": "save",
+        "name": "再进行一次体质豁免",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "wrack",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!62ec1be1df037ef4"
+}

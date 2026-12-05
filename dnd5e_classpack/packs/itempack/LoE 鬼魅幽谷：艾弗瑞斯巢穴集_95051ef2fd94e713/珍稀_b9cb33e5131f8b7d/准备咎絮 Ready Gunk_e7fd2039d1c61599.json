@@ -1,0 +1,119 @@
+{
+  "_id": "e7fd2039d1c61599",
+  "name": "准备咎絮 Ready Gunk",
+  "type": "equipment",
+  "folder": "b9cb33e5131f8b7d",
+  "img": "icons/consumables/potions/bottle-round-flask-fumes-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>奇物，珍稀<br></em>这是用一名<strong><u>骨商Bone Trader</u></strong>的骨头护甲打碎磨粉制成的粘稠胶水。当你将其应用在一把武器、盾牌、或其他可以单手或双手持用的物品上时，你将获得召唤它们的能力。此后，只要这些物品在你周围30尺范围内，你就可以用附赠动作将它们召唤到你手中并装备上。使用3次胶水的这一魔法能力后，它将失去效力。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "trinket",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "",
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "83b0f06aa9742e33": {
+        "_id": "83b0f06aa9742e33",
+        "type": "utility",
+        "name": "召回并装备物品",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "object",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": []
+    },
+    "identifier": "ready-gunk",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!e7fd2039d1c61599"
+}

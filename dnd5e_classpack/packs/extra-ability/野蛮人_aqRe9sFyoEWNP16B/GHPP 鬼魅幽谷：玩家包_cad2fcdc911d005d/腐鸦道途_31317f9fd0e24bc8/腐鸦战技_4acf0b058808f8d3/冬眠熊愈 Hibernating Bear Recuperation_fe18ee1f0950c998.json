@@ -1,0 +1,94 @@
+{
+  "_id": "fe18ee1f0950c998",
+  "name": "冬眠熊愈 Hibernating Bear Recuperation",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（5点）</strong></p><p>你能够以一个动作消耗5点战技点，进入10分钟闲适幽静的深眠。深眠期间，你获得对除心灵伤害外所有伤害的抗性，当你受到伤害时，你可以选择继续沉睡或苏醒。若你沉睡完整10分钟，你获得完成短休的增益、立即结束任意毒药对你的影响并消除一级力竭。\n<br>在深眠结束时，你可以消耗并投掷任意数量生命骰，在每个生命骰的骰值加上你的体质调整值，你获得等于总值的临时生命值。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9a4a8068eb86004e": {
+        "_id": "9a4a8068eb86004e",
+        "type": "utility",
+        "name": "冬眠熊愈 Hibernating Bear Recuperation",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "5",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-hibernating-bear-recuperation",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!fe18ee1f0950c998"
+}

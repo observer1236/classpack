@@ -1,0 +1,184 @@
+{
+  "_id": "7615ab8c4d6fd658",
+  "name": "超神斩 Supernal Smite",
+  "type": "spell",
+  "folder": "8bfc53cfe9f660a0",
+  "img": "icons/equipment/shield/heater-steel-sword-yellow-black.webp",
+  "sort": 0,
+  "system": {
+    "level": 4,
+    "school": "evo",
+    "activation": {
+      "type": "bonus",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>四环 塑能（圣武士）</em> \n<br><strong>施法时间：</strong>1附赠动作\n<br><strong>施法距离：</strong>自身\n<br><strong>法术成分：</strong>V\n<br><strong>持续时间：</strong>专注，至多1分钟</p><p>在此法术的持续时间内，当你下次使用近战武器攻击一个生物时，你的武器会击碎该生物周围环境的魔法。攻击会造成额外4d6力场伤害。如果该生物正在专注法术，专注会被打破。此外，目标身上任何三环或三环以下的法术都会终止。对于目标身上的每个四环或更高的法术，使用你的施法属性进行一次属性检定。DC等于 10+法术环阶。检定成功时，法术结束。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "1f50719aa2e98239": {
+        "_id": "1f50719aa2e98239",
+        "type": "utility",
+        "name": "超神斩 Supernal Smite",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "217c48534a90c277": {
+        "_id": "217c48534a90c277",
+        "type": "damage",
+        "name": "命中触发",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "supernal-smite",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!7615ab8c4d6fd658"
+}

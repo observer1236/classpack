@@ -1,0 +1,100 @@
+{
+  "_id": "b0b6bd3740be0cca",
+  "name": "灭亡之舞 Dance of the Dead",
+  "type": "feat",
+  "folder": "f39bf220740d76f2",
+  "img": "icons/creatures/magical/spirit-undead-ghost-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>自14级起，当你施展一个选择且仅选择单一生物为目标的死灵学派法术时，你可以为其额外在施法距离内选择一个生物为目标。此效果不会消耗额外的法术成分。（译注：原文如此）\n<br>此特性一经使用，直至完成短休或长休你都无法再次使用。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "安魂学院 College of Requiems 14级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "10097bfbe83ebc35": {
+        "_id": "10097bfbe83ebc35",
+        "type": "utility",
+        "name": "灭亡之舞 Dance of the Dead",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "college-of-requiems-dance-of-the-dead",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!b0b6bd3740be0cca"
+}

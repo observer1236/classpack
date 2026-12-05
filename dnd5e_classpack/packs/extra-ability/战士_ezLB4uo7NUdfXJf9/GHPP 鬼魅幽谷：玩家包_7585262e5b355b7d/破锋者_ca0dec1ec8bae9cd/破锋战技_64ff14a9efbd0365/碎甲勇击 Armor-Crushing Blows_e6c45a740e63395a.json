@@ -1,0 +1,94 @@
+{
+  "_id": "e6c45a740e63395a",
+  "name": "碎甲勇击 Armor-Crushing Blows",
+  "type": "feat",
+  "folder": "64ff14a9efbd0365",
+  "img": "icons/equipment/shield/buckler-boss-iron-wood-brown.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（4点）</strong></p><p>当你以一次攻击命中一个生物时，如果其穿着护甲，你可以令此次攻击不造成伤害并消耗4点战技点。若如此做，目标必须进行一次敏捷或体质豁免，如果豁免失败，目标的护甲就会受损。目标穿戴损坏护甲期间AC-2。如果此战技被用于已损坏的护甲，该护甲将被摧毁或因其无法使用。此战技无法对天生护甲或魔法性的护甲生效。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "005ca53d84a3b7f9": {
+        "_id": "005ca53d84a3b7f9",
+        "type": "utility",
+        "name": "碎甲勇击 Armor-Crushing Blows",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:blade-breaker-martial-maneuvers",
+              "value": "max(1, 4 - @scale.blade-breaker.maneuver-discount)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "blade-breaker-armor-crushing-blows",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!e6c45a740e63395a"
+}

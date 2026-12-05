@@ -1,0 +1,129 @@
+{
+  "_id": "33608f821657a545",
+  "name": "兽形化身 Bestial Transformation",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/creatures/abilities/wolf-howl-moon-white.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（8点）</strong></p><p>你能够以一个动作消耗8点战技点对自身施展@UUID[Compendium.dnd5e_classpack.spell.Item.IXs3Neqbl8xaT3yk]{变形术 Polymorph}，无需材料成分。但你仅能变形为挑战等级不高于你等级一半的野兽，你保留你的智力、感知、魅力属性。当你以此法施展该法术时，你的施法属性为体质。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "76bc263cdcc1594a": {
+        "_id": "76bc263cdcc1594a",
+        "type": "cast",
+        "name": "兽形化身 Bestial Transformation",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "8",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.IXs3Neqbl8xaT3yk",
+          "level": 4,
+          "ability": "con",
+          "properties": [
+            "vocal",
+            "somatic",
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-bestial-transformation",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!33608f821657a545"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "4141f4eeb077a8f5",
+  "name": "抛戈猛击 Disarming Swipe",
+  "type": "feat",
+  "folder": "64ff14a9efbd0365",
+  "img": "icons/consumables/plants/fern-sword-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（2点）</strong></p><p>你可以瞄准敌人的兵器而非躯干。当你以一次近战攻击命中目标时，你可以令此次攻击不造成伤害并消耗2点战技点。若如此做，目标必须进行一次力量或敏捷豁免（由其选择），如果豁免失败，目标将会被解除武装。被解除武装的生物将丢弃所有持握着的武器乃至是盾牌。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "638a4253b79cbe50": {
+        "_id": "638a4253b79cbe50",
+        "type": "utility",
+        "name": "抛戈猛击 Disarming Swipe",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:blade-breaker-martial-maneuvers",
+              "value": "max(1, 2 - @scale.blade-breaker.maneuver-discount)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "blade-breaker-disarming-swipe",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!4141f4eeb077a8f5"
+}

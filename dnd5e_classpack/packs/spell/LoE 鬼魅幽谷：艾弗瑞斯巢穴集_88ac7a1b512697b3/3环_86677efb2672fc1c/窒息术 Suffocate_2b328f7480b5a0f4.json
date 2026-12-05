@@ -1,0 +1,132 @@
+{
+  "_id": "2b328f7480b5a0f4",
+  "name": "窒息术 Suffocate",
+  "type": "spell",
+  "folder": "86677efb2672fc1c",
+  "img": "icons/magic/unholy/hand-grasping-green.webp",
+  "sort": 0,
+  "system": {
+    "level": 3,
+    "school": "con",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一只革质手套",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>三环 咒法（吟游诗人、术士、魔契师、法师）</em> \n<br><strong>施法时间：</strong>1动作<br><strong>施法距离：</strong>60尺<br><strong>法术成分：</strong>V、S、M（一只革质手套）<br><strong>持续时间：</strong>专注，至多1分钟<br> \n你创造出一对由隐形力场构成的扼杀之手。你对施法距离内的一个生物发动一次法术攻击*。若命中，生物将被双手扼住咽喉（或别的什么关键身体部位），陷入 束缚状态。<br>  \n如果生物需要呼吸，他将开始窒息。因此窒息的生物依旧能保持清醒一段时间，其时间等同于 1+它的体质调整值 \n轮（至少1轮）。而这段时间之后，它开始自己的下一个回合时，它将立刻陷入昏迷，且无法恢复生命值，持续直至它恢复呼吸为止。<br>一个因扼杀之手而束缚的清醒生物可以用其动作，尝试通过一次力量或敏捷检定（由它决定），对抗你的法术豁免DC以挣脱。若对抗成功，该生物身上的此法术将提前结束。<br>（译注：没说是远程法术攻击还是近战法术攻击。DND \nBeyond版和原版均没有） \n</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "1e71d608c449483c": {
+        "_id": "1e71d608c449483c",
+        "type": "utility",
+        "name": "窒息术 Suffocate",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "原文未指定近战或远程法术攻击。",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "suffocate",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!2b328f7480b5a0f4"
+}

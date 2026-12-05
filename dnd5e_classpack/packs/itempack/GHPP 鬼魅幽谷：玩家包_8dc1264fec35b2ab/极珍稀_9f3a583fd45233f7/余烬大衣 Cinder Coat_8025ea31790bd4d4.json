@@ -1,0 +1,157 @@
+{
+  "_id": "8025ea31790bd4d4",
+  "name": "余烬大衣 Cinder Coat",
+  "type": "equipment",
+  "folder": "9f3a583fd45233f7",
+  "img": "icons/equipment/chest/coat-leather-blue.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>护甲（皮甲），极珍稀（需同调）</em>\n<br>这几乎就只是一块有着残存余烬颜色的、长到及地的皮革质烂布。着装这套护甲期间，你的AC具有+1加值。\n<br>这件大衣具有3发充能，当你攻击命中一个生物时，如果该生物此时生命值不为满，你可以消耗1充能对该目标额外造成1d10火焰伤害。这件大衣在每日黎明时恢复1d3已消耗的充能。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 10,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "cover": null,
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d3"
+        }
+      ]
+    },
+    "armor": {
+      "value": 12,
+      "dex": null
+    },
+    "hp": {
+      "value": 0,
+      "max": 0,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": null,
+    "proficient": null,
+    "type": {
+      "value": "light",
+      "baseItem": "leather"
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "7ff0a9fd9f4f0181": {
+        "_id": "7ff0a9fd9f4f0181",
+        "type": "damage",
+        "name": "灼烧受伤的目标",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "你攻击命中生命值未满的生物",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 10,
+              "bonus": "",
+              "types": [
+                "fire"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "identifier": "cinder-coat",
+    "attuned": false,
+    "rarities": [
+      "veryRare"
+    ],
+    "crew": {
+      "value": []
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!8025ea31790bd4d4"
+}

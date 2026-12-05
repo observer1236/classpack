@@ -1,0 +1,200 @@
+{
+  "_id": "03c67ceeeef61442",
+  "name": "摧坚一掷 Unstoppable Missile",
+  "type": "feat",
+  "folder": "64ff14a9efbd0365",
+  "img": "icons/equipment/neck/necklace-simple-carved-arrow.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（2点）</strong></p><p>以一个动作，你可以消耗2点战技点并投掷你持握着的近战武器。这次投掷会影响一个5尺宽30尺长的线状区域。区域内的每个生物都须进行一次敏捷豁免，失败则受到等同于这把武器伤害骰+你的力量或敏捷调整值（由你选择）的伤害。若有生物因此战技受到伤害，你可以消耗1点战技点对该生物额外造成该武器类型的2d6点伤害。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9e7d559106dff13e": {
+        "_id": "9e7d559106dff13e",
+        "type": "save",
+        "name": "摧坚一掷 Unstoppable Missile（力量计算 DC）",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:blade-breaker-martial-maneuvers",
+              "value": "max(1, 2 - @scale.blade-breaker.maneuver-discount)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.str.mod"
+          },
+          "visible": true
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "line",
+            "size": "30",
+            "width": "5"
+          },
+          "override": true
+        }
+      },
+      "64111cb7b2f8a75e": {
+        "_id": "64111cb7b2f8a75e",
+        "type": "save",
+        "name": "摧坚一掷 Unstoppable Missile（敏捷计算 DC）",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:blade-breaker-martial-maneuvers",
+              "value": "max(1, 2 - @scale.blade-breaker.maneuver-discount)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.dex.mod"
+          },
+          "visible": true
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "line",
+            "size": "30",
+            "width": "5"
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "blade-breaker-unstoppable-missile",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!03c67ceeeef61442"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "18ab13f222dc6a59",
+  "name": "猛犸凶獠 Tusks of the Rampaging Mammoth",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/magic/death/undead-skeleton-tusk-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（3点）</strong></p><p>你能够以动作消耗3点战技点，如同狂暴的猛犸般以势不可当的力量冲撞敌人。当你如此做时，你对5尺内的一名生物发动一次近战武器攻击。命中则除正常攻击伤害外额外造成3d12伤害，若该生物体型不超过巨型，你将其击退15尺。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "75a76446ed6f6feb": {
+        "_id": "75a76446ed6f6feb",
+        "type": "utility",
+        "name": "猛犸凶獠 Tusks of the Rampaging Mammoth",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "3",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-tusks-of-the-rampaging-mammoth",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!18ab13f222dc6a59"
+}

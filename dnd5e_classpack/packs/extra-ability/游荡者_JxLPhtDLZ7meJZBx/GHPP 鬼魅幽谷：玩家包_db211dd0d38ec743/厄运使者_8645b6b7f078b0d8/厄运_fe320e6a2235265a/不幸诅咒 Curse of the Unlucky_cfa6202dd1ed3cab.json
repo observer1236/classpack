@@ -1,0 +1,84 @@
+{
+  "_id": "cfa6202dd1ed3cab",
+  "name": "不幸诅咒 Curse of the Unlucky",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/equipment/neck/necklace-simple-bead-dice.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（3点）</strong></p><p>以一个附赠动作，你可以花费2灾厄点让被你邪眼标记的生物身上发疹子。每当该生物进行攻击检定或豁免检定时，你投一个d4并从结果中减去该数值。当该生物不再被你的邪眼所标记，这些疹子也会消失。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "41372cee82a18483": {
+        "_id": "41372cee82a18483",
+        "type": "utility",
+        "name": "不幸诅咒 Curse of the Unlucky",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-unlucky",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!cfa6202dd1ed3cab"
+}

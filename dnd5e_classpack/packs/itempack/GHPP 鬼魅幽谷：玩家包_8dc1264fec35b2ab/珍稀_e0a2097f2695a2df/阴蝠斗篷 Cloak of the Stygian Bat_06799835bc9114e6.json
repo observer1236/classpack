@@ -1,0 +1,120 @@
+{
+  "_id": "06799835bc9114e6",
+  "name": "阴蝠斗篷 Cloak of the Stygian Bat",
+  "type": "equipment",
+  "folder": "e0a2097f2695a2df",
+  "img": "icons/equipment/back/cloak-heavy-black-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>奇物，珍稀（需同调）</em>\n<br>这件斗篷由<strong><u>阴死巨蝠Stygian \nBat</u></strong> \n的厚皮制成，它的表面长满了黑色的毛须。穿着这件斗篷期间，你依赖听觉所做的感知（<u>察觉</u>）检定具有优势。\n<br>    \n 此外，你可以激活这件斗篷以获取1分钟的30尺飞行速度。激活期间，你同样会获得<u>盲视</u>（至120尺范围），且只要你身处空中，你所做的敏捷豁免检定也会具有优势。在你完成一次长休前，此斗篷无法被激活第二次。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "clothing",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "required",
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "9b933efb124c9346": {
+        "_id": "9b933efb124c9346",
+        "type": "utility",
+        "name": "激活阴蝠斗篷",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "identifier": "cloak-of-the-stygian-bat",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!06799835bc9114e6"
+}

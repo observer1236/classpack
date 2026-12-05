@@ -1,0 +1,209 @@
+{
+  "_id": "187262aebacbdb91",
+  "name": "钻心血刺 Heartseeker",
+  "type": "spell",
+  "folder": "9fb2d23236bf6847",
+  "img": "icons/equipment/neck/necklace-simple-carved-arrow.webp",
+  "sort": 0,
+  "system": {
+    "level": 6,
+    "school": "evo",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 300,
+      "special": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一枚价值至少100gp的红宝石",
+      "consumed": false,
+      "cost": 100,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>六环 塑能（术士、法师）</em> \n<br><strong>施法时间：</strong>1动作<br><strong>施法距离：</strong>300尺<br><strong>法术成分：</strong>V、S、M（一枚价值至少100gp的红宝石）<br><strong>持续时间：</strong>专注，至多1分钟<br>作为施展此法术的一部分，你必须消耗6枚生命骰，否则此法术自动失败。若你付出了这些生命骰，你的血液将从你的身上流出并结晶成一根锐利的箭矢，向着施法距离内你选择的一个生物飞去。你向所选生物进行一次远程法术攻击。若命中，投掷你用于施展此法术所用的那些生命骰，将它们的骰值加起来，该生物受到等同于该数额点的穿刺伤害。<br>一旦血箭刺中了生物，它将寻着那个生物的心脏钻去，令该生物变得更易受到后续的攻击。在该生物的下个回合开始时，它必须通过一次体质豁免，若豁免失败，任何向该生物它的攻击在骰出19或20时即可掷出重击。<br>在那之后的每个该生物的回合开始时，它都必须重复上述的体质豁免，每次失败都将扩展上述重击范围1点。但如果生物为此豁免成功合计3次（无需连续），此法术将提前结束。扩展的重击范围也将在法术结束后归零。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "87cf6637ebb6c5ca": {
+        "_id": "87cf6637ebb6c5ca",
+        "type": "attack",
+        "name": "钻心血刺 Heartseeker",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "hitDice",
+              "target": "",
+              "value": "6",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "spell",
+            "value": "ranged"
+          }
+        }
+      },
+      "0d94e6ac3390fed4": {
+        "_id": "0d94e6ac3390fed4",
+        "type": "save",
+        "name": "后续回合的体质豁免",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "heartseeker",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!187262aebacbdb91"
+}

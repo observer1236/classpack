@@ -1,0 +1,94 @@
+{
+  "_id": "67c6f02cd1654b43",
+  "name": "巨兽之形 Shape of the Behemoth",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/creatures/mammals/beast-horned-scaled-glowing-orange.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（3点）</strong></p><p>以一个动作，你可以消耗3点战技点，获取自然界最巨大野兽的力量，持续1分钟。当你如此做时，你的体型变大一级，至多增至大型。此外，变大期间，你的触及范围提升5尺，你武器攻击额外造成1d6伤害，你的每个回合开始时，你获得1d6临时生命值。此战技在不再为此战技维持专注（如同专注于某个法术）时提前结束。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "1498fc57594bfa8e": {
+        "_id": "1498fc57594bfa8e",
+        "type": "utility",
+        "name": "巨兽之形 Shape of the Behemoth",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "3",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-shape-of-the-behemoth",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!67c6f02cd1654b43"
+}

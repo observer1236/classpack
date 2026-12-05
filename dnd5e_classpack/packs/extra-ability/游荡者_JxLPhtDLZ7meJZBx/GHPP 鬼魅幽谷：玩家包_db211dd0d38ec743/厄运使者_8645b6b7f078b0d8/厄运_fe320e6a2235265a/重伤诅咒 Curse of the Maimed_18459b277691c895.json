@@ -1,0 +1,94 @@
+{
+  "_id": "18459b277691c895",
+  "name": "重伤诅咒 Curse of the Maimed",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/skills/melee/blood-slash-foam-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（2点）</strong></p><p>当你以武器命中一个被你邪眼标记的生物，并且掷骰结果为18或19时，你可以使用你的反应并消耗2灾厄点将这次命中变为重击。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "3f60e6332aabb9d0": {
+        "_id": "3f60e6332aabb9d0",
+        "type": "utility",
+        "name": "重伤诅咒 Curse of the Maimed",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-maimed",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!18459b277691c895"
+}

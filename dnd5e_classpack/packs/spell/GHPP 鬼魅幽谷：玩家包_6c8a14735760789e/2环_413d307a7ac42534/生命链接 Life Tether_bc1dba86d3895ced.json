@@ -1,0 +1,141 @@
+{
+  "_id": "bc1dba86d3895ced",
+  "name": "生命链接 Life Tether",
+  "type": "spell",
+  "folder": "413d307a7ac42534",
+  "img": "icons/magic/control/debuff-chains-green.webp",
+  "sort": 0,
+  "system": {
+    "level": 2,
+    "school": "nec",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 120,
+      "special": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>二环 死灵（牧师、术士、法师、魔契师）</em> \n<br><strong>施法时间：</strong>1 动作\n<br><strong>施法距离：</strong>120尺\n<br><strong>法术成分：</strong> V，S\n<br><strong>持续时间：</strong> 专注，至多1 分钟。\n<br>你选择的一个目标必须进行一次感知豁免。若豁免失败，则你和目标之间会形成一条病态的绿色以太系链。每当你受到伤害时、每个被此链接的目标都会受到该伤害一半的暗蚀伤害。 以这种方式造成的伤害会在计算抗性或免疫后再应用。如果被系住的目标生命值数降为0，则其将不再受到此法术的影响。 以一个附赠动作，你可以将系链从一个倒下（此处指生命值为0或死亡）的敌人身上到另一个目标身上。新目标必须通过一次感知豁免，否则也会受到此法术的影响。一个目标只能有一条系链。\n<br><strong>升环施法。</strong>当你用四环或更高环阶的法术位施展该法术时，每2比环高2环，便可增加一条系链。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "7251cceca12268f7": {
+        "_id": "7251cceca12268f7",
+        "type": "save",
+        "name": "生命链接 Life Tether",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "life-tether",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!bc1dba86d3895ced"
+}

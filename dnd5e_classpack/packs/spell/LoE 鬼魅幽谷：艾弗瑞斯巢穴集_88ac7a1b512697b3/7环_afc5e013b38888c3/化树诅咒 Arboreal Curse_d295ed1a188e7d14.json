@@ -1,0 +1,197 @@
+{
+  "_id": "d295ed1a188e7d14",
+  "name": "化树诅咒 Arboreal Curse",
+  "type": "spell",
+  "folder": "afc5e013b38888c3",
+  "img": "icons/magic/nature/tree-elm-roots-brown.webp",
+  "sort": 0,
+  "system": {
+    "level": 7,
+    "school": "trs",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "value": "1",
+      "units": "minute",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一勺树汁",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>七环 变化（德鲁伊）</em> \n<br><strong>施法时间：</strong>1动作<br><strong>施法距离：</strong>60尺<br><strong>法术成分：</strong>V、S、M（一勺树汁）<br><strong>持续时间：</strong>专注，至多1分钟*<br> \n \n你尝试将施法距离内的一个你可见的生物转化为树木。如果目标的身体由血肉制成，则生物必须通过一次体质豁免。若豁免失败，该生物的血肉就将被开始被硬化成、被转化成树木，并因此陷入束缚状态。若豁免成功，生物将不受此法术影响。<br>被此法术束缚的生物必须在每个其回合结束时再进行一次体质豁免，若它成功豁免于此法术合计3次，则法术将提前结束。反之，若它失败于体质豁免合计3次，它将被转化为一颗树，在持续时间内被视为具有石化状态。成功与失败无需连续；你需要持续跟进目标的成功数与失败数直至其中一种凑齐3次为止。<br>如果被转化而石化的生物被点燃、砍倒、或被其他方式摧毁，该生物将被杀死。<br>一个生物将保持转化状态，不过这一效应在接下来的1年内可以被@UUID[Compendium.dnd5e_classpack.spell.Item.7dqplcsKNYQgRh2S]{高等复原术 Greater Restoration}、@UUID[Compendium.dnd5e_classpack.spell.Item.xjn6gjItpWpldE53]{祈愿术 Wish}  \n或类似的魔法效应逆转。如果生物保持树木形态超过了一年零一日，这一转化将变为永久，且没有任何手段可以将该生物转化回其原本的形态。<br>（译注：登录DND \nBeyond之前，该法术的持续时间为“直到被解除”；登录后变为了现在的“专注，1分钟”。后半段一年的效应不知道是否会受专注结束影响。） \n</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "5a5e97d1b0c91747": {
+        "_id": "5a5e97d1b0c91747",
+        "type": "save",
+        "name": "化树诅咒 Arboreal Curse",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      },
+      "5c1ee457e942d19a": {
+        "_id": "5c1ee457e942d19a",
+        "type": "save",
+        "name": "再进行一次体质豁免",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "arboreal-curse",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!d295ed1a188e7d14"
+}

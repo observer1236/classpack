@@ -1,0 +1,169 @@
+{
+  "_id": "e7013c4e4052dd72",
+  "name": "凤焰 Phoenix Flames",
+  "type": "spell",
+  "folder": "45893821ee7d4d9c",
+  "img": "icons/creatures/unholy/demon-fire-horned-winged-roar.webp",
+  "sort": 0,
+  "system": {
+    "level": 9,
+    "school": "evo",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "value": "",
+      "units": "inst",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>九环 塑能（牧师、德鲁伊、术士）\n<br></em><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身\n<br><strong>法术成分：</strong>V、S\n<br><strong>持续时间：</strong>立即\n<br>你沉入火海，让灼热的圣焰中吞噬自己的身躯。你周围20尺内的所有生物都必须通过一次体质豁免，否则受到30d6光耀伤害并提高一级力竭。成功者所受伤害减半且不会提高力竭。 如果生物被此法术杀死，其身躯会被焚化。\n<br>10分钟后，你会从最初施法的灰烬处中复活。你会完全恢复生命，就像被法术完全复生术true resurrection复活一样。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false,
+        "type": "radius",
+        "size": "20"
+      },
+      "override": false
+    },
+    "activities": {
+      "6ecc1d23ca182aa6": {
+        "_id": "6ecc1d23ca182aa6",
+        "type": "save",
+        "name": "凤焰 Phoenix Flames",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "20"
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 30,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "radiant"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "half",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "phoenix-flames",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!e7013c4e4052dd72"
+}

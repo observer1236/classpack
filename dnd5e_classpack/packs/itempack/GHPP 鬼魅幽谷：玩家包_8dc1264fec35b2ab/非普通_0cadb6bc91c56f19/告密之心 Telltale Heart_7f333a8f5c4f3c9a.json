@@ -1,0 +1,107 @@
+{
+  "_id": "7f333a8f5c4f3c9a",
+  "name": "告密之心 Telltale Heart",
+  "type": "equipment",
+  "folder": "0cadb6bc91c56f19",
+  "img": "icons/consumables/meat/heart-organ-realistic-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>奇物，非普通（需同调）</em>\n<br>这枚樱桃大小的心形血石是一颗<strong><u>心肝宝悖Poppet</u></strong>的跳动核心。携带心脏期间，你为避免陷入<u>恐慌</u>状态所做的豁免具有优势。如果有某个效果不让你进行豁免直接让你陷入恐慌Frightened，则你可以获得豁免检定以避免该效应的机会——即一次DC为15的感知豁免检定。此外，持握这枚心脏期间，当你进行一次智力属性检定时，你可以听寻心脏之中的声音，以此获得非凡的洞察力或获悉一些诡秘的学识。此时，你进行的那次智力检定将具有优势。直至你完成长休，告密之心无法再次以此法使用。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "trinket",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "required",
+    "attuned": false,
+    "rarities": [
+      "uncommon"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "aee0addcd6a8c6c0": {
+        "_id": "aee0addcd6a8c6c0",
+        "type": "utility",
+        "name": "倾听告密之心",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "identifier": "telltale-heart",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!7f333a8f5c4f3c9a"
+}

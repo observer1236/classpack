@@ -1,0 +1,84 @@
+{
+  "_id": "d29c70562e8f9916",
+  "name": "弧钢一闪 Arcing lron",
+  "type": "feat",
+  "folder": "64ff14a9efbd0365",
+  "img": "icons/weapons/swords/greatsword-crossguard-curved.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（1点及以上）</strong></p><p>你将你的武器挥出一道弧线以捕捉额外的敌人。以一个附赠动作，你可以花费1或更多的战技点来增幅你本回合的下一次近战攻击。当你进行此攻击时，你对触及范围内的一个其它生物进行一次额外攻击，每多花费1个战技点，你都可以额外指定一个其它生物作为目标。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "c075da45e560ffc4": {
+        "_id": "c075da45e560ffc4",
+        "type": "utility",
+        "name": "弧钢一闪 Arcing lron",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "blade-breaker-arcing-lron",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!d29c70562e8f9916"
+}

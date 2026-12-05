@@ -1,0 +1,115 @@
+{
+  "_id": "4272395eb1a84aa3",
+  "name": "凶残狂暴 Ferocious Rage",
+  "type": "feat",
+  "folder": "31317f9fd0e24bc8",
+  "img": "icons/creatures/abilities/bear-roar-bite-brown-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>10级腐鸦道途特性</em>\n<br>当你进入狂暴时，你选择的10尺内能看见你的生物必须成功通过一次感知豁免对抗你的战技豁免DC。豁免失败时，该生物陷入恐慌直至其下个回合结束。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven 10级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "8c5b2440b5b6def7": {
+        "_id": "8c5b2440b5b6def7",
+        "type": "save",
+        "name": "凶残狂暴 Ferocious Rage",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "进入狂暴时",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.con.mod"
+          },
+          "visible": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "10",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-ferocious-rage",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!4272395eb1a84aa3"
+}

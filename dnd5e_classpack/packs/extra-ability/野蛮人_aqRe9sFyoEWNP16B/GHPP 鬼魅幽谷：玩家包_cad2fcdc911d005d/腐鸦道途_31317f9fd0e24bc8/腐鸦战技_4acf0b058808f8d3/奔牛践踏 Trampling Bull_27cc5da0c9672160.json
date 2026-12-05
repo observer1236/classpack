@@ -1,0 +1,94 @@
+{
+  "_id": "27cc5da0c9672160",
+  "name": "奔牛践踏 Trampling Bull",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/magic/earth/projectile-stone-bullet-pink.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（3点）</strong></p><p>你能够以附赠动作消耗3点战技点联结奔牛，移动至多等于你速度的距离。以此移动期间，你可以移动穿越体型不超过你的生物占据的空间，但你必须在一处未占据空间结束移动。<br>空间被你穿越的每名生物必须成功通过一次力量豁免，否则应击倒地并受到1d8+力量调整值的钝击伤害。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "f438c46c0088c3ea": {
+        "_id": "f438c46c0088c3ea",
+        "type": "utility",
+        "name": "奔牛践踏 Trampling Bull",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "3",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-trampling-bull",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!27cc5da0c9672160"
+}

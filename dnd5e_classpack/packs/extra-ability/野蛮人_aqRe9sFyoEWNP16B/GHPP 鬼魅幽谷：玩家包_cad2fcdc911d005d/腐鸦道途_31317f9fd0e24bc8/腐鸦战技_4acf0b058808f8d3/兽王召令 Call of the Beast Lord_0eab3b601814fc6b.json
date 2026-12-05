@@ -1,0 +1,94 @@
+{
+  "_id": "0eab3b601814fc6b",
+  "name": "兽王召令 Call of the Beast Lord",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/creatures/abilities/bear-roar-bite-brown.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（5点）</strong></p><p>你能够以一个动作消耗5点战技点发出长啸，招来野兽精魂援助你。当你如此做时，选择任意一只挑战等级不高于你等级的野兽，显现在位于你60尺内你选择的未占据空间中。\n<br>以此法咒唤的野兽将在10分钟后消失，或在其生命值降至0或你不再为此战技维持专注（如同专注于某个法术）时提前消失。召唤的野兽对你和你的同伴友好。该生物使用你的先攻但在你的回合后立即执行回合。其服从你的言语命令（无需你的动作）。若你未下达任何指令则该生物执行回避动作以从敌人中自保。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "46888b1b4e950b17": {
+        "_id": "46888b1b4e950b17",
+        "type": "utility",
+        "name": "兽王召令 Call of the Beast Lord",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "5",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-call-of-the-beast-lord",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!0eab3b601814fc6b"
+}

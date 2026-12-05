@@ -1,0 +1,94 @@
+{
+  "_id": "68a66a3e7ce22cee",
+  "name": "死暴饥狂 Violent Hunger",
+  "type": "feat",
+  "folder": "31317f9fd0e24bc8",
+  "img": "icons/creatures/abilities/fang-tooth-blood-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>14级腐鸦道途特性</em>\n<br>当你以武器攻击对一名生物造成伤害且伤害掷骰中的一枚掷出最大值时，你可以消耗1战技点额外投掷一枚相同类型的骰子（译注：D8出8就额外骰个D8）并将结果加入此次攻击造成的伤害中。每次攻击你仅能如此做一次。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven 14级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9e1c355ef0d31a5c": {
+        "_id": "9e1c355ef0d31a5c",
+        "type": "utility",
+        "name": "死暴饥狂 Violent Hunger",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "武器伤害骰掷出最大值；每次攻击限一次。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:path-of-the-carrion-raven-martial-maneuvers",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-violent-hunger",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!68a66a3e7ce22cee"
+}

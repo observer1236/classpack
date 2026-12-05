@@ -1,0 +1,199 @@
+{
+  "_id": "f855ac011f0a4e6a",
+  "name": "猎兽武器 Lycan Weapon",
+  "type": "equipment",
+  "folder": "b9cb33e5131f8b7d",
+  "img": "icons/weapons/swords/greatsword-crossguard-silver.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>武器（任意），珍稀</em><br>这些武器由兽化人的爪、牙、骨制成，它们是对付其他兽化人与吸血鬼的好手。你用这把武器发动的攻击检定与其伤害掷骰具有+2加值。<br>此外，若你成功击中一个兽化人，那个兽化人必须通过一次DC10的魅力豁免，豁免失败就将立刻被变回其人类形态。同样的，使用猎兽武器对吸血鬼造成的任何伤害都将暂时无法被恢复，持续直至那个吸血鬼完成一次短休为止。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "trinket",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "",
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "246f868b8a8b1eb1": {
+        "_id": "246f868b8a8b1eb1",
+        "type": "enchant",
+        "name": "应用猎兽武器变体",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "7ba3c2847c341143",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "riders": {
+              "activity": [],
+              "effect": [],
+              "item": []
+            },
+            "uuid": null
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "enchant": {
+          "self": false
+        },
+        "restrictions": {
+          "allowMagical": true,
+          "categories": [],
+          "properties": [],
+          "type": "weapon"
+        }
+      },
+      "6723f8b0fa02e675": {
+        "_id": "6723f8b0fa02e675",
+        "type": "save",
+        "name": "狼人形态豁免",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "10"
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "lycan-weapon",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [
+    {
+      "_id": "7ba3c2847c341143",
+      "type": "enchantment",
+      "name": "应用猎兽武器变体",
+      "img": "icons/weapons/swords/greatsword-crossguard-silver.webp",
+      "disabled": true,
+      "transfer": false,
+      "system": {
+        "changes": [
+          {
+            "_id": "44dd480536def2b9",
+            "key": "system.properties",
+            "value": "mgc",
+            "type": "add",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "fe2ad8c2a4b93610",
+            "key": "system.magicalBonus",
+            "value": "2",
+            "type": "override",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": true
+      },
+      "description": "",
+      "flags": {},
+      "statuses": [],
+      "_key": "!items.effects!f855ac011f0a4e6a.7ba3c2847c341143"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!f855ac011f0a4e6a"
+}

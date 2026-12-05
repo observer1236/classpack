@@ -1,0 +1,94 @@
+{
+  "_id": "bd9ab0272dd25af1",
+  "name": "标记诅咒 Curse of the Marked",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/magic/perception/shadow-stealth-eyes-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（2点）</strong></p><p>在你的回合中，以一个附赠动作，你可以消耗2灾厄点来增强你的邪眼对被标记生物的影响。当你这么做时，邪眼的持续时间增加到24小时，或者直到你以邪眼标记另一个生物位置。此外，当被你的邪眼所标记的生物和你位于同一位面时，你总是知晓其方向和距离。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "3ed82e87a02f9089": {
+        "_id": "3ed82e87a02f9089",
+        "type": "utility",
+        "name": "标记诅咒 Curse of the Marked",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-marked",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!bd9ab0272dd25af1"
+}

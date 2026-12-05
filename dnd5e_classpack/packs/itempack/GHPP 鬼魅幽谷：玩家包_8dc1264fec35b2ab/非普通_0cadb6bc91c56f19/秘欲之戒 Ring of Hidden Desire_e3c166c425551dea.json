@@ -1,0 +1,132 @@
+{
+  "_id": "e3c166c425551dea",
+  "name": "秘欲之戒 Ring of Hidden Desire",
+  "type": "equipment",
+  "folder": "0cadb6bc91c56f19",
+  "img": "icons/consumables/potions/bottle-round-ring-teal.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>戒指，非普通（需邪魔同调）\n<br></em>这枚戒指有着玫瑰金质的戒圈与一个雕成心脏形状的黑曜石质石座。佩戴这枚戒指期间，你可以用动作去尝试读取某个生物最黑暗的欲望。此时，选择一个你可见的生物，该生物必须通过一次DC13的感知豁免。若豁免失败，你将立刻知晓该目标最黑暗的欲望。若豁免成功，你不会因此知晓任何事情，而该生物接下来24小时内还将免疫于此戒指的效果。如果你所选的生物智力只有3点（或不足3点），该生物将不受影响。戒指的力量每天可以被使用三次，并在午夜重置。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "ring",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "required",
+    "attuned": false,
+    "rarities": [
+      "uncommon"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "5b0c31d4c30edb63": {
+        "_id": "5b0c31d4c30edb63",
+        "type": "save",
+        "name": "读取欲望",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "13"
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "day",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "identifier": "ring-of-hidden-desire",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!e3c166c425551dea"
+}

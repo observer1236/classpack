@@ -1,0 +1,394 @@
+{
+  "_id": "e5b21cd6ba5e846d",
+  "name": "四象长弓 Bow of Four",
+  "type": "weapon",
+  "folder": "9f3a583fd45233f7",
+  "img": "icons/consumables/food/bowl-ribs-meat-rice-mash-brown-white.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>武器（长弓），极珍稀（需同调）\n<br></em>这把白色的木弓上镶嵌着四颗宝石：一枚<strong>红宝石ruby</strong>、一枚<strong>翡翠emerald</strong>、一枚<strong>蓝宝石sapphire</strong>、以及一枚<strong>钻石diamond</strong>    \n  。持握这把弓的情况下，你将可以召唤出一根蕴含四大元素之一的魔法箭矢（以此召唤箭矢不需要消耗你的动作）。此时，而每当你召唤箭矢时你必须选择以下四个选项之一、如果你在将箭矢召唤出来1分钟内没有将箭矢射出，它会自动消失。（译注：召唤能力限定了一根，前一根没有用掉的情况下大概是无法召唤下一根的）</p>\n<ul>\n  <li>\n<strong>气之箭Arrow of \nAir。</strong>    \n  气之箭命中时，箭矢将额外造成2d8闪电伤害。\n  </li><li>\n<strong>土之箭Arrow of \nEarth。</strong>    \n  土之箭命中时，箭矢将额外造成2d8魔法钝击伤害。\n  </li><li>\n<strong>火之箭Arrow of Fire。</strong>     \n  火之箭命中时，箭矢将额外造成3d8火焰伤害。\n  </li><li>\n<strong>水之箭Arrow of \nWater。</strong>    \n  水之箭命中时，箭矢将额外造成2d8寒冷伤害。</li></ul>",
+      "chat": ""
+    },
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 2,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "cover": null,
+    "range": {
+      "value": 150,
+      "long": 600,
+      "units": "ft",
+      "reach": null
+    },
+    "uses": {
+      "max": "",
+      "spent": null,
+      "recovery": []
+    },
+    "damage": {
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      },
+      "base": {
+        "number": 1,
+        "denomination": 8,
+        "bonus": "",
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      }
+    },
+    "armor": {
+      "value": 10
+    },
+    "hp": {
+      "value": 0,
+      "max": 0,
+      "dt": null,
+      "conditions": ""
+    },
+    "properties": [
+      "two",
+      "amm",
+      "hvy",
+      "mgc"
+    ],
+    "proficient": null,
+    "type": {
+      "value": "martialR",
+      "baseItem": "longbow"
+    },
+    "container": null,
+    "activities": {
+      "aeb329687558a376": {
+        "_id": "aeb329687558a376",
+        "type": "attack",
+        "name": "气之箭",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "ranged"
+          }
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "damage": {
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "lightning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        }
+      },
+      "97b3c418022b7674": {
+        "_id": "97b3c418022b7674",
+        "type": "attack",
+        "name": "土之箭",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "ranged"
+          }
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "damage": {
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "bludgeoning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        }
+      },
+      "9302a9cb73c02ad8": {
+        "_id": "9302a9cb73c02ad8",
+        "type": "attack",
+        "name": "火之箭",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "ranged"
+          }
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "damage": {
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "fire"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        }
+      },
+      "fcde52f736514d74": {
+        "_id": "fcde52f736514d74",
+        "type": "attack",
+        "name": "水之箭",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "ranged"
+          }
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "damage": {
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "cold"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "bow-of-four",
+    "attuned": false,
+    "ammunition": {},
+    "rarities": [
+      "veryRare"
+    ],
+    "crew": {
+      "value": []
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!e5b21cd6ba5e846d"
+}

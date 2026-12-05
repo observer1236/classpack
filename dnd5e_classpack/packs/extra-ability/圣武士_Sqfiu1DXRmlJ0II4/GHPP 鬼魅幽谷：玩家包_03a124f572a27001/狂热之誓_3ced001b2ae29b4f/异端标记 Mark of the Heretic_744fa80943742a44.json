@@ -1,0 +1,108 @@
+{
+  "_id": "744fa80943742a44",
+  "name": "异端标记 Mark of the Heretic",
+  "type": "feat",
+  "folder": "3ced001b2ae29b4f",
+  "img": "icons/creatures/abilities/fang-tooth-blood-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>\n \n   \n  你可以用引导神力将一名生物标记为异端。以一个附赠动作，你可以选择一个你可以看到，且距离你30尺以内的生物，令其身上显现垂枝般的圣痕。随后1分钟内，你对该生物发动武器攻击时进行的攻击检定在掷出19或20时即可造成重击，并且该生物的回合开始时，你可以用你的反应对其发动一次武器攻击。\n  </p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "狂热之誓 Oath of Zeal 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "91a734e1f367dc5c": {
+        "_id": "91a734e1f367dc5c",
+        "type": "utility",
+        "name": "异端标记 Mark of the Heretic",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity-paladin",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "identifier": "oath-of-zeal-mark-of-the-heretic",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!744fa80943742a44"
+}

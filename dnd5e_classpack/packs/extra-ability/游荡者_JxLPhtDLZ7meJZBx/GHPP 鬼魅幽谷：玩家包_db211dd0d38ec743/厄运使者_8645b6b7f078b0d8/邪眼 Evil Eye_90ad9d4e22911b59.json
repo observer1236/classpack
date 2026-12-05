@@ -1,0 +1,123 @@
+{
+  "_id": "90ad9d4e22911b59",
+  "name": "邪眼 Evil Eye",
+  "type": "feat",
+  "folder": "8645b6b7f078b0d8",
+  "img": "icons/creatures/eyes/lizard-single-slit-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>从3级起，当获得这一范型时，你获得以注视施咒的能力。在你的回合内，你可以以一个附赠动作选择60尺内你能看见的一个生物。被选择的生物必须成功通过对抗你的厄运豁免DC的魅力豁免，否则被你的邪眼所标记。当一个生物被你的邪眼标记时，即便你对其进行攻击时不具备优势，你也能对其使用偷袭，但在你对其进行的攻击具有劣势时无法使用。\n<br>邪眼的标记持续1分钟，或者直到你标记另一个生物为止。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "79ad52d3c46fbdaa": {
+        "_id": "79ad52d3c46fbdaa",
+        "type": "save",
+        "name": "邪眼 Evil Eye",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "cha",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-evil-eye",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!90ad9d4e22911b59"
+}

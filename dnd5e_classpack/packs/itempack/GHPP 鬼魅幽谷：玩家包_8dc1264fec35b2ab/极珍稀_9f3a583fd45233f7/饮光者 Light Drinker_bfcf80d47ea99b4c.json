@@ -1,0 +1,305 @@
+{
+  "_id": "bfcf80d47ea99b4c",
+  "name": "饮光者 Light Drinker",
+  "type": "weapon",
+  "folder": "9f3a583fd45233f7",
+  "img": "icons/consumables/plants/fern-sword-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>武器（长剑），极珍稀（需同调）\n<br></em>这把剑的剑柄与剑身是由一整块黑色的神秘金属铸造而成的，这种金属看似能吞噬掉其周遭的一切光芒。你用这把武器发动的攻击检定与其伤害掷骰具有+2加值，不过其造成寒冷伤害而非挥砍伤害。与这把剑维持同调期间，你获得60尺的<u>黑暗视觉</u>，并能正常看破魔法黑暗。\n<br>以一个附赠动作，你可以让剑释放出15尺半径的魔法黑暗，与其外15尺范围的微光光照。在此效果激活期间，你可以用动作将其黑暗的半径扩大或缩小5尺，两者均至大30尺，至小10尺。以此剑创造的魔法黑暗区域只能被@UUID[Compendium.dnd5e_classpack.spell.Item.YYb9R08YduTPpE2s]{反魔法场 Antimagic Field}压制。<br>（译注：此效果并没有提及可以关闭......）    \n  </p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 3,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "cover": null,
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "uses": {
+      "max": "",
+      "spent": null,
+      "recovery": []
+    },
+    "damage": {
+      "versatile": {
+        "number": 1,
+        "denomination": 10,
+        "bonus": "",
+        "types": [
+          "cold"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      },
+      "base": {
+        "number": 1,
+        "denomination": 8,
+        "bonus": "",
+        "types": [
+          "cold"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      }
+    },
+    "armor": {
+      "value": 10
+    },
+    "hp": {
+      "value": 0,
+      "max": 0,
+      "dt": null,
+      "conditions": ""
+    },
+    "properties": [
+      "ver",
+      "mgc"
+    ],
+    "proficient": null,
+    "type": {
+      "value": "martialM",
+      "baseItem": "longsword"
+    },
+    "container": null,
+    "activities": {
+      "46b5366c15dfcb6b": {
+        "_id": "46b5366c15dfcb6b",
+        "type": "utility",
+        "name": "释放魔法黑暗",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "15"
+          },
+          "override": true
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      },
+      "cd5cb2c7104f5ea9": {
+        "_id": "cd5cb2c7104f5ea9",
+        "type": "utility",
+        "name": "改变黑暗半径",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      },
+      "e42d7acc2ac58235": {
+        "_id": "e42d7acc2ac58235",
+        "type": "attack",
+        "name": "武器攻击",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "melee"
+          }
+        },
+        "damage": {
+          "includeBase": true,
+          "parts": []
+        }
+      },
+      "d43e283cd6270106": {
+        "_id": "d43e283cd6270106",
+        "type": "attack",
+        "name": "武器攻击（双手）",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "melee"
+          }
+        },
+        "attackMode": "twoHanded",
+        "damage": {
+          "includeBase": true,
+          "parts": []
+        }
+      }
+    },
+    "identifier": "light-drinker",
+    "attuned": false,
+    "ammunition": {},
+    "mastery": "",
+    "rarities": [
+      "veryRare"
+    ],
+    "crew": {
+      "value": []
+    },
+    "magicalBonus": "2"
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!bfcf80d47ea99b4c"
+}

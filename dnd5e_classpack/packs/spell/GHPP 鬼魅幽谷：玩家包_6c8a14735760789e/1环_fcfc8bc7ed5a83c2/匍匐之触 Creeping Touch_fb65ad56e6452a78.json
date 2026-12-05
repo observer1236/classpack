@@ -1,0 +1,185 @@
+{
+  "_id": "fb65ad56e6452a78",
+  "name": "匍匐之触 Creeping Touch",
+  "type": "spell",
+  "folder": "fcfc8bc7ed5a83c2",
+  "img": "icons/creatures/webs/web-spider-caught-hand-purple.webp",
+  "sort": 0,
+  "system": {
+    "level": 1,
+    "school": "trs",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>一环 变化（吟游诗人、术士、魔契师、法师）</em> \n<br><strong>施法时间：</strong>1动作  \n<br><strong>施法距离：</strong>自身  \n<br><strong>法术成分：</strong>V、S\n<br><strong>持续时间：</strong>专注，至多10分钟  \n<br>你将手掌自腕部脱离，将其转化为一只蜘蛛形态。当蜘蛛处于你周围100尺范围内时，你可以与其进行心灵感应交流。  \n<br>以一个动作，你能通过蜘蛛的感官进行观察与聆听，持续至你下个回合开始。在此期间，你自身的感官将处于耳聋与目盲状态。  \n<br>若蜘蛛被消灭或无法返回，你的手掌将自动复原，但你会受到1d6心灵伤害。若你命令蜘蛛返回，它会爬回你的手腕并使法术终止。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "5950e33b193bede7": {
+        "_id": "5950e33b193bede7",
+        "type": "utility",
+        "name": "匍匐之触 Creeping Touch",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "e102b6c05f0eb407": {
+        "_id": "e102b6c05f0eb407",
+        "type": "damage",
+        "name": "脱离距离时的反噬",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "creeping-touch",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!fb65ad56e6452a78"
+}

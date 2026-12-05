@@ -1,0 +1,109 @@
+{
+  "_id": "9abe92f09be227b6",
+  "name": "诅咒使者 Curse Caster",
+  "type": "feat",
+  "folder": "8645b6b7f078b0d8",
+  "img": "icons/skills/wounds/injury-hand-blood-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>13级起，你可以以一个动作消耗3厄运点施展法术@UUID[Compendium.dnd5e_classpack.spell.Item.kqh0eV640hXk4flg]{降咒 bestow curse}。魅力为你施展该法术的施法关键属性。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer 13级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "ebb9dd9e3cf66741": {
+        "_id": "ebb9dd9e3cf66741",
+        "type": "cast",
+        "name": "诅咒使者",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "3",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.kqh0eV640hXk4flg",
+          "level": 3,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic",
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-caster",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!9abe92f09be227b6"
+}

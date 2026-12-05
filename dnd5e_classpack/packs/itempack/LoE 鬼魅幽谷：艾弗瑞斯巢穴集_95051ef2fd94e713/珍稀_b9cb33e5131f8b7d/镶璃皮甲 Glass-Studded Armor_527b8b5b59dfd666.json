@@ -1,0 +1,169 @@
+{
+  "_id": "527b8b5b59dfd666",
+  "name": "镶璃皮甲 Glass-Studded Armor",
+  "type": "equipment",
+  "folder": "b9cb33e5131f8b7d",
+  "img": "icons/equipment/feet/boots-armored-leather-brown.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>护甲（镶钉皮甲），珍稀（需同调）</em><br>穿着这套护甲期间，你具有光耀伤害的抗性。每当有生物向你发起近战攻击时，攻击者都将受到3穿刺伤害。不过生物可以选择在攻击检定上承受劣势来避免这一伤害。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 13,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "cover": null,
+    "uses": {
+      "max": "",
+      "spent": null,
+      "recovery": []
+    },
+    "armor": {
+      "value": 12,
+      "dex": null
+    },
+    "hp": {
+      "value": 0,
+      "max": 0,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": null,
+    "proficient": null,
+    "type": {
+      "value": "light",
+      "baseItem": "studded"
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "fbec1dea25257573": {
+        "_id": "fbec1dea25257573",
+        "type": "damage",
+        "name": "尖刺反伤",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "piercing"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "3"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "identifier": "glass-studded-armor",
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "crew": {
+      "value": []
+    }
+  },
+  "effects": [
+    {
+      "_id": "366b49ee962407cc",
+      "type": "base",
+      "name": "光耀抗性",
+      "img": "icons/equipment/feet/boots-armored-leather-brown.webp",
+      "disabled": false,
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "_id": "d13deecd09a55f51",
+            "key": "system.traits.dr.value",
+            "value": "radiant",
+            "type": "add",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": true
+      },
+      "description": "",
+      "flags": {},
+      "statuses": [],
+      "_key": "!items.effects!527b8b5b59dfd666.366b49ee962407cc"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!527b8b5b59dfd666"
+}

@@ -1,0 +1,127 @@
+{
+  "_id": "544f5e6c53b8f2a4",
+  "name": "铁血刑者 lron Punisher",
+  "type": "feat",
+  "folder": "87022bc501857e30",
+  "img": "icons/skills/melee/strike-axe-blood-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p> 你将你的武器高高举起，准备如刽子手的利斧一般将你的兵刃斩下，但这也让你更容易受到攻击。处于此架势期间你的<br>所有近战武器攻击具有优势。同时，所有对你发动的攻击检定也将具有优势。\n<br>第18级后，你的近战武器攻击会额外造成2d6点伤害。\n\n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9497c09557ad5dc8": {
+        "_id": "9497c09557ad5dc8",
+        "type": "utility",
+        "name": "切换至此架势",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "需要已习得此架势；也可在投掷先攻时选择。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "121c04ad3658338b": {
+        "_id": "121c04ad3658338b",
+        "type": "utility",
+        "name": "铁血刑者：额外伤害",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "处于铁血刑者架势并以近战武器命中。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "fighter",
+          "level": {
+            "min": 18,
+            "max": null
+          }
+        },
+        "roll": {
+          "name": "额外武器伤害",
+          "formula": "2d6",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "identifier": "blade-breaker-lron-punisher",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!544f5e6c53b8f2a4"
+}

@@ -1,0 +1,675 @@
+{
+  "_id": "fe840f006cb1a984",
+  "name": "激情 Ardor",
+  "type": "weapon",
+  "folder": "c3b8b3d6ae6a8da4",
+  "img": "icons/magic/fire/dagger-rune-enchant-flame-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>武器（战斧），神器（需邪恶阵营生物同调）</em>\n<br>这柄战斧的斧刃发出的光芒阴燃于内。深色的木柄上点缀着白银。\n<br>正当天界再次击退邪恶之力的进攻时，一位邪魔锻造大师突然有如神启，锻造出了一柄举世无双的战斧。邪魔终于拿到了一把能够打击天界部队的武器，激情。\n<br>激情如今静静躺在邪魔国度的隐藏宝库之中，等待着黑暗之力吞噬世界，为其送上最后一击。邪魔没有意识到，与他们进行着永恒战争的天族拥有一把同样强大的武器。指引着锻造大师锻出激情的命运之神们给天堂送去了同样的神启，意在维持力量的平衡。\n<br><strong>地狱之斧Axe of \nHell。</strong>  这把魔法战斧在你用其进行的攻击检定和伤害掷骰上具有+3加值。当你用其进行的攻击命中时，目标额外受到3d10暗蚀伤害。\n<br><strong>邪恶勇士Champion of \nEvil。</strong>你持握这把战斧期间免疫<u>魅惑</u>、<u>恐慌</u>、<u>麻痹</u>、<u>中毒</u>和<u>震慑</u>状态。\n<br><strong>激情追随Ardor's \nPursuit。</strong>以一个附赠动作，你可以释放激情，使其魔法性地悬浮在位于你5尺内的未占据空间中。如果你可以看见战斧，则你能够以一个附赠动作精神性地命令它飞行至多50尺，随后对目标进行一次攻击或飞回你的手中。如果任何效应以悬浮中的战斧为目标，你视作仍然持握着这把武器。若同调者死亡，悬浮中的战斧坠落。 \n<br><strong>法术Spells。</strong> \n这把战斧在你身上时，你可以用一个动作施展下述法术之一（豁免DC18）：<em>灾祸术Bane、放逐术Banishment、降咒Bestow Curse、印记斩Branding Smite、焚云术Incendiary \nCloud</em> \n      。一旦你通过战斧施展一道法术，那道法术直至下个黎明都无法再次以战斧施展。\n<br><strong>摧毁战斧Destroying the \nAxe。</strong>唯一能够伤害到这把战斧的东西就是由天族创造出的对应武器<em><u>@UUID[Compendium.dnd5e_classpack.itempack.Item.68ae4f19aee72c65]{狂热 Zeal}</u></em>    。一名挥舞着狂热的生物可以选择攻击激情（AC21，HP300）。其他任何生物或物件都无法伤害到激情。  </p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 4,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "cover": null,
+    "range": {
+      "value": null,
+      "long": null,
+      "units": "ft",
+      "reach": null
+    },
+    "uses": {
+      "max": "",
+      "spent": null,
+      "recovery": []
+    },
+    "damage": {
+      "versatile": {
+        "number": 1,
+        "denomination": 10,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      },
+      "base": {
+        "number": 1,
+        "denomination": 8,
+        "bonus": "",
+        "types": [
+          "slashing"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      }
+    },
+    "armor": {
+      "value": 10
+    },
+    "hp": {
+      "value": 0,
+      "max": 0,
+      "dt": null,
+      "conditions": ""
+    },
+    "properties": [
+      "ver",
+      "mgc"
+    ],
+    "proficient": null,
+    "type": {
+      "value": "martialM",
+      "baseItem": "battleaxe"
+    },
+    "container": null,
+    "activities": {
+      "9751ab8275fd4815": {
+        "_id": "9751ab8275fd4815",
+        "type": "utility",
+        "name": "释放悬浮武器",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": true
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      },
+      "21432c1072c1cd1f": {
+        "_id": "21432c1072c1cd1f",
+        "type": "attack",
+        "name": "命令悬浮武器攻击",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "melee"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "50",
+          "special": "",
+          "override": true
+        },
+        "damage": {
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 10,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      },
+      "a1028038ce51225b": {
+        "_id": "a1028038ce51225b",
+        "type": "cast",
+        "name": "灾祸术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.XT4GwLQNAuPvtnrF",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "18"
+          }
+        }
+      },
+      "7d6b638c00747aa3": {
+        "_id": "7d6b638c00747aa3",
+        "type": "cast",
+        "name": "放逐术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.lopw7wVkPoE7gbNu",
+          "level": 4,
+          "ability": "",
+          "properties": [
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "18"
+          }
+        }
+      },
+      "d64aa37656715816": {
+        "_id": "d64aa37656715816",
+        "type": "cast",
+        "name": "降咒",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.kqh0eV640hXk4flg",
+          "level": 3,
+          "ability": "",
+          "properties": [
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "18"
+          }
+        }
+      },
+      "6afdc80429de8c81": {
+        "_id": "6afdc80429de8c81",
+        "type": "cast",
+        "name": "印记斩",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.JTEqFylsjhdBhz3c",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "18"
+          }
+        }
+      },
+      "12d73a044a734346": {
+        "_id": "12d73a044a734346",
+        "type": "cast",
+        "name": "焚云术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.FUiSyN2j2j3ufukn",
+          "level": 8,
+          "ability": "",
+          "properties": [
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "18"
+          }
+        }
+      },
+      "7db7eacf0110e9cd": {
+        "_id": "7db7eacf0110e9cd",
+        "type": "attack",
+        "name": "武器攻击",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "melee"
+          }
+        },
+        "damage": {
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 10,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        }
+      },
+      "341d4b48f1f5e46d": {
+        "_id": "341d4b48f1f5e46d",
+        "type": "attack",
+        "name": "武器攻击（双手）",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "weapon",
+            "value": "melee"
+          }
+        },
+        "attackMode": "twoHanded",
+        "damage": {
+          "includeBase": true,
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 10,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        }
+      }
+    },
+    "identifier": "ardor",
+    "attuned": false,
+    "ammunition": {},
+    "rarities": [
+      "artifact"
+    ],
+    "crew": {
+      "value": []
+    },
+    "magicalBonus": "3"
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!fe840f006cb1a984"
+}

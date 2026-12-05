@@ -1,0 +1,84 @@
+{
+  "_id": "7bd7e74775332693",
+  "name": "绒兽坚守 Woolly Beast's Hide",
+  "type": "feat",
+  "folder": "4acf0b058808f8d3",
+  "img": "icons/equipment/finger/ring-shield-silver.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（2点及以上）</strong></p><p>当你被一次攻击命中时，你能够使用反应并消耗2点或更多的战技点，使用你身体中具有弹性的部位来保护你的弱点免受伤害。当你使用此战技时，每消耗2点战技点就投掷1d6，此次攻击的伤害减少掷骰总值。在你受到剩余伤害后，你获得等于掷骰总值的临时生命值。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "腐鸦道途 Path of the Carrion Raven",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "456e34eebecb98e6": {
+        "_id": "456e34eebecb98e6",
+        "type": "utility",
+        "name": "绒兽坚守 Woolly Beast's Hide",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "path-of-the-carrion-raven-woolly-beasts-hide",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!7bd7e74775332693"
+}

@@ -1,0 +1,109 @@
+{
+  "_id": "a9106f6501951603",
+  "name": "神圣打击 Divine Strike",
+  "type": "feat",
+  "folder": "374a3a8e1e28f359",
+  "img": "icons/weapons/swords/sword-gold-holy.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>第8级起，你获得为你武器注入秩序神力的能力。每个你的回合一次，当你的武器攻击命中一名生物时，额外造成1d8力场伤害。\n<br>第14级起，伤害提升至2d8。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "审判领域 Inquisition Domain 8级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "63c9b9680fb97780": {
+        "_id": "63c9b9680fb97780",
+        "type": "damage",
+        "name": "神圣打击 Divine Strike",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "每回合一次武器攻击命中",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.inquisition-domain.divine-strike"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "inquisition-domain-divine-strike",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!a9106f6501951603"
+}

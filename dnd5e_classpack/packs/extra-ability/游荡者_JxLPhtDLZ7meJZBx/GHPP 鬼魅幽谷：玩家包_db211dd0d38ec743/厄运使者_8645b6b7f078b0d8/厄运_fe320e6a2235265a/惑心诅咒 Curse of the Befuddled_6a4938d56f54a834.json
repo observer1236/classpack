@@ -1,0 +1,94 @@
+{
+  "_id": "6a4938d56f54a834",
+  "name": "惑心诅咒 Curse of the Befuddled",
+  "type": "feat",
+  "folder": "fe320e6a2235265a",
+  "img": "icons/consumables/plants/fern-fiddlehead-dried-brown.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><strong>（2点）</strong></p><p>以一个动作，你可以消耗2灾厄点，令被你的邪眼标记的生物被魅惑10分钟。当你这么做后，该生物不再被你的邪眼所标记，如果你或你的盟友对该生物造成伤害或迫使其进行豁免，则魅惑状态提前结束。10分钟后，该生物会知晓你使用了魔法来影响它对你的情绪和倾向。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "厄运使者 Misfortune Bringer",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9fdfae85421e4a8d": {
+        "_id": "9fdfae85421e4a8d",
+        "type": "utility",
+        "name": "惑心诅咒 Curse of the Befuddled",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:misfortune-bringer-misfortunist",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "identifier": "misfortune-bringer-curse-of-the-befuddled",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!6a4938d56f54a834"
+}

@@ -1,0 +1,158 @@
+{
+  "_id": "36ee806e9f3f8db7",
+  "name": "林德龙毒 Lindwyrm Venom",
+  "type": "consumable",
+  "folder": "1dfdff1e96449f8b",
+  "img": "icons/consumables/potions/bottle-conical-corked-labeled-skull-poison-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>药水（毒药），极珍稀</em><br>这种恐怖的毒药是从死去的<strong><u>林德龙Lindwyrm</u></strong>身上提取并蒸馏而得的。它可以通过被服用或是侵入伤口来发挥效应。一个摄毒的生物必须通过一次DC18的体质豁免，豁免失败将受到36（8d8）点毒素伤害并陷入 \n中毒Poisoned 状态，持续1分钟。以此中毒期间，该生物进行的任何力量豁免或敏捷豁免都将具有劣势，使用力量技能或敏捷技能进行的属性检定也将具有劣势。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "poison",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "",
+    "attuned": false,
+    "rarities": [
+      "veryRare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "38913975f6df20cb": {
+        "_id": "38913975f6df20cb",
+        "type": "save",
+        "name": "摄入或伤口接触林德龙毒",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "18"
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 8,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "poison"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "identifier": "lindwyrm-venom",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!36ee806e9f3f8db7"
+}

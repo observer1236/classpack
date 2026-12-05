@@ -1,0 +1,242 @@
+{
+  "_id": "467e18fae94268d5",
+  "name": "引导神力：术法护盾 Spell Shield",
+  "type": "feat",
+  "folder": "374a3a8e1e28f359",
+  "img": "icons/magic/holy/barrier-shield-winged-blue.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>第2级起，你可以使用引导神力特性赋予你的队友抵御奥术伤害的能力。以一个附赠动作，你展示你的圣徽，选择一名30尺内的生物（可以是你自己），该生物获得1d10+你的牧师等级的临时生命值。具有该临时生命期间，其具有对法术伤害的抗性，且其对抗法术和其他魔法效应时进行的豁免检定具有优势。该生物在1小时后失去剩余的临时生命值。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "审判领域 Inquisition Domain 2级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "c9ebde8c44cc70c3": {
+        "_id": "c9ebde8c44cc70c3",
+        "type": "heal",
+        "name": "引导神力：术法护盾 Spell Shield",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity-cleric",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "healing": {
+          "number": 1,
+          "denomination": 10,
+          "bonus": "@classes.cleric.levels",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 2,
+            "max": 16
+          }
+        }
+      },
+      "016d6a770e4cbbc2": {
+        "_id": "016d6a770e4cbbc2",
+        "type": "heal",
+        "name": "术法护盾：神之守护",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity-cleric",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "healing": {
+          "number": 1,
+          "denomination": 10,
+          "bonus": "@classes.cleric.levels",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "max(2, @abilities.wis.mod)",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 17,
+            "max": null
+          }
+        }
+      }
+    },
+    "identifier": "inquisition-domain-spell-shield",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!467e18fae94268d5"
+}

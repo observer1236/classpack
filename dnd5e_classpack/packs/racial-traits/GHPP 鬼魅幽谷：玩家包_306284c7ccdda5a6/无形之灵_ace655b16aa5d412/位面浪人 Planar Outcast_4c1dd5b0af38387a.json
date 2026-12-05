@@ -1,0 +1,265 @@
+{
+  "_id": "4c1dd5b0af38387a",
+  "name": "位面浪人 Planar Outcast",
+  "type": "feat",
+  "folder": "ace655b16aa5d412",
+  "img": "icons/magic/movement/portal-vortex-orange.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>你可以每天施展一次@UUID[Compendium.dnd5e_classpack.spell.Item.NYTOuhtKx54qRDCT]{羽落术 Feather Fall}，但仅能以你自己为目标。当你到达3级时，你可以每天施展一次@UUID[Compendium.dnd5e_classpack.spell.Item.2XwLnziQi0Iv7GQT]{朦胧术 Blur}。当你到达5级时，你可以每天施展一次@UUID[Compendium.dnd5e_classpack.spell.Item.bj6fUAFiJScoI6wb]{闪现术 Blink}  。你施展这些法术的施法属性为智力。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "无形之灵 The Disembodied",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "2f81544151b47661": {
+        "_id": "2f81544151b47661",
+        "type": "cast",
+        "name": "羽落术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.NYTOuhtKx54qRDCT",
+          "level": 1,
+          "ability": "int",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "ccd785c63f180193": {
+        "_id": "ccd785c63f180193",
+        "type": "cast",
+        "name": "朦胧术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "level": {
+            "min": 3
+          }
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.2XwLnziQi0Iv7GQT",
+          "level": 2,
+          "ability": "int",
+          "properties": [
+            "vocal",
+            "concentration"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "84bbe50ab8eec082": {
+        "_id": "84bbe50ab8eec082",
+        "type": "cast",
+        "name": "闪现术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "level": {
+            "min": 5
+          }
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.bj6fUAFiJScoI6wb",
+          "level": 3,
+          "ability": "int",
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "identifier": "the-disembodied-planar-outcast",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!4c1dd5b0af38387a"
+}

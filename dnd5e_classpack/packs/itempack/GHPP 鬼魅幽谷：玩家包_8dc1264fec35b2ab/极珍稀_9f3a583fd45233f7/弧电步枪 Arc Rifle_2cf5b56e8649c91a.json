@@ -1,0 +1,163 @@
+{
+  "_id": "2cf5b56e8649c91a",
+  "name": "弧电步枪 Arc Rifle",
+  "type": "equipment",
+  "folder": "9f3a583fd45233f7",
+  "img": "icons/magic/lightning/bolt-beam-strike-blue.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>奇物，极珍稀</em>\n<br> 在艾弗瑞斯的这片无情大地之上，一把足够可靠足够高效的武器与你的饮食保障同样重要。因此，能够开发出精尖武器的发明家们备受世人青睐——当然，那些侏儒们更是发明家中的大发明家。不过，这群家伙的过度军备竞赛有时会诞生出一些过激的武器，弧电步枪正是一大案例。它最初由某位著名的侏儒工程师团队开发制造，能够“字面意义上”的发射出闪电，“子弹”比世间一切的远程武器都更快速，若干秒便能将血肉之躯轰至灰烬——那些护甲？根本没用。这种武器的威力大的吓人，以至于艾弗瑞斯绝大部分地区都迅速宣布发令，将其列为非法武器——甚至有谣言将其称其“能够摧毁死者的灵魂”。\n<br>这把一半由科学构成、一半由奥术构成的装置是一把步枪型的武器，它的枪管由玻璃构成，内部闪烁着弧形的电光，而它的动力源，是一枚小型的永冻装置。\n<br>弧电步枪具有4发充能，每日黎明时分他会恢复1d4发已被消耗的充能数。\n<br><strong>闪电激涌Lightning \nTorrent。</strong>你可以消耗一发充能，用动作释放出一股60尺长、5尺宽的线状闪电激涌。每个被闪电贯穿的生物都必须通过一次敏捷豁免（DC等于你的熟练加值+你的敏捷调整值*）。豁免失败的生物将受到6d6点闪电伤害，豁免成功时只受半数伤害。<br>每当你消耗弧电步枪最后一发充能时，投掷一枚d20。若结果为1则弧电步枪的结构被破坏且无法使用。<br>（译注：原文如此）    \n  </p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "trinket",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "",
+    "attuned": false,
+    "rarities": [
+      "veryRare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "2de7c9b6d2ab3bb8": {
+        "_id": "2de7c9b6d2ab3bb8",
+        "type": "save",
+        "name": "闪电激涌",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "@prof + @abilities.dex.mod"
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "line",
+            "size": "60",
+            "width": "5"
+          },
+          "override": true
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 6,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "lightning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "half",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "4",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d4"
+        }
+      ]
+    },
+    "identifier": "arc-rifle",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!2cf5b56e8649c91a"
+}

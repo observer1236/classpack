@@ -1,0 +1,121 @@
+{
+  "_id": "ba5d70c1e846e592",
+  "name": "耀铜护甲 Brazen Armor",
+  "type": "equipment",
+  "folder": "1dfdff1e96449f8b",
+  "img": "icons/equipment/chest/suit-armored-chest-plated.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>护甲（板甲），极珍稀（需同调）</em><br>这套护甲使用一整头<strong><u>至高天铜牛Empyrean brazen \nbull</u></strong>的躯壳打造，在阳光之下闪耀着璀璨金光。穿着这套护甲期间，你的AC具有+1加值。此外，你具有火焰伤害和光耀伤害的抗性。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 65,
+      "units": "lb"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "cover": null,
+    "uses": {
+      "max": "",
+      "spent": null,
+      "recovery": []
+    },
+    "armor": {
+      "value": 19,
+      "dex": 0
+    },
+    "hp": {
+      "value": 0,
+      "max": 0,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": 15,
+    "proficient": null,
+    "type": {
+      "value": "heavy",
+      "baseItem": "plate"
+    },
+    "container": null,
+    "properties": [
+      "stealthDisadvantage",
+      "mgc"
+    ],
+    "activities": {},
+    "identifier": "brazen-armor",
+    "attuned": false,
+    "rarities": [
+      "veryRare"
+    ],
+    "crew": {
+      "value": []
+    }
+  },
+  "effects": [
+    {
+      "_id": "1b78e73e8b316839",
+      "type": "base",
+      "name": "火焰和光耀抗性",
+      "img": "icons/equipment/chest/suit-armored-chest-plated.webp",
+      "disabled": false,
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "_id": "4543a10a0f5b3bdf",
+            "key": "system.traits.dr.value",
+            "value": "fire",
+            "type": "add",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "a950caf439b4d274",
+            "key": "system.traits.dr.value",
+            "value": "radiant",
+            "type": "add",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": true
+      },
+      "description": "",
+      "flags": {},
+      "statuses": [],
+      "_key": "!items.effects!ba5d70c1e846e592.1b78e73e8b316839"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!ba5d70c1e846e592"
+}

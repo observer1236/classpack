@@ -1,0 +1,138 @@
+{
+  "_id": "5d0e44c484dd57fd",
+  "name": "易燃酊剂 Flammable Tincture",
+  "type": "consumable",
+  "folder": "0cadb6bc91c56f19",
+  "img": "icons/consumables/potions/bottle-bulb-corked-glowing-red.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>药水，非普通</em>\n<br>这瓶浑浊的、白红相间的液态混合物由一只<strong><u>寒焰泥怪Coldfire Ooze</u></strong>的残留物制成。以一个动作，你可以将一小瓶易燃酊剂投掷至多30尺的一个目标身上，目标必须通过一次DC10的敏捷豁免，豁免失败将被液态混合物淋湿。一分钟内，该生物将获得对火焰伤害的易伤。此效果将覆盖任何目标之前所具有的免疫及抗性。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "potion",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "",
+    "attuned": false,
+    "rarities": [
+      "uncommon"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "8707edf24d2f736f": {
+        "_id": "8707edf24d2f736f",
+        "type": "save",
+        "name": "投掷易燃酊剂",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "10"
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "identifier": "flammable-tincture",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!5d0e44c484dd57fd"
+}

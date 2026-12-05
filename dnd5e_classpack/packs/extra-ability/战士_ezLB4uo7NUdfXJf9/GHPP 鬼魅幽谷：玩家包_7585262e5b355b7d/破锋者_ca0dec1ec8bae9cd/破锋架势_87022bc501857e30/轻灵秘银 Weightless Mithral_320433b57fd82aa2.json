@@ -1,0 +1,126 @@
+{
+  "_id": "320433b57fd82aa2",
+  "name": "轻灵秘银 Weightless Mithral",
+  "type": "feat",
+  "folder": "87022bc501857e30",
+  "img": "icons/equipment/back/cloak-collared-feathers-green.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p> 你将你的重心转移至脚部，哪怕是最轻微的刺激都能瞬间激起你的反应。处于此架势期间你的敏捷豁免具有优势。\n<br>第18级后，你可以以一个附赠动作执行回避动作。 \n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "破锋者 Blade Breaker",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "a7cd95089f564adc": {
+        "_id": "a7cd95089f564adc",
+        "type": "utility",
+        "name": "切换至此架势",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "需要已习得此架势；也可在投掷先攻时选择。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "72974bf5814d890c": {
+        "_id": "72974bf5814d890c",
+        "type": "utility",
+        "name": "轻灵秘银：回避",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "处于轻灵秘银架势。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "fighter",
+          "level": {
+            "min": 18,
+            "max": null
+          }
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        }
+      }
+    },
+    "identifier": "blade-breaker-weightless-mithral",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!320433b57fd82aa2"
+}

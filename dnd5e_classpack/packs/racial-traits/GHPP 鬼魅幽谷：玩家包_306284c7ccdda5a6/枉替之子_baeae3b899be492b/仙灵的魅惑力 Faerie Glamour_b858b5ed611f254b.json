@@ -1,0 +1,114 @@
+{
+  "_id": "b858b5ed611f254b",
+  "name": "仙灵的魅惑力 Faerie Glamour",
+  "type": "feat",
+  "folder": "baeae3b899be492b",
+  "img": "icons/equipment/head/hood-cowl-mask-purple.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p>当仙灵留下一名枉替之子以替换一位凡人孩童时，他们将用一种魅惑力来为枉替之子作掩盖以让其看上去与被偷走的孩子极其相似。这种魅惑力会随着时间消散，但在需要的时候，枉替之子仍可将其召唤出来。你可以使用该特质施展@UUID[Compendium.dnd5e_classpack.spell.Item.ju3LXSi72l6vso3l]{易容术 Disguise Self}  一次，但只能显现你曾被替换的那个孩童的外貌，并且当你完成一次长休时，你重获该能力。你施展该法术的施法属性为魅力。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "枉替之子 Wechselkind",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "42827cf1caeea6a3": {
+        "_id": "42827cf1caeea6a3",
+        "type": "cast",
+        "name": "易容术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "只能呈现被你替换的孩童的外貌",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.ju3LXSi72l6vso3l",
+          "level": 1,
+          "ability": "cha",
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "spellbook": false,
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "identifier": "wechselkind-faerie-glamour",
+    "source": {
+      "book": "GHPP",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：玩家包",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "GHPP",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!b858b5ed611f254b"
+}

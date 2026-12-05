@@ -1,0 +1,130 @@
+{
+  "_id": "7c3606cbc2ed7f70",
+  "name": "魔镜反射 Magic Mirror",
+  "type": "spell",
+  "folder": "fa92fc7926a48f19",
+  "img": "icons/equipment/shield/buckler-wooden-boss-lightning.webp",
+  "sort": 0,
+  "system": {
+    "level": 5,
+    "school": "abj",
+    "activation": {
+      "type": "reaction",
+      "value": 1,
+      "condition": "当你被选为某个法术的目标时执行"
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "value": "",
+      "units": "inst",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一颗锃亮的银色大理石",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "description": {
+      "value": "<p><em>五环 防护（术士）</em> \n<br><strong>施法时间：</strong>1反应，当你被选为某个法术的目标时执行<br><strong>施法距离：</strong>自身<br><strong>法术成分：</strong>V、S、M（一颗锃亮的银色大理石）<br><strong>持续时间：</strong>立即<br>你创造出一颗只存在一瞬的、由五彩斑斓能量构成的、闪烁防护泡，拦在在你和触发法术的施法者之间。触发法术被重定向至你周围60尺范围内的、你可见的、由你选择的一个生物身上。如果该法术的环阶不超过5环，你将不再被该法术选为法术目标，而该法术改为指定你所选的生物以代替。如果法术的环阶为6环或更高，你需要用你的施法属性进行一次属性检定，其DC等同于 \n10+触发法术的环阶 。若检定成功，你将同样不再被指定且该法术改为指定你所选的生物。若检定失败，则触发法术的目标不会转移，你将依旧被其选择。</p>",
+      "chat": ""
+    },
+    "ability": "",
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "activities": {
+      "522a1a310a3d179b": {
+        "_id": "522a1a310a3d179b",
+        "type": "utility",
+        "name": "魔镜反射 Magic Mirror",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "magic-mirror",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!7c3606cbc2ed7f70"
+}

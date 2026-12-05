@@ -1,0 +1,80 @@
+{
+  "_id": "bdbccfabebb71f82",
+  "name": "刃翼披风 Knifewing Cape",
+  "type": "equipment",
+  "folder": "b9cb33e5131f8b7d",
+  "img": "icons/equipment/back/cloak-brown-accent-brown-layered-collared-fur.webp",
+  "sort": 0,
+  "system": {
+    "description": {
+      "value": "<p><em>奇物，珍稀（需同调）<br></em>这件斗篷由20只<strong><u>刃翼Knifewing</u></strong>的皮制成，着装这套斗篷*期间，你的AC具有+1加值。此外，当你在着装斗篷的情况下坠落时，你将只会每轮下降60尺，且不会因坠落而受到任何伤害。<br>  （译注：这里原文就写的是斗篷Cloak，而不是披风Cape）</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "type": {
+      "value": "clothing",
+      "baseItem": "",
+      "subtype": ""
+    },
+    "equipped": false,
+    "identified": true,
+    "attunement": "required",
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "activities": {},
+    "identifier": "knifewing-cape",
+    "source": {
+      "book": "LoE",
+      "rules": "2014",
+      "custom": "鬼魅幽谷：艾弗瑞斯巢穴集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "effects": [
+    {
+      "_id": "38a8903a27cc740c",
+      "type": "base",
+      "name": "AC +1",
+      "img": "icons/equipment/back/cloak-brown-accent-brown-layered-collared-fur.webp",
+      "disabled": false,
+      "transfer": true,
+      "system": {
+        "changes": [
+          {
+            "_id": "652e9a76586cbaf9",
+            "key": "system.attributes.ac.bonus",
+            "value": "1",
+            "type": "add",
+            "priority": 20,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": true
+      },
+      "description": "",
+      "flags": {},
+      "statuses": [],
+      "_key": "!items.effects!bdbccfabebb71f82.38a8903a27cc740c"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "LoE",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "_key": "!items!bdbccfabebb71f82"
+}
