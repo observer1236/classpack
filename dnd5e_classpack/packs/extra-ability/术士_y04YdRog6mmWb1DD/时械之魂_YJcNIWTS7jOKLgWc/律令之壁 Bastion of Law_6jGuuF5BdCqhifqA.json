@@ -18,14 +18,9 @@
       "rules": "2014"
     },
     "uses": {
-      "max": "1",
+      "max": "",
       "spent": null,
-      "recovery": [
-        {
-          "period": "lr",
-          "type": "recoverAll"
-        }
-      ]
+      "recovery": []
     },
     "requirements": "时械之魂等级 6",
     "activities": {
@@ -39,12 +34,22 @@
           "override": false
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:font-of-magic",
+              "value": "1",
+              "scaling": {
+                "mode": "amount",
+                "formula": "1"
+              }
+            }
+          ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": true,
+            "max": "5"
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -90,7 +95,7 @@
           "recovery": []
         },
         "roll": {
-          "formula": "d8",
+          "formula": "",
           "name": "",
           "prompt": false,
           "visible": false
@@ -149,7 +154,8 @@
           "magicDamage": false,
           "noConcentrationCheck": false,
           "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+          "autoCEEffects": "default",
+          "targetMustBeSeen": true
         },
         "isOverTimeFlag": false,
         "overTimeProperties": {
@@ -180,7 +186,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "name": "创造屏障"
       }
     },
     "identifier": "bastion-of-law",
@@ -197,11 +204,83 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "clockBastionWard",
+      "name": "律令之壁 Bastion of Law",
+      "img": "icons/magic/symbols/cog-shield-white-blue.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "origin": {
+          "actor": null,
+          "activity": null,
+          "item": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [],
+        "conditions": "{}",
+        "magical": true,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "statuses": [],
+      "sort": 0,
+      "flags": {
+        "cat": {
+          "identifier": "bastion-of-law-ward",
+          "macros": {
+            "roll": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "bastion-of-law",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "_key": "!items.effects!6jGuuF5BdCqhifqA.clockBastionWard"
+    }
+  ],
   "folder": "YJcNIWTS7jOKLgWc",
   "sort": 9900000,
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "bastion-of-law",
+            "rules": "2014"
+          }
+        ],
+        "rest": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "bastion-of-law",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

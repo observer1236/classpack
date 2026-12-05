@@ -11,7 +11,7 @@ async function extraDamage({ document: feature, workflow }) {
   if (!activity || !feature.system.uses.value || (feature.actor.inCombat && !activity.uses.value)) return;
 
   const targets = workflow.targets.documents.filter(token =>
-    workflow.targetDamage?.[token.uuid]?.some(damage => damage.totalDamage >= 1)
+    workflow.targetDamage?.[token.uuid]?.some(damage => damage.isHit && damage.totalDamage >= 1)
   );
   if (!targets.length) return;
 

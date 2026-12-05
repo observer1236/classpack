@@ -38,7 +38,42 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "秘法打击",
+      "_id": "eldritchMark0001",
+      "img": "icons/skills/melee/strike-dagger-arcane-pink.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sourceEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "origin": {
+          "actor": null,
+          "item": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "statuses": [],
+      "flags": {
+        "cat": {
+          "identifier": "eldritch-strike"
+        }
+      },
+      "showIcon": 1,
+      "_key": "!items.effects!gbeI1jzw3FZ9n7F6.eldritchMark0001"
+    }
+  ],
   "folder": "4S1ZkDwFEFimUEFv",
   "sort": 31400000,
   "flags": {
@@ -59,6 +94,22 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "version": "1.0.0",
+        "rules": "2014"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "eldritch-strike",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

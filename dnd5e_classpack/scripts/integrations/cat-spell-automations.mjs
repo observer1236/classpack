@@ -25,8 +25,18 @@ import { rageBeyondDeath, registerRageBeyondDeathProtection } from "./rage-beyon
 import { thunderousBlows } from "./thunderous-blows.mjs";
 import { hurricaneStrike } from "./hurricane-strike.mjs";
 import { registerUnstoppable, unstoppable } from "./unstoppable.mjs";
+import { restoreBalance } from "./restore-balance.mjs";
+import { bastionOfLaw } from "./bastion-of-law.mjs";
+import { clockworkCavalcade } from "./clockwork-cavalcade.mjs";
+import { eldritchStrike } from "./eldritch-strike.mjs";
+import { battleragerCharge } from "./battlerager-charge.mjs";
 
 const features = {
+  "restore-balance": { id: "6qqLbKy8xduVuv7b", macro: restoreBalance },
+  "bastion-of-law": { id: "6jGuuF5BdCqhifqA", macro: bastionOfLaw },
+  "clockwork-cavalcade": { id: "4xZZ0tToXgEQ8hhs", macro: clockworkCavalcade },
+  "eldritch-strike": { id: "gbeI1jzw3FZ9n7F6", pack: "class-abilityphb", macro: eldritchStrike },
+  "battlerager-charge": { id: "wLvqmpb18BmQrxPK", macro: battleragerCharge },
   "instinctive-charm": { id: "as3ge4MyQw6ppNFD", pack: "class-abilityphb", macro: instinctiveCharm },
   "arcane-deflection": { id: "WsBRhWXSAk452GUy", macro: arcaneDeflection },
   "deflecting-shroud": { id: "6tZeJ4sDyNLBoRXY", macro: deflectingShroud },

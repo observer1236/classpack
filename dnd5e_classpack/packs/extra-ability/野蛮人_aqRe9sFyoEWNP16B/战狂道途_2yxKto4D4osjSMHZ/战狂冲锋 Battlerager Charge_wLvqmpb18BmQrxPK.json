@@ -92,7 +92,19 @@
         "sort": 0,
         "img": null,
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "macros": {
+              "roll": [
+                {
+                  "source": "dnd5e_classpack",
+                  "identifier": "battlerager-charge",
+                  "rules": "2014"
+                }
+              ]
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -220,7 +232,15 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "battlerager-charge",
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",
