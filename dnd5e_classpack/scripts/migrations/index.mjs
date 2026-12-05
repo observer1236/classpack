@@ -1,3 +1,4 @@
+import {mergedFeatureMigrationPending, registerMergedFeatureMigration} from "./merged-features.mjs";
 import {registerBarbarianMigrationSetting, barbarianMigrationPending} from "./barbarian-features.mjs";
 import {catalog} from "./catalog.mjs";
 import {migrateCompendiumReferences, placementOperations} from "./compendium-placement.mjs";
@@ -24,6 +25,7 @@ for (const entry of catalog.entries) {
 let running = false;
 
 export function registerMigrationSettings() {
+  registerMergedFeatureMigration();
   registerBarbarianMigrationSetting();
   registerPsiWarriorMigrationSetting();
   registerMercyActivities();
@@ -148,6 +150,7 @@ export async function checkWorldMigrations() {
   report.documentsScanned = docs.length;
   const placementPending = report.versionBefore < 3 && report.startupVersion < 3;
   report.pending = registry.filter(m => m.version > report.versionBefore && (m.version !== 3 || placementPending));
+  report.mergedFeatures = {pending: mergedFeatureMigrationPending()};
   report.psiWarrior = {pending: psiWarriorMigrationPending()};
   report.wayOfMercy = {pending: mercyMigrationPending()};
   report.classFeatures = {pending: classFeatureMigrationPending()};
