@@ -22,13 +22,14 @@ export function standardFlags(item) {
 }
 
 
-export function usesAsSource(actor, item) {
+export function usesAsSource(actor, item, includeEffect = () => true) {
   const cached = actor.items.contents.filter(spell => {
     const owner = spell.flags?.dnd5e?.cachedFor;
     return owner?.startsWith(".Item." + item.id + ".") || owner?.startsWith(item.uuid + ".");
   });
   const sources = [item, ...cached];
   return actor.effects.contents.some(effect => {
+    if (!includeEffect(effect)) return false;
     const data = effect.toObject(true);
     const origins = [data.origin, data.flags?.dnd5e?.dependentOn, data.flags?.dae?.itemUuid,
       ...Object.values(data.system?.origin ?? {})];
@@ -65,6 +66,13 @@ export function favoritesUpdate(actor, merged) {
   });
 }
 
+
+export async function migratedId(ownerId, uuid) {
+  // The world actor and inherited synthetic copies must create the same embedded ID.
+  const seed = new TextEncoder().encode(ownerId + ":" + uuid);
+  const digest = await crypto.subtle.digest("SHA-256", seed);
+  return Array.from(new Uint8Array(digest).subarray(0, 8), byte => byte.toString(16).padStart(2, "0")).join("");
+}
 
 export function actorsForFeatureMigration() {
   const synthetics = game.scenes.contents.flatMap(scene => scene.tokens.contents

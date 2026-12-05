@@ -5,12 +5,30 @@ import { deflectingShroud } from "./deflecting-shroud.mjs";
 import { instinctiveCharm } from "./instinctive-charm.mjs";
 import { dispelMagic } from "./dispel-magic.mjs";
 import { powerSurge } from "./power-surge.mjs";
+import { recklessAbandon, registerRecklessAbandonTempHPTracking } from "./reckless-abandon.mjs";
+import { battleragerArmor } from "./battlerager-armor.mjs";
+import { spikedRetribution } from "./spiked-retribution.mjs";
+import { totemicAttunementTiger } from "./totemic-attunement-tiger.mjs";
+import { stormAura, syncStormAuraAfterAdvancement } from "./storm-aura.mjs";
+import { shieldingStorm } from "./shielding-storm.mjs";
+import { ragingStorm } from "./raging-storm.mjs";
+import { rageBeyondDeath, registerRageBeyondDeathProtection } from "./rage-beyond-death.mjs";
 
 const features = {
   "instinctive-charm": { id: "as3ge4MyQw6ppNFD", pack: "class-abilityphb", macro: instinctiveCharm },
   "arcane-deflection": { id: "WsBRhWXSAk452GUy", macro: arcaneDeflection },
   "deflecting-shroud": { id: "6tZeJ4sDyNLBoRXY", macro: deflectingShroud },
-  "power-surge": { id: "NBjwheX8oDN8LiWF", macro: powerSurge }
+  "power-surge": { id: "NBjwheX8oDN8LiWF", macro: powerSurge },
+  "reckless-abandon": { id: "QzZhaAWQvPYyGE6Z", macro: recklessAbandon },
+  "battlerager-armor": { id: "IVYt0wRd4gXpDjxW", macro: battleragerArmor },
+  "spiked-retribution": { id: "K1uqnxIh9uueqWon", macro: spikedRetribution },
+  "totemic-attunement-tiger": { id: "uSp4goRELXnh5A02", pack: "class-abilityphb", macro: totemicAttunementTiger },
+  "storm-aura-desert": { id: "mJPG2DTNn9y5pAFY", macro: stormAura },
+  "storm-aura-sea": { id: "Bp3UiPvoLmGPrmat", macro: stormAura },
+  "storm-aura-tundra": { id: "2jHNE8mVgTGTTu8I", macro: stormAura },
+  "shielding-storm": { id: "LUKdeJg2uAVPG7Jh", macro: shieldingStorm },
+  "raging-storm": { id: "LhefyQBwJJlkUD96", macro: ragingStorm },
+  "rage-beyond-death": { id: "Q7NJcwdlXiX4SPFC", macro: rageBeyondDeath }
 };
 
 Hooks.once("setup", () => {
@@ -20,6 +38,9 @@ Hooks.once("setup", () => {
   for (const [identifier, { macro }] of Object.entries(features)) {
     cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier, ...macro });
   }
+  Hooks.on("dnd5e.advancementManagerComplete", syncStormAuraAfterAdvancement);
+  registerRecklessAbandonTempHPTracking();
+  registerRageBeyondDeathProtection();
   registerSilveryBarbs();
 });
 

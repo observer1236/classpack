@@ -35,7 +35,113 @@
     "advancement": {},
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "cpRageBearTotem1",
+      "_key": "!items.effects!n7dN7hjEmseimrlG.cpRageBearTotem1",
+      "name": "图腾精魂：熊 Totem Spirit: Bear",
+      "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+      "origin": null,
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "necrotic",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "jOavuuS1tZQP6pQi",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "radiant",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "1Pj0fc4d67D2T1u1",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "poison",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "p5V0K62MLC1LVcvn",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "fire",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "yGxCC7jdYmBhs87J",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "thunder",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "QQQusytMDeaiP7cy",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "cold",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "Ly07LxVeyIZcu2No",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "force",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "8vZgEDhx1lUMemha",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "acid",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "1IElvie2fGkWnpMD",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "lightning",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "PQ2WVwk1jTPfzSYf",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{\"o\":\"OR\",\"v\":[{\"k\":\"flags.dnd5e_classpack.raging\",\"o\":\"in\",\"v\":[true,1,\"1\",\"true\"]},{\"k\":\"flags.chris-premades.raging\",\"o\":\"in\",\"v\":[true,1,\"1\",\"true\"]}]}"
+      },
+      "disabled": false,
+      "transfer": true
+    }
+  ],
   "folder": "vzMdc6oMQZuCnf7e",
   "flags": {
     "midiProperties": {

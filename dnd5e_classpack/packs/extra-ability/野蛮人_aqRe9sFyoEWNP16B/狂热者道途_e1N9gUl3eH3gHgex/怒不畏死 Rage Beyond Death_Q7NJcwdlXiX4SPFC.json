@@ -64,7 +64,23 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "macros": {
+        "effect": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "rage-beyond-death",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "version": "1.0.0",
+        "rules": "2014"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

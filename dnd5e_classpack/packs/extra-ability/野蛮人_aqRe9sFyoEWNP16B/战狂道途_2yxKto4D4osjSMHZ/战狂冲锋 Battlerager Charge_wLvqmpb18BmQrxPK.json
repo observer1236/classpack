@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -71,11 +71,11 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
-          "prompt": true,
+          "prompt": false,
           "override": false
         },
         "uses": {
@@ -99,7 +99,7 @@
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "(actor.flags.dnd5e_classpack?.raging || actor.flags[\"chris-premades\"]?.raging)",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -174,7 +174,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "name": "疾走 Dash"
       }
     },
     "identifier": "battlerager-charge",

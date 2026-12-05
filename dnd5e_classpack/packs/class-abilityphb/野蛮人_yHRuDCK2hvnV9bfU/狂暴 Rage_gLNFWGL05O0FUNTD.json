@@ -25,7 +25,7 @@
           "type": "recoverAll"
         }
       ],
-      "max": "1"
+      "max": "max(@scale.barbarian.rages, 1)"
     },
     "requirements": "野蛮人等级 1",
     "activities": {
@@ -318,6 +318,16 @@
             "type": "add",
             "phase": "initial",
             "_id": "x1QdekKUZocxr9zE",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "cpRageState00001",
+            "key": "flags.dnd5e_classpack.raging",
+            "type": "override",
+            "value": true,
+            "priority": 20,
+            "phase": "initial",
             "conditions": "{}",
             "replacement": ""
           }

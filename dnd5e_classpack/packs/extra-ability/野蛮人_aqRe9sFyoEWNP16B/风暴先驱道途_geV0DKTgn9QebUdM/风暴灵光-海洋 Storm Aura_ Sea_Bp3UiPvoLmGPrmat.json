@@ -47,7 +47,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -132,14 +132,18 @@
         "sort": 0,
         "img": null,
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "actor.flags[\"chris-premades\"]?.raging",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -172,7 +176,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "storm-aura",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -215,11 +219,33 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": ""
       }
     },
     "identifier": "storm-aura-sea",
-    "advancement": {},
+    "advancement": {
+      "stormAuraEnv0001": {
+        "_id": "stormAuraEnv0001",
+        "type": "ScaleValue",
+        "name": "风暴环境",
+        "flags": {},
+        "hint": "",
+        "value": {},
+        "configuration": {
+          "identifier": "environment",
+          "type": "string",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "0": {
+              "value": "sea"
+            }
+          }
+        }
+      }
+    },
     "enchant": {}
   },
   "effects": [],
@@ -252,7 +278,37 @@
       "otherCondition": ""
     },
     "core": {},
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "version": "1.0.0",
+        "rules": "2014"
+      },
+      "macros": {
+        "called": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "storm-aura-sea",
+            "rules": "2014"
+          }
+        ],
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "storm-aura-sea",
+            "rules": "2014"
+          }
+        ],
+        "effect": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "storm-aura-sea",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

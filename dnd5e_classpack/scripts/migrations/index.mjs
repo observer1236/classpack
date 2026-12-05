@@ -1,3 +1,4 @@
+import {registerBarbarianMigrationSetting, barbarianMigrationPending} from "./barbarian-features.mjs";
 import {catalog} from "./catalog.mjs";
 import {migrateCompendiumReferences, placementOperations} from "./compendium-placement.mjs";
 import {registerClassFeatureMigrationSetting, classFeatureMigrationPending} from "./class-features.mjs";
@@ -23,6 +24,7 @@ for (const entry of catalog.entries) {
 let running = false;
 
 export function registerMigrationSettings() {
+  registerBarbarianMigrationSetting();
   registerPsiWarriorMigrationSetting();
   registerMercyActivities();
   registerClassFeatureMigrationSetting();
@@ -149,6 +151,7 @@ export async function checkWorldMigrations() {
   report.psiWarrior = {pending: psiWarriorMigrationPending()};
   report.wayOfMercy = {pending: mercyMigrationPending()};
   report.classFeatures = {pending: classFeatureMigrationPending()};
+  report.barbarianFeatures = {pending: barbarianMigrationPending()};
   report.legacy = {pending:!report.legacyMarkerBefore,operations:legacy.map(publicOperation)};
   report.semantic = {confirmed:semantic.confirmed,unchanged:semantic.unchanged,groups:semantic.groups.map(g=>({...g,operations:g.operations.map(publicOperation)}))};
   report.reviews = semantic.reviews;

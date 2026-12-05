@@ -30,12 +30,237 @@
       "items": []
     },
     "properties": [],
-    "activities": {},
+    "activities": {
+      "cpRageEagleDash1": {
+        "_id": "cpRageEagleDash1",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "1",
+          "units": "minute",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "sort": 0,
+        "img": "icons/skills/movement/figure-running-gray.webp",
+        "behaviors": [],
+        "flags": {
+          "dnd5e_classpack": {
+            "eagleDash": true
+          }
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "(actor.flags.dnd5e_classpack?.raging || actor.flags[\"chris-premades\"]?.raging) && actor.system.attributes.ac.equippedArmor?.system.type.value !== \"heavy\" && (activity.item.system.identifier === \"rage\" || !actor.items.some(item => item.system.identifier === \"rage\" && item.system.activities?.some(action => action.flags?.dnd5e_classpack?.eagleDash)))",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "name": "疾走 Dash"
+      }
+    },
     "identifier": "totem-spirit-eagle",
-    "advancement": {},
+    "advancement": {
+      "cpRageEagleAdv01": {
+        "_id": "cpRageEagleAdv01",
+        "type": "ModifyItem",
+        "configuration": {
+          "changes": [
+            {
+              "_id": "cpRageEagleMod01",
+              "uuid": null,
+              "identifiers": [
+                "feat:rage"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "modified": []
+        },
+        "level": 0,
+        "name": "疾走 Dash",
+        "icon": null,
+        "hint": ""
+      }
+    },
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "cpRageEagleOAT01",
+      "_key": "!items.effects!3W1p2XL9RIybIbDH.cpRageEagleOAT01",
+      "name": "图腾精魂：雕 Totem Spirit: Eagle",
+      "img": "icons/creatures/birds/raptor-hawk-flying.webp",
+      "origin": null,
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "_id": "cpRageEagleOAD01",
+            "key": "flags.gambits-premades.oaDisadvantage",
+            "value": true,
+            "type": "override",
+            "phase": "final",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "[{\"o\":\"OR\",\"v\":[{\"k\":\"flags.dnd5e_classpack.raging\",\"o\":\"in\",\"v\":[true,1,\"1\",\"true\"]},{\"k\":\"flags.chris-premades.raging\",\"o\":\"in\",\"v\":[true,1,\"1\",\"true\"]}]},{\"o\":\"NOT\",\"v\":{\"k\":\"attributes.ac.equippedArmor.system.type.value\",\"v\":\"heavy\"}}]"
+      },
+      "disabled": false,
+      "transfer": true
+    },
+    {
+      "_id": "cpRageEagleMod01",
+      "_key": "!items.effects!3W1p2XL9RIybIbDH.cpRageEagleMod01",
+      "name": "疾走 Dash",
+      "img": "icons/skills/movement/figure-running-gray.webp",
+      "type": "enchantment",
+      "transfer": false,
+      "disabled": false,
+      "system": {
+        "changes": [],
+        "rider": {
+          "activities": [
+            "cpRageEagleDash1"
+          ]
+        }
+      }
+    }
+  ],
   "folder": "vzMdc6oMQZuCnf7e",
   "flags": {
     "midiProperties": {

@@ -30,6 +30,7 @@ import { hideActivity, installActivityVisibility } from "./api/activity-visibili
 import { moveTokens, registerMovementActions } from "./api/movement.mjs";
 import { tokenDocument } from "./api/geometry.mjs";
 import { checkCompatibility, isCompatibleVersion } from "./compatibility.mjs";
+import { migrateBarbarianOnReady } from "./migrations/barbarian-features.mjs";
 import { migrateWorldOnReady, registerMigrationSettings, worldMigrations } from "./migrations/index.mjs";
 import { migratePsiWarriorOnReady } from "./migrations/psi-warrior.mjs";
 import { migrateMercyOnReady } from "./migrations/way-of-mercy.mjs";
@@ -271,7 +272,7 @@ Hooks.once("ready", () => {
     }
   } catch (error) { log("error", "Roll automation initialization failed:", error); }
   registerSuperiorityPool();
-  void migrateWorldOnReady().then(migratePsiWarriorOnReady).then(migrateMercyOnReady).then(migrateClassFeaturesOnReady)
+  void migrateWorldOnReady().then(migrateBarbarianOnReady).then(migratePsiWarriorOnReady).then(migrateMercyOnReady).then(migrateClassFeaturesOnReady)
     .then(migrateSorceryPointsOnReady);
   Hooks.callAll("dnd5eClasspackReady", api);
 });

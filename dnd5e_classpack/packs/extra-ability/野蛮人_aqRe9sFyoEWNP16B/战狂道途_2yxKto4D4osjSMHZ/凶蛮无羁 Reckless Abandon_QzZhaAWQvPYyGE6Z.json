@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -71,7 +71,7 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
@@ -111,7 +111,7 @@
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "(actor.flags.dnd5e_classpack?.raging || actor.flags[\"chris-premades\"]?.raging) && !game.modules.get(\"cat\")?.active",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -230,7 +230,30 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "reckless-abandon",
+            "rules": "2014"
+          }
+        ],
+        "effect": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "reckless-abandon",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "version": "1.0.0",
+        "rules": "2014"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

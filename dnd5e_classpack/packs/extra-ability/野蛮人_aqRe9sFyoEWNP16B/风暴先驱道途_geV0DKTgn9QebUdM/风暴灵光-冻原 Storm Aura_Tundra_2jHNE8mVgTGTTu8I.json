@@ -32,9 +32,9 @@
     },
     "properties": [],
     "activities": {
-      "dnd5eactivity000": {
-        "_id": "dnd5eactivity000",
-        "type": "heal",
+      "cpTundraAura0001": {
+        "_id": "cpTundraAura0001",
+        "type": "utility",
         "activation": {
           "type": "bonus",
           "value": 1,
@@ -47,7 +47,164 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "sort": 0,
+        "name": "",
+        "img": "",
+        "behaviors": [],
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "actor.flags[\"chris-premades\"]?.raging",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "storm-aura",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        }
+      },
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "heal",
+        "activation": {
+          "type": "special",
+          "value": 0,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -112,17 +269,21 @@
           "modifiers": []
         },
         "sort": 0,
-        "name": "",
+        "name": "冻原：临时生命",
         "img": "",
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "actor.flags[\"chris-premades\"]?.raging",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -155,7 +316,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "storm-aura-temphp",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -200,7 +361,28 @@
       }
     },
     "identifier": "storm-aura-tundra",
-    "advancement": {},
+    "advancement": {
+      "stormAuraEnv0001": {
+        "_id": "stormAuraEnv0001",
+        "type": "ScaleValue",
+        "name": "风暴环境",
+        "flags": {},
+        "hint": "",
+        "value": {},
+        "configuration": {
+          "identifier": "environment",
+          "type": "string",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "0": {
+              "value": "tundra"
+            }
+          }
+        }
+      }
+    },
     "enchant": {}
   },
   "effects": [],
@@ -231,7 +413,37 @@
       "otherCondition": ""
     },
     "core": {},
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "version": "1.0.0",
+        "rules": "2014"
+      },
+      "macros": {
+        "called": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "storm-aura-tundra",
+            "rules": "2014"
+          }
+        ],
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "storm-aura-tundra",
+            "rules": "2014"
+          }
+        ],
+        "effect": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "storm-aura-tundra",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

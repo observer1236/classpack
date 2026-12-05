@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -132,7 +132,7 @@
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "(actor.flags.dnd5e_classpack?.raging || actor.flags[\"chris-premades\"]?.raging) && (/(?:^|-)spiked-armor(?:-|$)/.test(actor.system.attributes.ac.equippedArmor?.system.identifier ?? \"\") || actor.system.attributes.ac.equippedArmor?.system.type.baseItem === \"spiked-armor\")",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -218,8 +218,8 @@
         "_id": "dnd5eactivity200",
         "type": "damage",
         "activation": {
-          "type": "bonus",
-          "value": 1,
+          "type": "",
+          "value": 0,
           "condition": "",
           "override": false
         },
@@ -229,7 +229,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -284,7 +284,9 @@
               "number": null,
               "denomination": null,
               "bonus": "",
-              "types": [],
+              "types": [
+                "piercing"
+              ],
               "custom": {
                 "enabled": true,
                 "formula": "3"
@@ -308,7 +310,7 @@
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "(/(?:^|-)spiked-armor(?:-|$)/.test(actor.system.attributes.ac.equippedArmor?.system.identifier ?? \"\") || actor.system.attributes.ac.equippedArmor?.system.type.baseItem === \"spiked-armor\")",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -428,7 +430,23 @@
       "idv": false,
       "ida": false
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "battlerager-armor",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "version": "1.0.0",
+        "rules": "2014"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

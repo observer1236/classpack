@@ -35,7 +35,33 @@
     "advancement": {},
     "enchant": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "cpRageElkTotem01",
+      "_key": "!items.effects!kdqPBake9e7HUzEs.cpRageElkTotem01",
+      "name": "图腾精魂：鹿 Totem Spirit: Elk",
+      "img": "icons/creatures/mammals/deer-antlers-glowing-blue.webp",
+      "origin": null,
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.speeds.walk",
+            "value": "+ 15",
+            "priority": 20,
+            "type": "add",
+            "phase": "final",
+            "_id": "OxiMhVDkF1vp1htc",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "[{\"o\":\"OR\",\"v\":[{\"k\":\"flags.dnd5e_classpack.raging\",\"o\":\"in\",\"v\":[true,1,\"1\",\"true\"]},{\"k\":\"flags.chris-premades.raging\",\"o\":\"in\",\"v\":[true,1,\"1\",\"true\"]}]},{\"o\":\"NOT\",\"v\":{\"k\":\"attributes.ac.equippedArmor.system.type.value\",\"v\":\"heavy\"}}]"
+      },
+      "disabled": false,
+      "transfer": true
+    }
+  ],
   "folder": "vzMdc6oMQZuCnf7e",
   "flags": {
     "midiProperties": {

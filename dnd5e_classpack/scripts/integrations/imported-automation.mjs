@@ -7,6 +7,8 @@ import { CPR, GPS, automationBindings, builtInAutomation, hasExternalAutomation,
 const SETTING = "autoApplyImportedAutomation";
 const REQUEST = "applyImportedAutomation";
 const sources = [CPR, GPS];
+// CPR 2.1.12 writes these two features to effectData.changes instead of system.changes.
+const nativeRageTotems = new Set(["totem-spirit-bear", "totem-spirit-eagle"]);
 const pending = new Map();
 const newSpellCaches = new WeakSet();
 let registrationDeadline = 0;
@@ -57,7 +59,10 @@ function candidate(item) {
   if (!source?.startsWith(prefix)) return;
   const override = gambitsOverrides.get(source.slice(prefix.length));
   const gambitsOverride = override?.identifier === identifier && override.rules === rules ? override : null;
-  return { source, rules, providers: enabledSources(gambitsOverride?.setting), gambitsOverride, cast };
+  const useNativeTotem = rules === "2014" && nativeRageTotems.has(identifier)
+    && game.modules.get(CPR)?.version === "2.1.12";
+  const providers = enabledSources(gambitsOverride?.setting).filter(provider => provider !== CPR || !useNativeTotem);
+  return { source, rules, providers, gambitsOverride, cast };
 }
 
 function comparableEffects(effects, omitId) {
