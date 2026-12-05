@@ -13,6 +13,9 @@ import { stormAura, syncStormAuraAfterAdvancement } from "./storm-aura.mjs";
 import { shieldingStorm } from "./shielding-storm.mjs";
 import { ragingStorm } from "./raging-storm.mjs";
 import { rageBeyondDeath, registerRageBeyondDeathProtection } from "./rage-beyond-death.mjs";
+import { thunderousBlows } from "./thunderous-blows.mjs";
+import { hurricaneStrike } from "./hurricane-strike.mjs";
+import { registerUnstoppable, unstoppable } from "./unstoppable.mjs";
 
 const features = {
   "instinctive-charm": { id: "as3ge4MyQw6ppNFD", pack: "class-abilityphb", macro: instinctiveCharm },
@@ -28,7 +31,10 @@ const features = {
   "storm-aura-tundra": { id: "2jHNE8mVgTGTTu8I", macro: stormAura },
   "shielding-storm": { id: "LUKdeJg2uAVPG7Jh", macro: shieldingStorm },
   "raging-storm": { id: "LhefyQBwJJlkUD96", macro: ragingStorm },
-  "rage-beyond-death": { id: "Q7NJcwdlXiX4SPFC", macro: rageBeyondDeath }
+  "rage-beyond-death": { id: "Q7NJcwdlXiX4SPFC", macro: rageBeyondDeath },
+  "thunderous-blows": { id: "2aL7IVkH7DSEWlOi", macro: thunderousBlows },
+  "hurricane-strike": { id: "xXq49jJDojpAVN4c", macro: hurricaneStrike },
+  "unstoppable": { id: "vh5xrh8XqGQhmE97", macro: unstoppable }
 };
 
 Hooks.once("setup", () => {
@@ -41,6 +47,7 @@ Hooks.once("setup", () => {
   Hooks.on("dnd5e.advancementManagerComplete", syncStormAuraAfterAdvancement);
   registerRecklessAbandonTempHPTracking();
   registerRageBeyondDeathProtection();
+  if (game.modules.get("chris-premades")?.active) registerUnstoppable();
   registerSilveryBarbs();
 });
 

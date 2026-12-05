@@ -10,16 +10,16 @@
         "_id": "HjmA23tvdC6a2ZL2",
         "sort": 0,
         "activation": {
-          "type": "action",
-          "value": null,
-          "override": false,
+          "type": "special",
+          "value": 1,
+          "override": true,
           "condition": ""
         },
         "consumption": {
           "scaling": {
             "allowed": false
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": []
         },
         "description": {
@@ -34,7 +34,7 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
+          "units": "spec",
           "override": false,
           "special": ""
         },
@@ -47,10 +47,11 @@
           },
           "affects": {
             "choice": false,
-            "type": ""
+            "type": "creature",
+            "count": "1"
           },
           "override": false,
-          "prompt": true
+          "prompt": false
         },
         "uses": {
           "spent": 0,
@@ -97,7 +98,7 @@
           "confirmTargets": "default",
           "autoTargetType": "any",
           "autoTargetAction": "default",
-          "automationOnly": false,
+          "automationOnly": true,
           "otherActivityCompatible": true,
           "identifier": "",
           "displayActivityName": false,
@@ -127,7 +128,7 @@
           "rollAs": "target"
         },
         "otherActivityId": "",
-        "name": "",
+        "name": "抵抗推移",
         "img": "",
         "behaviors": [],
         "flags": {},
@@ -218,7 +219,24 @@
       "toggleEffect": false,
       "ignoreTotalCover": false
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "thunderous-blows",
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2024",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "thunderous-blows",
+            "rules": "2024"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "compendiumSource": null,

@@ -29,6 +29,7 @@ import { createActorItems, addFavorite, removeFavorite } from "./api/actor-items
 import { hideActivity, installActivityVisibility } from "./api/activity-visibility.mjs";
 import { moveTokens, registerMovementActions } from "./api/movement.mjs";
 import { tokenDocument } from "./api/geometry.mjs";
+export { occupied } from "./api/geometry.mjs";
 import { checkCompatibility, isCompatibleVersion } from "./compatibility.mjs";
 import { migrateBarbarianOnReady } from "./migrations/barbarian-features.mjs";
 import { migrateWorldOnReady, registerMigrationSettings, worldMigrations } from "./migrations/index.mjs";

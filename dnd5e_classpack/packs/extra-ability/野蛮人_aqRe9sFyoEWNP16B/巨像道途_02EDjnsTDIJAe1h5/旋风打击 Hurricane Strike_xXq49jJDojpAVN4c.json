@@ -11,15 +11,15 @@
         "sort": 0,
         "activation": {
           "type": "reaction",
-          "value": null,
-          "override": false,
+          "value": 1,
+          "override": true,
           "condition": ""
         },
         "consumption": {
           "scaling": {
             "allowed": false
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": []
         },
         "description": {
@@ -52,7 +52,7 @@
           }
         ],
         "range": {
-          "units": "touch",
+          "units": "spec",
           "override": false,
           "special": ""
         },
@@ -65,10 +65,11 @@
           },
           "affects": {
             "choice": false,
-            "type": ""
+            "type": "creature",
+            "count": "1"
           },
           "override": false,
-          "prompt": true
+          "prompt": false
         },
         "uses": {
           "spent": 0,
@@ -80,7 +81,7 @@
           "critical": {
             "allow": false
           },
-          "onSave": "half"
+          "onSave": "none"
         },
         "save": {
           "ability": [
@@ -92,7 +93,7 @@
           },
           "visible": true
         },
-        "useConditionText": "",
+        "useConditionText": "false",
         "useConditionReason": "",
         "effectConditionText": "",
         "macroData": {
@@ -115,7 +116,7 @@
           "confirmTargets": "default",
           "autoTargetType": "any",
           "autoTargetAction": "default",
-          "automationOnly": false,
+          "automationOnly": true,
           "otherActivityCompatible": true,
           "identifier": "",
           "displayActivityName": false,
@@ -145,7 +146,7 @@
           "rollAs": "target"
         },
         "otherActivityId": "",
-        "name": "",
+        "name": "跟进与击倒",
         "img": "",
         "behaviors": [],
         "flags": {},
@@ -220,38 +221,7 @@
       "_id": "3FFioL6eBCP6zXLm",
       "type": "base",
       "system": {
-        "changes": [
-          {
-            "key": "flags.midi-qol.disadvantage.attack.all",
-            "value": 1,
-            "priority": 20,
-            "type": "custom",
-            "phase": "initial",
-            "_id": "GnjrAsudF9MMQkY5",
-            "conditions": "{}",
-            "replacement": ""
-          },
-          {
-            "_id": "dee561f15478deb2",
-            "key": "flags.midi-qol.grants.advantage.attack.all",
-            "value": "(distance => distance >= 0 && distance <= 5)(computeDistance(tokenUuid, \"@targetUuid\"))",
-            "type": "custom",
-            "priority": 20,
-            "phase": "initial",
-            "conditions": "{}",
-            "replacement": ""
-          },
-          {
-            "_id": "c920266e78dd3fa8",
-            "key": "flags.midi-qol.grants.disadvantage.attack.all",
-            "value": "computeDistance(tokenUuid, \"@targetUuid\") > 5",
-            "type": "custom",
-            "priority": 20,
-            "phase": "initial",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
+        "changes": [],
         "rider": {
           "statuses": []
         },
@@ -339,7 +309,24 @@
       "toggleEffect": false,
       "ignoreTotalCover": false
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "hurricane-strike",
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2024",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "called": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "hurricane-strike",
+            "rules": "2024"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "compendiumSource": null,
