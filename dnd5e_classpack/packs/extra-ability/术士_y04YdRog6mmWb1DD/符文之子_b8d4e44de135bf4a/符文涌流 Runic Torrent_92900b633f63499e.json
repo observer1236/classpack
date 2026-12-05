@@ -49,7 +49,7 @@
       "spent": 0,
       "recovery": [
         {
-          "period": "lr",
+          "period": "sr",
           "type": "recoverAll"
         }
       ]
@@ -72,6 +72,15 @@
               "target": "",
               "value": "1",
               "scaling": {}
+            },
+            {
+              "type": "itemUses",
+              "target": "feat:essence-runes",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
             }
           ],
           "spellSlot": false,

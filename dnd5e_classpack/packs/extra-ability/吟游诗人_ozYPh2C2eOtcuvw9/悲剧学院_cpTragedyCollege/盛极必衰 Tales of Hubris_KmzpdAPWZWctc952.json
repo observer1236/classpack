@@ -6,7 +6,7 @@
   "system": {
     "activities": {
       "DS4KSVbeMnfyJ5L7": {
-        "type": "enchant",
+        "type": "utility",
         "_id": "DS4KSVbeMnfyJ5L7",
         "sort": 0,
         "activation": {
@@ -19,7 +19,7 @@
           "scaling": {
             "allowed": false
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": [
             {
               "type": "itemUses",
@@ -30,7 +30,7 @@
           ]
         },
         "description": {
-          "chatFlavor": "",
+          "chatFlavor": "效果持续 1 分钟，目标受到一次重击后提前结束。",
           "value": ""
         },
         "duration": {
@@ -42,8 +42,8 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
-          "override": false,
+          "units": "any",
+          "override": true,
           "special": ""
         },
         "target": {
@@ -66,15 +66,6 @@
           "spent": 0,
           "recovery": [],
           "max": ""
-        },
-        "enchant": {
-          "self": false
-        },
-        "restrictions": {
-          "allowMagical": false,
-          "categories": [],
-          "properties": [],
-          "type": ""
         },
         "useConditionText": "",
         "useConditionReason": "",
@@ -128,7 +119,7 @@
           "postRemoveConditionText": "",
           "rollAs": "target"
         },
-        "name": "",
+        "name": "盛极必衰：重击下限",
         "img": null,
         "behaviors": [],
         "flags": {},
@@ -160,6 +151,12 @@
           "animationType": "",
           "animationSpeed": 5,
           "animationIntensity": 5
+        },
+        "roll": {
+          "name": "对目标进行武器攻击的重击下限",
+          "formula": "@scale.college-of-tragedy.hubris-critical-threshold",
+          "prompt": false,
+          "visible": true
         }
       }
     },

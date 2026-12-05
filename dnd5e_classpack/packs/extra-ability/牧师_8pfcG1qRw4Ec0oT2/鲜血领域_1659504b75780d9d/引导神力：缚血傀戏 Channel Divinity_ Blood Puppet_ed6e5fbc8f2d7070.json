@@ -95,7 +95,7 @@
             "type": "creature",
             "count": "1",
             "choice": false,
-            "special": ""
+            "special": "有血液的大型或更小生物，或其尸体"
           },
           "template": {
             "units": "ft"
@@ -112,6 +112,139 @@
             "formula": ""
           },
           "visible": true
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 6,
+            "max": 16
+          }
+        }
+      },
+      "b894623b3ba16ae7": {
+        "_id": "b894623b3ba16ae7",
+        "type": "save",
+        "name": "操纵有血液的目标（巨型或更小）",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": true,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": "有血液的巨型或更小生物，或其尸体"
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 17,
+            "max": null
+          }
+        }
+      },
+      "bafe78271847eebb": {
+        "_id": "bafe78271847eebb",
+        "type": "save",
+        "name": "受影响生物回合结束时重掷",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "仅仍受操控的活物进行。成功时结束对自己的影响。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
         }
       }
     }

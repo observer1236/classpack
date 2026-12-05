@@ -173,7 +173,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "wis"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -208,7 +210,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "wis"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -243,7 +247,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "wis"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -278,7 +284,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "wis"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -313,7 +321,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "wis"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -341,6 +351,70 @@
         },
         "hint": "",
         "flags": {}
+      },
+      "de2aa839dc327e6b": {
+        "_id": "de2aa839dc327e6b",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "divine-strike",
+          "type": "dice",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "8": {
+              "number": 1,
+              "faces": 8,
+              "modifiers": []
+            },
+            "14": {
+              "number": 2,
+              "faces": 8,
+              "modifiers": []
+            }
+          }
+        },
+        "value": {},
+        "name": "神圣打击额外伤害"
+      },
+      "5554dd9c93cceafc": {
+        "_id": "5554dd9c93cceafc",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "sanguine-recall-budget",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "6": {
+              "value": 3
+            },
+            "7": {
+              "value": 4
+            },
+            "9": {
+              "value": 5
+            },
+            "11": {
+              "value": 6
+            },
+            "13": {
+              "value": 7
+            },
+            "15": {
+              "value": 8
+            },
+            "17": {
+              "value": 9
+            },
+            "19": {
+              "value": 10
+            }
+          }
+        },
+        "value": {},
+        "name": "殷红回想法术位环阶总额"
       }
     },
     "classIdentifier": "cleric",

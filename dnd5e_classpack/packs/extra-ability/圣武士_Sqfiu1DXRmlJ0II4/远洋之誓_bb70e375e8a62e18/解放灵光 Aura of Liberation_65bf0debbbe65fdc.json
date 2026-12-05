@@ -49,7 +49,60 @@
       "spent": 0,
       "recovery": []
     },
-    "activities": {}
+    "activities": {
+      "8cca835c9f8401c0": {
+        "_id": "8cca835c9f8401c0",
+        "type": "utility",
+        "name": "显示解放灵光范围",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "圣武士未处于失能状态时生效。按正文选择受益者。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "@scale.oath-of-the-open-sea.liberation-radius"
+          },
+          "override": true
+        }
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.371",

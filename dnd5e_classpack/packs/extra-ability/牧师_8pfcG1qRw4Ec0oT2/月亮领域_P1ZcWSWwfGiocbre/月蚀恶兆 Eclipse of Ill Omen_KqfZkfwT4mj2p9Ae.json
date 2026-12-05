@@ -60,25 +60,25 @@
         ],
         "range": {
           "units": "self",
-          "override": false,
+          "override": true,
           "special": ""
         },
         "target": {
           "template": {
             "contiguous": false,
             "units": "ft",
-            "type": "",
+            "type": "radius",
             "size": "60",
             "count": "",
             "stationary": false
           },
           "affects": {
             "choice": true,
-            "type": "self",
+            "type": "creature",
             "count": "",
-            "special": ""
+            "special": "区域内且未被你指定豁免的生物"
           },
-          "override": false,
+          "override": true,
           "prompt": true
         },
         "uses": {

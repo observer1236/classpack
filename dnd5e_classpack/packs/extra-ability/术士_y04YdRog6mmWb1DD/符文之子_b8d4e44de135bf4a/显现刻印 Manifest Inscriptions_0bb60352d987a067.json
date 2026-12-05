@@ -61,7 +61,17 @@
           "override": true
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:essence-runes",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
           "spellSlot": false,
           "scaling": {
             "allowed": false,

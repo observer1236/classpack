@@ -162,6 +162,42 @@
         },
         "otherActivityAsParentType": true,
         "friendlySave": "default"
+      },
+      "4e7d16e30ced8c4f": {
+        "_id": "4e7d16e30ced8c4f",
+        "type": "utility",
+        "name": "查看推移距离上限",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "狂暴期间近战攻击命中时。巨型或更大目标按原条文先进行力量豁免。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "推移距离上限（尺）",
+          "formula": "@scale.path-of-the-juggernaut.thunderous-push-distance",
+          "prompt": false,
+          "visible": true
+        }
       }
     },
     "uses": {

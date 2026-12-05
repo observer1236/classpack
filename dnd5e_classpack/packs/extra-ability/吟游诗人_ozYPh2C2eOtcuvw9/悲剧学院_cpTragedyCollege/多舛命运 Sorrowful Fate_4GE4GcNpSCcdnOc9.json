@@ -6,20 +6,20 @@
   "system": {
     "activities": {
       "dJsks5cAHQ4GelBQ": {
-        "type": "enchant",
+        "type": "utility",
         "_id": "dJsks5cAHQ4GelBQ",
         "sort": 0,
         "activation": {
-          "type": "reaction",
-          "value": null,
-          "override": false,
+          "type": "special",
+          "value": 1,
+          "override": true,
           "condition": "当你或你可见的盟友正迫使某一生物进行一次豁免检定时"
         },
         "consumption": {
           "scaling": {
             "allowed": false
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": [
             {
               "type": "itemUses",
@@ -36,7 +36,7 @@
           ]
         },
         "description": {
-          "chatFlavor": "",
+          "chatFlavor": "沿用触发效应原本的 DC。目标豁免失败时，再结算多舛命运的心灵伤害。",
           "value": ""
         },
         "duration": {
@@ -72,15 +72,6 @@
           "spent": null,
           "recovery": [],
           "max": ""
-        },
-        "enchant": {
-          "self": false
-        },
-        "restrictions": {
-          "allowMagical": false,
-          "categories": [],
-          "properties": [],
-          "type": ""
         },
         "useConditionText": "",
         "useConditionReason": "",
@@ -134,7 +125,7 @@
           "postRemoveConditionText": "",
           "rollAs": "target"
         },
-        "name": "",
+        "name": "将触发的豁免改为魅力豁免",
         "img": null,
         "behaviors": [],
         "flags": {},
@@ -166,6 +157,76 @@
           "animationType": "",
           "animationSpeed": 5,
           "animationIntensity": 5
+        }
+      },
+      "04af41d99242e4f1": {
+        "_id": "04af41d99242e4f1",
+        "type": "damage",
+        "name": "多舛命运：失败时的心灵伤害",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "目标在改为魅力豁免后失败。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.bard.inspiration"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
         }
       }
     },

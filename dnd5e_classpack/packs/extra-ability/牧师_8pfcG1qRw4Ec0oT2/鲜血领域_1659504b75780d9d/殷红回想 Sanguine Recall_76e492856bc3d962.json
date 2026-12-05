@@ -85,7 +85,7 @@
           "value": ""
         },
         "roll": {
-          "formula": "ceil(@classes.cleric.levels / 2)",
+          "formula": "@scale.blood-domain.sanguine-recall-budget",
           "name": "选择要恢复的法术位",
           "prompt": false,
           "visible": true

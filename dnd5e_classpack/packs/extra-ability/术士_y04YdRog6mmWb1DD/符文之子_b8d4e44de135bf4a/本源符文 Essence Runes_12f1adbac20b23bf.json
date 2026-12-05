@@ -46,7 +46,7 @@
     "advancement": {},
     "uses": {
       "max": "@classes.sorcerer.levels",
-      "spent": null,
+      "spent": 1,
       "recovery": [
         {
           "period": "lr",
@@ -62,11 +62,70 @@
         "activation": {
           "type": "bonus",
           "value": 1,
-          "condition": "",
+          "condition": "消耗 1 术法点使最多两枚失活符文蓄能。",
           "override": true
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:font-of-magic",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            },
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-min(2, @item.uses.spent)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "visibility": {
+          "identifier": "sorcerer",
+          "level": {
+            "min": 2,
+            "max": null
+          }
+        }
+      },
+      "d78c73715a5f1c86": {
+        "_id": "d78c73715a5f1c86",
+        "type": "utility",
+        "name": "资源耗尽时蓄能",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅在你既没有术法点、也没有任何蓄能符文时使用。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-min(1, @item.uses.spent)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
           "spellSlot": false,
           "scaling": {
             "allowed": false,
@@ -78,18 +137,69 @@
           "value": ""
         }
       },
-      "d78c73715a5f1c86": {
-        "_id": "d78c73715a5f1c86",
+      "345ca0bca36298c3": {
+        "_id": "345ca0bca36298c3",
         "type": "utility",
-        "name": "资源耗尽时蓄能",
+        "name": "回合结束：按已花术法点蓄能",
+        "sort": 0,
         "activation": {
-          "type": "action",
+          "type": "special",
           "value": 1,
-          "condition": "",
+          "condition": "回合结束时，缩放值选本回合用于此规则的术法点数，最多充满现有符文。",
           "override": true
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-min(1, @item.uses.spent)",
+              "scaling": {
+                "mode": "amount",
+                "formula": "-1"
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": true,
+            "max": "max(1, min(@item.uses.spent, @classes.sorcerer.levels))"
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "1103c2ae3020cf9f": {
+        "_id": "1103c2ae3020cf9f",
+        "type": "utility",
+        "name": "术士升级后：使新增符文保持失活",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "逐级升级后使用一次，保留原有蓄能符文。一次升多级时，每个新增符文结算一次。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "min(1, @item.uses.value)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
           "spellSlot": false,
           "scaling": {
             "allowed": false,
@@ -99,6 +209,52 @@
         "description": {
           "chatFlavor": "",
           "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "47bdbd2d984ddb6e": {
+        "_id": "47bdbd2d984ddb6e",
+        "type": "utility",
+        "name": "全部符文失活",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "用于高等级角色首次录入或纠正符文池。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "@item.uses.value",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
         }
       }
     }

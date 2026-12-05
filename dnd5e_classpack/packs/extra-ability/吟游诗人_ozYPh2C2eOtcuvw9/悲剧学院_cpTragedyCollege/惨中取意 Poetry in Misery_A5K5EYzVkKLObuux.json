@@ -12,13 +12,13 @@
           "type": "reaction",
           "value": null,
           "override": false,
-          "condition": "当你或一位30尺内的盟友在一次攻击检定、属性检定、或豁免检定中投出1时"
+          "condition": "当你或一位30尺内的盟友在一次攻击检定、属性检定、或豁免检定中投出1时，且你已消耗至少一次诗人激励。"
         },
         "consumption": {
           "scaling": {
             "allowed": false
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": [
             {
               "type": "itemUses",

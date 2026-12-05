@@ -57,20 +57,36 @@
         "activation": {
           "type": "reaction",
           "value": 1,
-          "condition": "",
+          "condition": "缩放值选择要消耗的蓄能符文数量。",
           "override": true
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:essence-runes",
+              "value": "1",
+              "scaling": {
+                "mode": "amount",
+                "formula": "1"
+              }
+            }
+          ],
           "spellSlot": false,
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": true,
+            "max": "@classes.sorcerer.levels"
           }
         },
         "description": {
           "chatFlavor": "",
           "value": ""
+        },
+        "roll": {
+          "name": "伤害减免",
+          "formula": "(@scaling.value)d(@scale.runechild.aegis-die-faces)",
+          "prompt": false,
+          "visible": true
         }
       },
       "0e9fa4e80283357b": {
@@ -80,19 +96,29 @@
         "activation": {
           "type": "action",
           "value": 1,
-          "condition": "",
+          "condition": "缩放值选择要消耗的蓄能符文数量。",
           "override": true
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:essence-runes",
+              "value": "1",
+              "scaling": {
+                "mode": "amount",
+                "formula": "1"
+              }
+            }
+          ],
           "spellSlot": false,
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": true,
+            "max": "3"
           }
         },
         "description": {
-          "chatFlavor": "",
+          "chatFlavor": "记下本次消耗的符文数。目标在一小时内首次受到伤害时，才根据该数量投掷减伤骰。",
           "value": ""
         },
         "range": {
@@ -117,6 +143,56 @@
           },
           "prompt": true,
           "override": true
+        },
+        "visibility": {
+          "identifier": "sorcerer",
+          "level": {
+            "min": 6,
+            "max": null
+          }
+        }
+      },
+      "9ff2c0d090cc662a": {
+        "_id": "9ff2c0d090cc662a",
+        "type": "utility",
+        "name": "他人首次受伤：投掷减伤骰",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "缩放值选择授予防护时消耗的蓄能符文数量。此活动无需再次消耗符文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": true,
+            "max": "3"
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "sorcerer",
+          "level": {
+            "min": 6,
+            "max": null
+          }
+        },
+        "roll": {
+          "name": "伤害减免",
+          "formula": "(@scaling.value)d(@scale.runechild.aegis-die-faces)",
+          "prompt": false,
+          "visible": true
         }
       }
     }

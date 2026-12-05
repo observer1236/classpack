@@ -147,7 +147,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "cha"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -182,7 +184,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "cha"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -217,7 +221,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "cha"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -252,7 +258,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "cha"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -287,7 +295,9 @@
               "per": "",
               "requireSlot": false
             },
-            "ability": [],
+            "ability": [
+              "cha"
+            ],
             "method": "spell",
             "prepared": 2
           },
@@ -296,6 +306,27 @@
         "value": {},
         "hint": "",
         "flags": {}
+      },
+      "0e2770d4a0099a13": {
+        "_id": "0e2770d4a0099a13",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "liberation-radius",
+          "type": "distance",
+          "distance": {
+            "units": "ft"
+          },
+          "scale": {
+            "7": {
+              "value": 10
+            },
+            "18": {
+              "value": 30
+            }
+          }
+        },
+        "value": {},
+        "name": "解放灵光半径"
       }
     },
     "classIdentifier": "paladin",

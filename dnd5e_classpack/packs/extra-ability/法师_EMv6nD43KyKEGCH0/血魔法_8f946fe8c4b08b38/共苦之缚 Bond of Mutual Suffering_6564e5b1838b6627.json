@@ -45,7 +45,7 @@
     },
     "advancement": {},
     "uses": {
-      "max": "1 + floor(@classes.wizard.levels / 14)",
+      "max": "@scale.blood-magic.bond-uses",
       "spent": 0,
       "recovery": [
         {

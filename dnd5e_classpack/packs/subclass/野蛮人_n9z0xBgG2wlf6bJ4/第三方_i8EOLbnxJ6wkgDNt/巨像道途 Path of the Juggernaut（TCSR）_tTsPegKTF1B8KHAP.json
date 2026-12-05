@@ -112,6 +112,27 @@
         "name": "职业特性",
         "flags": {},
         "hint": ""
+      },
+      "15c3057ab37c331a": {
+        "_id": "15c3057ab37c331a",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "thunderous-push-distance",
+          "type": "distance",
+          "distance": {
+            "units": "ft"
+          },
+          "scale": {
+            "3": {
+              "value": 5
+            },
+            "10": {
+              "value": 10
+            }
+          }
+        },
+        "value": {},
+        "name": "雷鸣猛推距离上限"
       }
     },
     "classIdentifier": "barbarian",

@@ -104,8 +104,8 @@
           },
           "template": {
             "units": "ft",
-            "type": "radius",
-            "size": "10"
+            "type": "circle",
+            "size": "@scale.circle-of-the-blighted.defile-ground-radius"
           },
           "prompt": true,
           "override": true
@@ -172,7 +172,7 @@
               ],
               "custom": {
                 "enabled": true,
-                "formula": "1d(4 + 2 * floor(@classes.druid.levels / 10) + 2 * floor(@classes.druid.levels / 14))"
+                "formula": "@scale.circle-of-the-blighted.defile-ground-extra-damage"
               },
               "scaling": {
                 "mode": "",

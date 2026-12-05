@@ -133,7 +133,7 @@
             "skills:itm"
           ],
           "choices": [],
-          "allowReplacements": true
+          "allowReplacements": false
         },
         "value": {
           "chosen": []
@@ -147,9 +147,9 @@
         "_id": "S4wuX14M3blbXDbu",
         "configuration": {
           "identifier": "defile-ground-radius",
-          "type": "number",
+          "type": "distance",
           "distance": {
-            "units": ""
+            "units": "ft"
           },
           "scale": {
             "2": {
@@ -176,13 +176,19 @@
           },
           "scale": {
             "2": {
-              "faces": 4
+              "faces": 4,
+              "number": 1,
+              "modifiers": []
             },
             "10": {
-              "faces": 6
+              "faces": 6,
+              "number": 1,
+              "modifiers": []
             },
             "14": {
-              "faces": 8
+              "faces": 8,
+              "number": 1,
+              "modifiers": []
             }
           }
         },
