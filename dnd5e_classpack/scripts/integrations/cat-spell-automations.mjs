@@ -65,6 +65,11 @@ Hooks.once("catReady", () => {
     { identifier: "silvery-barbs", uuid: "Compendium.dnd5e_classpack.spell.Item.SRXFuIkZsIJecpSi", type: "spell", version },
     { identifier: "ravenous-void", uuid: "Compendium.dnd5e_classpack.spell.Item.jW7PSiC6nwFx2zyV", type: "spell", version },
     { identifier: "dispel-magic", uuid: "Compendium.dnd5e_classpack.spell.Item.as6xgBANCbyoWPXX", type: "spell", version: dispelMagic.version },
+    ...(game.modules.get("chris-premades")?.active ? [
+      { identifier: "benign-transposition", uuid: "Compendium.dnd5e_classpack.class-abilityphb.Item.HgAQFcV5JFxGLmKf", type: "feat", featType: "class", version },
+      { identifier: "superiority-dice", uuid: "Compendium.dnd5e_classpack.class-abilityphb.Item.etA1oLtnnD27jna2", type: "feat", featType: "class", version },
+      { identifier: "dimension-door", uuid: "Compendium.dnd5e_classpack.spell.Item.u86hMx0ODfccAtu8", type: "spell", version },
+    ] : []),
     ...Object.entries(features).map(([identifier, { id, macro, pack = "extra-ability" }]) => ({
       identifier,
       uuid: `Compendium.dnd5e_classpack.${pack}.Item.${id}`,
