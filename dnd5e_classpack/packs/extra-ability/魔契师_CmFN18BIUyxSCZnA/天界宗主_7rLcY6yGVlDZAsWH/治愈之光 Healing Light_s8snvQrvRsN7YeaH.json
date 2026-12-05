@@ -51,8 +51,8 @@
             }
           ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": true,
+            "max": "max(1,@abilities.cha.mod)"
           },
           "spellSlot": true
         },
