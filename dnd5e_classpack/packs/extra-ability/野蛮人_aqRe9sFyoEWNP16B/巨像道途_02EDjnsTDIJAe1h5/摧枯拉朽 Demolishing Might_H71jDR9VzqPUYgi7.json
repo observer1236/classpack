@@ -11,13 +11,17 @@
       "max": ""
     },
     "description": {
-      "value": "<p>自6级起，你的近战武器攻击对构装生物额外造成[[/r 1d8]]伤害，对物件和建筑物造成双倍伤害。</p>",
+      "value": "<p>自6级起，你的近战武器攻击对构装生物额外造成1d8伤害，对物件和建筑物造成双倍伤害。</p><blockquote>\n<p>规则提示：强迫移动<br>通常一个生物移动出一个敌对生物的触及范围时，敌对生物能够以反应进行一次借机攻击。但是，强迫移动——比如被巨像道途野蛮人的雷鸣猛推特性移动——无法创造触发借机攻击的机会。<br>同样，巨像野蛮人的 \n  旋风打击Hurricane Strike \n  能力只有在生物被强制移动结束后，生物身处盟友5尺内时才能让他们进行反应攻击。如果敌人只是被推出盟友5尺内的空间，这些盟友无法对其进行正常的借机攻击。</p></blockquote>",
       "chat": ""
     },
     "identifier": "demolishing-might",
     "source": {
       "revision": 1,
-      "rules": "2024"
+      "rules": "2014",
+      "book": "TCSR",
+      "page": "",
+      "custom": "",
+      "license": ""
     },
     "advancement": {},
     "cover": null,
@@ -60,7 +64,65 @@
       "toggleEffect": false,
       "ignoreTotalCover": false
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "genericConfig": {
+        "chris-premades": {
+          "damageBonusToOneRoll": {
+            "bonus": "1d8",
+            "contextual": false,
+            "bonusDamageType": [],
+            "applyTo": "damage",
+            "attackType": "meleeWeaponAttack",
+            "thrownRanged": false,
+            "damageType": [],
+            "healingType": [],
+            "identifiers": [],
+            "properties": [],
+            "itemType": [],
+            "spellLevel": [],
+            "weaponTypes": [],
+            "requiredSummons": [],
+            "sourceClasses": "",
+            "spellSchool": [],
+            "firstCastOnly": false,
+            "rollActivity": "",
+            "rollItem": false,
+            "maxTargets": 0,
+            "everyRoll": false,
+            "requireHit": false,
+            "attackerRange": 0,
+            "targetWounded": false,
+            "targetStatuses": [],
+            "askWithoutStatus": false,
+            "targetGrappled": false,
+            "allyNearTarget": 0,
+            "targetEffects": [],
+            "targetCreatureTypes": [
+              "construct"
+            ],
+            "useActivityCosts": false,
+            "allowCritical": true,
+            "oncePerTurn": false,
+            "ownTurn": false,
+            "oncePerTurnPerTarget": false,
+            "requireAdvantage": false,
+            "combatRound": 0,
+            "prompt": false,
+            "excludeSelf": false
+          }
+        }
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "chris-premades",
+            "identifier": "damageBonusToOneRoll",
+            "rules": "all"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "compendiumSource": null,

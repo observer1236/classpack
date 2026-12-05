@@ -1,0 +1,86 @@
+{
+  "_id": "7c91c02bc2a2b705",
+  "name": "问诊详情 Extract Aspect",
+  "type": "feat",
+  "img": "icons/magic/perception/third-eye-blue-red.webp",
+  "folder": "26ee3d0cf3ac6e15",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "extract-aspect",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>在你3级开始选择这一宗派后，你能击打一位对手，并连接复数的穴位，你能从中提取出关于你的敌人的关键信息。当你以 \n疾风连击中的一次攻击命中一位敌人，你能分析它。当被分析的生物对你发动的攻击失手时，如果它在你的触及范围内，你能以反应对其进行一次徒手打击。这一增益持续直到你结束一次短休或长休。<br>此外，当你分析一个生物后，你还会知晓所有关于其伤害易伤、伤害抗性、伤害免疫、与状态免疫的信息。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "549cfcd3a877bf14": {
+        "_id": "549cfcd3a877bf14",
+        "type": "utility",
+        "name": "反击",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "已分析的触及范围内生物攻击你失手。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7c91c02bc2a2b705"
+}

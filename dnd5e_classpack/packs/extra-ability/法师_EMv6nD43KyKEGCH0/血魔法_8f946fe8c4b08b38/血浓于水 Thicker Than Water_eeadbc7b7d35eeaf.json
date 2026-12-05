@@ -1,0 +1,117 @@
+{
+  "_id": "eeadbc7b7d35eeaf",
+  "name": "血浓于水 Thicker Than Water",
+  "type": "feat",
+  "img": "icons/magic/life/heart-red-blue.webp",
+  "folder": "8f946fe8c4b08b38",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "thicker-than-water",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>当你达到14级后，流淌在你血管中的鲜血已经充满了魔法的活力，能够修复创伤，保护你的生命。当一个法术或魔法效应令你回复生命值时，你额外恢复等同于你熟练加值点的生命值。<br>此外，当你专注一个法术时，你获得对非魔法攻击造成的钝击、穿刺、和挥砍伤害的抗性。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "ec066a5c38fd5e09": {
+        "_id": "ec066a5c38fd5e09",
+        "type": "heal",
+        "name": "魔法治疗增加量",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@prof"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eeadbc7b7d35eeaf"
+}

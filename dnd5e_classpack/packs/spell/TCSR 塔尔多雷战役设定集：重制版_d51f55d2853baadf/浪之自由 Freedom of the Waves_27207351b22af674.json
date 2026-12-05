@@ -1,0 +1,211 @@
+{
+  "_id": "27207351b22af674",
+  "name": "浪之自由 Freedom of the Waves",
+  "type": "spell",
+  "img": "icons/magic/fire/projectile-wave-arrow.webp",
+  "folder": "d51f55d2853baadf",
+  "effects": [
+    {
+      "_id": "02ad4291e526c84c",
+      "type": "base",
+      "name": "倒地",
+      "img": "icons/magic/fire/projectile-wave-arrow.webp",
+      "disabled": false,
+      "transfer": false,
+      "origin": "Compendium.dnd5e_classpack.spell.Item.27207351b22af674",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [
+        "prone"
+      ],
+      "system": {
+        "changes": [],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.spell.Item.27207351b22af674",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "showIcon": 2,
+      "start": null,
+      "tint": "#ffffff",
+      "folder": null,
+      "_key": "!items.effects!27207351b22af674.02ad4291e526c84c"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "freedom-of-the-waves",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>三环 咒法（德鲁伊、游侠、术士） \n<br></em><strong>施法时间：</strong>1动作<br><strong>施法范围：</strong>120尺<br><strong>法术成分：</strong>V、S、M（一簇浸湿的头发）<br><strong>持续时间：</strong>立即<br>你以施法距离内一点为源点，召唤一道半径15尺、高10尺的柱状海水洪流。洪流会呈现为浪涛、漩涡、水龙卷、或其他由你选择的形态。柱状区域内的每个生物必须成功通过一次力量豁免，否则将受到2d8钝击伤害并倒地。你可以选择至多等同于你施法属性调整值（至少可以选择一个）的生物对抗本法术的豁免自动成功。<br>如果你处于本法术范围内，作为你施展此法术的动作的一部分，你可以消失在洪流中并传送到法术范围内的一个未被占据的空内间。</p>",
+      "chat": ""
+    },
+    "level": 3,
+    "school": "con",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "ability": "",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "mgc"
+    ],
+    "materials": {
+      "value": "一簇浸湿的头发",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "range": {
+      "value": "120",
+      "units": "ft"
+    },
+    "duration": {
+      "value": "",
+      "units": "inst",
+      "concentration": false
+    },
+    "target": {
+      "affects": {
+        "type": "creature",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "type": "cylinder",
+        "size": "15",
+        "height": "10"
+      },
+      "prompt": true
+    },
+    "activities": {
+      "59ca96cab3acb6ec": {
+        "_id": "59ca96cab3acb6ec",
+        "type": "save",
+        "name": "水柱冲击",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "bludgeoning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        },
+        "effects": [
+          {
+            "_id": "02ad4291e526c84c",
+            "uuid": null,
+            "onSave": false,
+            "level": {}
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!27207351b22af674"
+}

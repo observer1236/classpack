@@ -174,13 +174,14 @@
       "max": ""
     },
     "description": {
-      "value": "<p>同样6级起，你能临时性的调配你的战斗能力，让自己成为一堵防御之墙。在你的回合开始时（无需动作），你能够使自己进入防御姿态，持续直至你的下个回合开始。在这一姿态下，你无法被 <strong>擒抱Grappled</strong> ，任何对你发动的攻击都将具有劣势，不过你发动的武器攻击也将具有劣势。</p>",
+      "value": "<p>同样6级起，你能临时性的调配你的战斗能力，让自己成为一堵防御之墙。在你的回合开始时（无需动作），你能够使自己进入防御姿态，持续直至你的下个回合开始。在这一姿态下，你无法被 \n擒抱Grappled ，任何对你发动的攻击都将具有劣势，不过你发动的武器攻击也将具有劣势。</p>",
       "chat": ""
     },
     "identifier": "resolute-stance",
     "source": {
       "revision": 1,
-      "rules": "2024"
+      "rules": "2014",
+      "book": "TCSR"
     },
     "advancement": {},
     "cover": null,
@@ -259,7 +260,7 @@
         "expiry": "turnStart",
         "expired": false
       },
-      "description": "<p><span style=\"font-family:'Roboto Condensed', sans-serif\">你无法被<strong>擒抱</strong> ，任何对你发动的攻击都将具有劣势，不过你发动的武器攻击也将具有劣势。</span></p>",
+      "description": "<p><span style=\"font-family:'Roboto Condensed, sans-serif'\">你无法被<strong>擒抱</strong> ，任何对你发动的攻击都将具有劣势，不过你发动的武器攻击也将具有劣势。</span></p>",
       "tint": "#ffffff",
       "statuses": [],
       "sort": 0,
@@ -274,7 +275,9 @@
           "stackable": "noneName",
           "durationExpression": "",
           "specialDuration": [],
-          "applicationMode": "dnd5e"
+          "applicationMode": "dnd5e",
+          "expiryMode": "default",
+          "macroRepeat": "none"
         },
         "dnd5e": {
           "riders": {}

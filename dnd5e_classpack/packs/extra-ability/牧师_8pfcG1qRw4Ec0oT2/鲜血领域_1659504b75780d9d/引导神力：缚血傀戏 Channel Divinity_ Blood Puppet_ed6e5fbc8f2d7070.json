@@ -1,0 +1,127 @@
+{
+  "_id": "ed6e5fbc8f2d7070",
+  "name": "引导神力：缚血傀戏 Channel Divinity: Blood Puppet",
+  "type": "feat",
+  "img": "icons/magic/control/control-influence-puppet.webp",
+  "folder": "1659504b75780d9d",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "channel-divinity-blood-puppet",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>第6级起，你可以用你的引导神力短暂的操纵一个生物的行动——且不论这个生物是生是死。以一个动作，你选择周围60尺内的一个拥有血液的大型或更小体型的生物或者尸体。若你的目标是一个是生物，其必须通过一次感知豁免（DC等同于你的法术豁免DC），若失败则被你 \n魅惑Charmed 。昏迷Unconscious 状态的生物自动失败于本次豁免，并在被你控制时不再 失能Incapacitated \n。若你的目标是一具尸体，在被你控制时它会获得一种生命的假象。<br>在被你影响的生物或者活化尸体的回合中，你可以命令他（无需动作）移动他一半速度的距离，并使用他自己的动作执行以下行动之一：</p><ul>\n  <li>\n与一个物件交互\n  </li><li>\n发动仅一次的攻击\n  </li><li>\n什么都不做</li></ul>\n<p>一个被活化的尸体或一个 昏迷Unconscious \n的生物会在你的回合之后立即行动自己的回合。但你必须命令它，它才能移动与使用动作。它的数据与它活着时或有意识时一样。<br>受影响的生物在其每个回合结束时重新进行一次豁免，如果成功则结束对自身的影响。对于任何目标而言，你的控制都只能持续1分钟。如果你失去对该特性的专注（如同专注一个法术），它也会提前结束。在17级时，你可以对一个巨型或更小体型的生物或尸体使用本特性。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "af93cc28dfd47060": {
+        "_id": "af93cc28dfd47060",
+        "type": "save",
+        "name": "操纵有血液的目标",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": true,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ed6e5fbc8f2d7070"
+}

@@ -87,7 +87,7 @@ async function afterPush({ document: feature, data: { sourceToken, target, dista
 
 export const hurricaneStrike = {
   name: "旋风打击",
-  rules: "2024",
+  rules: "2014",
   version: "1.0.0",
   called: [{ pass: "actorJuggernautPushComplete", macro: afterPush, priority: 200 }]
 };

@@ -1,0 +1,206 @@
+{
+  "_id": "15dd591d3acbcaa6",
+  "name": "残酷 Cruel",
+  "type": "feat",
+  "img": "icons/magic/death/skull-trio-badge-purple.webp",
+  "folder": "3f184350e68e7fb8",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "cruel",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>你在生命之中所面临的挑战和斗争令你乐于为他人带来痛苦和折磨。你获得等于你熟练加值数量枚d6残酷骰。你每回合只能掷一枚残酷骰，且残酷骰一经投掷就将被消耗。<br>你能在以下情况下投掷你的残酷骰，以此造成相应的结果：</p><ul>\n  <li>\n当你对一个生物造成伤害时，投一枚残酷骰，你对那个生物额外造成等于骰值点的伤害。\n  </li><li>\n当你掷出重击时，投一枚残酷骰，你获得等同于骰值点的临时生命值。\n  </li><li>\n当你进行一次魅力（威吓）检定时，投一枚残酷骰，并将骰值加到检定结果中。</li></ul>\n<p>在你完成一次长休后，你将重获所有已消耗的残酷骰。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "374ab7d7d553227e": {
+        "_id": "374ab7d7d553227e",
+        "type": "damage",
+        "name": "残酷骰：额外伤害",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "bonus": "",
+              "types": [],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "be85badfbbfc220b": {
+        "_id": "be85badfbbfc220b",
+        "type": "heal",
+        "name": "残酷骰：临时生命值",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "healing": {
+          "number": 1,
+          "denomination": 6,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      },
+      "2879cf09fb0f63cc": {
+        "_id": "2879cf09fb0f63cc",
+        "type": "utility",
+        "name": "残酷骰：威吓加值",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "roll": {
+          "formula": "1d6",
+          "name": "残酷骰：威吓加值",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!15dd591d3acbcaa6"
+}

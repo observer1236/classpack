@@ -1,0 +1,168 @@
+{
+  "_id": "dfba14a6f63c94da",
+  "name": "血裂灵光 Vascular Corruption Aura",
+  "type": "feat",
+  "img": "icons/skills/wounds/blood-cells-vessel-red.webp",
+  "folder": "1659504b75780d9d",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "vascular-corruption-aura",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>17级起，你可以用你的动作散发出一阵能令周遭敌人的血管破裂和流血的致命负能量灵光。接下来的一分钟内，任何拥有血液的敌对生物在一个回合内第一次进入到你周围30尺范围内，或在该区域内开始其回合时，它将受到3d6点暗蚀伤害。如果一个拥有血液的敌对生物在灵光范围内恢复生命值，它只能回复那个恢复量一半的生命值。<br>一旦你使用了这一特性，直到完成一次长休前你都不能再次使用它。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "e93070a60880b6d4": {
+        "_id": "e93070a60880b6d4",
+        "type": "utility",
+        "name": "发动灵光",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "type": "radius",
+            "size": "30"
+          },
+          "prompt": true,
+          "override": true
+        }
+      },
+      "a7c1b6fdc52c1607": {
+        "_id": "a7c1b6fdc52c1607",
+        "type": "damage",
+        "name": "灵光造成伤害",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dfba14a6f63c94da"
+}

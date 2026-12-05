@@ -1,0 +1,315 @@
+{
+  "_id": "9b449611199a2441",
+  "name": "枯萎幼苗 Blighted Sapling",
+  "type": "npc",
+  "img": "icons/magic/nature/mushrooms-fire-glow-blue.webp",
+  "folder": "6c7641682b160daa",
+  "effects": [],
+  "items": [
+    {
+      "_id": "fe42faecf1b62ff6",
+      "name": "爪击 Claws",
+      "type": "weapon",
+      "img": "icons/magic/nature/mushrooms-fire-glow-blue.webp",
+      "flags": {},
+      "effects": [],
+      "system": {
+        "source": {
+          "book": "TCSR",
+          "rules": "2014",
+          "page": "",
+          "custom": "",
+          "license": "",
+          "revision": 1
+        },
+        "description": {
+          "value": "<p>近战武器攻击：你的法术攻击加值，触及5尺，单一目标。命中：2d4+PB点穿刺伤害。</p>",
+          "chat": ""
+        },
+        "identifier": "blighted-sapling-claws",
+        "equipped": true,
+        "proficient": 1,
+        "type": {
+          "value": "natural"
+        },
+        "range": {
+          "value": 5,
+          "units": "ft"
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 4,
+            "bonus": "",
+            "types": [
+              "piercing"
+            ],
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            },
+            "scaling": {
+              "mode": "",
+              "number": null,
+              "formula": ""
+            },
+            "modifiers": []
+          },
+          "replace": false
+        },
+        "activities": {
+          "9bcc4c21e980be78": {
+            "_id": "9bcc4c21e980be78",
+            "type": "attack",
+            "name": "爪击",
+            "activation": {
+              "type": "action",
+              "value": 1,
+              "condition": "",
+              "override": true
+            },
+            "consumption": {
+              "targets": [],
+              "spellSlot": false,
+              "scaling": {
+                "allowed": false,
+                "max": ""
+              }
+            },
+            "description": {
+              "chatFlavor": "",
+              "value": ""
+            },
+            "attack": {
+              "ability": "dex",
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              },
+              "bonus": "",
+              "flat": false
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!9b449611199a2441.fe42faecf1b62ff6"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "枯萎幼苗",
+    "texture": {
+      "src": "icons/magic/nature/mushrooms-fire-glow-blue.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "disposition": 1,
+    "actorLink": false,
+    "depth": 1,
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "abilities": {
+      "str": {
+        "value": 8
+      },
+      "dex": {
+        "value": 13
+      },
+      "con": {
+        "value": 12
+      },
+      "int": {
+        "value": 4
+      },
+      "wis": {
+        "value": 8
+      },
+      "cha": {
+        "value": 3
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": 10,
+        "calcs": [
+          "natural"
+        ],
+        "formulas": []
+      },
+      "hp": {
+        "value": 1,
+        "max": 1
+      },
+      "movement": {
+        "speeds": {
+          "walk": 30
+        },
+        "units": "ft"
+      },
+      "senses": {
+        "blindsight": 60,
+        "units": "ft",
+        "special": "盲视之外目盲"
+      }
+    },
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [
+          "necrotic",
+          "poison"
+        ]
+      },
+      "dv": {
+        "value": [
+          "fire"
+        ]
+      },
+      "ci": {
+        "value": [
+          "blinded",
+          "deafened",
+          "poisoned"
+        ]
+      },
+      "languages": {
+        "value": [],
+        "custom": "理解召唤者所说语言"
+      }
+    },
+    "details": {
+      "type": {
+        "value": "plant"
+      },
+      "cr": 0,
+      "biography": {
+        "value": "<blockquote><p><strong>枯萎幼苗 Blighted Sapling</strong><br>中型植物 \n</p><hr><strong>AC：</strong>10+PB（天生护甲）<br><strong>HP：</strong>你的德鲁伊等级的两倍<br><strong>速度：</strong>30尺<br>\n<hr>\n<table>\n  \n  <tbody><tr>\n    <td>力量 \n    </td><td>敏捷 \n    </td><td>体质 \n    </td><td>智力 \n    </td><td>感知 \n    </td><td>魅力</td>\n  </tr><tr>\n    <td>8（-1） \n    </td><td>13（+1） \n    </td><td>12（+1） \n    </td><td>4（-3） \n    </td><td>8（-1） \n    </td><td>3（-4）</td></tr></tbody></table>\n<hr>\n<strong>伤害易伤：</strong>火焰<br><strong>伤害免疫：</strong>暗蚀、毒素<br><strong>状态免疫：</strong>目盲、耳聋、中毒<br><strong>感官：</strong>盲视60尺（在此范围外目盲），被动察觉9<br><strong>语言：</strong>理解你说的语言<br><strong>挑战等级：</strong>—— <br><strong>熟练加值（PB）：</strong>等于你的熟练加值。\n<hr><strong>动作Actions</strong><br><strong>多重攻击Multiattack。</strong>当你在这一职业中达到了14级后，枯萎幼苗能进行两次攻击。<br><strong>爪击Claws。</strong>近战武器攻击：你的法术攻击加值，触及5尺，单一目标。命中：2d4+PB点穿刺伤害。</blockquote>"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!9b449611199a2441"
+}

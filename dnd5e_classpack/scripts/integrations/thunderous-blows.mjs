@@ -38,7 +38,7 @@ async function pushOnHit({ document: feature, workflow }) {
 
 export const thunderousBlows = {
   name: "雷鸣猛推",
-  rules: "2024",
+  rules: "2014",
   version: "1.0.0",
   roll: [{ pass: "actorAttackRollComplete", macro: pushOnHit, priority: 200 }]
 };

@@ -1,0 +1,126 @@
+{
+  "_id": "cab82abe3f188ec6",
+  "name": "阴影之种的呼唤 Call of the Shadowseeds",
+  "type": "feat",
+  "img": "icons/creatures/tentacles/tentacle-earth-green.webp",
+  "folder": "3a70c75b17384ac5",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "call-of-the-shadowseeds",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>在6级，你学会了如何从仇敌的生命力中召唤森林的凶残子嗣们。当一个并非不死非构装的生物的生物在你用 \n污化土地Defile Ground \n特性所创造出的区域中受到伤害时，你能用你的反应在该生物5尺内召唤出一只@UUID[Compendium.dnd5e_classpack.summons.Actor.9b449611199a2441]{枯萎幼苗}。作为该反应的一部分，你能指挥幼苗对它周围5尺范围内的一个生物进行一次攻击。幼苗会在你的先攻值时行动，并遵从你的口头指令。<br>枯萎幼苗会一直为你服务，直到其生命值降低到0、你完成一次长休、或你召唤出另一株枯萎幼苗为止，此时它会碎作一滩难闻的腐殖。你能使用该特性的次数等于你的熟练加值次，当你结束一次长休后，你重获所有已消耗的使用次数。<br>幼苗使用下面的资料卡。它的能力会基于你的等级和熟练加值（PB）而增强。</p><blockquote><p><strong>枯萎幼苗 Blighted Sapling</strong><br>中型植物 \n</p><hr><strong>AC：</strong>10+PB（天生护甲）<br><strong>HP：</strong>你的德鲁伊等级的两倍<br><strong>速度：</strong>30尺<br>\n<hr>\n<table>\n  \n  <tbody><tr>\n    <td>力量 \n    </td><td>敏捷 \n    </td><td>体质 \n    </td><td>智力 \n    </td><td>感知 \n    </td><td>魅力</td>\n  </tr><tr>\n    <td>8（-1） \n    </td><td>13（+1） \n    </td><td>12（+1） \n    </td><td>4（-3） \n    </td><td>8（-1） \n    </td><td>3（-4）</td></tr></tbody></table>\n<hr>\n<strong>伤害易伤：</strong>火焰<br><strong>伤害免疫：</strong>暗蚀、毒素<br><strong>状态免疫：</strong>目盲、耳聋、中毒<br><strong>感官：</strong>盲视60尺（在此范围外目盲），被动察觉9<br><strong>语言：</strong>理解你说的语言<br><strong>挑战等级：</strong>—— <br><strong>熟练加值（PB）：</strong>等于你的熟练加值。\n<hr><strong>动作Actions</strong><br><strong>多重攻击Multiattack。</strong>当你在这一职业中达到了14级后，枯萎幼苗能进行两次攻击。<br><strong>爪击Claws。</strong>近战武器攻击：你的法术攻击加值，触及5尺，单一目标。命中：2d4+PB点穿刺伤害。</blockquote>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "@prof",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "1c42b379722cb985": {
+        "_id": "1c42b379722cb985",
+        "type": "summon",
+        "name": "召唤枯萎幼苗",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "match": {
+          "attacks": true,
+          "proficiency": true
+        },
+        "bonuses": {
+          "ac": "@prof",
+          "hp": "2 * @classes.druid.levels - 1",
+          "attackDamage": "@prof"
+        },
+        "profiles": [
+          {
+            "_id": "c7f50b353bfb68cb",
+            "count": "1",
+            "name": "枯萎幼苗",
+            "uuid": "Compendium.dnd5e_classpack.summons.Actor.9b449611199a2441",
+            "level": {},
+            "types": []
+          }
+        ],
+        "summon": {
+          "mode": "",
+          "prompt": true
+        },
+        "range": {
+          "value": "5",
+          "units": "ft",
+          "override": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cab82abe3f188ec6"
+}

@@ -1,0 +1,93 @@
+{
+  "_id": "4c2a1f20ff52a60e",
+  "name": "水银之心 Mind of Mercury",
+  "type": "feat",
+  "img": "icons/magic/lightning/bolt-strike-forked-sparks-blue.webp",
+  "folder": "26ee3d0cf3ac6e15",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "mind-of-mercury",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>从11级起，你已通过精神适性和模式识别磨练了你的意识和反射。一回合一次，如果你已经使用了你的反应，当你想要执行额外反应时，你可以耗费1点气以进行之。你只能对每次触发效应进行一次反应。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "7f2291022159bf9b": {
+        "_id": "7f2291022159bf9b",
+        "type": "utility",
+        "name": "额外反应",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:ki",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4c2a1f20ff52a60e"
+}

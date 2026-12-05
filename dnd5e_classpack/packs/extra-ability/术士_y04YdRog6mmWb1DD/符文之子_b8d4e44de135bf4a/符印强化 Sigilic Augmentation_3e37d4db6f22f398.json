@@ -1,0 +1,121 @@
+{
+  "_id": "3e37d4db6f22f398",
+  "name": "符印强化 Sigilic Augmentation",
+  "type": "feat",
+  "img": "icons/magic/symbols/rune-sigil-red-orange.webp",
+  "folder": "b8d4e44de135bf4a",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "sigilic-augmentation",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>6级起，你能引入符文的力量来临时强化你的肉体能力。当你进行一次力量、敏捷、或体质检定时，你能用反应消耗一枚蓄能符文来使本次检定具有优势。<br>此外，当你被迫进行一次力量、敏捷、或体质豁免时，你同样能用反应来消耗一枚蓄能符文来使本次豁免具有优势。不过一旦你在豁免上使用了本特性，直到你完成一次长休前你都无法再次在豁免上这么做。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "39c3d1cb845d6ca1": {
+        "_id": "39c3d1cb845d6ca1",
+        "type": "utility",
+        "name": "增强属性检定",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "d2435c202ce010a1": {
+        "_id": "d2435c202ce010a1",
+        "type": "utility",
+        "name": "增强豁免",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3e37d4db6f22f398"
+}

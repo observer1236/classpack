@@ -1,0 +1,151 @@
+{
+  "_id": "9af9b431b2637609",
+  "name": "秘法汇流 Mystic Conflux",
+  "type": "feat",
+  "img": "icons/commodities/treasure/token-cross-gem-yellow.webp",
+  "folder": "3f184350e68e7fb8",
+  "effects": [
+    {
+      "_id": "3634887858d58847",
+      "type": "base",
+      "name": "同调上限 4",
+      "img": "icons/commodities/treasure/token-cross-gem-yellow.webp",
+      "disabled": false,
+      "transfer": true,
+      "origin": "Compendium.dnd5e_classpack.feats-all.Item.9af9b431b2637609",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "_id": "619040b2d88a5783",
+            "key": "system.attributes.attunement.max",
+            "value": 4,
+            "type": "upgrade",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.feats-all.Item.9af9b431b2637609",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "start": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!9af9b431b2637609.3634887858d58847"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "mystic-conflux",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>你对魔法在魔法物品之中的涨落有着直观的理解。这样的物品对你来说易于同调，你也更容易探出它们的秘密。你获得以下增益。</p><ul>\n  <li>\n    \n你可以同时同调四个魔法物品。\n  </li><li>\n你能够无视材料成分且不消耗法术位的施展法术<u><em>@UUID[Compendium.dnd5e_classpack.spell.Item.tyshE8ZcV1Xniej3]{鉴定术}Identify</em></u>    \n一次。你必须完成一次长休后才能以此施展它。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "a1468a5679b7bcd1": {
+        "_id": "a1468a5679b7bcd1",
+        "name": "获得鉴定术",
+        "level": 0,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.tyshE8ZcV1Xniej3",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "uses": {
+              "max": "1",
+              "per": "lr",
+              "requireSlot": false
+            },
+            "ability": [],
+            "method": "innate",
+            "prepared": 0
+          },
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9af9b431b2637609"
+}

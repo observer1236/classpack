@@ -136,7 +136,7 @@ export function registerUnstoppable() {
 
 export const unstoppable = {
   name: "势不可挡",
-  rules: "2024",
+  rules: "2014",
   version: "1.0.0",
   called: [{ pass: "actorPreCreateRageEffect", macro: protectRage, priority: 200 }]
 };

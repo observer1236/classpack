@@ -1,0 +1,62 @@
+{
+  "_id": "29c301e8191dd415",
+  "name": "符文魔法 Runic Magic",
+  "type": "feat",
+  "img": "icons/sundries/scrolls/scroll-runed-white.webp",
+  "folder": "b8d4e44de135bf4a",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "runic-magic",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>自1级起，当你达到相应的术士等级时，你习得符文魔法表中的额外法术。这些法术对你而言视为术士法术，且不受术士表上已知法术一栏的数量限制。<br>每当你提升术士等级时，你可以选择一个环数相同的新法术来替换你因此特性习得的一个法术。该法术必须为术士、魔契师、或法师法术列表中的一个防护系或变化系法术。</p><table>\n  \n  <tbody><tr>\n    <td><strong>术士等级</strong> \n    </td><td><strong>法术</strong></td>\n  </tr><tr>\n    <td>\n      <p>1st</p>\n    </td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.7z0VrhVv7IBe3mVJ]{大步奔行longstrider}，@UUID[Compendium.dnd5e_classpack.spell.Item.IuzXxwP3EhWGhtXC]{防护善恶protection from evil and good}</td>\n  </tr><tr>\n    <td>\n      <p>3rd</p>\n    </td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.I1C2EQxwynPd7dOC]{次等复原术lesser restoration}，@UUID[Compendium.dnd5e_classpack.spell.Item.WhS1lv9X52SEYe3c]{防护毒素protection from poison}</td>\n  </tr><tr>\n    <td>\n      <p>5th</p>\n    </td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.lybHyiBdyJywkQav]{守卫刻纹glyph of warding}，@UUID[Compendium.dnd5e_classpack.spell.Item.Vrzu8xpLMvOvOnx6]{防护法阵magic circle}</td>\n</tr><tr>\n<td>\n<p>\n7th</p>\n</td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.4gLdaCM7rxoNhj8d]{防死结界death ward}，@UUID[Compendium.dnd5e_classpack.spell.Item.OZMc9g7XaWuRc36J]{行动自如freedom of movement}</td>\n</tr><tr><td><p> 9th</p>\n</td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.7dqplcsKNYQgRh2S]{高等复原术greater restoration}，@UUID[Compendium.dnd5e_classpack.spell.Item.MTNfEcCXSJZ2m2nG]{心灵遥控telekinesis}</td></tr></tbody></table>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!29c301e8191dd415"
+}

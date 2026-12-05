@@ -1,0 +1,99 @@
+{
+  "_id": "80362258ed4c994d",
+  "name": "衰弱连击 Debilitating Barrage",
+  "type": "feat",
+  "img": "icons/magic/lightning/fist-unarmed-strike-blue-green.webp",
+  "folder": "26ee3d0cf3ac6e15",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "debilitating-barrage",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>17级起，你获得了操作生物的气来削弱其肉体韧性的知识。当你以一次徒手打击命中一个生物时，你能消耗3点气来让该生物获得由你选择的一种伤害类型的易伤。易伤将持续1分钟，如果其受到了所选类型的伤害，则这一易伤也会在那一回合结束时提前结束。<br>如果该生物对所选的伤害类型具有抗性，则该生物不会获得上述的易伤，改为所选伤害类型的抗性被压制一分钟。免疫所选类型伤害的生物不受这一效果影响，且一个受到过该效果影响的生物在接下来的24小时内无法再度受其影响。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "876e7f13c5e6facf": {
+        "_id": "876e7f13c5e6facf",
+        "type": "utility",
+        "name": "施加伤害易伤或压制抗性",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:ki",
+              "value": "3",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!80362258ed4c994d"
+}

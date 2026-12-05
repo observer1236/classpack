@@ -1,0 +1,238 @@
+{
+  "_id": "49062436c2ede9ad",
+  "name": "生命献祭 Vital Sacrifice",
+  "type": "feat",
+  "img": "icons/magic/death/skull-trio-badge-purple.webp",
+  "folder": "3f184350e68e7fb8",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "vital-sacrifice",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>你学会了操血术的秘密，让你能够以自己的生命力为代价获得玄奥的力量。以一个附赠动作，你能够令自己承受1d6暗蚀伤害来换取鲜血恩惠。你的鲜血恩惠持续存在一个小时或直到被消耗。<br>你能消耗该鲜血恩惠以获取以下增益之一：</p><ul>\n  <li>\n当你进行一次攻击检定时，骰一枚d6，并将骰值加到结果中。\n  </li><li>\n当你的攻击或法术命中时，你能够额外造成2d6点暗蚀伤害。\n  </li><li>\n当你迫使某生物进行力量、敏捷、或体质豁免时，投一枚d4，并从其豁免检定结果中减去骰值。</li></ul>\n<p>换取鲜血恩惠时，你所受到的暗蚀伤害无法以任何方式减免。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "0488cfa6d8f93a90": {
+        "_id": "0488cfa6d8f93a90",
+        "type": "damage",
+        "name": "献祭：自身伤害",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "762eb7090185c2ac": {
+        "_id": "762eb7090185c2ac",
+        "type": "utility",
+        "name": "攻击检定加值",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "roll": {
+          "formula": "1d6",
+          "name": "攻击检定加值",
+          "prompt": false,
+          "visible": true
+        }
+      },
+      "98876bc4047864f7": {
+        "_id": "98876bc4047864f7",
+        "type": "damage",
+        "name": "命中附伤",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "029091163399119f": {
+        "_id": "029091163399119f",
+        "type": "utility",
+        "name": "目标豁免减值",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "roll": {
+          "formula": "1d4",
+          "name": "目标豁免减值",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!49062436c2ede9ad"
+}

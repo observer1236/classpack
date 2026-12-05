@@ -1,0 +1,114 @@
+{
+  "_id": "6842ec361e185e5a",
+  "name": "勒问真相 Extort Truth",
+  "type": "feat",
+  "img": "icons/magic/sonic/projectile-sound-rings-wave.webp",
+  "folder": "26ee3d0cf3ac6e15",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "extort-truth",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>6级起，你能精确击打一个生物一系列隐藏的神经，来让它暂时无法隐藏其真实想法和意图。当你以一次徒手打击命中一个生物时，你能消耗1点气来强制它进行一次魅力豁免。一旦豁免失败，该生物将在接下来的10分钟内无法有意地说谎，且任何对该生物进行的魅力检定具有优势。你能知道生物的豁免检定是成功了还是失败了。<br>一个被影响的生物能意识到这一效果，并能通过回避回答对其提出的通常需要谎言回答的问题。在效果持续期间，该生物可以在回答中闪烁其词。<br>如果你希望对该生物产生这种效果但不想伤害它，你可以在攻击时仅是触碰它，令这次攻击不造成任何伤害。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "a0dd41695bce1094": {
+        "_id": "a0dd41695bce1094",
+        "type": "save",
+        "name": "勒问真相",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:ki",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "5",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "8 + @prof + @abilities.wis.mod"
+          },
+          "visible": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6842ec361e185e5a"
+}

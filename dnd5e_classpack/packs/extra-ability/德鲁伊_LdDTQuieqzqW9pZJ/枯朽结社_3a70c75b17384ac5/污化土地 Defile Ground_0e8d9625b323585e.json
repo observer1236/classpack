@@ -1,0 +1,201 @@
+{
+  "_id": "0e8d9625b323585e",
+  "name": "污化土地 Defile Ground",
+  "type": "feat",
+  "img": "icons/magic/nature/tree-roots-glow-yellow.webp",
+  "folder": "3a70c75b17384ac5",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "defile-ground",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>自2级你选择这一结社起，你获得以一个附赠动作腐化一片土地或水体的能力。指定你60尺内的一点，以那一点为中心10尺半径内的土地或水体将被腐化1分钟，这片区域对与你敌对的生物来说视为困难地形。此外，当一个位于该区域内的生物在一个回合内首次因为一次攻击或法术受到伤害时，其会额外受到1d4点暗蚀伤害。你能以一个附赠动作将腐化区域移动最多30尺距离。飞行中的生物不会受腐化影响。<br>从10级起，你所污化的区域半径增加到20尺半径。此外，你的污染区域造成的额外伤害在你达到10级时候增长为1d6，在14级时增长为1d8。<br>一旦你使用了这一特性，直到你完成一次短休或长休为止你都不能再次使用它。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "b709adeffed1956c": {
+        "_id": "b709adeffed1956c",
+        "type": "utility",
+        "name": "污染区域",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "type": "radius",
+            "size": "10"
+          },
+          "prompt": true,
+          "override": true
+        }
+      },
+      "a437eb68f0b1cf60": {
+        "_id": "a437eb68f0b1cf60",
+        "type": "utility",
+        "name": "移动污染区域",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "30",
+          "units": "ft",
+          "override": true
+        }
+      },
+      "45de66ed36c4ca32": {
+        "_id": "45de66ed36c4ca32",
+        "type": "damage",
+        "name": "污染地附伤",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "1d(4 + 2 * floor(@classes.druid.levels / 10) + 2 * floor(@classes.druid.levels / 14))"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0e8d9625b323585e"
+}

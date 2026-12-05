@@ -1,0 +1,98 @@
+{
+  "_id": "6564e5b1838b6627",
+  "name": "共苦之缚 Bond of Mutual Suffering",
+  "type": "feat",
+  "img": "icons/magic/control/debuff-chains-ropes-red.webp",
+  "folder": "8f946fe8c4b08b38",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "bond-of-mutual-suffering",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>自6级起，当你可见的一个生物以一次攻击命中你时，你可以使用反应来将你的生命与攻击者维系在一起，强迫他们分担你的痛楚。攻击者将受到与你同样的伤害。<br>你无法对构装或亡灵生物使用这一特性，且你只能使用此特性一次，使用后你必须完成一次短休或长休后才能再次使用它。<br>14级起，你能在休息之间使用此特性两次。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1 + floor(@classes.wizard.levels / 14)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "0924a84cf1186697": {
+        "_id": "0924a84cf1186697",
+        "type": "utility",
+        "name": "转给攻击者同等伤害",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6564e5b1838b6627"
+}

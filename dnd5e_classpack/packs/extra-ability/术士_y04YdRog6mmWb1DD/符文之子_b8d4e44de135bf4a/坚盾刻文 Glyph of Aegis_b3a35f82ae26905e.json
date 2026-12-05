@@ -1,0 +1,132 @@
+{
+  "_id": "b3a35f82ae26905e",
+  "name": "坚盾刻文 Glyph of Aegis",
+  "type": "feat",
+  "img": "icons/magic/defensive/shield-barrier-blades-teal.webp",
+  "folder": "b8d4e44de135bf4a",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "glyph-of-aegis",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>1级起，你能释放储存在符文中的奥法力量来吸收或偏折危险的攻击。受到伤害时，你能以一个反应消耗任意数量的蓄能符文。投掷消耗符文数量枚的d6骰，从伤害中减去骰值之和点。<br>当你达到6级后，你能以一个动作触碰一个生物并消耗至多3个蓄能符文来为其灌输你的防护能量。接下来的一小时内，该生物下一次受到伤害时，它投掷你消耗的蓄能符文数量的d6骰并减少等于骰值之和点的伤害。你无法将这一力量传递给已经在 \n坚盾刻文Glyph of Aegis 保护下的生物。<br>你 坚盾刻文Glyph of Aegis 的骰子在14级时变为d8。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "8ccbc1a32bc3a609": {
+        "_id": "8ccbc1a32bc3a609",
+        "type": "utility",
+        "name": "为自己抵挡伤害",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "0e9fa4e80283357b": {
+        "_id": "0e9fa4e80283357b",
+        "type": "utility",
+        "name": "为他人抵挡伤害",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "units": "touch",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!b3a35f82ae26905e"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "861c9c8ec321fda1",
+  "name": "武器投掷大师 Thrown Arms Master",
+  "type": "feat",
+  "img": "icons/weapons/daggers/dagger-straight-thin-black.webp",
+  "folder": "3f184350e68e7fb8",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "thrown-arms-master",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>你磨炼了将武器投掷入战场的能力，甚至对不适合远程使用的武器也得心应手。你获得以下增益。</p><ul>\n  <li>\n  \n你的力量或敏捷提升1，上限为20。\n  </li><li>\n  \n对你来说，任何不具有投掷词条的简易或军用近战武器视作具有投掷词条。单手武器具有20尺常规射程和60尺最大射程，而双手武器具有15尺常规射程和30尺最大射程。\n  </li><li>\n  \n对你来说，原本已具有投掷词条的武器常规射程增加20尺，最大射程增加40尺。\n  </li><li>\n  \n当你使用一件轻型武器进行一次投掷武器攻击未命中时，武器会在回合结束时如同回旋镖一般飞回你的手中（除非有什么东西阻止它飞回来）。你可以以此抓住并收起尽可能多的武器。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "8de644660f20284a": {
+        "_id": "8de644660f20284a",
+        "name": "力量或敏捷 +1",
+        "level": 0,
+        "type": "AbilityScoreImprovement",
+        "configuration": {
+          "cap": 1,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "locked": [
+            "con",
+            "int",
+            "wis",
+            "cha"
+          ],
+          "points": 1,
+          "max": 20,
+          "recommendation": null
+        },
+        "value": {
+          "type": "asi"
+        },
+        "hint": "",
+        "flags": {}
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {}
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!861c9c8ec321fda1"
+}

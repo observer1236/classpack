@@ -1,0 +1,217 @@
+{
+  "_id": "d8841735ea66a4da",
+  "name": "引导神力：猩红连结 Channel Divinity: Crimson Bond",
+  "type": "feat",
+  "img": "icons/magic/unholy/projectile-helix-blood-red.webp",
+  "folder": "1659504b75780d9d",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "channel-divinity-crimson-bond",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>第2级起，你可以用引导神力特性与一名你能看见的生物（或者你拥有的某一血液样本的原主生物）建立一种超自然连结。这种连结最多存在一小时或者你失去对该特性的专注（如同专注一个法术）。<br>连结生效期间，只要目标在你10英里之内，你就可以使用一个动作来了解目标与你之间的大致距离和方向，以及它当前的生命值和他陷入的状态。或者你可以使用一个动作来尝试与目标的感官调谐。你受到2d6的暗蚀伤害，同时，目标需要一次进行体质豁免（DC等同于你的法术豁免DC）。若豁免成功，连结将结束。若失败，在接下来的你感知调整值分钟内（最少1分钟），你可以选择使用目标的感官视物，或使用目标的感官听物。这段时间内，你会陷入目盲或者耳聋（根据你选择的感官）。当调谐结束时，连结就会消失。<br>无论豁免结果如何，目标豁免时都会有一阵不舒服的感觉。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "aa7e770576e86f05": {
+        "_id": "aa7e770576e86f05",
+        "type": "utility",
+        "name": "建立连结",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour",
+          "concentration": true,
+          "override": true
+        }
+      },
+      "78711b1b93315e15": {
+        "_id": "78711b1b93315e15",
+        "type": "utility",
+        "name": "探知目标",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "bd1b07170892eb5e": {
+        "_id": "bd1b07170892eb5e",
+        "type": "damage",
+        "name": "借用感官：自身伤害",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "fc727ec3f4561891": {
+        "_id": "fc727ec3f4561891",
+        "type": "save",
+        "name": "目标抗拒连结",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!d8841735ea66a4da"
+}

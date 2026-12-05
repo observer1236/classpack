@@ -1,0 +1,363 @@
+{
+  "_id": "56783004077d8098",
+  "name": "鲜血领域 Blood Domain (TCSR)",
+  "type": "subclass",
+  "img": "icons/magic/death/skull-trio-badge-purple.webp",
+  "folder": "2n2FCkGnD2vXBp2a",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "blood-domain",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>鲜血领域由荒洲的猩红结社开发，他们注重于理解存在于体内的生命天生具有的力量，并将其拓展为传输神圣力量的通道。隶属这一领域的牧师们认为，血的力量是牺牲的力量，是生与死的平衡，是精魂在身躯中的锚点。<br>能够授予鲜血领域的神灵包括毁灭者和渡鸦主母，祂们引导自己的追随者挖掘探索灵和肉的联系，解放生命力中隐藏的意志之力，并通过秘密的血仪令他人的身躯腐朽。善神牧师们利用操血术来令他们的自我牺牲充满愿景和神力，而邪恶的牧师们则驱使他人的血液来达到自己的险恶目的。</p>\n<h3>领域法术 Domain Spells</h3><p>你在鲜血领域法术表格中的牧师等级获得领域法术。</p>\n<p><strong>鲜血领域法术</strong>\n</p><table>\n  \n  <tbody><tr>\n    <td>\n<strong>\n牧师等级\n</strong>\n</td><td>\n<strong>法术</strong>\n\n</td>\n</tr><tr>\n<td>\n\n<p>\n1st</p>\n</td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.DEl8kc5vGwLCNYpR]{虚假生命false life}，@UUID[Compendium.dnd5e_classpack.spell.Item.hFHF7vm3FYyTN288]{睡眠术sleep}</td></tr><tr>\n<td><p>3rd</p>\n</td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.syHHJlRPS4rVwCQA]{定身类人hold person}，@UUID[Compendium.dnd5e_classpack.spell.Item.VRvKmIZL44nZWKaa]{衰弱射线ray of enfeeblement}</td></tr><tr><td>\n<p>   \n5th</p></td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.YLYeCtTmbjIZsPvN]{加速术haste}，@UUID[Compendium.dnd5e_classpack.spell.Item.2AgiR8EQ7IglGbci]{缓慢术slow}</td> \n </tr><tr>    \n<td> <p>7th</p> \n</td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.AVumturalJuP4paw]{枯萎术blight}，@UUID[Compendium.dnd5e_classpack.spell.Item.8xmyW0Ynz0z7Kt3X]{石肤术stoneskin}</td></tr><tr><td><p>9th</p>\n</td><td>@UUID[Compendium.dnd5e_classpack.spell.Item.JudswpO6E5GBlyfQ]{支配类人dominate person}，@UUID[Compendium.dnd5e_classpack.spell.Item.abm5MgV3kejSatZt]{定身怪物hold monster}</td></tr></tbody></table>   \n\n<h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.570af6725f37484b]{附赠熟练项 Bonus Proficiencies}</h3>\n<p>在第1级选择该领域时，你获得军用武器的熟练项。</p>\n<h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.5643b74f077e65b6]{失血凝集 Bloodletting Focus}</h3>\n<p>自第1级起，你的神圣魔法能让你从魔法造成的伤口中汲取血液，使你的敌人更加痛苦。当你施展一个持续时间为立即的1环或更高环阶法术时，任何受到该法术伤害的有血液的生物会额外受到 \n2＋法术环阶 点暗蚀伤害。</p>\n<h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.d8841735ea66a4da]{引导神力：猩红连结 Channel Divinity: Crimson Bond}</h3>\n<p>第2级起，你可以用引导神力特性与一名你能看见的生物（或者你拥有的某一血液样本的原主生物）建立一种超自然连结。这种连结最多存在一小时或者你失去对该特性的专注（如同专注一个法术）。<br>连结生效期间，只要目标在你10英里之内，你就可以使用一个动作来了解目标与你之间的大致距离和方向，以及它当前的生命值和他陷入的状态。或者你可以使用一个动作来尝试与目标的感官调谐。你受到2d6的暗蚀伤害，同时，目标需要一次进行体质豁免（DC等同于你的法术豁免DC）。若豁免成功，连结将结束。若失败，在接下来的你感知调整值分钟内（最少1分钟），你可以选择使用目标的感官视物，或使用目标的感官听物。这段时间内，你会陷入目盲或者耳聋（根据你选择的感官）。当调谐结束时，连结就会消失。<br>无论豁免结果如何，目标豁免时都会有一阵不舒服的感觉。</p>\n<h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.ed6e5fbc8f2d7070]{引导神力：缚血傀戏 Channel Divinity: Blood Puppet}</h3>\n<p>第6级起，你可以用你的引导神力短暂的操纵一个生物的行动——且不论这个生物是生是死。以一个动作，你选择周围60尺内的一个拥有血液的大型或更小体型的生物或者尸体。若你的目标是一个是生物，其必须通过一次感知豁免（DC等同于你的法术豁免DC），若失败则被你 \n魅惑Charmed 。昏迷Unconscious 状态的生物自动失败于本次豁免，并在被你控制时不再 失能Incapacitated \n。若你的目标是一具尸体，在被你控制时它会获得一种生命的假象。<br>在被你影响的生物或者活化尸体的回合中，你可以命令他（无需动作）移动他一半速度的距离，并使用他自己的动作执行以下行动之一：</p><ul>\n  <li>\n与一个物件交互\n  </li><li>\n发动仅一次的攻击\n  </li><li>\n什么都不做</li></ul>\n<p>一个被活化的尸体或一个 昏迷Unconscious \n的生物会在你的回合之后立即行动自己的回合。但你必须命令它，它才能移动与使用动作。它的数据与它活着时或有意识时一样。<br>受影响的生物在其每个回合结束时重新进行一次豁免，如果成功则结束对自身的影响。对于任何目标而言，你的控制都只能持续1分钟。如果你失去对该特性的专注（如同专注一个法术），它也会提前结束。在17级时，你可以对一个巨型或更小体型的生物或尸体使用本特性。</p>\n<h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.76e492856bc3d962]{殷红回想 Sanguine Recall}</h3>\n<p>第6级开始，你可以用一个动作牺牲自己一部分生命力用以恢复已消耗的法术位。所恢复的法术位环阶总和不得大于你牧师等级的一半（向上取整），且任何一枚法术位的环阶都必须小于6环。每一环你回复的法术位都会让你承受1d8点无法用任何手段减免的暗蚀伤害。一旦你使用了这一特性，直到完成一次长休前你都不能再次使用它。<br>例如，作为一名8级牧师时，你可恢复环阶总数最多为4的法术位。你可以选择恢复一枚4环法术位、两枚2环法术位、一枚3环法术位和一枚1环法术位、或四枚1环法术位。之后你将受到4d8点暗蚀伤害。</p>\n<h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.a709cd7b5dea51ca]{神圣打击 Divine Strike}</h3>\n<p>第8级起，你能让自己造成的物理伤口大量失血。你在每个自己回合一次，可以在用武器攻击命中某生物时，使该攻击额外造成1d8的暗蚀伤害。14级时，该伤害提升到2d8。</p>\n<h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.dfba14a6f63c94da]{血裂灵光 Vascular Corruption Aura}</h3>\n<p>17级起，你可以用你的动作散发出一阵能令周遭敌人的血管破裂和流血的致命负能量灵光。接下来的一分钟内，任何拥有血液的敌对生物在一个回合内第一次进入到你周围30尺范围内，或在该区域内开始其回合时，它将受到3d6点暗蚀伤害。如果一个拥有血液的敌对生物在灵光范围内恢复生命值，它只能回复那个恢复量一半的生命值。<br>一旦你使用了这一特性，直到完成一次长休前你都不能再次使用它。</p>",
+      "chat": ""
+    },
+    "advancement": {
+      "2d9ffb945442f865": {
+        "_id": "2d9ffb945442f865",
+        "name": "职业特性",
+        "level": 1,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.570af6725f37484b",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.5643b74f077e65b6",
+              "optional": false,
+              "sort": 1
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "a2be3cd8b2c8269e": {
+        "_id": "a2be3cd8b2c8269e",
+        "name": "职业特性",
+        "level": 2,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.d8841735ea66a4da",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "a07caf5c1ce346fe": {
+        "_id": "a07caf5c1ce346fe",
+        "name": "职业特性",
+        "level": 6,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.ed6e5fbc8f2d7070",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.76e492856bc3d962",
+              "optional": false,
+              "sort": 1
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "c8309f5822d6fd17": {
+        "_id": "c8309f5822d6fd17",
+        "name": "职业特性",
+        "level": 8,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.a709cd7b5dea51ca",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "28debc077ee4e4ac": {
+        "_id": "28debc077ee4e4ac",
+        "name": "职业特性",
+        "level": 17,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.dfba14a6f63c94da",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "1bc7296c2c09853f": {
+        "_id": "1bc7296c2c09853f",
+        "name": "获得子职法术",
+        "level": 1,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.DEl8kc5vGwLCNYpR",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.hFHF7vm3FYyTN288",
+              "optional": false,
+              "sort": 1
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "ability": [],
+            "method": "spell",
+            "prepared": 2
+          },
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "f08da96c11e4874e": {
+        "_id": "f08da96c11e4874e",
+        "name": "获得子职法术",
+        "level": 3,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.syHHJlRPS4rVwCQA",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.VRvKmIZL44nZWKaa",
+              "optional": false,
+              "sort": 1
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "ability": [],
+            "method": "spell",
+            "prepared": 2
+          },
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "829ecd4ba4fd5919": {
+        "_id": "829ecd4ba4fd5919",
+        "name": "获得子职法术",
+        "level": 5,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.YLYeCtTmbjIZsPvN",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.2AgiR8EQ7IglGbci",
+              "optional": false,
+              "sort": 1
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "ability": [],
+            "method": "spell",
+            "prepared": 2
+          },
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "d678da7d10ad8d99": {
+        "_id": "d678da7d10ad8d99",
+        "name": "获得子职法术",
+        "level": 7,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.AVumturalJuP4paw",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.8xmyW0Ynz0z7Kt3X",
+              "optional": false,
+              "sort": 1
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "ability": [],
+            "method": "spell",
+            "prepared": 2
+          },
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "fca0c9724c8cf201": {
+        "_id": "fca0c9724c8cf201",
+        "name": "获得子职法术",
+        "level": 9,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.JudswpO6E5GBlyfQ",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.abm5MgV3kejSatZt",
+              "optional": false,
+              "sort": 1
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "ability": [],
+            "method": "spell",
+            "prepared": 2
+          },
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "c78d9d6d68578b08": {
+        "_id": "c78d9d6d68578b08",
+        "name": "军用武器熟练",
+        "level": 1,
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "grants": [
+            "weapon:mar"
+          ],
+          "choices": [],
+          "allowReplacements": false
+        },
+        "value": {
+          "chosen": []
+        },
+        "hint": "",
+        "flags": {}
+      }
+    },
+    "classIdentifier": "cleric",
+    "spellcasting": {
+      "progression": "none",
+      "preparation": {
+        "formula": ""
+      },
+      "ability": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!56783004077d8098"
+}

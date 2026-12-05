@@ -1,0 +1,108 @@
+{
+  "_id": "92900b633f63499e",
+  "name": "符文涌流 Runic Torrent",
+  "type": "feat",
+  "img": "icons/magic/symbols/runes-triangle-blue.webp",
+  "folder": "b8d4e44de135bf4a",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "runic-torrent",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>达到14级后，你能传输符文的能量来击破敌人牢不可破的防御。当你施展一个法术时，你可以消耗两枚蓄能符文来令法术造成力场伤害，而非其原本的伤害类型。此外，所有被选为该法术目标的生物以及身处法术区域效应内的生物都必须成功通过DC等同于你法术豁免DC的力量豁免，否则将应击 \n倒地Prone 或被推离法术源点最多15尺（由你选择）。<br>一旦你使用了此特性，直到你完成一次短休或长休前你都无法再次使用它。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "e757e5e1b5c41947": {
+        "_id": "e757e5e1b5c41947",
+        "type": "save",
+        "name": "符文涌流",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!92900b633f63499e"
+}

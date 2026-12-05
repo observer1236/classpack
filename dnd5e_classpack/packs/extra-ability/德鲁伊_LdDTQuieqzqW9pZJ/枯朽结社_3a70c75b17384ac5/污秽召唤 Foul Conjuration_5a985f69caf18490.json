@@ -1,0 +1,124 @@
+{
+  "_id": "5a985f69caf18490",
+  "name": "污秽召唤 Foul Conjuration",
+  "type": "feat",
+  "img": "icons/magic/air/fog-gas-smoke-swirling-green.webp",
+  "folder": "3a70c75b17384ac5",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "foul-conjuration",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>10级起，你召唤的生物变得畸形，并充满了毒素。任何由你的法术或职业特性创造或召唤的野兽、妖精、或植物生物都获得以下特质：</p><blockquote>\n<p><strong>枯朽抗性Blighted \n  Resliance。</strong> \n该生物免疫暗蚀伤害、毒素伤害、与中毒状态。<br><strong>临终遗毒Toxic \n  Demise。</strong> \n当该生物的生命值降低至0时，它会爆作一团剧毒的残渣或恶臭的脏器。每个处于爆炸生物周围5尺范围内的生物都必须通过一次对抗你的法术豁免DC的体质豁免。豁免失败时将受到基于爆炸生物挑战等级的暗蚀伤害（见下表）。你也可以以一个动作，立刻杀死一个召唤的生物并使它爆发四散。</p>\n<p><strong>临终遗毒伤害</strong></p><table>\n<tbody><tr><td><strong>生物挑战等级 </strong>  \n</td><td><strong>伤害</strong> </td></tr><tr>\n<td><p>1/4或更低</p></td><td>  \n1d4暗蚀伤害</td></tr><tr>\n<td><p>1/2</p></td><td>    \n1d6暗蚀伤害</td> \n  \n</tr><tr><td>\n<p>1或更高</p></td><td>等同于爆炸生物挑战等级枚d8的暗蚀伤害</td></tr><tr><td><p>  没有挑战等级</p></td><td>等同于你熟练加值枚d6的暗蚀伤害</td></tr></tbody></table></blockquote>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "7d7e3e750d9cb073": {
+        "_id": "7d7e3e750d9cb073",
+        "type": "utility",
+        "name": "引爆召唤物",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "68dabda4fa8b209f": {
+        "_id": "68dabda4fa8b209f",
+        "type": "save",
+        "name": "临终遗毒",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "5",
+          "units": "ft",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5a985f69caf18490"
+}

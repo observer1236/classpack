@@ -1,0 +1,155 @@
+{
+  "_id": "af2019c24948657b",
+  "name": "元素调谐 Elemental Harmony",
+  "type": "feat",
+  "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+  "folder": "e75831147ec98fde",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "elemental-harmony",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>从环绕着的狂野元素魔力中成长已经让你的感官适应了这些混沌的力量，使得你能够在不经意间随着心意驱使它们。以一个动作，你引导包含着你所选阿沙里种类的元素的微小魔力，并给予你下列能力之一：<br>\n<strong>派拉Pyrah</strong>。你立刻创造并控制一束足够小到仅能点亮一只蜡烛，一个火把，或者一小簇营火的火焰。又或者，你熄灭一束相同大小的火焰。<br>\n<strong>泰拉Terrah</strong>。你立刻创造一颗不大于一枚金币的小石头。该石头出现在你手中，1分钟后化为尘埃。<br>\n<strong>维纱拉Vesrah</strong>。你立刻创造出足够装满一个小型饮水容器的热水或冷水。<br>\n<strong>泽弗拉Zephrah</strong>。你立刻创造出足够强到从一张桌子上面将纸片吹落或者是吹乱某人头发的一股风。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "background",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "c0f9420d69dd9067": {
+        "_id": "c0f9420d69dd9067",
+        "type": "utility",
+        "name": "派拉：火",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "318bb3ea40acbe3c": {
+        "_id": "318bb3ea40acbe3c",
+        "type": "utility",
+        "name": "泰拉：土",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "171253af0958c283": {
+        "_id": "171253af0958c283",
+        "type": "utility",
+        "name": "维纱拉：水",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "0fc1f33498ed580e": {
+        "_id": "0fc1f33498ed580e",
+        "type": "utility",
+        "name": "泽弗拉：风",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!af2019c24948657b"
+}

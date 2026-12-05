@@ -1,0 +1,211 @@
+{
+  "_id": "8e853d2d43e366f7",
+  "name": "枯朽结社 Circle of the Blighted (TCSR)",
+  "type": "subclass",
+  "img": "icons/magic/nature/mushrooms-fire-glow-blue.webp",
+  "folder": "0d52540d286b6bd7",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "circle-of-the-blighted",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>驱使生命和自然魔法的施法者常常会被吸引到一处特定的神殿或自然场所，并让他们的肉体与精魂与这些充满魔法力量的场所形成纽带。德鲁伊们从这些地点汲取生命力，并穷尽一生来守护它——但并非所有的德鲁伊都成功守护了自己的圣所。<br>无论是由于邪恶魔法潜移默化的腐化，古老的恐怖之物留下的污染还是德鲁伊自身犯下的可怕错误，都可能让一片土地被魔法所诅咒，并相应让与它相绑定的德鲁伊遭受扭曲。在被与不洁存在的联系所扭曲后，这些守护者们身上也体现了他们所侍奉的、被污浊的自然。他们推进着自然的腐化，并利用它来达成自己的目的——或者寻找一种结束自己身上诅咒的方式。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.0e8d9625b323585e]{污化土地 Defile Ground}</h3><p>自2级你选择这一结社起，你获得以一个附赠动作腐化一片土地或水体的能力。指定你60尺内的一点，以那一点为中心10尺半径内的土地或水体将被腐化1分钟，这片区域对与你敌对的生物来说视为困难地形。此外，当一个位于该区域内的生物在一个回合内首次因为一次攻击或法术受到伤害时，其会额外受到1d4点暗蚀伤害。你能以一个附赠动作将腐化区域移动最多30尺距离。飞行中的生物不会受腐化影响。<br>从10级起，你所污化的区域半径增加到20尺半径。此外，你的污染区域造成的额外伤害在你达到10级时候增长为1d6，在14级时增长为1d8。<br>一旦你使用了这一特性，直到你完成一次短休或长休为止你都不能再次使用它。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.544cc0d041c1793e]{枯败之形 Blighted Shape}</h3><p>同样从2级起，你的肉体形态开始表现出你所驱使的腐化的影响，在你的皮肤上会显出发黑的纹路，生出多节、突出的骨质或其他怪异的外形。你获得魅力（威吓）技能的熟练。<br>此外，当你使用荒野变形特性时，扭曲凸出的骨棘会从你的身体中生出。在荒野变形期间，你的AC获得+2加值，你的野兽形态会获得60尺黑暗视觉，若它已有黑暗视觉，则其黑暗视觉范围额外增加60尺。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.cab82abe3f188ec6]{阴影之种的呼唤 Call of the Shadowseeds}</h3><p>在6级，你学会了如何从仇敌的生命力中召唤森林的凶残子嗣们。当一个并非不死非构装的生物的生物在你用 污化土地Defile Ground 特性所创造出的区域中受到伤害时，你能用你的反应在该生物5尺内召唤出一只@UUID[Compendium.dnd5e_classpack.summons.Actor.9b449611199a2441]{枯萎幼苗}。作为该反应的一部分，你能指挥幼苗对它周围5尺范围内的一个生物进行一次攻击。幼苗会在你的先攻值时行动，并遵从你的口头指令。<br>枯萎幼苗会一直为你服务，直到其生命值降低到0、你完成一次长休、或你召唤出另一株枯萎幼苗为止，此时它会碎作一滩难闻的腐殖。你能使用该特性的次数等于你的熟练加值次，当你结束一次长休后，你重获所有已消耗的使用次数。<br>幼苗使用下面的资料卡。它的能力会基于你的等级和熟练加值（PB）而增强。</p><blockquote><p><strong>枯萎幼苗 Blighted Sapling</strong><br>中型植物</p><hr><p><strong>AC：</strong>10+PB（天生护甲）<br><strong>HP：</strong>你的德鲁伊等级的两倍<br><strong>速度：</strong>30尺<br></p><hr><table><tbody><tr><td><p>力量</p></td><td><p>敏捷</p></td><td><p>体质</p></td><td><p>智力</p></td><td><p>感知</p></td><td><p>魅力</p></td></tr><tr><td><p>8（-1）</p></td><td><p>13（+1）</p></td><td><p>12（+1）</p></td><td><p>4（-3）</p></td><td><p>8（-1）</p></td><td><p>3（-4）</p></td></tr></tbody></table><hr><p><strong>伤害易伤：</strong>火焰<br><strong>伤害免疫：</strong>暗蚀、毒素<br><strong>状态免疫：</strong>目盲、耳聋、中毒<br><strong>感官：</strong>盲视60尺（在此范围外目盲），被动察觉9<br><strong>语言：</strong>理解你说的语言<br><strong>挑战等级：</strong>—— <br><strong>熟练加值（PB）：</strong>等于你的熟练加值。</p><hr><p><strong>动作Actions</strong><br><strong>多重攻击Multiattack。</strong>当你在这一职业中达到了14级后，枯萎幼苗能进行两次攻击。<br><strong>爪击Claws。</strong>近战武器攻击：你的法术攻击加值，触及5尺，单一目标。命中：2d4+PB点穿刺伤害。</p></blockquote><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.5a985f69caf18490]{污秽召唤 Foul Conjuration}</h3><p>10级起，你召唤的生物变得畸形，并充满了毒素。任何由你的法术或职业特性创造或召唤的野兽、妖精、或植物生物都获得以下特质：</p><blockquote><p><strong>枯朽抗性Blighted Resliance。</strong> 该生物免疫暗蚀伤害、毒素伤害、与中毒状态。<br><strong>临终遗毒Toxic Demise。</strong> 当该生物的生命值降低至0时，它会爆作一团剧毒的残渣或恶臭的脏器。每个处于爆炸生物周围5尺范围内的生物都必须通过一次对抗你的法术豁免DC的体质豁免。豁免失败时将受到基于爆炸生物挑战等级的暗蚀伤害（见下表）。你也可以以一个动作，立刻杀死一个召唤的生物并使它爆发四散。</p><p><strong>临终遗毒伤害</strong></p><table><tbody><tr><td><p><strong>生物挑战等级</strong></p></td><td><p><strong>伤害</strong></p></td></tr><tr><td><p>1/4或更低</p></td><td><p>1d4暗蚀伤害</p></td></tr><tr><td><p>1/2</p></td><td><p>1d6暗蚀伤害</p></td></tr><tr><td><p>1或更高</p></td><td><p>等同于爆炸生物挑战等级枚d8的暗蚀伤害</p></td></tr><tr><td><p>没有挑战等级</p></td><td><p>等同于你熟练加值枚d6的暗蚀伤害</p></td></tr></tbody></table></blockquote><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.ef1727537c942bd1]{腐败化身 Incarnation of Corruption}</h3><p>在14级时，你的肉体呈现出你所联结之大地的污染特征。你的皮肤枯槁如死灰，眼睛变得黯淡或完全苍白。骨棘或锯齿状的倒刺从身体中生出，赋予你对暗蚀伤害的抗性与AC上的+2加值。<br>此外，每当你在你的 污化土地Defile Ground 特性产生的污浊区域中开始你的回合时，你可以以一个附赠动作获得等同于你熟练加值点的临时生命值。</p>",
+      "chat": ""
+    },
+    "advancement": {
+      "05c90ee69bc20421": {
+        "_id": "05c90ee69bc20421",
+        "name": "职业特性",
+        "level": 2,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.0e8d9625b323585e",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.544cc0d041c1793e",
+              "optional": false,
+              "sort": 1
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "e18f4bf31c4d079c": {
+        "_id": "e18f4bf31c4d079c",
+        "name": "职业特性",
+        "level": 6,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.cab82abe3f188ec6",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "836369f3bb3c70b6": {
+        "_id": "836369f3bb3c70b6",
+        "name": "职业特性",
+        "level": 10,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.5a985f69caf18490",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "9be5e3a6dffa7d56": {
+        "_id": "9be5e3a6dffa7d56",
+        "name": "职业特性",
+        "level": 14,
+        "type": "ItemGrant",
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.ef1727537c942bd1",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null,
+          "sorting": "m"
+        },
+        "value": {},
+        "hint": "",
+        "flags": {}
+      },
+      "fee01ddfbb9f9f8a": {
+        "_id": "fee01ddfbb9f9f8a",
+        "name": "威吓熟练",
+        "level": 2,
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "grants": [
+            "skills:itm"
+          ],
+          "choices": [],
+          "allowReplacements": true
+        },
+        "value": {
+          "chosen": []
+        },
+        "hint": "",
+        "flags": {}
+      },
+      "S4wuX14M3blbXDbu": {
+        "name": "污染区域半径",
+        "type": "ScaleValue",
+        "_id": "S4wuX14M3blbXDbu",
+        "configuration": {
+          "identifier": "defile-ground-radius",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "2": {
+              "value": 10
+            },
+            "10": {
+              "value": 20
+            }
+          }
+        },
+        "flags": {},
+        "value": {},
+        "hint": ""
+      },
+      "70HLnmeX9gnv1Gfh": {
+        "name": "污染区域额外伤害",
+        "type": "ScaleValue",
+        "_id": "70HLnmeX9gnv1Gfh",
+        "configuration": {
+          "identifier": "defile-ground-extra-damage",
+          "type": "dice",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "2": {
+              "faces": 4
+            },
+            "10": {
+              "faces": 6
+            },
+            "14": {
+              "faces": 8
+            }
+          }
+        },
+        "flags": {},
+        "value": {},
+        "hint": ""
+      }
+    },
+    "classIdentifier": "druid",
+    "spellcasting": {
+      "progression": "none",
+      "preparation": {
+        "formula": ""
+      },
+      "ability": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8e853d2d43e366f7"
+}

@@ -1,0 +1,222 @@
+{
+  "_id": "bc2bb7c5d7e3347b",
+  "name": "风之自由 Freedom of the Winds",
+  "type": "spell",
+  "img": "icons/skills/movement/feet-winged-boots-brown.webp",
+  "folder": "d51f55d2853baadf",
+  "effects": [
+    {
+      "_id": "265e2182406091b0",
+      "type": "base",
+      "name": "风之自由：飞行",
+      "img": "icons/skills/movement/feet-winged-boots-brown.webp",
+      "disabled": false,
+      "transfer": false,
+      "origin": "Compendium.dnd5e_classpack.spell.Item.bc2bb7c5d7e3347b",
+      "description": "",
+      "duration": {
+        "value": 10,
+        "units": "minutes",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "_id": "ffe6b78f5c26c23b",
+            "key": "system.attributes.movement.speeds.fly",
+            "value": 60,
+            "type": "upgrade",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.spell.Item.bc2bb7c5d7e3347b",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "start": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!bc2bb7c5d7e3347b.265e2182406091b0"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "freedom-of-the-winds",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>五环 防护</em><em>（德鲁伊、游侠、术士） </em> \n<br><strong>施法时间：</strong>1动作<br><strong>施法范围：</strong>自身<br><strong>法术成分：</strong>V、S、M（一小块破帆布）<br><strong>持续时间：</strong>专注，至多10分钟<br>风，环绕着你的躯体，卷起你的头发和衣摆，并将你的双脚托到空中。你获得60尺飞行速度。此外，你为避免被 \n<strong>擒抱Grappled</strong> 所作的属性检定，以及避免陷入 <strong>束缚Restrained</strong> 或 \n<strong>麻痹Paralyzed</strong> \n     \n所作的豁免检定具有优势。<br>法术效应期间，若你被选为一道法术或一次攻击的目标，你可以用你的反应传送到至多60尺外的一处未占据空间内。如果此行动使你脱离了该法术或该攻击的范围，你便不会受其影响。传送结束后，本法术会立刻结束。<br></p>",
+      "chat": ""
+    },
+    "level": 5,
+    "school": "abj",
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "ability": "",
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "mgc",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一小块破帆布",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "range": {
+      "units": "self"
+    },
+    "duration": {
+      "value": "10",
+      "units": "minute",
+      "concentration": true
+    },
+    "target": {
+      "affects": {
+        "type": "self",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft"
+      },
+      "prompt": true
+    },
+    "activities": {
+      "156362c550d1a602": {
+        "_id": "156362c550d1a602",
+        "type": "utility",
+        "name": "驾御风力",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "265e2182406091b0",
+            "uuid": null,
+            "onSave": false,
+            "level": {}
+          }
+        ]
+      },
+      "318db67b46be0a4f": {
+        "_id": "318db67b46be0a4f",
+        "type": "utility",
+        "name": "反应传送",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "成为法术或攻击的目标。传送后结束专注。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bc2bb7c5d7e3347b"
+}

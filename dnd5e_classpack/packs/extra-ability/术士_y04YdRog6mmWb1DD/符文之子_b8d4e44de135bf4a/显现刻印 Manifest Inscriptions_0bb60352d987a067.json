@@ -1,0 +1,97 @@
+{
+  "_id": "0bb60352d987a067",
+  "name": "显现刻印 Manifest Inscriptions",
+  "type": "feat",
+  "img": "icons/sundries/scrolls/scroll-symbol-eye-brown.webp",
+  "folder": "b8d4e44de135bf4a",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "manifest-inscriptions",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>同样6级起，你能揭露周围隐藏的符号和魔法。以一个动作，你消耗一枚蓄能符文来揭露你周围60尺内隐藏或隐性的陷阱、伪装、符文、结界、探知器或刻文等。接下来的一分钟内，它们将散发出5尺半径的微弱光芒。<br>你在辨认以这种方式发现的任何魔法的智力（奥秘）检定中具有优势。如果被你揭露出来的这些图像它们以你不知晓的语言记载了什么内容，在它们发光期间你可以理解这些图像记载了什么内容，如同你知晓那门语言一般。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "703427f29e108223": {
+        "_id": "703427f29e108223",
+        "type": "utility",
+        "name": "显现隐藏刻印",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "60",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0bb60352d987a067"
+}

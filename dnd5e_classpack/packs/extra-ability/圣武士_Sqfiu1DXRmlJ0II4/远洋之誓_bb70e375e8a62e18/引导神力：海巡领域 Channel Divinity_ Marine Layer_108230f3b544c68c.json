@@ -1,0 +1,114 @@
+{
+  "_id": "108230f3b544c68c",
+  "name": "引导神力：海巡领域 Channel Divinity: Marine Layer",
+  "type": "feat",
+  "img": "icons/magic/air/fog-gas-smoke-dense-gray.webp",
+  "folder": "bb70e375e8a62e18",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "channel-divinity-marine-layer",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>以一个动作，你引导海洋为你创造一股浓雾，覆盖你周围的20尺半径的球形范围。此云雾会以你为中心，与你一同移动，并使区域内变为重度遮蔽环境。不过，你和你周围5尺范围内的生物只会将该区域视为轻度遮蔽。此云雾持续十分钟，它会绕过角落扩散，并且无法被吹散。你可以随时选择提前结束此效应（无需动作）。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": "channelDivinity"
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "aae3185137d21434": {
+        "_id": "aae3185137d21434",
+        "type": "utility",
+        "name": "召来浓雾",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "type": "radius",
+            "size": "20"
+          },
+          "prompt": true,
+          "override": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!108230f3b544c68c"
+}

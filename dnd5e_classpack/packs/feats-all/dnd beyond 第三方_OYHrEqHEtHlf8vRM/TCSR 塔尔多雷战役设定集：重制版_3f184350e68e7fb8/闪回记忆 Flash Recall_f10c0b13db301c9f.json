@@ -1,0 +1,98 @@
+{
+  "_id": "f10c0b13db301c9f",
+  "name": "闪回记忆 Flash Recall",
+  "type": "feat",
+  "img": "icons/sundries/scrolls/scroll-symbol-triangle-brown.webp",
+  "folder": "3f184350e68e7fb8",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "flash-recall",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>   先决：需要准备法术的施法Spellcasting职业特性</em> \n  \n<br>你获得了在必要的时候立即瞬间唤起你未准备法术的记忆。<br>以一个附赠动作，你从你的法术书（若你是一位法师）或职业法术列表（若你不是法师）中准备一个1环及以上的法术。你必须具备相应环阶的法术位，而它会替换掉另一个环阶相同或更高的你已准备的法术。<br>一旦你使用该特性重新准备一个法术，直到你完成一次短休或长休为止，你无法再次使用。</p><p><strong>规则提示：准备法术</strong><br>闪回记忆专长只有那些需要准备法术的施法者才能使用。这包括了牧师、德鲁伊、圣武士之类的，每天从法术列表中选择法术来准备的职业，与法师，从法术书中准备法术的职业。像是吟游诗人和术士等职业，他们只需要知道法术而无需准备那些法术，因此他们无法受益于这一专长。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "必须具有需要预备法术的施法职业特性",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
+    },
+    "activities": {
+      "aea6f8715d5676da": {
+        "_id": "aea6f8715d5676da",
+        "type": "utility",
+        "name": "替换预备法术",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!f10c0b13db301c9f"
+}

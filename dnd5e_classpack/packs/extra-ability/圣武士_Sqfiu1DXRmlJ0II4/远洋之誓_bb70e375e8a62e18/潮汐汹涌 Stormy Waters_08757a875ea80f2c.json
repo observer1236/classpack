@@ -1,0 +1,179 @@
+{
+  "_id": "08757a875ea80f2c",
+  "name": "潮汐汹涌 Stormy Waters",
+  "type": "feat",
+  "img": "icons/magic/water/wave-water-explosion.webp",
+  "folder": "bb70e375e8a62e18",
+  "effects": [
+    {
+      "_id": "34e5575f15ba55ce",
+      "type": "base",
+      "name": "冲击倒地",
+      "img": "icons/magic/water/wave-water-explosion.webp",
+      "disabled": false,
+      "transfer": false,
+      "origin": "Compendium.dnd5e_classpack.extra-ability.Item.08757a875ea80f2c",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [
+        "prone"
+      ],
+      "system": {
+        "changes": [],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.extra-ability.Item.08757a875ea80f2c",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "showIcon": 2,
+      "start": null,
+      "tint": "#ffffff",
+      "folder": null,
+      "_key": "!items.effects!08757a875ea80f2c.34e5575f15ba55ce"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "stormy-waters",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p>15级起，当一个生物移动进入或离开你的触及范围时，你可以用你的反应召来汹涌的潮汐之力。该生物将受到1d12点钝击伤害，且必须通过一次对抗你法术豁免DC的力量豁免，若失败将应击 \n倒地Prone。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "a4da8548dbd5b6fa": {
+        "_id": "a4da8548dbd5b6fa",
+        "type": "save",
+        "name": "潮汐汹涌",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "生物进入或离开你的触及范围。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 12,
+              "bonus": "",
+              "types": [
+                "bludgeoning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "full",
+          "critical": {
+            "allow": false
+          }
+        },
+        "effects": [
+          {
+            "_id": "34e5575f15ba55ce",
+            "uuid": null,
+            "onSave": false,
+            "level": {}
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!08757a875ea80f2c"
+}
