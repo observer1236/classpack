@@ -50,7 +50,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -82,8 +82,8 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
-            "type": "",
+            "count": "1",
+            "type": "creature",
             "choice": false,
             "special": ""
           },
@@ -161,7 +161,8 @@
           "magicDamage": false,
           "noConcentrationCheck": false,
           "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+          "autoCEEffects": "default",
+          "targetMustBeSeen": true
         },
         "isOverTimeFlag": false,
         "overTimeProperties": {
@@ -228,6 +229,17 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "glorious-defense",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

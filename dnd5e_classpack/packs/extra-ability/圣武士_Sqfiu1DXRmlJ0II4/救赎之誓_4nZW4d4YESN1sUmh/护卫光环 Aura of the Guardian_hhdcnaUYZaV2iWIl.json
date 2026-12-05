@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -54,10 +54,9 @@
         },
         "effects": [],
         "range": {
-          "value": "10",
-          "units": "ft",
+          "units": "self",
           "special": "",
-          "override": false
+          "override": true
         },
         "target": {
           "template": {
@@ -72,7 +71,7 @@
           },
           "affects": {
             "count": "",
-            "type": "ally",
+            "type": "self",
             "choice": false,
             "special": ""
           },
@@ -133,7 +132,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "guardian-transfer",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -175,7 +174,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "identifier": "guardian-transfer"
       }
     },
     "identifier": "aura-of-the-guardian",
@@ -215,6 +215,17 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "aura-of-the-guardian",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

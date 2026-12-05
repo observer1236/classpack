@@ -5,7 +5,7 @@
   "img": "icons/magic/light/beam-deflect-path-yellow.webp",
   "system": {
     "description": {
-      "value": "<p>你可以使用你的@UUID[Compendium.dnd5e_classpack.class-abilityphb.Item.3eyfqXMTJMG9AxYH]{引导神力}来斥喝那些使用暴力的人。当一个处于你周围30尺内的敌人以一次攻击对一个你之外的生物造成伤害后，以一个反应，你迫使攻击者进行一次感知豁免。豁免失败时，攻击者将要承受与其刚刚造成的伤害等额的光耀伤害。成功时只受到前述伤害的半数。</p>",
+      "value": "<p>你可以使用你的@UUID[Compendium.dnd5e_classpack.class-abilityphb.Item.v8z4Z2NuBAbYnjxk]{引导神力}来斥喝那些使用暴力的人。当一个处于你周围30尺内的敌人以一次攻击对一个你之外的生物造成伤害后，以一个反应，你迫使攻击者进行一次感知豁免。豁免失败时，攻击者将要承受与其刚刚造成的伤害等额的光耀伤害。成功时只受到前述伤害的半数。</p>",
       "chat": ""
     },
     "source": {
@@ -35,12 +35,22 @@
           "override": false
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -72,7 +82,7 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
+            "count": "1",
             "type": "enemy",
             "choice": false,
             "special": ""
@@ -176,7 +186,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "name": "斥喝暴力（手动）"
       },
       "dnd5eactivity100": {
         "_id": "dnd5eactivity100",
@@ -188,12 +199,22 @@
           "override": false
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -225,7 +246,7 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
+            "count": "1",
             "type": "enemy",
             "choice": false,
             "special": ""
@@ -240,7 +261,26 @@
         },
         "damage": {
           "onSave": "half",
-          "parts": [],
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "radiant"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "0"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
           "critical": {
             "allow": false
           }
@@ -250,7 +290,7 @@
             "wis"
           ],
           "dc": {
-            "calculation": "spellcasting",
+            "calculation": "cha",
             "formula": ""
           },
           "visible": true
@@ -341,7 +381,8 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": "斥喝暴力"
       }
     },
     "identifier": "rebuke-the-violent",
@@ -380,6 +421,17 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "rebuke-the-violent",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "ownership": {

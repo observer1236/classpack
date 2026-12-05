@@ -8,6 +8,12 @@ import { powerSurge } from "./power-surge.mjs";
 import { guardedMind } from "./guarded-mind.mjs";
 import { telekineticMovement } from "./telekinetic-movement.mjs";
 import { magicalGuidance } from "./magical-guidance.mjs";
+import { gloriousDefense } from "./glorious-defense.mjs";
+import { livingLegend } from "./living-legend.mjs";
+import { emissaryOfRedemption } from "./emissary-of-redemption.mjs";
+import { auraOfTheGuardian } from "./aura-of-the-guardian.mjs";
+import { rebukeTheViolent } from "./rebuke-the-violent.mjs";
+import { empoweredHealing } from "./empowered-healing.mjs";
 import { recklessAbandon, registerRecklessAbandonTempHPTracking } from "./reckless-abandon.mjs";
 import { battleragerArmor } from "./battlerager-armor.mjs";
 import { spikedRetribution } from "./spiked-retribution.mjs";
@@ -28,6 +34,12 @@ const features = {
   "guarded-mind": { id: "gUogqXt5i3DjyA2j", macro: guardedMind },
   "telekinetic-movement": { id: "w6wzRcoxxL5rrnxe", macro: telekineticMovement },
   "magical-guidance": { id: "nkWhDnMPtZYewwyF", macro: magicalGuidance },
+  "glorious-defense": { id: "VBR3UzO0EwZ0pdHk", macro: gloriousDefense },
+  "living-legend": { id: "bag3ib2jXUYCe535", macro: livingLegend },
+  "emissary-of-redemption": { id: "ky0dMTWSMVEztfGF", macro: emissaryOfRedemption },
+  "aura-of-the-guardian": { id: "hhdcnaUYZaV2iWIl", macro: auraOfTheGuardian },
+  "rebuke-the-violent": { id: "vzqFME5OV7DyzHmy", macro: rebukeTheViolent },
+  "empowered-healing": { id: "XvBRljAgLsoFFPF4", macro: empoweredHealing },
   "reckless-abandon": { id: "QzZhaAWQvPYyGE6Z", macro: recklessAbandon },
   "battlerager-armor": { id: "IVYt0wRd4gXpDjxW", macro: battleragerArmor },
   "spiked-retribution": { id: "K1uqnxIh9uueqWon", macro: spikedRetribution },

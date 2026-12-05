@@ -19,7 +19,7 @@
     },
     "uses": {
       "max": "1",
-      "spent": 1,
+      "spent": 0,
       "recovery": [
         {
           "period": "turn",
@@ -48,13 +48,22 @@
                 "mode": "",
                 "formula": ""
               }
+            },
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
             }
           ],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -71,7 +80,7 @@
         "range": {
           "units": "self",
           "special": "",
-          "override": false
+          "override": true
         },
         "target": {
           "template": {
@@ -86,7 +95,7 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
@@ -147,7 +156,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "empowered-healing",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -189,7 +198,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "identifier": "empowered-healing"
       }
     },
     "identifier": "empowered-healing",
@@ -247,7 +257,18 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "empowered-healing",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

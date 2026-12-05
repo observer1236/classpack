@@ -49,18 +49,7 @@
       "_id": "m0Tnx1GE59ulaECt",
       "type": "base",
       "system": {
-        "changes": [
-          {
-            "key": "system.traits.dr.value",
-            "value": "ALL",
-            "priority": 20,
-            "type": "add",
-            "phase": "initial",
-            "_id": "XOsKMx6CWtl7CofF",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
+        "changes": [],
         "rider": {
           "statuses": []
         },
@@ -166,6 +155,24 @@
           "duplicateSource": null,
           "exportSource": null
         }
+      }
+    },
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "emissary-of-redemption",
+            "rules": "2014"
+          }
+        ],
+        "rest": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "emissary-of-redemption",
+            "rules": "2014"
+          }
+        ]
       }
     }
   },
