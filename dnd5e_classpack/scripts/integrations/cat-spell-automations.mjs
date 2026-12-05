@@ -32,7 +32,30 @@ import { clockworkCavalcade } from "./clockwork-cavalcade.mjs";
 import { eldritchStrike } from "./eldritch-strike.mjs";
 import { battleragerCharge } from "./battlerager-charge.mjs";
 
+import { sharpenTheBlade } from "./sharpen-the-blade.mjs";
+import { unerringAccuracy } from "./unerring-accuracy.mjs";
+import { mortalBulwark } from "./mortal-bulwark.mjs";
+import { vigilantRebuke } from "./vigilant-rebuke.mjs";
+import { divineAllegiance } from "./divine-allegiance.mjs";
+import { convergentFuture, registerConvergentFuture } from "./convergent-future.mjs";
+import { arcaneAbeyance } from "./arcane-abeyance.mjs";
+import { championChallenge, registerChampionChallenge } from "./champion-challenge.mjs";
+import { embodimentOfTheLaw } from "./embodiment-of-the-law.mjs";
+import { voiceOfAuthority } from "./voice-of-authority.mjs";
+import { ordersWrath } from "./orders-wrath.mjs";
+
 const features = {
+  "sharpen-the-blade": { id: "7ShzwIqbtJW9M2cg", macro: sharpenTheBlade },
+  "unerring-accuracy": { id: "gRkU4RaaZC8IY85b", macro: unerringAccuracy },
+  "mortal-bulwark": { id: "rt2w2oWZgdNmOm3n", macro: mortalBulwark },
+  "vigilant-rebuke": { id: "qbFSJVzyStMuTGX8", macro: vigilantRebuke },
+  "divine-allegiance": { id: "bSCZVMQSSZKxYCPP", macro: divineAllegiance },
+  "convergent-future": { id: "3WduPYXM4xkBwqrz", macro: convergentFuture },
+  "arcane-abeyance": { id: "x5BlmsznCsW5gADs", macro: arcaneAbeyance },
+  "channel-divinity-champion-challenge": { id: "xOBdlv4Zjgee9YqR", macro: championChallenge },
+  "embodiment-of-the-law": { id: "pkGt4Q7woUwRpSM3", macro: embodimentOfTheLaw },
+  "voice-of-authority": { id: "nPHVVZk27pA42YF0", macro: voiceOfAuthority },
+  "orders-wrath": { id: "43ixbr7CHIZP2QHF", macro: ordersWrath },
   "restore-balance": { id: "6qqLbKy8xduVuv7b", macro: restoreBalance },
   "bastion-of-law": { id: "6jGuuF5BdCqhifqA", macro: bastionOfLaw },
   "clockwork-cavalcade": { id: "4xZZ0tToXgEQ8hhs", macro: clockworkCavalcade },
@@ -79,6 +102,8 @@ Hooks.once("setup", () => {
   registerRecklessAbandonTempHPTracking();
   registerRageBeyondDeathProtection();
   if (game.modules.get("chris-premades")?.active) registerUnstoppable();
+  registerConvergentFuture();
+  registerChampionChallenge();
   registerSilveryBarbs();
 });
 

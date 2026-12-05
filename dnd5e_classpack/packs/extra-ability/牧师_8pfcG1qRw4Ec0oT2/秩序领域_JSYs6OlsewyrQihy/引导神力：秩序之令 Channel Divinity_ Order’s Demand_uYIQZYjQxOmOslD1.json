@@ -227,9 +227,9 @@
       "name": "引导神力：秩序之令 Channel Divinity: Order's Demand",
       "origin": null,
       "duration": {
-        "value": 1,
-        "units": "rounds",
-        "expiry": "sourceStart",
+        "value": null,
+        "units": "seconds",
+        "expiry": "sourceEnd",
         "expired": false
       },
       "disabled": false,
@@ -245,7 +245,9 @@
           "stackable": "noneName",
           "showIcon": false,
           "durationExpression": "",
-          "specialDuration": [],
+          "specialDuration": [
+            "isDamaged"
+          ],
           "applicationMode": "default",
           "expiryMode": "default",
           "macroRepeat": "none"

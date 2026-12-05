@@ -1,4 +1,4 @@
-function isKenseiWeapon({ actor, item }) {
+export function isKenseiWeapon({ actor, item }) {
   const base = item.system.type?.baseItem;
   return item.type === "weapon" && base && actor.identifiedItems.get("feat:kensei-weapon-" + base)?.size > 0;
 }

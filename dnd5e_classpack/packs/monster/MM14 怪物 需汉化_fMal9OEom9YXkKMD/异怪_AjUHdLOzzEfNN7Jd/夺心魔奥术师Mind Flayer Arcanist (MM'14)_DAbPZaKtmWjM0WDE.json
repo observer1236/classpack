@@ -10393,9 +10393,9 @@
           "name": "剑刃防护 blade ward",
           "origin": null,
           "duration": {
-            "value": 1,
-            "units": "rounds",
-            "expiry": "sourceStart",
+            "value": null,
+            "units": "seconds",
+            "expiry": "sourceEnd",
             "expired": false
           },
           "disabled": false,
@@ -11302,8 +11302,8 @@
           "name": "失去反应",
           "origin": null,
           "duration": {
-            "value": 1,
-            "units": "rounds",
+            "value": null,
+            "units": "seconds",
             "expiry": "targetStart",
             "expired": false
           },
@@ -12216,7 +12216,7 @@
         {
           "origin": null,
           "duration": {
-            "value": 6,
+            "value": null,
             "units": "seconds",
             "expiry": "targetStart",
             "expired": false

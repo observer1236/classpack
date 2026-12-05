@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -54,10 +54,9 @@
         },
         "effects": [],
         "range": {
-          "value": "5",
-          "units": "ft",
+          "units": "self",
           "special": "",
-          "override": false
+          "override": true
         },
         "target": {
           "template": {
@@ -71,8 +70,8 @@
             "stationary": false
           },
           "affects": {
-            "count": "1",
-            "type": "creature",
+            "count": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
@@ -133,7 +132,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "guardian-transfer",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -175,7 +174,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "identifier": "allegiance-transfer"
       }
     },
     "identifier": "divine-allegiance",
@@ -213,6 +213,22 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "divine-allegiance",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

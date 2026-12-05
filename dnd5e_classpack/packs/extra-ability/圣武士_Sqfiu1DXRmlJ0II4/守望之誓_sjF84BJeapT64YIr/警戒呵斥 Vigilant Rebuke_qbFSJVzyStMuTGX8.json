@@ -39,7 +39,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -54,9 +54,8 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
-          "special": "",
-          "override": false
+          "units": "any",
+          "override": true
         },
         "target": {
           "template": {
@@ -231,6 +230,22 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "vigilant-rebuke",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

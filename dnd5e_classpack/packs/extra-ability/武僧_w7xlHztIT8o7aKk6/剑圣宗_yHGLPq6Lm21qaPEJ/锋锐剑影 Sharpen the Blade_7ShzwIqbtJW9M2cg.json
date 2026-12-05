@@ -30,26 +30,16 @@
         "activation": {
           "type": "bonus",
           "value": 1,
-          "condition": "最多 3 点气。",
+          "condition": "",
           "override": false
         },
         "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "feat:ki",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
+          "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -202,7 +192,53 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "183202b1e02e63ce",
+      "_key": "!items.effects!7ShzwIqbtJW9M2cg.183202b1e02e63ce",
+      "name": "锋锐剑影 Sharpen the Blade",
+      "img": "icons/skills/melee/sword-twirl-orange.webp",
+      "type": "enchantment",
+      "transfer": false,
+      "disabled": false,
+      "origin": null,
+      "duration": {
+        "value": 1,
+        "units": "minutes",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "flags": {
+        "cat": {
+          "identifier": "sharpen-the-blade"
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "description": "",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "system": {
+        "changes": [
+          {
+            "_id": "3a1eec4729f64cdf",
+            "key": "system.magicalBonus",
+            "value": "1",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {},
+        "conditions": "{}",
+        "magical": true
+      }
+    }
+  ],
   "folder": "yHGLPq6Lm21qaPEJ",
   "sort": 11100000,
   "flags": {
@@ -230,7 +266,23 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "sharpen-the-blade",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

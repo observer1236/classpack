@@ -35,12 +35,19 @@
           "override": false
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity-paladin",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -104,7 +111,7 @@
             "wis"
           ],
           "dc": {
-            "calculation": "spellcasting",
+            "calculation": "cha",
             "formula": ""
           },
           "visible": true,
@@ -227,7 +234,7 @@
         },
         "changes": [],
         "conditions": "{}",
-        "magical": false,
+        "magical": true,
         "rider": {
           "statuses": []
         }
@@ -250,7 +257,20 @@
       "showIcon": 1,
       "folder": null,
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "cat": {
+          "identifier": "channel-divinity-champion-challenge",
+          "macros": {
+            "move": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "channel-divinity-champion-challenge",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
       "_stats": {
         "coreVersion": "14.371",
         "systemId": "dnd5e",
@@ -281,6 +301,29 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "move": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "channel-divinity-champion-challenge",
+            "rules": "2014"
+          }
+        ],
+        "effect": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "channel-divinity-champion-challenge",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "ownership": {

@@ -210,7 +210,51 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "f14aa8962460a67a",
+      "_key": "!items.effects!43ixbr7CHIZP2QHF.f14aa8962460a67a",
+      "name": "秩序之怒 Order's Wrath",
+      "img": "icons/skills/melee/strike-sword-steel-yellow.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sourceStart",
+        "expired": false
+      },
+      "statuses": [],
+      "flags": {
+        "cat": {
+          "identifier": "orders-wrath",
+          "macros": {
+            "roll": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "orders-wrath",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "start": null,
+      "showIcon": 1,
+      "description": "",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "system": {
+        "changes": [],
+        "origin": {},
+        "conditions": "{}",
+        "magical": true
+      }
+    }
+  ],
   "folder": "JSYs6OlsewyrQihy",
   "sort": 8300000,
   "flags": {
@@ -238,7 +282,23 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "orders-wrath",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",
