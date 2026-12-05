@@ -53,7 +53,14 @@
           "override": false,
           "expiry": null
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "Z3FXESK2WadYrCo1",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
         "range": {
           "value": "30",
           "units": "ft",
@@ -100,10 +107,11 @@
             "calculation": "spellcasting",
             "formula": ""
           },
-          "visible": true
+          "visible": true,
+          "bonus": ""
         },
         "sort": 0,
-        "img": null,
+        "img": "",
         "behaviors": [],
         "flags": {},
         "visibility": {
@@ -115,7 +123,7 @@
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
+        "otherActivityId": "",
         "macroData": {
           "name": "",
           "command": ""
@@ -152,7 +160,7 @@
           "toggleEffect": false,
           "ignoreFullCover": false,
           "removeChatButtons": "default",
-          "magicEffect": false,
+          "magicEffect": true,
           "magicDamage": false,
           "noConcentrationCheck": false,
           "skipConcentrationCheck": false,
@@ -188,7 +196,8 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": ""
       }
     },
     "identifier": "channel-divinity-champion-challenge",
@@ -204,7 +213,54 @@
       "mgc"
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "引导神力：捍卫挑战 Channel Divinity:Champion Challenge",
+      "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
+      "system": {
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.extra-ability.Item.xOBdlv4Zjgee9YqR",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [],
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "transfer": false,
+      "_id": "Z3FXESK2WadYrCo1",
+      "type": "base",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!xOBdlv4Zjgee9YqR.Z3FXESK2WadYrCo1"
+    }
+  ],
   "folder": "QNzSCgI7LCzbLMfY",
   "sort": 50900000,
   "flags": {

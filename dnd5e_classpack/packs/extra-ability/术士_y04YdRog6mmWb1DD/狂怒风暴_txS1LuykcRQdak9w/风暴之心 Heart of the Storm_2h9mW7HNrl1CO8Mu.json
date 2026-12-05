@@ -200,7 +200,25 @@
       }
     },
     "identifier": "heart-of-the-storm",
-    "advancement": {},
+    "advancement": {
+      "q4zJclsICFjSYAI5": {
+        "name": "",
+        "type": "Trait",
+        "_id": "q4zJclsICFjSYAI5",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [],
+          "grants": [
+            "dr:thunder",
+            "dr:lightning"
+          ],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
     "enchant": {},
     "prerequisites": {
       "level": 6,
@@ -209,79 +227,7 @@
     },
     "properties": []
   },
-  "effects": [
-    {
-      "_id": "dR4bH7aTKnYE7WKk",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.extra-ability.2h9mW7HNrl1CO8Mu",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得闪电、雷鸣抗性",
-      "img": "icons/magic/lightning/bolt-strike-blue.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.dr.value",
-            "value": "lightning",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "fPV7XO0fmaRur8rI",
-            "conditions": "{}",
-            "replacement": ""
-          },
-          {
-            "key": "system.traits.dr.value",
-            "value": "thunder",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "ZDt2Gtj5WqCSp6zF",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!2h9mW7HNrl1CO8Mu.dR4bH7aTKnYE7WKk"
-    }
-  ],
+  "effects": [],
   "folder": "txS1LuykcRQdak9w",
   "sort": 7000000,
   "flags": {

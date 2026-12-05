@@ -40,11 +40,32 @@
     {
       "name": "顽强精神 Unyielding Spirit",
       "img": "icons/magic/life/heart-glowing-red.webp",
-      "origin": null,
+      "origin": "Compendium.dnd5e_classpack.extra-ability.Item.loa1FeErjePHZ0VG",
       "_id": "yMYrwm1gBheSeemN",
       "type": "base",
       "system": {
-        "changes": [],
+        "changes": [
+          {
+            "key": "flags.cat.CR.paralyzed",
+            "type": "custom",
+            "value": "+1",
+            "phase": "initial",
+            "_id": "4qKBNN1VmJEKKpqc",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          },
+          {
+            "key": "flags.cat.CR.stunned",
+            "type": "custom",
+            "value": "+1",
+            "phase": "initial",
+            "_id": "iopyVq2KX4Q6m6dL",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
         "origin": {
           "actor": null,
           "behavior": null,
@@ -70,7 +91,20 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "flags": {},
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,

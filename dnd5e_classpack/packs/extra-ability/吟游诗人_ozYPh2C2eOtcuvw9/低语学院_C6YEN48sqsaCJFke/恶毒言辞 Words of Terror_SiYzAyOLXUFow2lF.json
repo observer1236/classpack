@@ -20,7 +20,16 @@
     "uses": {
       "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        },
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "requirements": "低语学院等级 3",
     "activities": {
@@ -210,7 +219,9 @@
       "repeatable": false,
       "items": []
     },
-    "properties": []
+    "properties": [
+      "mgc"
+    ]
   },
   "effects": [],
   "folder": "C6YEN48sqsaCJFke",

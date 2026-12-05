@@ -228,7 +228,35 @@
       "effectCondition": "",
       "removeAttackDamageButtons": "default"
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "genericConfig": {
+        "chris-premades": {
+          "reduceDamageTaken": {
+            "rollActivity": [
+              "dnd5eactivity000"
+            ],
+            "range": "30",
+            "alliesOnly": true,
+            "source": "any",
+            "attackType": "",
+            "damageTypes": [],
+            "skipIncapacitated": true,
+            "seeSource": false,
+            "confirm": true
+          }
+        }
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "chris-premades",
+            "identifier": "reduceDamageTaken",
+            "rules": "all"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

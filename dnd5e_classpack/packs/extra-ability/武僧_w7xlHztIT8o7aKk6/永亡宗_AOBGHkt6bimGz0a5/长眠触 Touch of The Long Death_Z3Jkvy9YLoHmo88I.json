@@ -37,17 +37,17 @@
           "targets": [
             {
               "type": "itemUses",
-              "target": "feat:ki",
               "value": "1",
+              "target": "feat:ki",
               "scaling": {
-                "mode": "",
+                "mode": "amount",
                 "formula": ""
               }
             }
           ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": true,
+            "max": "10"
           },
           "spellSlot": true
         },
@@ -98,22 +98,21 @@
           "onSave": "half",
           "parts": [
             {
-              "number": 2,
-              "denomination": 10,
-              "bonus": "",
-              "types": [
-                "necrotic"
-              ],
               "custom": {
                 "enabled": false,
                 "formula": ""
               },
+              "number": 2,
+              "denomination": 10,
+              "bonus": "",
+              "modifiers": [],
+              "types": [
+                "necrotic"
+              ],
               "scaling": {
                 "mode": "whole",
-                "number": null,
-                "formula": ""
-              },
-              "modifiers": []
+                "number": 1
+              }
             }
           ],
           "critical": {
@@ -129,10 +128,11 @@
             "formula": "",
             "bonus": "@flags.dnd5e_classpack.kiSaveDCBonus"
           },
-          "visible": true
+          "visible": true,
+          "bonus": ""
         },
         "sort": 0,
-        "img": null,
+        "img": "",
         "behaviors": [],
         "flags": {},
         "visibility": {
@@ -144,7 +144,7 @@
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
+        "otherActivityId": "",
         "macroData": {
           "name": "",
           "command": ""
@@ -217,7 +217,8 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": ""
       }
     },
     "identifier": "touch-of-the-long-death",

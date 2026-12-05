@@ -29,115 +29,122 @@
     },
     "requirements": "命流宗等级 17",
     "activities": {
-      "dnd5eactivity000": {
-        "_id": "dnd5eactivity000",
-        "type": "damage",
+      "efmCm4H6Wv8AtCjw": {
+        "type": "heal",
+        "name": "",
+        "_id": "efmCm4H6Wv8AtCjw",
+        "img": "",
+        "sort": 0,
         "activation": {
           "type": "action",
-          "value": 1,
-          "condition": "5 点气。",
-          "override": false
+          "override": false,
+          "condition": ""
         },
+        "behaviors": [],
         "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "feat:ki",
-              "value": "5",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": false
           },
-          "spellSlot": true
+          "spellSlot": true,
+          "targets": []
         },
         "description": {
-          "chatFlavor": "",
-          "value": ""
+          "value": "",
+          "chatFlavor": ""
         },
         "duration": {
-          "concentration": false,
           "units": "inst",
-          "special": "",
-          "override": false,
-          "expiry": null
+          "expiry": null,
+          "concentration": false,
+          "override": false
         },
         "effects": [],
+        "flags": {
+          "cat": {
+            "genericConfig": {
+              "chris-premades": {
+                "choiceRemoveCondition": {
+                  "conditions": [
+                    "poisoned",
+                    "blinded",
+                    "deafened",
+                    "paralyzed",
+                    "stunned"
+                  ],
+                  "affects": "target",
+                  "count": "100",
+                  "targetChooses": false,
+                  "autoSingle": true,
+                  "requireCondition": false,
+                  "reactionConditions": [],
+                  "minimumRoll": "0"
+                }
+              }
+            },
+            "macros": {
+              "roll": [
+                {
+                  "source": "chris-premades",
+                  "identifier": "choiceRemoveCondition",
+                  "rules": "all"
+                }
+              ]
+            }
+          }
+        },
         "range": {
           "units": "self",
-          "special": "",
-          "override": false
+          "override": false,
+          "special": ""
         },
         "target": {
           "template": {
-            "count": "",
             "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "spec",
-            "stationary": false
+            "stationary": false,
+            "units": "ft",
+            "type": ""
           },
           "affects": {
-            "count": "1",
-            "type": "object",
             "choice": false,
-            "special": ""
+            "type": ""
           },
-          "prompt": true,
-          "override": false
+          "override": false,
+          "prompt": true
         },
         "uses": {
           "spent": 0,
-          "max": "",
-          "recovery": []
+          "recovery": [],
+          "max": ""
         },
-        "damage": {
-          "critical": {
-            "allow": false,
-            "bonus": ""
-          },
-          "parts": [
-            {
-              "number": 4,
-              "denomination": 10,
-              "bonus": "@abilities.wis.mod",
-              "types": [
-                "healing"
-              ],
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "scaling": {
-                "mode": "whole",
-                "number": null,
-                "formula": ""
-              },
-              "modifiers": []
-            }
-          ]
-        },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
         "visibility": {
-          "level": {},
+          "level": {
+            "min": null,
+            "max": null
+          },
           "requireAttunement": false,
           "requireIdentification": false,
-          "requireMagic": false
+          "requireMagic": false,
+          "identifier": ""
+        },
+        "healing": {
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false
+          },
+          "modifiers": [],
+          "scaling": {
+            "number": 1
+          },
+          "number": 4,
+          "denomination": 10,
+          "bonus": "@abilities.wis.mod"
         },
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
+        "otherActivityId": "none",
         "macroData": {
           "name": "",
           "command": ""
@@ -157,6 +164,9 @@
           "triggeredActivityRollAs": "self",
           "triggeredActivityConsume": true,
           "triggeredActivityConfigure": true,
+          "followUp": false,
+          "followUpTargets": "default",
+          "followUpCondition": "",
           "autoConsume": false,
           "forceConsumeDialog": "default",
           "forceRollDialog": "default",
@@ -173,12 +183,14 @@
           "chooseEffects": false,
           "toggleEffect": false,
           "ignoreFullCover": false,
+          "targetMustBeSeen": false,
           "removeChatButtons": "default",
           "magicEffect": false,
           "magicDamage": false,
           "noConcentrationCheck": false,
           "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+          "autoCEEffects": "default",
+          "statuses": []
         },
         "isOverTimeFlag": false,
         "overTimeProperties": {
@@ -195,6 +207,9 @@
           "wallRestriction": "none",
           "regionVisibility": 2,
           "attachToken": "default",
+          "moveDistance": 0,
+          "moveDirection": "away",
+          "moveTiming": "start",
           "templateOrigin": "default",
           "rules": []
         },

@@ -122,13 +122,40 @@
             "calculation": "spellcasting",
             "formula": ""
           },
-          "visible": true
+          "visible": true,
+          "bonus": ""
         },
         "sort": 0,
         "name": "",
         "img": "",
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "genericConfig": {
+              "chris-premades": {
+                "pushOnHit": {
+                  "distance": "20",
+                  "choose": false,
+                  "stopAdjacent": false,
+                  "maxSize": "",
+                  "animation": {
+                    "source": "none",
+                    "identifier": "none"
+                  }
+                }
+              }
+            },
+            "macros": {
+              "roll": [
+                {
+                  "source": "chris-premades",
+                  "identifier": "pushOnHit",
+                  "rules": "all"
+                }
+              ]
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -138,7 +165,7 @@
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
+        "otherActivityId": "",
         "macroData": {
           "name": "",
           "command": ""

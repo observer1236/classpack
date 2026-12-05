@@ -229,7 +229,40 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "genericConfig": {
+        "chris-premades": {
+          "preventDeath": {
+            "confirm": true,
+            "killedOutright": true,
+            "deathOnly": false,
+            "saveActivity": "",
+            "dcFromDamage": false,
+            "excludeCritical": false,
+            "excludeDamageTypes": [],
+            "display": true,
+            "targetHP": "",
+            "healingTraits": false,
+            "useActivity": "dnd5eactivity000",
+            "requiredSummons": [],
+            "requiredEffects": [],
+            "range": "0",
+            "alliesOnly": true,
+            "othersOnly": false
+          }
+        }
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "chris-premades",
+            "identifier": "preventDeath",
+            "rules": "all"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

@@ -212,12 +212,9 @@
           "targets": [
             {
               "type": "spellSlots",
-              "target": "5",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "target": "5",
+              "scaling": {}
             }
           ],
           "scaling": {
@@ -282,7 +279,7 @@
           "visible": false
         },
         "sort": 100000,
-        "img": null,
+        "img": "",
         "behaviors": [],
         "flags": {},
         "visibility": {
@@ -294,7 +291,7 @@
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
+        "otherActivityId": "",
         "macroData": {
           "name": "",
           "command": ""
@@ -367,7 +364,7 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "name": "现世传说（5 环法术位）"
+        "name": "使用五环法术位"
       },
       "livingLegendHit1": {
         "_id": "livingLegendHit1",
@@ -382,12 +379,8 @@
           "targets": [
             {
               "type": "activityUses",
-              "target": "",
               "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
+              "scaling": {}
             }
           ],
           "scaling": {
@@ -451,7 +444,7 @@
           "visible": false
         },
         "sort": 200000,
-        "img": null,
+        "img": "",
         "behaviors": [],
         "flags": {
           "cat": {
@@ -467,7 +460,7 @@
         "useConditionText": "",
         "useConditionReason": "",
         "effectConditionText": "",
-        "otherActivityId": null,
+        "otherActivityId": "",
         "macroData": {
           "name": "",
           "command": ""
@@ -540,7 +533,7 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "name": "现世传说：改为命中",
+        "name": "改为命中",
         "identifier": "living-legend-hit"
       }
     },
@@ -574,6 +567,16 @@
             "priority": 20,
             "conditions": "{}",
             "replacement": ""
+          },
+          {
+            "key": "check",
+            "type": "dnd5e.advantage",
+            "value": 1,
+            "phase": "initial",
+            "_id": "HfDX2JoMZDvxJSOk",
+            "conditions": "{\n  \"k\": \"roll.ability\",\n  \"v\": \"cha\"\n}",
+            "replacement": "",
+            "priority": null
           }
         ],
         "origin": {
@@ -619,6 +622,23 @@
               }
             ]
           }
+        },
+        "dae": {
+          "enableCondition": "",
+          "disableCondition": "",
+          "stackable": "noneName",
+          "applicationMode": "default",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "selfTarget": false,
+          "selfTargetAlways": false,
+          "dontApply": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
         }
       },
       "_stats": {
@@ -658,6 +678,13 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
     }
   },
   "_stats": {

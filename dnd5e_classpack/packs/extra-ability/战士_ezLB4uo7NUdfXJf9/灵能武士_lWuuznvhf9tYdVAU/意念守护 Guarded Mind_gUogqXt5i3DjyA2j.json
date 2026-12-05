@@ -198,7 +198,24 @@
       }
     },
     "identifier": "guarded-mind",
-    "advancement": {},
+    "advancement": {
+      "993ubh9gBkdyAOqt": {
+        "name": "",
+        "type": "Trait",
+        "_id": "993ubh9gBkdyAOqt",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [],
+          "grants": [
+            "dr:psychic"
+          ],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -211,69 +228,7 @@
     },
     "properties": []
   },
-  "effects": [
-    {
-      "_id": "MD0I78qdXlo1vefM",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.extra-ability.gUogqXt5i3DjyA2j",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得心灵抗性",
-      "img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.traits.dr.value",
-            "value": "psychic",
-            "priority": null,
-            "type": "add",
-            "phase": "initial",
-            "_id": "Y7Pkj2kuWBMGmS7G",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!gUogqXt5i3DjyA2j.MD0I78qdXlo1vefM"
-    }
-  ],
+  "effects": [],
   "folder": "lWuuznvhf9tYdVAU",
   "sort": 36600000,
   "flags": {

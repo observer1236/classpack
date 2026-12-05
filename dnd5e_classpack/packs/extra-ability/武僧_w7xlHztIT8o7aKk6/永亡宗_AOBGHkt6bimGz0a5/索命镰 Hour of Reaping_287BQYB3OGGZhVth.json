@@ -217,9 +217,9 @@
       "name": "索命镰 Hour of Reaping",
       "origin": null,
       "duration": {
-        "value": 1,
-        "units": "rounds",
-        "expiry": "turnStart",
+        "value": null,
+        "units": "seconds",
+        "expiry": "sourceEnd",
         "expired": false
       },
       "disabled": false,
@@ -235,7 +235,10 @@
           "stackable": "noneName",
           "showIcon": false,
           "durationExpression": "",
-          "specialDuration": []
+          "specialDuration": [],
+          "applicationMode": "default",
+          "expiryMode": "default",
+          "macroRepeat": "none"
         },
         "core": {
           "overlay": false
