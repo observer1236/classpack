@@ -1,0 +1,240 @@
+{
+  "_id": "ff8ce96c86f6a348",
+  "name": "棘影之环 Circlet of Barbed Vision（休眠态）",
+  "type": "equipment",
+  "img": "icons/commodities/treasure/token-cross-gem-yellow.webp",
+  "folder": "1eba29c944a510e9",
+  "effects": [
+    {
+      "_id": "72f099d1b69cc975",
+      "type": "base",
+      "name": "穿戴效果",
+      "img": "icons/commodities/treasure/token-cross-gem-yellow.webp",
+      "disabled": false,
+      "transfer": true,
+      "origin": "Compendium.dnd5e_classpack.itempack.Item.ff8ce96c86f6a348",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "_id": "d301607e0f0a7b70",
+            "key": "system.abilities.cha.value",
+            "value": -2,
+            "type": "add",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "ccbc3637d933f875",
+            "key": "system.rolls.initiative.mode",
+            "value": 1,
+            "type": "upgrade",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.itempack.Item.ff8ce96c86f6a348",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "start": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!ff8ce96c86f6a348.72f099d1b69cc975"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "circlet-of-barbed-vision-dormant",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>奇物，传说（需非善良阵营生物同调）<br></em>当你戴上这个由多节缟玛瑙组成的头环时，黑色的倒钩会刺入你的头部。头环将扭曲你的外表以取悦蛛后，同时赋予你力量。没有人知晓棘影之环目前所在何处，但有传言说，一名被称为“命定终局”的幽灵刺客正在寻找这个遗物。<br></p><h3>休眠态 Dormant State</h3><p>当棘影之环处于休眠态，佩戴时你在先攻掷骰上具有优势，但你的魅力值减少2点。移除头环后，你的魅力值恢复正常，但你会受到4d6的心灵伤害。<br>此外，当你进行攻击检定时，你可以用你的反应在此次攻击检定上获得+5加值。你在掷骰完成后，而DM说出攻击是否命中之前，做出这个选择。之后直到你完成一次短休或长休前，你不能再次使用这个特性。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "7031cd7160d0dfff": {
+        "_id": "7031cd7160d0dfff",
+        "type": "utility",
+        "name": "攻击检定加5",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "44b1972b5f99ec17": {
+        "_id": "44b1972b5f99ec17",
+        "type": "damage",
+        "name": "摘除头环",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ff8ce96c86f6a348"
+}

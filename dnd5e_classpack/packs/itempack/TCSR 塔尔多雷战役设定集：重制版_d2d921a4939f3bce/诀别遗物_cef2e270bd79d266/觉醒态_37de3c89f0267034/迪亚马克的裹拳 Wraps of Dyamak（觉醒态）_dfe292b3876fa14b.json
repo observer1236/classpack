@@ -1,0 +1,177 @@
+{
+  "_id": "dfe292b3876fa14b",
+  "name": "迪亚马克的裹拳 Wraps of Dyamak（觉醒态）",
+  "type": "equipment",
+  "img": "icons/skills/melee/hand-grip-staff-teal.webp",
+  "folder": "37de3c89f0267034",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "wraps-of-dyamak-awakened",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>奇物，传说（需武僧同调）<br></em>这些厚厚的施了魔法的布条，由古代武僧迪亚马克创造并使用，它被未知来源的鲜血染成了深红色。目前尚不清楚这些缠手带所在何处。<br></p><h3>休眠态 Dormant State</h3><p>当迪亚马克的裹拳处于休眠态时，你穿戴它时徒手打击的攻击检定和伤害掷骰获得+1加值。<br>此外，当你完成短休或长休时，你会获得与你的气数量相等的临时生命值。<br></p><h3><strong>觉醒态 Awakened State</strong></h3><p>当迪亚马克的裹拳达到觉醒态时，获得以下属性：</p>\n<ul>\n  <li>\n 徒手打击的攻击检定和伤害掷骰的加值变为+2。\n  </li><li>\n 你可以通过裹拳以一个附赠动作施放@UUID[Compendium.dnd5e_classpack.spell.Item.Cnzcy1Tu7gt6xYHm]{迷踪步}misty \n  step，并消失在一片深红色的迷雾中。直到你完成一次短休或长休，或直到你以徒手打击对敌方生物造成重击后，才能再次使用裹拳的这个特性。</li></ul>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "90b4ecc981e4bb2a": {
+        "_id": "90b4ecc981e4bb2a",
+        "type": "heal",
+        "name": "休息后获得临时生命",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@classes.monk.levels"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      },
+      "b92ad5821d2c97e2": {
+        "_id": "b92ad5821d2c97e2",
+        "type": "cast",
+        "name": "迷踪步",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "sr",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireIdentification": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Cnzcy1Tu7gt6xYHm",
+          "level": 2,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dfe292b3876fa14b"
+}

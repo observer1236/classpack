@@ -1,0 +1,202 @@
+{
+  "_id": "eb53fccc98031ca6",
+  "name": "大地岩板 Earthboard",
+  "type": "equipment",
+  "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+  "folder": "15fe3690a08b5d05",
+  "effects": [
+    {
+      "_id": "2a4fee4433ce4a29",
+      "type": "base",
+      "name": "落地冲击：倒地",
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "disabled": false,
+      "transfer": false,
+      "origin": "Compendium.dnd5e_classpack.itempack.Item.eb53fccc98031ca6",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [
+        "prone"
+      ],
+      "system": {
+        "changes": [],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.itempack.Item.eb53fccc98031ca6",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "showIcon": 2,
+      "start": null,
+      "tint": "#ffffff",
+      "folder": null,
+      "_key": "!items.effects!eb53fccc98031ca6.2a4fee4433ce4a29"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "earthboard",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>奇物</em><em>，</em><em>珍稀</em><em>（需</em><em>同调</em><em>）</em></em></p>\n<p>大地岩板是一块约三英寸厚、九英尺长、两英尺宽的花岗岩板，具有光滑的锥形末端。然而，其平凡的外观掩盖了其独特的元素力量，当生物与它同调时，它的重量可减轻至40磅。当大地阿沙里泰拉Terrah部落在崖堡山脉Cliffkeep \nMountains的峭壁间跋涉时，经常可以看到他们背着这些岩板。</p>\n<p>站上大地岩板时，你可以获得以下好处：</p>\n<ul><li><p>当使用大地岩板在固体地面（而非液体表面）上滑行时，你的速度提升至60尺。</p></li>\n<li><p>如果你从坚实的地面上跳起，你跳远可以跨越的距离提升至60尺。当你结束此次跳跃时，你可以选择猛烈撞击地面，产生冲击波。你周围20尺范围内每个站在地面上的生物都必须成功通过DC \n14的力量豁免，否则就会倒地。</p></li>\n<li><p>你获得20尺掘穴速度，并且可以在泥土或坚硬的岩石中进行挖掘，同时在身后留下一条直径5尺的隧道。作为一个动作，你可以将该掘穴速度提升至60尺，直到你的下回合开始。</p></li>\n<li><p>大地岩板始终与你一起移动，直到你决定将其卸下（无需任何动作）。</p></li>\n</ul><p>当你回合结束时如果你没有站在大地岩板上，你会失去这些好处。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 40,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "e05af7a398d82e92": {
+        "_id": "e05af7a398d82e92",
+        "type": "save",
+        "name": "落地冲击",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "type": "radius",
+            "size": "20"
+          },
+          "prompt": true,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "14"
+          },
+          "visible": true
+        },
+        "effects": [
+          {
+            "_id": "2a4fee4433ce4a29",
+            "uuid": null,
+            "onSave": false,
+            "level": {}
+          }
+        ]
+      },
+      "30e664643caf7c15": {
+        "_id": "30e664643caf7c15",
+        "type": "utility",
+        "name": "快速掘穴",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eb53fccc98031ca6"
+}

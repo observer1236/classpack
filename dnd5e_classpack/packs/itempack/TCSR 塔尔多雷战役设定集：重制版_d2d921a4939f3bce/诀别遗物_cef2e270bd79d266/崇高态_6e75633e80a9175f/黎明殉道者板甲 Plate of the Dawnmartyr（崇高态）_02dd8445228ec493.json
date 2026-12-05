@@ -1,0 +1,367 @@
+{
+  "_id": "02dd8445228ec493",
+  "name": "黎明殉道者板甲 Plate of the Dawnmartyr（崇高态）",
+  "type": "equipment",
+  "img": "icons/equipment/chest/breastplate-cuirass-steel-grey.webp",
+  "folder": "6e75633e80a9175f",
+  "effects": [
+    {
+      "_id": "b31dc36d73889f47",
+      "type": "base",
+      "name": "穿戴效果",
+      "img": "icons/equipment/chest/breastplate-cuirass-steel-grey.webp",
+      "disabled": false,
+      "transfer": true,
+      "origin": "Compendium.dnd5e_classpack.itempack.Item.02dd8445228ec493",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "_id": "e22a1946d33cd370",
+            "key": "system.traits.ci.value",
+            "value": "frightened",
+            "type": "add",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "3373567c14cb9796",
+            "key": "system.traits.dr.value",
+            "value": "fire",
+            "type": "add",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.itempack.Item.02dd8445228ec493",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "start": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!02dd8445228ec493.b31dc36d73889f47"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "plate-of-the-dawnmartyr-exalted",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>护甲（板甲），传说（需同调）<br></em>美丽的银色漩涡纹路和无价的切割红宝石装饰着这套由铜与金所铸的盔甲。传说在灾祸之战的尾声，黎明之父的大祭司杜安娜Duana在古尔-卓纳斯Ghor \nDranas战役中殉难时身上正穿戴着它。在近代，它被派克·巧足Pike Trickfoot穿戴。她是永恒之光的传奇牧师，并且曾在与五色会Chroma \nConclave和耳语者Whispered One作战时穿戴它。<br></p><h3>休眠态 Dormant State</h3><p>当黎明殉道者板甲处于休眠态时，你穿戴它时获得+1的AC加值。<br>当你5尺范围内的生物对你进行近战攻击并命中你时，你可以用你的反应斥责该生物，并对其造成1d6火焰伤害。<br></p><h3>觉醒态 Awakened State</h3><p>当黎明殉道者板甲达到觉醒态时，你获得以下好处：</p>\n<ul>\n  <li>\n护甲的AC加值提升至+2。\n  </li><li>\n你免疫恐慌状态。\n  </li><li>\n你获得火焰伤害抗性。\n  </li><li>\n当你斥责攻击者时，你造成的火焰伤害增加到2d6。</li></ul>\n<h3>崇高态 Exalted State</h3><p>当黎明殉道者板甲达到崇高态时，你将获得以下好处：</p>\n<ul>\n  <li>\n 护甲的AC加值提升至+3。\n  </li><li>\n 当你斥责攻击者时，你可以选择造成火焰伤害或光耀伤害。\n  </li><li>\n 当你的生命值降至0时，你可以选择释放出一道治愈之火环绕着你。你恢复1点生命值并站起身。你周围10尺内的每个敌人受到2d6的火焰伤害或光耀伤害（由你选择）。直到你完成一次长休前，你不能再使用该特性。</li></ul>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 65,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "stealthDisadvantage",
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "144ed0738d565c58": {
+        "_id": "144ed0738d565c58",
+        "type": "damage",
+        "name": "斥责攻击者",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "fire"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "29e8a7f850561e33": {
+        "_id": "29e8a7f850561e33",
+        "type": "damage",
+        "name": "光耀斥责",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "radiant"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "7c49f52dba52d6e2": {
+        "_id": "7c49f52dba52d6e2",
+        "type": "heal",
+        "name": "释放治愈之火",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "1"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      },
+      "6f11aa759b6e628e": {
+        "_id": "6f11aa759b6e628e",
+        "type": "damage",
+        "name": "治愈之火：敌人受伤",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "fire",
+                "radiant"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "type": {
+      "value": "heavy",
+      "baseItem": "plate"
+    },
+    "armor": {
+      "value": 18,
+      "dex": 0,
+      "magicalBonus": "3"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!02dd8445228ec493"
+}

@@ -1,0 +1,116 @@
+{
+  "_id": "2928c693ab0751ca",
+  "name": "无限通镜 Mirror of Infinite Transpondence",
+  "type": "equipment",
+  "img": "icons/magic/perception/eye-ringed-green.webp",
+  "folder": "af8dad38475b063e",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "mirror-of-infinite-transpondence",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>奇物，极珍稀</em></em></p>\n<p>这些银手镜总是成对出现。当以一个动作启动时这面镜子和与之相连的镜子会建立长达10分钟的可视连接，就像一扇窗户的两侧。即使两边位于不同位面，镜像也会彼此相连。</p>\n<p>当找到一面时，DM觉得成对的镜子由何人拥有。你可以通过下表掷骰决定，其中提到的名字在第二章里有详述。</p>\n<p>一旦两端激活无限通镜的连接累计达到三次，直到下个黎明前无限通镜不能被再次激活。</p>\n<p><strong>镜子位置 Mirror Locations</strong></p>\n<table>\n  \n  <tbody><tr>\n    <td>\n      <p><strong>d</strong><strong>8</strong></p></td>\n    <td>\n      <p><strong>地点</strong></p></td>\n    <td>\n      <p><strong>持有者</strong></p></td></tr>\n  <tr>\n    <td>\n      <p>1</p></td>\n    <td>\n      <p>埃蒙Emon</p></td>\n    <td>\n      <p>“探寻者”欧德萨·塔尔多雷</p></td></tr>\n  <tr>\n    <td>\n      <p>2</p></td>\n    <td>\n      <p>白石城Whitestone</p></td>\n    <td>\n      <p>没有人，镜子在一间空空如也的地牢里</p></td></tr>\n  <tr>\n    <td>\n      <p>3</p></td>\n    <td>\n      <p>基马尔Kymal</p></td>\n    <td>\n      <p>赛科尔“百万富翁”乌托洛特</p></td></tr>\n  <tr>\n    <td>\n      <p>4</p></td>\n    <td>\n      <p>威斯特伦Westruun</p></td>\n    <td>\n      <p>“寰宇先知”埃司奇尔·林达伦</p></td></tr>\n  <tr>\n    <td>\n      <p>5</p></td>\n    <td>\n      <p>辛贡Syngorn</p></td>\n    <td>\n      <p>欧斯特拉，“追忆之音”</p></td></tr>\n  <tr>\n    <td>\n      <p>6</p></td>\n    <td>\n      <p>水元素位面The Elemental Plane of Water</p></td>\n    <td>\n      <p>赫迪夫·荀迪“银色淤泥之领主”</p></td></tr>\n  <tr>\n    <td>\n      <p>7</p></td>\n    <td>\n      <p>阴影位面The Plane of Shadow</p></td>\n    <td>\n      <p>一位残存者-受选之人Remnant chosen（见第六章怪物部分）</p></td></tr>\n  <tr>\n    <td>\n      <p>8</p></td>\n    <td>\n      <p>不明的某处An untraceable location</p></td>\n    <td>\n      <p>奇迹匠师</p></td></tr></tbody></table><p>@UUID[Compendium.dnd5e_classpack.rtable.RollTable.80b9c40a05355f86]{无限通镜的位置 Mirror Locations}</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "veryRare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "6e9758fc4ed2d85e": {
+        "_id": "6e9758fc4ed2d85e",
+        "type": "utility",
+        "name": "打开镜面视窗",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2928c693ab0751ca"
+}

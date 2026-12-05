@@ -1,0 +1,129 @@
+{
+  "_id": "95e136b9b7333b3c",
+  "name": "黎明殉道者板甲 Plate of the Dawnmartyr（休眠态）",
+  "type": "equipment",
+  "img": "icons/equipment/chest/breastplate-cuirass-steel-grey.webp",
+  "folder": "1eba29c944a510e9",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "plate-of-the-dawnmartyr-dormant",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>护甲（板甲），传说（需同调）<br></em>美丽的银色漩涡纹路和无价的切割红宝石装饰着这套由铜与金所铸的盔甲。传说在灾祸之战的尾声，黎明之父的大祭司杜安娜Duana在古尔-卓纳斯Ghor \nDranas战役中殉难时身上正穿戴着它。在近代，它被派克·巧足Pike Trickfoot穿戴。她是永恒之光的传奇牧师，并且曾在与五色会Chroma \nConclave和耳语者Whispered One作战时穿戴它。<br></p><h3>休眠态 Dormant State</h3><p>当黎明殉道者板甲处于休眠态时，你穿戴它时获得+1的AC加值。<br>当你5尺范围内的生物对你进行近战攻击并命中你时，你可以用你的反应斥责该生物，并对其造成1d6火焰伤害。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 65,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "stealthDisadvantage",
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "4efcc15068bed31d": {
+        "_id": "4efcc15068bed31d",
+        "type": "damage",
+        "name": "斥责攻击者",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "fire"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "type": {
+      "value": "heavy",
+      "baseItem": "plate"
+    },
+    "armor": {
+      "value": 18,
+      "dex": 0,
+      "magicalBonus": "1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!95e136b9b7333b3c"
+}

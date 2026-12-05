@@ -1,0 +1,286 @@
+{
+  "_id": "7031bbe8394bb88b",
+  "name": "火焰之友提灯 Flamefriend Lantern",
+  "type": "equipment",
+  "img": "icons/magic/fire/elemental-fire-flying.webp",
+  "folder": "15fe3690a08b5d05",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "flamefriend-lantern",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>奇物</em><em>，</em><em>珍稀</em><em>（需</em><em>同调</em><em>）</em></em></p>\n<p>这个铁铸的提灯里装有小型的火元素精魄。要与该物品进行同调，你需要成功通过一次DC \n10的魅力检定，以与提灯内的精魄建立联系。</p>\n<p><strong>光与火焰 </strong><strong>Light \nand Flame</strong><strong>。</strong>在与提灯同调时，你可以用口头命令让元素精魄发光（无需任何动作），使提灯发出至多60尺半径的明亮光照（具体距离由你决定），以及额外相同数值距离的微光光照。你还可以通过提灯随意施放@UUID[Compendium.dnd5e_classpack.spell.Item.axyaTwbdF8zn6BYi]{燃火术}produce \nflame戏法，你施展该法术的施法关键属性为感知。</p>\n<p><strong>元素精华 </strong><strong>Elemental \nEssence</strong><strong>。</strong>提灯中的火元素精魄可以赋予你一小部分它的力量。作为一个动作，你将获得下列一项你选择的好处，持续1小时：</p>\n<ul><li><p>你获得火焰伤害抗性。</p></li>\n<li><p>每当一个生物用近战攻击命中你时，该生物就会受到等于你的熟练加值的火焰伤害。</p></li>\n<li><p>你可以从提灯施放3环版本的@UUID[Compendium.dnd5e_classpack.spell.Item.CB9z74KJLWMplGuz]{燃烧之手}burning hands法术（法术豁免DC 15）。一旦你施放了这个法术，直到你下次使用提灯的这个特性前，你不能这样做。</p></li>\n</ul><p>一旦这个火元素精魄以这种方式与你分享了它的力量，直到下个黎明前它都无法再向你分享。</p>\n<p><strong>任性调谐 </strong><strong>Willful \nAttunement</strong><strong>。</strong>你对提灯的同调会持续到你选择断开它，或者直到你激怒元素精魄（通过将提灯浸入水中，攻击另一个非敌对的元素生物等）。你可以尝试再次与提灯进行同调，并在短休或长休期间重复检定以与元素精魄建立联系，但你在进行该检定时具有劣势，直到你向元素精魄完成了赔罪。具体由DM进行裁定。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "0805935ff0edd77b": {
+        "_id": "0805935ff0edd77b",
+        "type": "utility",
+        "name": "调整照明",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      },
+      "0e60ead54f88a963": {
+        "_id": "0e60ead54f88a963",
+        "type": "cast",
+        "name": "造火术",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireIdentification": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.axyaTwbdF8zn6BYi",
+          "level": 0,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        }
+      },
+      "35a2128c46cb306e": {
+        "_id": "35a2128c46cb306e",
+        "type": "utility",
+        "name": "请求元素精华",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour",
+          "concentration": false,
+          "override": true
+        }
+      },
+      "19313724cf79fea5": {
+        "_id": "19313724cf79fea5",
+        "type": "damage",
+        "name": "受近战命中：精华反伤",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "fire"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@prof"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "a646c20401dbb74e": {
+        "_id": "a646c20401dbb74e",
+        "type": "cast",
+        "name": "元素精华：燃烧之手",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "只在所选精华持续期间施放一次。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireIdentification": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.CB9z74KJLWMplGuz",
+          "level": 3,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "15",
+            "override": true
+          },
+          "spellbook": false
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7031bbe8394bb88b"
+}

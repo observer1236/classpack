@@ -1,0 +1,131 @@
+{
+  "_id": "c449c24417b29933",
+  "name": "回音石 Echo Stone",
+  "type": "equipment",
+  "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+  "folder": "af8dad38475b063e",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "echo-stone",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>奇物，非普通</em></em></p>\n<p>这块暗蓝色的河石摸起来很软，如果落在地上，它发出的声音很小。当以一个动作挤压回音石时，它会微弱地发光，持续1分钟。石头在发光时会记录下15尺内发出的所有声音，然后每5分钟以相等的音量重复播放一次。这种循环会一直持续至石头被再次挤压，然后它会沉默下来。以一个动作快速连续挤压石头两次能够让它播放出最近录制的声音，而非录制新的声音。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "uncommon"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "06efd447d03b6fd3": {
+        "_id": "06efd447d03b6fd3",
+        "type": "utility",
+        "name": "录音",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "15",
+          "units": "ft",
+          "override": true
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "concentration": false,
+          "override": true
+        }
+      },
+      "bd3dfce7b664405c": {
+        "_id": "bd3dfce7b664405c",
+        "type": "utility",
+        "name": "停止或播放录音",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!c449c24417b29933"
+}

@@ -1,0 +1,97 @@
+{
+  "_id": "11a22a2ca60b1009",
+  "name": "流形权杖 Rod of Mercurial Form",
+  "type": "equipment",
+  "img": "icons/weapons/staves/staff-ornate-hook.webp",
+  "folder": "af8dad38475b063e",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "rod-of-mercurial-form",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>奇物，非普通</em></em></p>\n<p>这根不起眼的钢棍上刻着代表不同武器的小符号，以及花体字样“T.D”。手持棍子的生物可以用一个附赠动作大声说出任何简易和军用武器的名字，将钢棍变成对应的武器。当作为远程武器时，权杖会用魔法创造出自己的弹药，弹药会在攻击命中或失手后消失不见。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "uncommon"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "a086c66742509923": {
+        "_id": "a086c66742509923",
+        "type": "utility",
+        "name": "改变武器形态",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!11a22a2ca60b1009"
+}

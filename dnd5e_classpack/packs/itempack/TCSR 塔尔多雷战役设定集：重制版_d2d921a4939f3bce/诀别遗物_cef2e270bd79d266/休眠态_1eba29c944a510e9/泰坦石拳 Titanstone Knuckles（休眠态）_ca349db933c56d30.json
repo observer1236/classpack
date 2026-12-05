@@ -1,0 +1,131 @@
+{
+  "_id": "ca349db933c56d30",
+  "name": "泰坦石拳 Titanstone Knuckles（休眠态）",
+  "type": "equipment",
+  "img": "icons/skills/melee/hand-grip-staff-teal.webp",
+  "folder": "1eba29c944a510e9",
+  "effects": [
+    {
+      "_id": "36dde9c53073da9d",
+      "type": "base",
+      "name": "穿戴效果",
+      "img": "icons/skills/melee/hand-grip-staff-teal.webp",
+      "disabled": false,
+      "transfer": true,
+      "origin": "Compendium.dnd5e_classpack.itempack.Item.ca349db933c56d30",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "_id": "0164b3a03849ef8e",
+            "key": "system.abilities.str.value",
+            "value": 22,
+            "type": "override",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.itempack.Item.ca349db933c56d30",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "start": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!ca349db933c56d30.36dde9c53073da9d"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "titanstone-knuckles-dormant",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>奇物，传说（需同调）</em><br>这对手套由一位被杀死的大地之原初者的石头心脏雕琢而成，能给予佩戴者不可估量的力量。最近，它的使用者是传奇的野蛮人格罗格·强颚Grog \nStrongjaw，他仍然持有这些手套，在塔尔多雷和整个艾桑椎亚寻找值得一战的挑战者。<br></p><h3>休眠态 Dormant State</h3><p>当泰坦石拳处于休眠态，你穿戴这对手套时，你的力量变为22。此外，你的武器攻击对物件和建筑造成双倍伤害。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {},
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ca349db933c56d30"
+}

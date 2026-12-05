@@ -1,0 +1,122 @@
+{
+  "_id": "c1a3a17fd7e7d449",
+  "name": "灾灭弩矢效应 Cataclysm Bolt Effects",
+  "img": "icons/svg/d20-black.svg",
+  "folder": "bba000ae435030ff",
+  "description": "<table>\n  \n  <tbody><tr>\n    <td>\n      <p><strong>d</strong><strong>6</strong></p></td>\n    <td>\n      <p><strong>效果</strong></p></td></tr>\n  <tr>\n    <td>\n      <p>1-2</p></td>\n    <td>\n      <p>弩矢炸成一团烈火，对目标和其5尺内每个生物造成3d8火焰伤害。</p></td></tr>\n  <tr>\n    <td>\n      <p>3-4</p></td>\n    <td>\n      <p>弩矢凝结目标周围的空气，将其冻在坚冰之中。目标和每个5尺内的生物必须成功通过DC \n      17的敏捷豁免否则受到1d10寒冷伤害并直到你的下个回合结束被束缚。</p></td></tr>\n  <tr>\n    <td>\n      <p>5</p></td>\n    <td>\n      <p>弩矢放出一波暗蚀的能量。目标受到2d6暗蚀伤害并且必须成功通过DC 16的力量豁免否则直到你的下个回合结束被震慑。</p></td></tr>\n  <tr>\n    <td>\n      <p>6</p></td>\n    <td>\n      <p>弩矢炸裂成一阵弹雨。对目标再进行六次额外的远程攻击，每一次攻击的攻击加值为+7，命中造成1d6穿刺伤害。</p></td></tr></tbody></table>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "d02aa832ee8f0229",
+      "type": "text",
+      "name": "烈焰",
+      "description": "弩矢炸成一团烈火，对目标和其5尺内每个生物造成3d8火焰伤害。",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!c1a3a17fd7e7d449.d02aa832ee8f0229"
+    },
+    {
+      "_id": "f71ba0c0e63d8295",
+      "type": "text",
+      "name": "结冰",
+      "description": "弩矢凝结目标周围的空气，将其冻在坚冰之中。目标和每个5尺内的生物必须成功通过DC 17的敏捷豁免否则受到1d10寒冷伤害并直到你的下个回合结束被束缚。",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!c1a3a17fd7e7d449.f71ba0c0e63d8295"
+    },
+    {
+      "_id": "c4aacd29523f3eb1",
+      "type": "text",
+      "name": "黯蚀冲击",
+      "description": "弩矢放出一波暗蚀的能量。目标受到2d6暗蚀伤害并且必须成功通过DC 16的力量豁免否则直到你的下个回合结束被震慑。",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!c1a3a17fd7e7d449.c4aacd29523f3eb1"
+    },
+    {
+      "_id": "e5c7caca4e5809f7",
+      "type": "text",
+      "name": "弩雨",
+      "description": "弩矢炸裂成一阵弹雨。对目标再进行六次额外的远程攻击，每一次攻击的攻击加值为+7，命中造成1d6穿刺伤害。",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!tables.results!c1a3a17fd7e7d449.e5c7caca4e5809f7"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!c1a3a17fd7e7d449"
+}

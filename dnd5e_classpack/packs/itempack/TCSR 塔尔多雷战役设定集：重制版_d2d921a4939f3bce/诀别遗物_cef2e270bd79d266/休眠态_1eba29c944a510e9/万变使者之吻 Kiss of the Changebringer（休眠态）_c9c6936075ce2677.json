@@ -1,0 +1,141 @@
+{
+  "_id": "c9c6936075ce2677",
+  "name": "万变使者之吻 Kiss of the Changebringer（休眠态）",
+  "type": "equipment",
+  "img": "icons/commodities/treasure/token-cross-gem-yellow.webp",
+  "folder": "1eba29c944a510e9",
+  "effects": [
+    {
+      "_id": "8d92a17ca76528c7",
+      "type": "base",
+      "name": "穿戴效果",
+      "img": "icons/commodities/treasure/token-cross-gem-yellow.webp",
+      "disabled": false,
+      "transfer": true,
+      "origin": "Compendium.dnd5e_classpack.itempack.Item.c9c6936075ce2677",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "_id": "b5e2dfa8e8a2784e",
+            "key": "system.rolls.ability.save.bonus",
+            "value": 1,
+            "type": "add",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "2e880abf897a9c39",
+            "key": "system.traits.ci.value",
+            "value": "grappled",
+            "type": "add",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.itempack.Item.c9c6936075ce2677",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "start": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!c9c6936075ce2677.8d92a17ca76528c7"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "kiss-of-the-changebringer-dormant",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>奇物，传说（需同调）<br></em>一颗绚丽的翡翠宝石镶嵌在这条银链上，其中蕴含着力量和机遇。据说这个护符被地狱之主直接从万变使者的脖子上偷走了，并被锁在巴佐赞Bazzoxan城镇的地下室里。后来，一队曙光守卫Aurora \nWatch的士兵在对那座可怕的堡垒的废弃寺庙进行探险时，发现了它。<br></p><h3>休眠态 Dormant State</h3><p>当万变使者之吻处于休眠态时，你的豁免检定获得+1加值，并且你在佩戴它时免疫受擒状态。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {},
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!c9c6936075ce2677"
+}

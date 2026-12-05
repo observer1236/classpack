@@ -1,0 +1,115 @@
+{
+  "_id": "edbe1d8a029d05a2",
+  "name": "迪亚马克的裹拳 Wraps of Dyamak（休眠态）",
+  "type": "equipment",
+  "img": "icons/skills/melee/hand-grip-staff-teal.webp",
+  "folder": "1eba29c944a510e9",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "wraps-of-dyamak-dormant",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>奇物，传说（需武僧同调）<br></em>这些厚厚的施了魔法的布条，由古代武僧迪亚马克创造并使用，它被未知来源的鲜血染成了深红色。目前尚不清楚这些缠手带所在何处。<br></p><h3>休眠态 Dormant State</h3><p>当迪亚马克的裹拳处于休眠态时，你穿戴它时徒手打击的攻击检定和伤害掷骰获得+1加值。<br>此外，当你完成短休或长休时，你会获得与你的气数量相等的临时生命值。<br></p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "90b4ecc981e4bb2a": {
+        "_id": "90b4ecc981e4bb2a",
+        "type": "heal",
+        "name": "休息后获得临时生命",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@classes.monk.levels"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!edbe1d8a029d05a2"
+}

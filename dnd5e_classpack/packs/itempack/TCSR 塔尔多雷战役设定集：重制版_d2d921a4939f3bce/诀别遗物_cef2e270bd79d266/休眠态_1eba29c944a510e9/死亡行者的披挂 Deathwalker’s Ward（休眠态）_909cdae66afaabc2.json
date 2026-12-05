@@ -1,0 +1,136 @@
+{
+  "_id": "909cdae66afaabc2",
+  "name": "死亡行者的披挂 Deathwalker’s Ward（休眠态）",
+  "type": "equipment",
+  "img": "icons/equipment/chest/breastplate-rivited-red.webp",
+  "folder": "1eba29c944a510e9",
+  "effects": [
+    {
+      "_id": "e57ddd493acdcff7",
+      "type": "base",
+      "name": "穿戴效果",
+      "img": "icons/equipment/chest/breastplate-rivited-red.webp",
+      "disabled": false,
+      "transfer": true,
+      "origin": "Compendium.dnd5e_classpack.itempack.Item.909cdae66afaabc2",
+      "description": "",
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "_id": "82edb1ec3b7afb26",
+            "key": "system.rolls.death.mode",
+            "value": 1,
+            "type": "upgrade",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.itempack.Item.909cdae66afaabc2",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "start": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!909cdae66afaabc2.e57ddd493acdcff7"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "deathwalkers-ward-dormant",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>护甲（镶钉皮甲），传说（需同调）<br></em>这件美丽的黑色皮甲上满是繁复的纹饰，披风上是渡鸦女王的黑羽。传说在几个世纪以来，这位女神的许多冠军都曾身穿这件护甲——而最近一次则是Vox \nMachina的瓦克西尔丹Vax'ildan。<br></p><h3>休眠态 Dormant State</h3><p>当死亡行者的披挂处于休眠态时，你在穿着它时的AC获得+1加值，并且在死亡检定中获得优势。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 13,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {},
+    "type": {
+      "value": "light",
+      "baseItem": "studded"
+    },
+    "armor": {
+      "value": 12,
+      "dex": null,
+      "magicalBonus": "1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!909cdae66afaabc2"
+}

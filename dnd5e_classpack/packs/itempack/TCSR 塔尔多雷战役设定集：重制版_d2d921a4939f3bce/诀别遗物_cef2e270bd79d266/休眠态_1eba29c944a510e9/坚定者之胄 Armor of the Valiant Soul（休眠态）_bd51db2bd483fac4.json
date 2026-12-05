@@ -1,0 +1,155 @@
+{
+  "_id": "bd51db2bd483fac4",
+  "name": "坚定者之胄 Armor of the Valiant Soul（休眠态）",
+  "type": "equipment",
+  "img": "icons/equipment/chest/breastplate-metal-scaled-grey.webp",
+  "folder": "1eba29c944a510e9",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "armor-of-the-valiant-soul-dormant",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>护甲（鳞甲），传说（需同调）<br></em>这件由翡翠和黑龙鳞片铸造而成的古式盔甲曾经为安卡瑞尔Ank'Harel的城主贾蒙·萨·欧德J'mon \nSa Ord所穿。<br></p><h3>休眠态 Dormant State</h3><p>当坚定者之胄处于休眠态，你穿戴它时获得+1的AC加值。<br>你还可以与该护甲同调时施放@UUID[Compendium.dnd5e_classpack.spell.Item.Ja6HpsLeGA9MQ0Rm]{命令术}command（豁免DC \n14）。一旦使用了这个特性，直到你完成一次长休前，你不能再使用它。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 45,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "stealthDisadvantage",
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "83c7d5b55eeb3d11": {
+        "_id": "83c7d5b55eeb3d11",
+        "type": "cast",
+        "name": "命令术",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireIdentification": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Ja6HpsLeGA9MQ0Rm",
+          "level": 1,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "14",
+            "override": true
+          },
+          "spellbook": false
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft"
+          },
+          "prompt": true,
+          "override": true
+        }
+      }
+    },
+    "type": {
+      "value": "medium",
+      "baseItem": ""
+    },
+    "armor": {
+      "value": 14,
+      "dex": 2,
+      "magicalBonus": "1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bd51db2bd483fac4"
+}

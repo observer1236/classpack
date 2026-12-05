@@ -1,0 +1,176 @@
+{
+  "_id": "e467d694c6e3e718",
+  "name": "鬼蜮末日 Cabal’s Ruin（觉醒态）",
+  "type": "equipment",
+  "img": "icons/equipment/back/cloak-heavy-fur-blue.webp",
+  "folder": "37de3c89f0267034",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "cabals-ruin-awakened",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em>奇物，传说（需同调）<br></em>这件斗篷由厚重的深色布料裁成，其上装点着金色的图案，偶尔还会迸发出奥术能量的火花。白石城的著名枪手帕西瓦尔·弗雷德里克斯坦·冯·穆塞尔·克罗索夫斯克·德·罗洛三世曾经穿过它。<br></p><h3>休眠态 Dormant State</h3><p>当鬼蜮末日处于休眠态时，这件斗篷有4发充能，在每天黎明时会恢复1d4发充能。当你的一次攻击命中时，你可以从斗篷中消耗任意数量的充能，每一发充能会让这次攻击额外造成1d6闪电伤害。如果你攻击命中复数目标，你选择其中一个目标受到这些额外伤害。<br>当你被一个敌人的法术作为目标时，你可以使用你的反应将法术的部分能量吸收进斗篷之中。法术照常对你造成影响，但斗篷会恢复等同于法术环阶的充能。直到你完成一次短休或长休前，这项属性无法再次使用。<br></p><h3>觉醒态 Awakened State</h3><p>当鬼蜮末日变为觉醒态时，你获得以下增益：</p>\n<ul>\n  <li>\n 你穿着这件斗篷时，你为对抗法术或其他魔法效应进行的豁免具有优势。\n  </li><li>\n 斗篷具有6充能，并且在每天黎明时，它会恢复1d4+2充能。\n  </li><li>\n 当你使用斗篷吸收法术时，你获得对法术造成的一种伤害类型的抗性。该抗性保留至你的下个回合结束。</li></ul>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "legendary"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "6",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d4+2"
+        }
+      ]
+    },
+    "activities": {
+      "9515227c88514884": {
+        "_id": "9515227c88514884",
+        "type": "damage",
+        "name": "充能附伤（每点充能）",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "lightning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "53137de0b9477002": {
+        "_id": "53137de0b9477002",
+        "type": "utility",
+        "name": "吸收敌方法术",
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "sr",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!e467d694c6e3e718"
+}

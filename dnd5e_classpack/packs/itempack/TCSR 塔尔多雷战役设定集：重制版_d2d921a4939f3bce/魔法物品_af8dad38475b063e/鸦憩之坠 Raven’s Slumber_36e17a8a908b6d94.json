@@ -1,0 +1,135 @@
+{
+  "_id": "36e17a8a908b6d94",
+  "name": "鸦憩之坠 Raven’s Slumber",
+  "type": "equipment",
+  "img": "icons/commodities/treasure/token-cross-gem-yellow.webp",
+  "folder": "af8dad38475b063e",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "ravens-slumber",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>奇物，极珍稀</em></em></p>\n<p>这个黑色的水晶吊坠是通往一个小型口袋次元的魔法通路。你可以将挂坠作为一个简易武器对大型或更小的生物进行一次近战或远程武器攻击。</p>\n<p>命中之后，目标必须成功通过DC \n10的感知豁免，否则被吸入水晶之中。自愿被吸入水晶的生物可以故意让豁免失败。</p>\n<p>鸦憩之坠中一次只能容纳一个生物。该生物能够意识到时间的流逝也能通过这件首饰像通过窗户一般看到外界。你可以以一个附赠动作将其中的生物释放到5尺内一处未占据空间。</p>\n<p>如果一个由你的职业特性获得的伙伴或一只被你驯服的野兽在你的100尺内生命值降低为0，它会立即被吸入挂坠之中并且伤势稳定。如果挂坠中已经有了一个生物，该效应会失效。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "veryRare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "fba08501fafd3960": {
+        "_id": "fba08501fafd3960",
+        "type": "save",
+        "name": "命中后吸入",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "10"
+          },
+          "visible": true
+        }
+      },
+      "1e3f8fa80d4a5ca4": {
+        "_id": "1e3f8fa80d4a5ca4",
+        "type": "utility",
+        "name": "放出吊坠内生物",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "range": {
+          "value": "5",
+          "units": "ft",
+          "override": true
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!36e17a8a908b6d94"
+}

@@ -1,0 +1,235 @@
+{
+  "_id": "b71f23eddd90c23f",
+  "name": "驭风之靴 Stormrider Boots",
+  "type": "equipment",
+  "img": "icons/skills/movement/feet-winged-boots-blue.webp",
+  "folder": "af8dad38475b063e",
+  "effects": [
+    {
+      "_id": "e4f5de788830673b",
+      "type": "base",
+      "name": "驭风飞行",
+      "img": "icons/skills/movement/feet-winged-boots-blue.webp",
+      "disabled": false,
+      "transfer": false,
+      "origin": "Compendium.dnd5e_classpack.itempack.Item.b71f23eddd90c23f",
+      "description": "",
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "_id": "537daf117c64e7fe",
+            "key": "system.attributes.movement.speeds.fly",
+            "value": 90,
+            "type": "upgrade",
+            "priority": null,
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Compendium.dnd5e_classpack.itempack.Item.b71f23eddd90c23f",
+          "message": null
+        },
+        "rider": {
+          "statuses": []
+        },
+        "conditions": "{}",
+        "magical": false
+      },
+      "flags": {},
+      "sort": 0,
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": null,
+        "systemVersion": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "start": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!b71f23eddd90c23f.e4f5de788830673b"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "stormrider-boots",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>奇物，珍稀</em></em></p>\n<p>这双黑色皮靴看上去平平无奇，但在靴底难以察觉地旋转的风暴云图案表明它们具有魔力。作为移动的一部分，你可以激活这双靴子，在回合结束前获得以下增益：</p>\n<ul><li><p>你获得90尺飞行速度。</p></li>\n<li><p>对你进行的借机攻击具有劣势。</p></li>\n<li><p>当你移动进一个敌对生物5尺内时，它必须进行一次DC \n15的敏捷豁免，否则受到3d8闪电伤害。一个生物在一回合内只能受到一次这样的伤害。</p></li>\n</ul><p>一旦这一特性被使用，直到下个黎明为止，它无法再次被激活。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "activities": {
+      "1cfc331b868ada9f": {
+        "_id": "1cfc331b868ada9f",
+        "type": "utility",
+        "name": "踏风而起",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "e4f5de788830673b",
+            "uuid": null,
+            "onSave": false,
+            "level": {}
+          }
+        ]
+      },
+      "1ed0c95bf56ee5dd": {
+        "_id": "1ed0c95bf56ee5dd",
+        "type": "save",
+        "name": "经过敌人",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "15"
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "lightning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!b71f23eddd90c23f"
+}

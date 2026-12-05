@@ -1,0 +1,104 @@
+{
+  "_id": "e9c2a287ec898e46",
+  "name": "灾灭弩矢 Cataclysm Bolts",
+  "type": "consumable",
+  "img": "icons/weapons/ammunition/arrows-bodkin-yellow-red.webp",
+  "folder": "af8dad38475b063e",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "cataclysm-bolts",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>弹药，极珍稀</em></em></p>\n<p>这些铁质弩矢最初被狩击氏族在分裂战争期间制作，而打造它们的秘密一直被卡拉格锤堡的家族所保守。灾灭弩矢通常十支一组保存，但任何持有其中一支的人也会从中感受到魔法的力量。使用灾灭弩矢进行攻击时，攻击造成通常的伤害。然后掷一个d6根据下表产生额外效果。</p>\n<p>此弹药一旦击中目标即不再具有魔法效果。</p>\n<p><strong>灾灭弩矢效应 Cataclysm Bolt \nEffects</strong></p>\n<table>\n  \n  <tbody><tr>\n    <td>\n      <p><strong>d</strong><strong>6</strong></p></td>\n    <td>\n      <p><strong>效果</strong></p></td></tr>\n  <tr>\n    <td>\n      <p>1-2</p></td>\n    <td>\n      <p>弩矢炸成一团烈火，对目标和其5尺内每个生物造成3d8火焰伤害。</p></td></tr>\n  <tr>\n    <td>\n      <p>3-4</p></td>\n    <td>\n      <p>弩矢凝结目标周围的空气，将其冻在坚冰之中。目标和每个5尺内的生物必须成功通过DC \n      17的敏捷豁免否则受到1d10寒冷伤害并直到你的下个回合结束被束缚。</p></td></tr>\n  <tr>\n    <td>\n      <p>5</p></td>\n    <td>\n      <p>弩矢放出一波暗蚀的能量。目标受到2d6暗蚀伤害并且必须成功通过DC 16的力量豁免否则直到你的下个回合结束被震慑。</p></td></tr>\n  <tr>\n    <td>\n      <p>6</p></td>\n    <td>\n      <p>弩矢炸裂成一阵弹雨。对目标再进行六次额外的远程攻击，每一次攻击的攻击加值为+7，命中造成1d6穿刺伤害。</p></td></tr></tbody></table><p>@UUID[Compendium.dnd5e_classpack.rtable.RollTable.c1a3a17fd7e7d449]{灾灭弩矢效应 Cataclysm Bolt Effects}</p>",
+      "chat": ""
+    },
+    "quantity": 10,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "veryRare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [],
+      "autoDestroy": true
+    },
+    "activities": {
+      "ca1a6e4fd4318d62": {
+        "_id": "ca1a6e4fd4318d62",
+        "type": "utility",
+        "name": "灾灭效果",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "roll": {
+          "formula": "1d6",
+          "name": "灾灭效果",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "type": {
+      "value": "ammo",
+      "subtype": "crossbowBolt"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!e9c2a287ec898e46"
+}

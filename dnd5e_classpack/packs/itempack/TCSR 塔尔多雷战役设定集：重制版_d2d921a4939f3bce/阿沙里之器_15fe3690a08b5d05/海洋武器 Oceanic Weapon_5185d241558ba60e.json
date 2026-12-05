@@ -1,0 +1,137 @@
+{
+  "_id": "5185d241558ba60e",
+  "name": "海洋武器 Oceanic Weapon",
+  "type": "weapon",
+  "img": "icons/weapons/staves/staff-ornate-hook.webp",
+  "folder": "15fe3690a08b5d05",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "TCSR",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "identifier": "oceanic-weapon",
+    "source": {
+      "book": "TCSR",
+      "rules": "2014",
+      "page": "",
+      "custom": "",
+      "license": "",
+      "revision": 1
+    },
+    "description": {
+      "value": "<p><em><em>武器（</em><em>任意</em><em>远程或投掷</em><em>武器</em><em>），</em><em>珍稀</em><em>（需</em><em>同调</em><em>）</em></em></p>\n<p>这种优雅的武器装饰有描绘跳跃的海豚和漂流水母的雕刻。你使用该魔法武器进行的攻击检定和伤害掷骰获得+1加值，并且忽略在水下使用该武器进行远程武器攻击时的常规惩罚。当你用双手将武器握在身前时，你获得30尺游泳速度。</p>\n<p>此外，当你持有武器时，你可以使用一个动作来施放@UUID[Compendium.dnd5e_classpack.spell.Item.cNIfr5CzsBZIPwHs]{水下呼吸}water \nbreathing法术。一旦使用了该特性，直到下个黎明前你无法再使用它。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "equipped": false,
+    "identified": true,
+    "attuned": false,
+    "rarities": [
+      "rare"
+    ],
+    "properties": [
+      "mgc"
+    ],
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "8adbb7acea892258": {
+        "_id": "8adbb7acea892258",
+        "type": "cast",
+        "name": "水下呼吸",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "requireAttunement": true,
+          "requireIdentification": true,
+          "requireMagic": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.cNIfr5CzsBZIPwHs",
+          "level": 3,
+          "ability": "",
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "attack": "",
+            "save": "",
+            "override": false
+          },
+          "spellbook": false
+        }
+      }
+    },
+    "type": {
+      "value": "martialR",
+      "baseItem": ""
+    },
+    "magicalBonus": "1"
+  },
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": null,
+    "systemVersion": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5185d241558ba60e"
+}
