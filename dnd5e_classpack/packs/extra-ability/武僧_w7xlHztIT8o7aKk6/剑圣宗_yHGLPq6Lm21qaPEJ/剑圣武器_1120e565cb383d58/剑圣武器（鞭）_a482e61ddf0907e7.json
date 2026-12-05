@@ -1,0 +1,55 @@
+{
+  "_id": "a482e61ddf0907e7",
+  "name": "剑圣武器（鞭）",
+  "type": "feat",
+  "img": "icons/weapons/misc/whip-red-yellow.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将鞭选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-whip",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "a8e2c1d7da674256": {
+        "_id": "a8e2c1d7da674256",
+        "type": "Trait",
+        "name": "鞭熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar:whip"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!a482e61ddf0907e7"
+}

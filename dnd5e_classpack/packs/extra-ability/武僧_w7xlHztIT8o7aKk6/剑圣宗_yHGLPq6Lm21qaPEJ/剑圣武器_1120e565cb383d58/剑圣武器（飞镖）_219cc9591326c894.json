@@ -1,0 +1,55 @@
+{
+  "_id": "219cc9591326c894",
+  "name": "剑圣武器（飞镖）",
+  "type": "feat",
+  "img": "icons/weapons/ammunition/arrows-war-red.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将飞镖选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-dart",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "9846ff9c4b15f491": {
+        "_id": "9846ff9c4b15f491",
+        "type": "Trait",
+        "name": "飞镖熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim:dart"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!219cc9591326c894"
+}

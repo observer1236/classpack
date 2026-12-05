@@ -9,7 +9,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p>当你在第3级时选择了这个宗派，你特殊的武术训练使你精通于某些特定武器使用技巧，同时还通透了对书画艺术的研究。你获得以下好处： </p>\n<ul><li><p><strong>剑圣武器Kensei Weapons。</strong> 选择两种武器类型作为你的剑圣武器：一种近战武器和一种远程武器。这两种武器可以是任何不带有重型和特殊属性的简易武器或军用武器。@UUID[Compendium.dnd5e_classpack.itempack.Item.3EE9A77945B5824F]{长弓}是个特例，它同样也可被选为剑圣武器。如果你还未拥有所选武器的熟练项，你获得之。而所选的武器类型对你来说可以视为武僧武器。这一宗派的许多职业特性只有当你使用剑圣武器时才能生效。当你的武僧职业等级分别达到第6级、第11级、和第17级时，你可以遵从上述标准，选择另一种武器（近战或远程武器均可）作为你的剑圣武器。</p>\n</li><li><p><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.ooy23deo8jYYo5gT]{灵巧格挡}Agile Parry。</strong> 如果你持握一件近战剑圣武器，并在你的回合中进行了一次徒手打击作为攻击动作的一部分，则你可以用剑圣武器来保护自己。直到你的下回合开始之前你的AC获得+2加值，不过这一增益只有那把武器还在你的手中且你未陷入&amp;Reference[condition=incapacitated apply=false]{失能}状态的情况下你才能享受到。</p>\n</li><li><p><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.d2r8B0gwhpUCVdwu]{持弓审固}Kensei's Shot。</strong> 你可以在你的回合中使用一次附赠动作使你的剑圣武器远程攻击变得更为致命。当你这样做时，你用剑圣武器发动的远程攻击所命中的任何目标将会额外受到[[/r 1d4]]{1d4}点与该武器伤害类型相同的伤害。这一增益会一直持续到当前回合结束。</p>\n</li><li><p><strong>书画之道Way of the Brush。</strong> 你在@UUID[Compendium.dnd5e_classpack.itempack.Item.580EEA755E3DAB97]{书法工具}或@UUID[Compendium.dnd5e_classpack.itempack.Item.A1B72AD159DC12C6]{画家工具}中选择其一，获得其熟练项。</p></li></ul>",
+      "value": "<p>当你在第3级时选择了这个宗派，你特殊的武术训练使你精通于某些特定武器使用技巧，同时还通透了对书画艺术的研究。你获得以下好处： </p>\n<ul><li><p><strong>剑圣武器Kensei Weapons。</strong> 选择两种武器类型作为你的剑圣武器：一种近战武器和一种远程武器。这两种武器可以是任何不带有重型和特殊属性的简易武器或军用武器。@UUID[Compendium.dnd5e_classpack.itempack.Item.3EE9A77945B5824F]{长弓}是个特例，它同样也可被选为剑圣武器。如果你还未拥有所选武器的熟练项，你获得之。而所选的武器类型对你来说可以视为武僧武器。这一宗派的许多职业特性只有当你使用剑圣武器时才能生效。当你的武僧职业等级分别达到第6级、第11级、和第17级时，你可以遵从上述标准，选择另一种武器（近战或远程武器均可）作为你的剑圣武器。</p>\n</li><li><p><strong>灵巧格挡Agile Parry。</strong> 如果你持握一件近战剑圣武器，并在你的回合中进行了一次徒手打击作为攻击动作的一部分，则你可以用剑圣武器来保护自己。直到你的下回合开始之前你的AC获得+2加值，不过这一增益只有那把武器还在你的手中且你未陷入&amp;Reference[condition=incapacitated apply=false]{失能}状态的情况下你才能享受到。</p>\n</li><li><p><strong>持弓审固Kensei's Shot。</strong> 你可以在你的回合中使用一次附赠动作使你的剑圣武器远程攻击变得更为致命。当你这样做时，你用剑圣武器发动的远程攻击所命中的任何目标将会额外受到[[/r 1d4]]{1d4}点与该武器伤害类型相同的伤害。这一增益会一直持续到当前回合结束。</p>\n</li><li><p><strong>书画之道Way of the Brush。</strong> 你在@UUID[Compendium.dnd5e_classpack.itempack.Item.580EEA755E3DAB97]{书法工具}或@UUID[Compendium.dnd5e_classpack.itempack.Item.A1B72AD159DC12C6]{画家工具}中选择其一，获得其熟练项。</p></li></ul>",
       "chat": ""
     },
     "source": {
@@ -23,9 +23,690 @@
       "recovery": []
     },
     "requirements": "剑圣宗等级 3",
-    "activities": {},
+    "activities": {
+      "940948c33c67d4d5": {
+        "_id": "940948c33c67d4d5",
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "1",
+          "units": "round",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [
+          {
+            "_id": "RzvyXb1YUNZpIuoD",
+            "uuid": null,
+            "level": {}
+          }
+        ],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": true
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "sort": 0,
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "kensei-agile-parry",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "name": "灵巧格挡",
+        "identifier": "kensei-agile-parry"
+      },
+      "4c1272e0718226ac": {
+        "_id": "4c1272e0718226ac",
+        "type": "utility",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false,
+          "expiry": "turnEnd"
+        },
+        "effects": [
+          {
+            "_id": "u8YPCxiN49coSuh3",
+            "uuid": null,
+            "level": {}
+          }
+        ],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": true
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "roll": {
+          "formula": "1d4",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "sort": 100000,
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "kenseis-shot",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "name": "持弓审固",
+        "identifier": "kenseis-shot"
+      }
+    },
     "identifier": "path-of-the-kensei",
-    "advancement": {},
+    "advancement": {
+      "udGLth7QYlXXvjzg": {
+        "_id": "udGLth7QYlXXvjzg",
+        "type": "ItemChoice",
+        "name": "剑圣武器（近战）",
+        "level": 3,
+        "img": null,
+        "configuration": {
+          "choices": {
+            "3": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "sorting": "m",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.0e424b3f5c3a4ac5",
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.f84d5fe5b944bfdb",
+              "sort": 100000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.2c65f4f09748fc8e",
+              "sort": 200000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.81e9f3d973552764",
+              "sort": 300000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.c0bc43705e28ea68",
+              "sort": 400000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.73afc9f360e6ec87",
+              "sort": 500000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.5dba3ae1a377a827",
+              "sort": 600000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.f64ec09b6716cc51",
+              "sort": 700000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.f256507638b0b21a",
+              "sort": 800000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.0af3820eea90b875",
+              "sort": 900000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.a4d0f57d8c83b908",
+              "sort": 1000000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.3399cf09890ba52e",
+              "sort": 1100000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.43df7e5a8aa29d18",
+              "sort": 1200000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.8a18c9f9c8d88514",
+              "sort": 1300000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e5542a86af5b353e",
+              "sort": 1400000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.7c9fa02d83976f6b",
+              "sort": 1500000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e4c1ea92b4cb6bde",
+              "sort": 1600000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.9241dd291934922f",
+              "sort": 1700000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.9c5b87b8f393e248",
+              "sort": 1800000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.98f192ed753c72d1",
+              "sort": 1900000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.a482e61ddf0907e7",
+              "sort": 2000000
+            }
+          ],
+          "restriction": {
+            "type": "class",
+            "level": "",
+            "list": [],
+            "school": []
+          },
+          "spell": null
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "flags": {},
+        "hint": ""
+      },
+      "rxzZASzhM1wpndsL": {
+        "_id": "rxzZASzhM1wpndsL",
+        "type": "ItemChoice",
+        "name": "剑圣武器（远程）",
+        "level": 3,
+        "img": null,
+        "configuration": {
+          "choices": {
+            "3": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "sorting": "m",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.219cc9591326c894",
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.bd4796544e8c94ae",
+              "sort": 100000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.3d58dc80f19a017e",
+              "sort": 200000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.eebac4b218c39f8a",
+              "sort": 300000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e0aad62b0ea548b0",
+              "sort": 400000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.46acda69deb89609",
+              "sort": 500000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.15baf1b1b6e25bb1",
+              "sort": 600000
+            }
+          ],
+          "restriction": {
+            "type": "class",
+            "level": "",
+            "list": [],
+            "school": []
+          },
+          "spell": null
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "flags": {},
+        "hint": ""
+      },
+      "85df471b6d7fe4e0": {
+        "_id": "85df471b6d7fe4e0",
+        "type": "ItemChoice",
+        "name": "剑圣武器（追加）",
+        "level": 6,
+        "img": null,
+        "configuration": {
+          "choices": {
+            "6": {
+              "count": 1,
+              "replacement": false
+            },
+            "11": {
+              "count": 1,
+              "replacement": false
+            },
+            "17": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": false,
+          "type": "feat",
+          "sorting": "m",
+          "pool": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.0e424b3f5c3a4ac5",
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.f84d5fe5b944bfdb",
+              "sort": 100000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.2c65f4f09748fc8e",
+              "sort": 200000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.81e9f3d973552764",
+              "sort": 300000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.c0bc43705e28ea68",
+              "sort": 400000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.73afc9f360e6ec87",
+              "sort": 500000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.5dba3ae1a377a827",
+              "sort": 600000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.f64ec09b6716cc51",
+              "sort": 700000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.f256507638b0b21a",
+              "sort": 800000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.0af3820eea90b875",
+              "sort": 900000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.a4d0f57d8c83b908",
+              "sort": 1000000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.3399cf09890ba52e",
+              "sort": 1100000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.43df7e5a8aa29d18",
+              "sort": 1200000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.8a18c9f9c8d88514",
+              "sort": 1300000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e5542a86af5b353e",
+              "sort": 1400000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.7c9fa02d83976f6b",
+              "sort": 1500000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e4c1ea92b4cb6bde",
+              "sort": 1600000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.9241dd291934922f",
+              "sort": 1700000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.9c5b87b8f393e248",
+              "sort": 1800000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.98f192ed753c72d1",
+              "sort": 1900000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.a482e61ddf0907e7",
+              "sort": 2000000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.219cc9591326c894",
+              "sort": 2100000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.bd4796544e8c94ae",
+              "sort": 2200000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.3d58dc80f19a017e",
+              "sort": 2300000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.eebac4b218c39f8a",
+              "sort": 2400000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e0aad62b0ea548b0",
+              "sort": 2500000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.46acda69deb89609",
+              "sort": 2600000
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.15baf1b1b6e25bb1",
+              "sort": 2700000
+            }
+          ],
+          "restriction": {
+            "type": "class",
+            "level": "",
+            "list": [],
+            "school": []
+          },
+          "spell": null
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        },
+        "flags": {},
+        "hint": ""
+      },
+      "LYogMzWvWLr8xhFh": {
+        "_id": "LYogMzWvWLr8xhFh",
+        "type": "Trait",
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:art:calligrapher",
+                "tool:art:painter"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "level": 3,
+        "hint": "",
+        "name": "书画之道",
+        "img": null,
+        "flags": {}
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -36,7 +717,164 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "灵巧格挡",
+      "origin": null,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {},
+        "dae": {
+          "enableCondition": "",
+          "disableCondition": "",
+          "disableIncapacitated": false,
+          "selfTarget": false,
+          "selfTargetAlways": false,
+          "dontApply": false,
+          "stackable": "noneName",
+          "showIcon": false,
+          "durationExpression": "",
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_id": "RzvyXb1YUNZpIuoD",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.5",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "img": "icons/skills/melee/swords-parry-block-blue.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "value": "+ 2",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial",
+            "_id": "vpyXeTp0M2LvPfDq",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Item.gO85rk3tOvBUQhUd",
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!teODKKtETrQCBQJT.RzvyXb1YUNZpIuoD"
+    },
+    {
+      "name": "持弓审固",
+      "origin": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "turnEnd",
+        "expired": false
+      },
+      "disabled": false,
+      "flags": {
+        "dnd5e": {},
+        "dae": {
+          "enableCondition": "",
+          "disableCondition": "",
+          "disableIncapacitated": false,
+          "selfTarget": false,
+          "selfTargetAlways": false,
+          "dontApply": false,
+          "stackable": "noneName",
+          "showIcon": false,
+          "durationExpression": "",
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        },
+        "cat": {
+          "macros": {
+            "roll": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "path-of-the-kensei",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "_id": "u8YPCxiN49coSuh3",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14.368",
+        "systemId": "dnd5e",
+        "systemVersion": "6.0.5",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "img": "icons/skills/ranged/target-bullseye-archer-orange.webp",
+      "type": "base",
+      "system": {
+        "changes": [],
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": "Item.IQF8kLqHEZgeYsqN",
+          "message": null
+        },
+        "conditions": "{}",
+        "magical": false,
+        "rider": {
+          "statuses": []
+        }
+      },
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "folder": null,
+      "_key": "!items.effects!teODKKtETrQCBQJT.u8YPCxiN49coSuh3"
+    }
+  ],
   "folder": "yHGLPq6Lm21qaPEJ",
   "sort": 47300000,
   "flags": {
@@ -64,7 +902,14 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

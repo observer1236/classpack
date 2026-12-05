@@ -1,0 +1,55 @@
+{
+  "_id": "e5542a86af5b353e",
+  "name": "剑圣武器（刺剑）",
+  "type": "feat",
+  "img": "icons/weapons/swords/sword-guard-brown.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将刺剑选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-rapier",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "a6c2e6da165e1f19": {
+        "_id": "a6c2e6da165e1f19",
+        "type": "Trait",
+        "name": "刺剑熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar:rapier"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!e5542a86af5b353e"
+}

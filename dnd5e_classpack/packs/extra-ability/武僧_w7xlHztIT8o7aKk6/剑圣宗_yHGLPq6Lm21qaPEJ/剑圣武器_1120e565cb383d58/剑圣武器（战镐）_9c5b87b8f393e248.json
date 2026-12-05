@@ -1,0 +1,55 @@
+{
+  "_id": "9c5b87b8f393e248",
+  "name": "剑圣武器（战镐）",
+  "type": "feat",
+  "img": "icons/weapons/axes/pickaxe-double-brown.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将战镐选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-warpick",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "6f907857dc64efec": {
+        "_id": "6f907857dc64efec",
+        "type": "Trait",
+        "name": "战镐熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar:warpick"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!9c5b87b8f393e248"
+}

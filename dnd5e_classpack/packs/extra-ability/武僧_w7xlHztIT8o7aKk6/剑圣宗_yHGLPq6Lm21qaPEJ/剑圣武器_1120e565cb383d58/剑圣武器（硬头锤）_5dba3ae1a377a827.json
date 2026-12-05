@@ -1,0 +1,55 @@
+{
+  "_id": "5dba3ae1a377a827",
+  "name": "剑圣武器（硬头锤）",
+  "type": "feat",
+  "img": "icons/weapons/maces/mace-round-spiked-black.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将硬头锤选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-mace",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "ff79276c425c0447": {
+        "_id": "ff79276c425c0447",
+        "type": "Trait",
+        "name": "硬头锤熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim:mace"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!5dba3ae1a377a827"
+}

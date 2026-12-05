@@ -1,8 +1,10 @@
 import {equal, referenceUpdates} from "./patches.mjs";
 import {actorsForFeatureMigration, canonical, migratedId, source} from "./feature-variants.mjs";
+import {kenseiGroups, migrateKenseiAdvancements} from "./kensei.mjs";
 
 const MODULE = "dnd5e_classpack";
 const SETTING = "mergedFeatureActivitiesMigrated";
+const KENSEI_SETTING = "kenseiActivitiesMigrated";
 const DEFAULT = "dnd5eactivity000";
 const SECOND = "dnd5eactivity100";
 const phb = "Compendium.dnd5e_classpack.class-abilityphb.Item.";
@@ -29,8 +31,6 @@ const groups = [
   {pack: expanded, main: "pAZgHzJITmplpYbQ", owner: "UdiF2PfBvmVstQ04", level: 17,
     variants: {eZNLQiCshSzpbczF: "eZNLQiCshSzpbczF"}}
 ];
-const bySource = new Map(groups.flatMap(group => [group.main, ...Object.keys(group.variants)].map(id => [group.pack + id, group])));
-const byOwner = new Set(groups.map(group => subclass + group.owner));
 const getId = uuid => uuid?.split(".").at(-1);
 const spend = uses => Math.max(0, Number(uses?.spent) || 0);
 const contents = collection => collection?.contents ?? [];
@@ -39,12 +39,13 @@ const compendium = /Compendium\.dnd5e_classpack\.[\w-]+\.(?:Item\.)?([A-Za-z0-9]
 const activityOf = (activities, id) => id && (activities[id]?._id ?? Object.values(activities).find(a => a.identifier === id)?._id);
 const isActiveGM = () => game.user?.isGM && (game.users.activeGM ?? game.users.find?.(user => user.isGM && user.active))?.id === game.user.id;
 
-function lookupContents(actor, group) {
+function lookupContents(actor, group, bySource) {
   return contents(actor.items).filter(item => bySource.get(source(item)) === group);
 }
 
 function mapActivity(group, sourceId, oldId, activities) {
-  const candidate = sourceId === group.main ? group.mainActivities?.[oldId] : group.variants[sourceId];
+  const candidate = sourceId === group.main ? group.mainActivities?.[oldId]
+    : (!group.variantBaseOnly || oldId === DEFAULT) ? group.variants[sourceId] : undefined;
   return activityOf(activities, candidate) ?? activityOf(activities, oldId);
 }
 
@@ -184,7 +185,7 @@ async function prepare(actor, group, items, template) {
   return {group, anchor, aliases, updates, additions};
 }
 
-function updateSubclass(item, plans, templates) {
+function updateSubclass(item, plans, templates, bySource, byOwner) {
   const uuid = source(item);
   if (!byOwner.has(uuid)) return {};
   const data = item.toObject(true);
@@ -227,22 +228,39 @@ function updateSubclass(item, plans, templates) {
 }
 
 export function registerMergedFeatureMigration() {
-  game.settings.register(MODULE, SETTING, {scope: "world", config: false, type: Boolean, default: false});
+  for (const setting of [SETTING, KENSEI_SETTING]) {
+    game.settings.register(MODULE, setting, {scope: "world", config: false, type: Boolean, default: false});
+  }
 }
 
 export function mergedFeatureMigrationPending() {
   return !game.settings.get(MODULE, SETTING);
 }
 
+export function kenseiMigrationPending() {
+  return !game.settings.get(MODULE, KENSEI_SETTING);
+}
+
 let running = false;
 export async function migrateMergedFeaturesOnReady() {
+  return migrateFeatureGroupsOnReady(SETTING, groups);
+}
+
+export async function migrateKenseiOnReady() {
+  return migrateFeatureGroupsOnReady(KENSEI_SETTING, kenseiGroups, migrateKenseiAdvancements);
+}
+
+async function migrateFeatureGroupsOnReady(setting, selectedGroups, migrateAdvancements) {
   if (running || !isActiveGM() || Number(game.release?.generation) !== 14 || game.system?.id !== "dnd5e"
-    || !/^6\.[01]\./.test(game.system.version) || !mergedFeatureMigrationPending()) return;
+    || !/^6\.[01]\./.test(game.system.version) || game.settings.get(MODULE, setting)) return;
   running = true;
   const report = {updated: 0, effects: 0, removed: 0, skipped: []};
   const requireWriter = () => { if (!isActiveGM()) throw Error("当前 active GM 已改变"); };
   try {
     const actors = actorsForFeatureMigration();
+    const bySource = new Map(selectedGroups.flatMap(group => [group.main, ...Object.keys(group.variants)]
+      .map(id => [group.pack + id, group])));
+    const byOwner = new Set(selectedGroups.map(group => subclass + group.owner));
     const templates = new Map();
     const global = new Map();
     const plans = new Map();
@@ -257,8 +275,8 @@ export async function migrateMergedFeaturesOnReady() {
     const worldItems = contents(game.items);
     for (const actor of actors) {
       const localPlans = [];
-      for (const group of groups) {
-        const items = lookupContents(actor, group);
+      for (const group of selectedGroups) {
+        const items = lookupContents(actor, group, bySource);
         if (!items.length) continue;
         // Operations on inherited copies are planned from their original snapshots before writing the base Actor.
         const sources = items.map(source);
@@ -276,7 +294,7 @@ export async function migrateMergedFeaturesOnReady() {
       }
       plans.set(actor, localPlans);
     }
-    const retired = new Map(groups.flatMap(group => Object.entries(group.variants).map(([id, activity]) => [id, {group, activity}])));
+    const retired = new Map(selectedGroups.flatMap(group => Object.entries(group.variants).map(([id, activity]) => [id, {group, activity}])));
     const compendiumLink = (_match, id, activity) => {
       const target = retired.get(id);
       const group = target?.group;
@@ -309,7 +327,7 @@ export async function migrateMergedFeaturesOnReady() {
     }
     const updateItem = async (item, localPlans, rewrite, local = new Map()) => {
       if (source(item) === subclass + "0nEK2U1jS5PETo05") await load(source(item));
-      const updateData = updateSubclass(item, localPlans, templates);
+      const updateData = updateSubclass(item, localPlans, templates, bySource, byOwner);
       // Grant sources must continue to point at the owning item, not an action.
       const refs = referenceUpdates({system: {description: item.toObject(true).system.description}},
         value => rewrite(value.replace(compendium, compendiumLink)));
@@ -377,6 +395,7 @@ export async function migrateMergedFeaturesOnReady() {
         const uuid = plan.group.pack + plan.group.main;
         if (source(plan.anchor) !== uuid) await update(plan.anchor, {"flags.dnd5e.sourceId": uuid});
       }
+      if (migrateAdvancements) await migrateAdvancements({actor, plans: localPlans, load, assertWriter: requireWriter, report});
     }
     // Rewrite effects on every actor before deleting a formerly used source item anywhere.
     for (const [actor, localPlans] of plans) {
@@ -388,7 +407,7 @@ export async function migrateMergedFeaturesOnReady() {
       report.removed += obsolete.length;
     }
     requireWriter();
-    await game.settings.set(MODULE, SETTING, true);
+    await game.settings.set(MODULE, setting, true);
     if (report.skipped.length) ui.notifications.warn("Classpack 保留了部分有冲突的旧职业特性，详情见控制台。");
     console.info("Classpack 职业特性合并迁移", report);
   } catch (error) {

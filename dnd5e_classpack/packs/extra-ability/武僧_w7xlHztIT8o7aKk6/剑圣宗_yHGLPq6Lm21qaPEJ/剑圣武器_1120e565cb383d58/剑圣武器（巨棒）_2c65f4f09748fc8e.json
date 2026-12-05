@@ -1,0 +1,55 @@
+{
+  "_id": "2c65f4f09748fc8e",
+  "name": "剑圣武器（巨棒）",
+  "type": "feat",
+  "img": "icons/weapons/maces/mace-spiked-steel-grey.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将巨棒选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-greatclub",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "cd8cf7df6fd788cf": {
+        "_id": "cd8cf7df6fd788cf",
+        "type": "Trait",
+        "name": "巨棒熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim:greatclub"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!2c65f4f09748fc8e"
+}

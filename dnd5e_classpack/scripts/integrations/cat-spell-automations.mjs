@@ -8,6 +8,7 @@ import { powerSurge } from "./power-surge.mjs";
 import { guardedMind } from "./guarded-mind.mjs";
 import { telekineticMovement } from "./telekinetic-movement.mjs";
 import { magicalGuidance } from "./magical-guidance.mjs";
+import { pathOfTheKensei, oneWithTheBlade } from "./kensei.mjs";
 import { gloriousDefense } from "./glorious-defense.mjs";
 import { livingLegend } from "./living-legend.mjs";
 import { emissaryOfRedemption } from "./emissary-of-redemption.mjs";
@@ -44,6 +45,8 @@ const features = {
   "guarded-mind": { id: "gUogqXt5i3DjyA2j", macro: guardedMind },
   "telekinetic-movement": { id: "w6wzRcoxxL5rrnxe", macro: telekineticMovement },
   "magical-guidance": { id: "nkWhDnMPtZYewwyF", macro: magicalGuidance },
+  "path-of-the-kensei": { id: "teODKKtETrQCBQJT", macro: pathOfTheKensei },
+  "one-with-the-blade": { id: "zOSOTnM4IZ7DmLmY", macro: oneWithTheBlade },
   "glorious-defense": { id: "VBR3UzO0EwZ0pdHk", macro: gloriousDefense },
   "living-legend": { id: "bag3ib2jXUYCe535", macro: livingLegend },
   "emissary-of-redemption": { id: "ky0dMTWSMVEztfGF", macro: emissaryOfRedemption },

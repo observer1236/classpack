@@ -1,0 +1,55 @@
+{
+  "_id": "e0aad62b0ea548b0",
+  "name": "剑圣武器（吹箭筒）",
+  "type": "feat",
+  "img": "icons/weapons/staves/staff-simple-brown.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将吹箭筒选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-blowgun",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "27f93ff975964dbc": {
+        "_id": "27f93ff975964dbc",
+        "type": "Trait",
+        "name": "吹箭筒熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar:blowgun"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!e0aad62b0ea548b0"
+}

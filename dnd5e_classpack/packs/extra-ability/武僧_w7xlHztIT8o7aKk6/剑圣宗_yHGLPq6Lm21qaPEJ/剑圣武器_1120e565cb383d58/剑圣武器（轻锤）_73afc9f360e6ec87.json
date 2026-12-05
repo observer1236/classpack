@@ -1,0 +1,55 @@
+{
+  "_id": "73afc9f360e6ec87",
+  "name": "剑圣武器（轻锤）",
+  "type": "feat",
+  "img": "icons/weapons/hammers/hammer-war-spiked.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将轻锤选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-lighthammer",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "e6157c3f5f547d6a": {
+        "_id": "e6157c3f5f547d6a",
+        "type": "Trait",
+        "name": "轻锤熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim:lighthammer"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!73afc9f360e6ec87"
+}

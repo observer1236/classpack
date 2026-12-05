@@ -1,0 +1,55 @@
+{
+  "_id": "8a18c9f9c8d88514",
+  "name": "剑圣武器（钉头锤）",
+  "type": "feat",
+  "img": "icons/weapons/maces/mace-round-spiked-black.webp",
+  "system": {
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "description": {
+      "value": "<p>你将钉头锤选为剑圣武器。你获得这种武器的熟练项，并将其视为武僧武器。</p>",
+      "chat": ""
+    },
+    "source": {
+      "book": "XGE",
+      "rules": "2014",
+      "revision": 1
+    },
+    "identifier": "kensei-weapon-morningstar",
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "advancement": {
+      "974012d6e5cd2f9e": {
+        "_id": "974012d6e5cd2f9e",
+        "type": "Trait",
+        "name": "钉头锤熟练",
+        "level": 0,
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:mar:morningstar"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "flags": {}
+      }
+    }
+  },
+  "folder": "1120e565cb383d58",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "sort": 0,
+  "_key": "!items!8a18c9f9c8d88514"
+}
