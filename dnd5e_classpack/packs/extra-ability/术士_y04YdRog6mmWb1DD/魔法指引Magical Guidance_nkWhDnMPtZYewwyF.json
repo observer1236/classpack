@@ -49,7 +49,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -81,11 +81,11 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
-          "prompt": true,
+          "prompt": false,
           "override": false
         },
         "uses": {
@@ -244,7 +244,38 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "magical-guidance",
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "check": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "magical-guidance",
+            "rules": "2014"
+          }
+        ],
+        "skill": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "magical-guidance",
+            "rules": "2014"
+          }
+        ],
+        "tool": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "magical-guidance",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

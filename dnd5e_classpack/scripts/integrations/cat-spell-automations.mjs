@@ -5,6 +5,9 @@ import { deflectingShroud } from "./deflecting-shroud.mjs";
 import { instinctiveCharm } from "./instinctive-charm.mjs";
 import { dispelMagic } from "./dispel-magic.mjs";
 import { powerSurge } from "./power-surge.mjs";
+import { guardedMind } from "./guarded-mind.mjs";
+import { telekineticMovement } from "./telekinetic-movement.mjs";
+import { magicalGuidance } from "./magical-guidance.mjs";
 import { recklessAbandon, registerRecklessAbandonTempHPTracking } from "./reckless-abandon.mjs";
 import { battleragerArmor } from "./battlerager-armor.mjs";
 import { spikedRetribution } from "./spiked-retribution.mjs";
@@ -22,6 +25,9 @@ const features = {
   "arcane-deflection": { id: "WsBRhWXSAk452GUy", macro: arcaneDeflection },
   "deflecting-shroud": { id: "6tZeJ4sDyNLBoRXY", macro: deflectingShroud },
   "power-surge": { id: "NBjwheX8oDN8LiWF", macro: powerSurge },
+  "guarded-mind": { id: "gUogqXt5i3DjyA2j", macro: guardedMind },
+  "telekinetic-movement": { id: "w6wzRcoxxL5rrnxe", macro: telekineticMovement },
+  "magical-guidance": { id: "nkWhDnMPtZYewwyF", macro: magicalGuidance },
   "reckless-abandon": { id: "QzZhaAWQvPYyGE6Z", macro: recklessAbandon },
   "battlerager-armor": { id: "IVYt0wRd4gXpDjxW", macro: battleragerArmor },
   "spiked-retribution": { id: "K1uqnxIh9uueqWon", macro: spikedRetribution },

@@ -84,7 +84,7 @@
           },
           "affects": {
             "count": "1",
-            "type": "object",
+            "type": "creature",
             "choice": false,
             "special": ""
           },
@@ -106,7 +106,19 @@
         "name": "免费使用",
         "img": "",
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "macros": {
+              "roll": [
+                {
+                  "source": "dnd5e_classpack",
+                  "identifier": "telekinetic-movement",
+                  "rules": "2014"
+                }
+              ]
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -203,7 +215,7 @@
           "targets": [
             {
               "type": "itemUses",
-              "target": "Compendium.dnd5e_classpack.extra-ability.Item.sE0eWBfIdzrqoNWO",
+              "target": "feat:psionic-power-psi-warrior",
               "value": "1",
               "scaling": {
                 "mode": "",
@@ -249,7 +261,7 @@
           },
           "affects": {
             "count": "1",
-            "type": "object",
+            "type": "creature",
             "choice": false,
             "special": ""
           },
@@ -270,7 +282,19 @@
         "sort": 0,
         "img": null,
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "macros": {
+              "roll": [
+                {
+                  "source": "dnd5e_classpack",
+                  "identifier": "telekinetic-movement",
+                  "rules": "2014"
+                }
+              ]
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -398,7 +422,15 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "identifier": "telekinetic-movement",
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",
