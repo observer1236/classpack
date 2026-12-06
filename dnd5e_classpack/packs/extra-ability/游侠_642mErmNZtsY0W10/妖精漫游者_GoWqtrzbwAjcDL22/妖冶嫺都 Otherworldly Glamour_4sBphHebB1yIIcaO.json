@@ -25,7 +25,31 @@
     "requirements": "妖精漫游者等级 3",
     "activities": {},
     "identifier": "otherworldly-glamour",
-    "advancement": {},
+    "advancement": {
+      "iwA7rsAjcZenexIQ": {
+        "name": "",
+        "type": "Trait",
+        "_id": "iwA7rsAjcZenexIQ",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:prf",
+                "skills:dec",
+                "skills:per"
+              ]
+            }
+          ],
+          "grants": [],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -38,7 +62,71 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "妖冶娴都 Otherworldly Glamour",
+      "img": "icons/magic/control/control-influence-crown-gold.webp",
+      "system": {
+        "magical": false,
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.extra-ability.Item.4sBphHebB1yIIcaO",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [
+          {
+            "key": "system.abilities.cha.check.roll.bonus",
+            "type": "add",
+            "value": "max(1,@abilities.wis.mod)",
+            "phase": "initial",
+            "_id": "WIHCA24ydVijneUz",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "_id": "V8cTInvA5vrzcBpC",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": "Compendium.dnd5e_classpack.extra-ability.Item.4sBphHebB1yIIcaO",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_key": "!items.effects!4sBphHebB1yIIcaO.V8cTInvA5vrzcBpC"
+    }
+  ],
   "folder": "GoWqtrzbwAjcDL22",
   "sort": 8800000,
   "flags": {

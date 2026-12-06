@@ -25,7 +25,24 @@
     "requirements": "幽域追踪者等级 7",
     "activities": {},
     "identifier": "iron-mind",
-    "advancement": {},
+    "advancement": {
+      "s8UACVZWVIKRAzRU": {
+        "name": "",
+        "type": "Trait",
+        "_id": "s8UACVZWVIKRAzRU",
+        "configuration": {
+          "allowReplacements": true,
+          "choices": [],
+          "grants": [
+            "saves:wis"
+          ],
+          "mode": "default"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": "<p>你获得感知豁免的熟练。如果你已经有此熟练项，作为代替，你获得智力豁免、或魅力豁免的熟练（由你选择）。</p>"
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -36,69 +53,7 @@
     },
     "properties": []
   },
-  "effects": [
-    {
-      "_id": "N26w6jng5YmoN5JF",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.extra-ability.QskjWm8kaoUH0aGB",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得感知熟练",
-      "img": "icons/magic/perception/third-eye-blue-red.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.abilities.wis.proficient",
-            "value": 1,
-            "priority": null,
-            "type": "upgrade",
-            "phase": "initial",
-            "_id": "UrpktEYhkN8zX5Np",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!QskjWm8kaoUH0aGB.N26w6jng5YmoN5JF"
-    }
-  ],
+  "effects": [],
   "folder": "YVE5sGSvJ9UcCvVL",
   "sort": 24400000,
   "flags": {

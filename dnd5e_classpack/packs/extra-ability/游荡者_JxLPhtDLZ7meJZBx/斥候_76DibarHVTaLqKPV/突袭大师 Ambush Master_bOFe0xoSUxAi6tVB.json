@@ -36,7 +36,71 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "伏击大师 Ambush Master",
+      "img": "icons/skills/melee/strike-dagger-skull-white.webp",
+      "system": {
+        "magical": false,
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.extra-ability.Item.bOFe0xoSUxAi6tVB",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "changes": [
+          {
+            "key": "system.attributes.init.roll.mode",
+            "type": "add",
+            "value": "+1",
+            "phase": "initial",
+            "_id": "uhhjPQ4w4w5axeFc",
+            "conditions": "{}",
+            "replacement": "",
+            "priority": null
+          }
+        ],
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "type": "base",
+      "_id": "RBCSsZJEDtb16goY",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": "Compendium.dnd5e_classpack.extra-ability.Item.bOFe0xoSUxAi6tVB",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "dae": {
+          "disableCondition": "",
+          "stackable": "noneName",
+          "expiryMode": "default",
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "disableIncapacitated": false,
+          "specialDuration": []
+        },
+        "core": {
+          "overlay": false
+        }
+      },
+      "_key": "!items.effects!bOFe0xoSUxAi6tVB.RBCSsZJEDtb16goY"
+    }
+  ],
   "folder": "76DibarHVTaLqKPV",
   "sort": 32200000,
   "flags": {
