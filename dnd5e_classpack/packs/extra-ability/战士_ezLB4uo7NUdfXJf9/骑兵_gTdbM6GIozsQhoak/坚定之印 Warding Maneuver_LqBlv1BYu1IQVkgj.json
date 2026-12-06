@@ -18,31 +18,43 @@
       "rules": "2014"
     },
     "uses": {
-      "max": "",
-      "spent": null,
-      "recovery": []
+      "max": "max(@abilities.str.mod,1)",
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ],
+      "spent": 0
     },
     "requirements": "骑兵等级 3",
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
-        "type": "damage",
+        "type": "utility",
         "activation": {
           "type": "bonus",
           "value": 1,
-          "condition": "被标记者伤害了其他人后，在你的下一回合使用；先以实际武器进行有优势的近战攻击，命中后结算此额外伤害。",
-          "override": true
+          "condition": "",
+          "override": false
         },
         "consumption": {
-          "targets": [],
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "1",
+              "target": "",
+              "scaling": {}
+            }
+          ],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": false
+          "spellSlot": true
         },
         "description": {
-          "chatFlavor": "这里只结算额外伤害；武器攻击、优势、力量调整值次数和长休恢复由玩家核对。",
+          "chatFlavor": "",
           "value": ""
         },
         "duration": {
@@ -56,7 +68,7 @@
         "range": {
           "units": "self",
           "special": "",
-          "override": false
+          "override": true
         },
         "target": {
           "template": {
@@ -70,8 +82,8 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
-            "type": "",
+            "count": "1",
+            "type": "self",
             "choice": false,
             "special": ""
           },
@@ -83,30 +95,14 @@
           "max": "",
           "recovery": []
         },
-        "damage": {
-          "critical": {
-            "allow": false,
-            "bonus": ""
-          },
-          "parts": [
-            {
-              "custom": {
-                "enabled": true,
-                "formula": "floor(@classes.fighter.levels/2)"
-              },
-              "number": null,
-              "denomination": null,
-              "bonus": "",
-              "types": [],
-              "modifiers": [],
-              "scaling": {
-                "number": 1
-              }
-            }
-          ]
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
         },
         "sort": 0,
-        "name": "特殊攻击额外伤害",
+        "name": "特殊攻击",
         "img": "",
         "behaviors": [],
         "flags": {},
@@ -149,7 +145,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "unwavering-mark-special-attack",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -190,7 +186,8 @@
           "animationType": "",
           "animationSpeed": 5,
           "animationIntensity": 5
-        }
+        },
+        "otherActivityAsParentType": true
       },
       "838f21bfb8254cba": {
         "_id": "838f21bfb8254cba",
@@ -219,13 +216,7 @@
           "override": true,
           "expiry": null
         },
-        "effects": [
-          {
-            "_id": "1RD93rNfHL3XGLIY",
-            "uuid": null,
-            "level": {}
-          }
-        ],
+        "effects": [],
         "range": {
           "units": "spec",
           "special": "刚被你的近战武器攻击命中的生物",
@@ -300,7 +291,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "apply-unwavering-mark",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -369,7 +360,7 @@
       "duration": {
         "value": null,
         "units": "seconds",
-        "expiry": "sourceStart",
+        "expiry": "sourceEnd",
         "expired": false
       },
       "disabled": false,
@@ -385,10 +376,22 @@
         },
         "core": {
           "overlay": false
+        },
+        "cat": {
+          "identifier": "unwavering-mark",
+          "macros": {
+            "roll": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "unwavering-mark-effect",
+                "rules": "2014"
+              }
+            ]
+          }
         }
       },
       "_id": "1RD93rNfHL3XGLIY",
-      "description": "<p>被标记至标记者的下一回合开始。标记者失能、死亡或目标被他人标记时，提前移除此效果。</p><p>5尺距离、攻击其他目标时的劣势及提前解除条件由玩家核对。</p>",
+      "description": "",
       "transfer": false,
       "statuses": [],
       "tint": "#ffffff",
@@ -454,7 +457,38 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "unwavering-mark",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "unwavering-mark",
+            "rules": "2014"
+          }
+        ],
+        "combat": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "unwavering-mark",
+            "rules": "2014"
+          }
+        ],
+        "effect": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "unwavering-mark",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

@@ -34,7 +34,7 @@ import { checkCompatibility, isCompatibleVersion } from "./compatibility.mjs";
 import { migrateBarbarianOnReady } from "./migrations/barbarian-features.mjs";
 import { migrateWorldOnReady, registerMigrationSettings, worldMigrations } from "./migrations/index.mjs";
 import { migratePsiWarriorOnReady } from "./migrations/psi-warrior.mjs";
-import { migrateAstralArmsOnReady, migrateKenseiOnReady, migrateMergedFeaturesOnReady } from "./migrations/merged-features.mjs";
+import { migrateAstralArmsOnReady, migrateKenseiOnReady, migrateMergedFeaturesOnReady, migrateUnwaveringMarkOnReady } from "./migrations/merged-features.mjs";
 import { migrateMercyOnReady } from "./migrations/way-of-mercy.mjs";
 import { migrateClassFeaturesOnReady, migrateSorceryPointsOnReady } from "./migrations/class-features.mjs";
 import { registerSuperiorityPool } from "./api/superiority-dice.mjs";
@@ -275,7 +275,7 @@ Hooks.once("ready", () => {
   } catch (error) { log("error", "Roll automation initialization failed:", error); }
   registerSuperiorityPool();
   void migrateWorldOnReady().then(migrateBarbarianOnReady).then(migratePsiWarriorOnReady).then(migrateMercyOnReady).then(migrateClassFeaturesOnReady)
-    .then(migrateSorceryPointsOnReady).then(migrateMergedFeaturesOnReady).then(migrateKenseiOnReady).then(migrateAstralArmsOnReady);
+    .then(migrateSorceryPointsOnReady).then(migrateMergedFeaturesOnReady).then(migrateKenseiOnReady).then(migrateAstralArmsOnReady).then(migrateUnwaveringMarkOnReady);
   Hooks.callAll("dnd5eClasspackReady", api);
 });
 

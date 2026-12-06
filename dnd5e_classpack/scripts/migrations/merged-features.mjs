@@ -6,12 +6,17 @@ const MODULE = "dnd5e_classpack";
 const SETTING = "mergedFeatureActivitiesMigrated";
 const KENSEI_SETTING = "kenseiActivitiesMigrated";
 const ASTRAL_ARMS_SETTING = "astralArmsActivitiesMigrated";
+const UNWAVERING_MARK_SETTING = "unwaveringMarkActivitiesMigrated";
 const DEFAULT = "dnd5eactivity000";
 const SECOND = "dnd5eactivity100";
 const phb = "Compendium.dnd5e_classpack.class-abilityphb.Item.";
 const expanded = "Compendium.dnd5e_classpack.extra-ability.Item.";
 const subclass = "Compendium.dnd5e_classpack.subclass.Item.";
 const scale = "starryFormScale0";
+const unwaveringMarkGroup = {
+  pack: expanded, main: "LqBlv1BYu1IQVkgj", owner: "NOdNl8paEppqJs07", level: 3,
+  variants: {g3kghdNQIYypDRIG: DEFAULT}, variantBaseOnly: true
+};
 const astralArms = "Qctmiuim4M9SfU1E";
 const astralArmsAttack = "rhC5PiTqnzPHvDo8";
 const astralArmsEffect = "6FVRjD5up1T80SJ5";
@@ -253,7 +258,7 @@ function updateSubclass(item, plans, templates, bySource, byOwner) {
 }
 
 export function registerMergedFeatureMigration() {
-  for (const setting of [SETTING, KENSEI_SETTING, ASTRAL_ARMS_SETTING]) {
+  for (const setting of [SETTING, KENSEI_SETTING, ASTRAL_ARMS_SETTING, UNWAVERING_MARK_SETTING]) {
     game.settings.register(MODULE, setting, {scope: "world", config: false, type: Boolean, default: false});
   }
 }
@@ -270,6 +275,10 @@ export function astralArmsMigrationPending() {
   return !game.settings.get(MODULE, ASTRAL_ARMS_SETTING);
 }
 
+export function unwaveringMarkMigrationPending() {
+  return !game.settings.get(MODULE, UNWAVERING_MARK_SETTING);
+}
+
 let running = false;
 export async function migrateMergedFeaturesOnReady() {
   return migrateFeatureGroupsOnReady(SETTING, groups);
@@ -281,6 +290,42 @@ export async function migrateKenseiOnReady() {
 
 export async function migrateAstralArmsOnReady() {
   return migrateFeatureGroupsOnReady(ASTRAL_ARMS_SETTING, astralArmsGroups, updateAstralArmsEffects);
+}
+
+export async function migrateUnwaveringMarkOnReady() {
+  return migrateFeatureGroupsOnReady(UNWAVERING_MARK_SETTING, [unwaveringMarkGroup], updateUnwaveringMarks);
+}
+
+async function updateUnwaveringMarks({actor, assertWriter, load, report}) {
+  const sourceUuid = unwaveringMarkGroup.pack + unwaveringMarkGroup.main;
+  const expected = (await load(sourceUuid)).effects.find(effect => effect.flags.cat?.identifier === "unwavering-mark");
+  const item = contents(actor.items).find(item => source(item) === sourceUuid);
+  // Old marks have no CAT identifier, so match the template actually referenced by the old effect.
+  const isMark = effect => effect.flags.cat?.identifier === expected.flags.cat.identifier;
+  const definition = item?.effects.find(isMark) ?? item?.effects.get(expected._id);
+  const active = contents(actor.effects).filter(effect => isMark(effect)
+    || [effect.system.origin?.effect, effect.origin, effect._stats?.duplicateSource]
+      .some(uuid => typeof uuid === "string" && uuid.endsWith(".ActiveEffect." + expected._id)));
+  for (const effect of [definition, ...active].filter(Boolean)) {
+    const before = effect.toObject(true);
+    const changes = {
+      "duration.expiry": expected.duration.expiry,
+      "flags.cat.identifier": expected.flags.cat.identifier,
+      "flags.cat.macros.roll": expected.flags.cat.macros.roll
+    };
+    if (before.description?.includes("5尺距离、攻击其他目标时的劣势及提前解除条件由玩家核对。")) {
+      changes.description = before.description.replace(
+        "<p>被标记至标记者的下一回合开始。标记者失能、死亡或目标被他人标记时，提前移除此效果。</p><p>5尺距离、攻击其他目标时的劣势及提前解除条件由玩家核对。</p>", "");
+    }
+    if (effect !== definition && !before.system.origin.actor) {
+      const sourceActor = effect.getSourceActor();
+      if (sourceActor) changes["system.origin.actor"] = sourceActor.uuid;
+    }
+    if (!Object.entries(changes).some(([key, value]) => !equal(foundry.utils.getProperty(before, key), value))) continue;
+    assertWriter();
+    await effect.update(changes);
+    report.effects++;
+  }
 }
 
 async function updateAstralArmsEffects({actor, assertWriter, load, report}) {

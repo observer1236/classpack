@@ -63,8 +63,22 @@ import { physiciansTouch } from "./physicians-touch.mjs";
 import { handOfHarm, handOfHealing, intoxicatedFrenzy } from "./monk-flurry-specializations.mjs";
 import { infectiousInspiration, unfailingInspiration } from "./infectious-inspiration.mjs";
 import { mantleOfWhispers } from "./mantle-of-whispers.mjs";
+import { ferociousCharger } from "./ferocious-charger.mjs";
+import { registerUnwaveringMarkCleanup, unwaveringMark, unwaveringMarkEffect } from "./unwavering-mark.mjs";
+import { wardingManeuver } from "./warding-maneuver.mjs";
+import { bulwark } from "./bulwark.mjs";
+import { arcaneCharge } from "./arcane-charge.mjs";
+import { rallyingCry } from "./rallying-cry.mjs";
+import { inspiringSurge } from "./inspiring-surge.mjs";
 
 const features = {
+  "ferocious-charger": { id: "70pWX5593uWhDFSO", macro: ferociousCharger },
+  "unwavering-mark": { id: "LqBlv1BYu1IQVkgj", macro: unwaveringMark },
+  "warding-maneuver": { id: "iWd81TlNiudP2qNo", macro: wardingManeuver },
+  "bulwark": { id: "WmhbakjejSlngoD3", macro: bulwark },
+  "arcane-charge": { id: "zW2FJS83OyM5SIp0", macro: arcaneCharge, pack: "class-abilityphb" },
+  "rallying-cry": { id: "Z8Rs95GtdznfMCrf", macro: rallyingCry },
+  "inspiring-surge": { id: "bSAdOpitFQ7qM60V", macro: inspiringSurge },
   "mantle-of-whispers": { id: "i8fpZzA2N0hL3Irs", macro: mantleOfWhispers },
   "unfailing-inspiration": { id: "9XTkHHU2VpBZRkDl", macro: unfailingInspiration },
   "infectious-inspiration": { id: "WrdYtYe9gaMhdkvq", macro: infectiousInspiration },
@@ -147,6 +161,8 @@ Hooks.once("setup", () => {
   if (!game.modules.get("cat")?.active) return;
   registerTravelerExpiry();
   cat.api.registerFnMacro(ravenousVoid);
+  registerUnwaveringMarkCleanup();
+  cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "unwavering-mark-effect", ...unwaveringMarkEffect });
   cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "dispel-magic", ...dispelMagic });
   for (const [identifier, { macro }] of Object.entries(features)) {
     cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier, ...macro });

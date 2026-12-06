@@ -1,4 +1,4 @@
-import {astralArmsMigrationPending, kenseiMigrationPending, mergedFeatureMigrationPending, registerMergedFeatureMigration} from "./merged-features.mjs";
+import {astralArmsMigrationPending, kenseiMigrationPending, mergedFeatureMigrationPending, registerMergedFeatureMigration, unwaveringMarkMigrationPending} from "./merged-features.mjs";
 import {registerBarbarianMigrationSetting, barbarianMigrationPending} from "./barbarian-features.mjs";
 import {catalog} from "./catalog.mjs";
 import {migrateCompendiumReferences, placementOperations} from "./compendium-placement.mjs";
@@ -153,6 +153,7 @@ export async function checkWorldMigrations() {
   report.mergedFeatures = {pending: mergedFeatureMigrationPending()};
   report.kensei = {pending: kenseiMigrationPending()};
   report.astralArms = {pending: astralArmsMigrationPending()};
+  report.unwaveringMark = {pending: unwaveringMarkMigrationPending()};
   report.psiWarrior = {pending: psiWarriorMigrationPending()};
   report.wayOfMercy = {pending: mercyMigrationPending()};
   report.classFeatures = {pending: classFeatureMigrationPending()};

@@ -221,7 +221,24 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "inspiring-surge",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "inspiring-surge",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "ownership": {
     "default": 0
