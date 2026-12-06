@@ -265,7 +265,7 @@
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "!!workflow.item.getFlag(\"cat\",\"tale\")",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -343,6 +343,693 @@
         "otherActivityAsParentType": true,
         "name": "赋予故事",
         "identifier": "bestow-tale"
+      },
+      "spiritsTale10000": {
+        "_id": "spiritsTale10000",
+        "identifier": "spirit-tale-10",
+        "name": "巨龙",
+        "sort": 210000,
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cone",
+            "size": "30",
+            "units": "ft"
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-10"
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "fire"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "4@scale.bard.inspiration"
+              },
+              "scaling": {
+                "mode": "whole"
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "effects": []
+      },
+      "spiritsTale20000": {
+        "_id": "spiritsTale20000",
+        "identifier": "spirit-tale-2",
+        "name": "著名决斗家",
+        "sort": 202000,
+        "type": "attack",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "touch"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-2"
+        },
+        "attack": {
+          "type": {
+            "value": "melee",
+            "classification": "spell"
+          },
+          "ability": "cha"
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "2@scale.bard.inspiration + @abilities.cha.mod"
+              },
+              "scaling": {
+                "mode": "whole"
+              }
+            }
+          ]
+        }
+      },
+      "spiritsTale30000": {
+        "_id": "spiritsTale30000",
+        "identifier": "spirit-tale-3",
+        "name": "挚友们",
+        "sort": 203000,
+        "type": "heal",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-3"
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "1@scale.bard.inspiration + @abilities.cha.mod"
+          },
+          "scaling": {
+            "mode": "whole",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      },
+      "spiritsTale50000": {
+        "_id": "spiritsTale50000",
+        "identifier": "spirit-tale-5",
+        "name": "复仇者",
+        "sort": 205000,
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-5"
+        },
+        "effects": [
+          {
+            "_id": "taleSpiritFx5000",
+            "uuid": null,
+            "level": {}
+          }
+        ]
+      },
+      "spiritsTale60000": {
+        "_id": "spiritsTale60000",
+        "identifier": "spirit-tale-6",
+        "name": "旅行者",
+        "sort": 206000,
+        "type": "heal",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-6"
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "1@scale.bard.inspiration + @classes.bard.levels"
+          },
+          "scaling": {
+            "mode": "whole",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      },
+      "spiritsTale70000": {
+        "_id": "spiritsTale70000",
+        "identifier": "spirit-tale-7",
+        "name": "欺诈者",
+        "sort": 207000,
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-7"
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "2@scale.bard.inspiration"
+              },
+              "scaling": {
+                "mode": "whole"
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "_id": "taleSpiritFx7000",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ]
+      },
+      "spiritsTale80000": {
+        "_id": "spiritsTale80000",
+        "identifier": "spirit-tale-8",
+        "name": "鬼魅",
+        "sort": 208000,
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-8"
+        },
+        "effects": [
+          {
+            "_id": "taleSpiritFx8000",
+            "uuid": null,
+            "level": {}
+          }
+        ]
+      },
+      "spiritsTale90000": {
+        "_id": "spiritsTale90000",
+        "identifier": "spirit-tale-9",
+        "name": "凶蛮恶汉",
+        "sort": 209000,
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-9"
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "thunder"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "3@scale.bard.inspiration"
+              },
+              "scaling": {
+                "mode": "whole"
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "effects": [
+          {
+            "_id": "taleSpiritFx9000",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ]
+      },
+      "spiritsTale11000": {
+        "_id": "spiritsTale11000",
+        "identifier": "spirit-tale-11",
+        "name": "天使",
+        "sort": 211000,
+        "type": "heal",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-11"
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "2@scale.bard.inspiration + @abilities.cha.mod"
+          },
+          "scaling": {
+            "mode": "whole",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      },
+      "spiritsTale12000": {
+        "_id": "spiritsTale12000",
+        "identifier": "spirit-tale-12",
+        "name": "夺魂",
+        "sort": 212000,
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-12"
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "3@scale.bard.inspiration"
+              },
+              "scaling": {
+                "mode": "whole"
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "_id": "taleSpiritFx1200",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ]
+      },
+      "spiritsTale01000": {
+        "_id": "spiritsTale01000",
+        "identifier": "spirit-tale-5",
+        "name": "聪慧的动物",
+        "sort": 205000,
+        "type": "utility",
+        "activation": {
+          "type": "special",
+          "value": null
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "midiProperties": {
+          "automationOnly": true,
+          "identifier": "spirit-tale-1"
+        },
+        "effects": [
+          {
+            "_id": "taleSpiritFx1000",
+            "uuid": null,
+            "level": {}
+          }
+        ]
       }
     },
     "identifier": "tales-from-beyond",
@@ -357,7 +1044,221 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "taleSpiritFx1000",
+      "name": "聪慧的动物",
+      "img": "icons/sundries/books/book-symbol-skull-grey.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "system": {
+        "changes": []
+      },
+      "duration": {
+        "units": "minutes",
+        "value": 10,
+        "expiry": null
+      },
+      "flags": {
+        "cat": {
+          "identifier": "tale-clever-animal",
+          "macros": {
+            "check": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "tales-from-beyond",
+                "rules": "2014"
+              }
+            ],
+            "skill": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "tales-from-beyond",
+                "rules": "2014"
+              }
+            ],
+            "tool": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "tales-from-beyond",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "_key": "!items.effects!dpOHLoQUpFbxl3Nj.taleSpiritFx1000"
+    },
+    {
+      "_id": "taleSpiritFx5000",
+      "name": "复仇者",
+      "img": "icons/sundries/books/book-symbol-skull-grey.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "system": {
+        "changes": []
+      },
+      "duration": {
+        "units": "minutes",
+        "value": 1,
+        "expiry": null
+      },
+      "flags": {
+        "cat": {
+          "identifier": "tale-avenger",
+          "macros": {
+            "roll": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "tales-from-beyond",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "_key": "!items.effects!dpOHLoQUpFbxl3Nj.taleSpiritFx5000"
+    },
+    {
+      "_id": "taleSpiritFx7000",
+      "name": "欺诈者",
+      "img": "icons/sundries/books/book-symbol-skull-grey.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [
+        "incapacitated"
+      ],
+      "system": {
+        "changes": []
+      },
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": "targetEnd"
+      },
+      "flags": {},
+      "_key": "!items.effects!dpOHLoQUpFbxl3Nj.taleSpiritFx7000"
+    },
+    {
+      "_id": "taleSpiritFx8000",
+      "name": "鬼魅",
+      "img": "icons/sundries/books/book-symbol-skull-grey.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [
+        "invisible"
+      ],
+      "system": {
+        "changes": []
+      },
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": "targetEnd"
+      },
+      "flags": {
+        "cat": {
+          "identifier": "tale-phantom",
+          "macros": {
+            "roll": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "tales-from-beyond",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "_key": "!items.effects!dpOHLoQUpFbxl3Nj.taleSpiritFx8000"
+    },
+    {
+      "_id": "taleSpiritFx9000",
+      "name": "凶蛮恶汉",
+      "img": "icons/sundries/books/book-symbol-skull-grey.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [
+        "prone"
+      ],
+      "system": {
+        "changes": []
+      },
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": null
+      },
+      "flags": {},
+      "_key": "!items.effects!dpOHLoQUpFbxl3Nj.taleSpiritFx9000"
+    },
+    {
+      "_id": "taleSpiritFx1200",
+      "name": "夺魂",
+      "img": "icons/sundries/books/book-symbol-skull-grey.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [
+        "stunned"
+      ],
+      "system": {
+        "changes": []
+      },
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": "targetEnd"
+      },
+      "flags": {},
+      "_key": "!items.effects!dpOHLoQUpFbxl3Nj.taleSpiritFx1200"
+    },
+    {
+      "_id": "taleSpiritFx6000",
+      "_key": "!items.effects!dpOHLoQUpFbxl3Nj.taleSpiritFx6000",
+      "name": "旅行者",
+      "type": "base",
+      "img": "icons/sundries/books/book-symbol-skull-grey.webp",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": null
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.speeds.walk",
+            "type": "add",
+            "value": "10",
+            "phase": "initial",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.ac.bonus",
+            "type": "add",
+            "value": "1",
+            "phase": "initial",
+            "priority": 20
+          }
+        ]
+      },
+      "flags": {
+        "cat": {
+          "identifier": "tale-traveler"
+        }
+      }
+    }
+  ],
   "folder": "4QNXVgM3wtYizOh1",
   "sort": 34300000,
   "flags": {
@@ -385,7 +1286,30 @@
       "removeAttackDamageButtons": "default",
       "reactionCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "tales-from-beyond",
+            "rules": "2014"
+          }
+        ],
+        "rest": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "tales-from-beyond",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

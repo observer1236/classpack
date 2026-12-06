@@ -72,9 +72,16 @@
           "override": false,
           "expiry": null
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "wordsOfTerror001",
+            "onSave": false,
+            "uuid": null,
+            "level": {}
+          }
+        ],
         "range": {
-          "units": "self",
+          "units": "spec",
           "special": "",
           "override": false
         },
@@ -90,7 +97,7 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
+            "count": "1",
             "type": "creature",
             "choice": false,
             "special": ""
@@ -130,7 +137,7 @@
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "target.typeOrRace === \"humanoid\"",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -223,7 +230,38 @@
       "mgc"
     ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "wordsOfTerror001",
+      "name": "惊骇之语 Words of Terror",
+      "img": "icons/magic/sonic/scream-wail-shout-teal.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "transfer": false,
+      "disabled": false,
+      "statuses": [
+        "frightened"
+      ],
+      "duration": {
+        "units": "hours",
+        "value": 1,
+        "expiry": null
+      },
+      "flags": {
+        "dae": {
+          "stackable": "noneName",
+          "specialDuration": [
+            "isAttacked",
+            "isDamaged"
+          ],
+          "expiryMode": "delete"
+        }
+      },
+      "_key": "!items.effects!SiYzAyOLXUFow2lF.wordsOfTerror001"
+    }
+  ],
   "folder": "C6YEN48sqsaCJFke",
   "sort": 25800000,
   "flags": {

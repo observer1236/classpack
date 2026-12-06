@@ -49,7 +49,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -200,7 +200,43 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "unsettlingWords1",
+      "name": "扰神之词 Unsettling Words",
+      "img": "icons/magic/sonic/scream-wail-shout-teal.webp",
+      "type": "base",
+      "system": {
+        "changes": []
+      },
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": "sourceStart"
+      },
+      "flags": {
+        "dae": {
+          "stackable": "noneName",
+          "expiryMode": "delete"
+        },
+        "cat": {
+          "macros": {
+            "save": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "unsettling-words",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "_key": "!items.effects!My3oEiXWQLulUxDs.unsettlingWords1"
+    }
+  ],
   "folder": "Jz0PmcTdV4an7b49",
   "sort": 21700000,
   "flags": {
@@ -228,7 +264,24 @@
       "removeAttackDamageButtons": "default",
       "reactionCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "dae": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "unsettling-words",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

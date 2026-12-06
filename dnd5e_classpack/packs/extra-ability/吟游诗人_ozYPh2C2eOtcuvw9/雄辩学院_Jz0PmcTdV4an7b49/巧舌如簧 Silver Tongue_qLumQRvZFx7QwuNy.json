@@ -36,7 +36,38 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "silverTongue0001",
+      "name": "巧舌如簧 Silver Tongue",
+      "img": "icons/magic/control/mouth-smile-deception-purple.webp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "_id": "silverMinimum001",
+            "key": "check",
+            "type": "dnd5e.minimum",
+            "phase": "initial",
+            "value": "10",
+            "priority": 100,
+            "conditions": "[{\"k\":\"roll.skill\",\"o\":\"in\",\"v\":[\"dec\",\"per\"]},{\"k\":\"roll.ability\",\"v\":\"cha\"}]",
+            "replacement": ""
+          }
+        ]
+      },
+      "transfer": true,
+      "disabled": false,
+      "statuses": [],
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": null
+      },
+      "flags": {},
+      "_key": "!items.effects!qLumQRvZFx7QwuNy.silverTongue0001"
+    }
+  ],
   "folder": "Jz0PmcTdV4an7b49",
   "sort": 45300000,
   "flags": {

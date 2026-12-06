@@ -20,7 +20,12 @@
     "uses": {
       "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "requirements": "精魂学院等级 6",
     "activities": {
@@ -49,7 +54,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -64,29 +69,17 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
+          "units": "spec",
           "special": "",
           "override": false
         },
         "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
           "affects": {
-            "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
+            "type": "creature",
+            "count": "@prof",
+            "choice": false
           },
-          "prompt": true,
-          "override": false
+          "prompt": true
         },
         "uses": {
           "spent": 0,
@@ -109,7 +102,7 @@
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "workflow.targets.count >= 1 && workflow.targets.count <= Math.ceil(classes.bard.levels / 2)",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -224,7 +217,23 @@
       "itemCondition": "",
       "effectCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "spirit-session",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

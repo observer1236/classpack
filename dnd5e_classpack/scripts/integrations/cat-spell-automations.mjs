@@ -42,14 +42,26 @@ import { championChallenge, registerChampionChallenge } from "./champion-challen
 import { embodimentOfTheLaw } from "./embodiment-of-the-law.mjs";
 import { voiceOfAuthority } from "./voice-of-authority.mjs";
 import { ordersWrath } from "./orders-wrath.mjs";
+import { unsettlingWords } from "./unsettling-words.mjs";
 import { moonFire } from "./moon-fire.mjs";
 import { graspingTentacles, registerGraspingTentaclesProtection } from "./grasping-tentacles.mjs";
 import { celestialResilience } from "./celestial-resilience.mjs";
+import { shadowLore } from "./shadow-lore.mjs";
+import { spiritualFocus } from "./spiritual-focus.mjs";
 import { guardianCoil } from "./guardian-coil.mjs";
 import { searingVengeance } from "./searing-vengeance.mjs";
 import { lunarBoons, lunarEmbodiment, waxingAndWaning, lunarEmpowerment, lunarPhenomenon } from "./lunar-sorcery.mjs";
+import { spiritSession, registerSpiritSessionExpiration } from "./spirit-session.mjs";
+import { talesFromBeyond, registerTravelerExpiry } from "./tales-from-beyond.mjs";
+import { infectiousInspiration, unfailingInspiration } from "./infectious-inspiration.mjs";
+import { mantleOfWhispers } from "./mantle-of-whispers.mjs";
 
 const features = {
+  "mantle-of-whispers": { id: "i8fpZzA2N0hL3Irs", macro: mantleOfWhispers },
+  "unfailing-inspiration": { id: "9XTkHHU2VpBZRkDl", macro: unfailingInspiration },
+  "infectious-inspiration": { id: "WrdYtYe9gaMhdkvq", macro: infectiousInspiration },
+  "tales-from-beyond": { id: "dpOHLoQUpFbxl3Nj", macro: talesFromBeyond },
+  "spirit-session": { id: "AVUZ9OuiFXpfOOla", macro: spiritSession },
   "lunar-phenomenon": { id: "6pO6buPK01H57vW8", macro: lunarPhenomenon },
   "lunar-empowerment": { id: "5KjxUbqZwzdTyNoA", macro: lunarEmpowerment },
   "waxing-and-waning": { id: "uaTAid19VLIGlP7S", macro: waxingAndWaning },
@@ -57,9 +69,12 @@ const features = {
   "lunar-embodiment": { id: "93SWuqQa3gbWs70m", macro: lunarEmbodiment },
   "searing-vengeance": { id: "c0gGX4Cu8ZXvxR8f", macro: searingVengeance },
   "guardian-coil": { id: "9Plsb93N8fdRkpoo", macro: guardianCoil },
+  "shadow-lore": { id: "m9IA0eF0U0iEV2cv", macro: shadowLore },
+  "spiritual-focus": { id: "Sew4Tj3ec9CwH53H", macro: spiritualFocus },
   "moon-fire": { id: "Jgr0YniF73oALVYy", macro: moonFire },
   "grasping-tentacles": { id: "aJhiEEOneWfQG6Ge", macro: graspingTentacles },
   "celestial-resilience": { id: "c9cngYUCPCjGvMOi", macro: celestialResilience },
+  "unsettling-words": { id: "My3oEiXWQLulUxDs", macro: unsettlingWords },
   "sharpen-the-blade": { id: "7ShzwIqbtJW9M2cg", macro: sharpenTheBlade },
   "unerring-accuracy": { id: "gRkU4RaaZC8IY85b", macro: unerringAccuracy },
   "mortal-bulwark": { id: "rt2w2oWZgdNmOm3n", macro: mortalBulwark },
@@ -108,7 +123,9 @@ const features = {
 
 Hooks.once("setup", () => {
   registerGraspingTentaclesProtection();
+  registerSpiritSessionExpiration();
   if (!game.modules.get("cat")?.active) return;
+  registerTravelerExpiry();
   cat.api.registerFnMacro(ravenousVoid);
   cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "dispel-magic", ...dispelMagic });
   for (const [identifier, { macro }] of Object.entries(features)) {

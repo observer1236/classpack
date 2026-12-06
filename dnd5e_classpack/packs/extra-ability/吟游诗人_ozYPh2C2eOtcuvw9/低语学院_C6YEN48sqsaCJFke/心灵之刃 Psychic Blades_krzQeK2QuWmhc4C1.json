@@ -108,7 +108,7 @@
               ],
               "custom": {
                 "enabled": true,
-                "formula": "@scale.college-of-whispers-psychic-blades"
+                "formula": "@scale.college-of-whispers.psychic-blades"
               },
               "scaling": {
                 "mode": "whole",
@@ -249,7 +249,35 @@
       "otherCondition": ""
     },
     "dnd5e": {},
-    "chris-premades": {}
+    "chris-premades": {},
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "chris-premades",
+            "identifier": "damageBonusToOneRoll",
+            "rules": "all"
+          }
+        ]
+      },
+      "genericConfig": {
+        "chris-premades": {
+          "damageBonusToOneRoll": {
+            "bonus": "@scale.college-of-whispers.psychic-blades",
+            "bonusDamageType": [
+              "psychic"
+            ],
+            "attackType": "weaponAttack",
+            "maxTargets": 1,
+            "requireHit": true,
+            "useActivityCosts": true,
+            "oncePerTurn": true,
+            "ownTurn": true,
+            "prompt": true
+          }
+        }
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",
