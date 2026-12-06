@@ -5,6 +5,7 @@ import {migrateCompendiumReferences, placementOperations} from "./compendium-pla
 import {registerClassFeatureMigrationSetting, classFeatureMigrationPending} from "./class-features.mjs";
 import {registerMercyActivities, mercyMigrationPending} from "./way-of-mercy.mjs";
 import {registerPsiWarriorMigrationSetting, psiWarriorMigrationPending} from "./psi-warrior.mjs";
+import {soulknifeEnergyOperations} from "./soulknife-energy.mjs";
 import {equal, fieldState, renameReferences, provenance, evaluateTargets} from "./patches.mjs";
 
 const MODULE_ID = "dnd5e_classpack";
@@ -15,7 +16,8 @@ const ROOTS = ["actors", "items", "journal", "macros", "tables", "scenes", "play
 export const registry = Object.freeze([
   {version: 1, id: "new-icon-to-spell"},
   {version: 2, id: "fvtt14-dnd6-reviewed-fields"},
-  {version: 3, id: "compendium-feature-placement"}
+  {version: 3, id: "compendium-feature-placement"},
+  {version: 4, id: "soulknife-psionic-energy"}
 ]);
 const bySource = new Map(catalog.entries.map(entry => [entry.source, entry]));
 for (const entry of catalog.entries) {
@@ -164,6 +166,11 @@ export async function checkWorldMigrations() {
   const placement = placementOperations(docs);
   report.placement = {pending: placementPending, operations: placementPending ? placement.operations.map(publicOperation) : [],
     previouslyGranted: placement.previouslyGranted};
+  if (report.versionBefore < 4) {
+    const energy = soulknifeEnergyOperations(docs);
+    report.soulknifeEnergy = {operations: energy.operations.map(publicOperation), reviews: energy.reviews};
+    report.reviews.push(...energy.reviews);
+  }
   report.worldDocumentsWritten = 0;
   return report;
 }
@@ -206,6 +213,21 @@ async function applyWorldMigrations(mode) {
       }
       if (report.versionAfter >= 2 && !report.errors.length) {
         requireWriter(); await game.settings.set(MODULE_ID,VERSION,3); report.versionAfter = 3;
+      }
+    }
+    if (report.versionBefore < 4 && !report.errors.length) {
+      const reviews = [];
+      for (const synthetic of [false, true]) {
+        const energy = soulknifeEnergyOperations(documents().filter(document => Boolean(document.parent?.isToken) === synthetic));
+        reviews.push(...energy.reviews);
+        for (const operation of energy.operations) {
+          try {await writeOperation(operation,report);}
+          catch (e) {report.errors.push({uuid:operation.document.uuid,message:e.message});}
+        }
+      }
+      report.reviews.push(...reviews);
+      if (report.versionAfter >= 3 && !report.errors.length && !reviews.length) {
+        requireWriter(); await game.settings.set(MODULE_ID,VERSION,4); report.versionAfter = 4;
       }
     }
     if (mode === "startup" && !report.errors.length) {
