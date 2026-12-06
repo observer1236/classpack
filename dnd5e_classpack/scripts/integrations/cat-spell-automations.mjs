@@ -51,6 +51,7 @@ import { drunkenTechnique } from "./drunken-technique.mjs";
 import { shadowLore } from "./shadow-lore.mjs";
 import { spiritualFocus } from "./spiritual-focus.mjs";
 import { guardianCoil } from "./guardian-coil.mjs";
+import { astralArms, astralBody, awakenedAstralSelf } from "./astral-self.mjs";
 import { drunkardsLuck } from "./drunkards-luck.mjs";
 import { searingVengeance } from "./searing-vengeance.mjs";
 import { tranquility } from "./tranquility.mjs";
@@ -82,6 +83,9 @@ const features = {
   "tranquility": { id: "Y3yZcHJQTw2VMf0R", macro: tranquility, pack: "class-abilityphb" },
   "searing-vengeance": { id: "c0gGX4Cu8ZXvxR8f", macro: searingVengeance },
   "drunkards-luck": { id: "Il7oiu5wAWIjE0lI", macro: drunkardsLuck },
+  "arms-of-the-astral-self": { id: "Qctmiuim4M9SfU1E", macro: astralArms },
+  "body-of-the-astral-self": { id: "lG7lOXsvmj7RXhkk", macro: astralBody },
+  "awakened-astral-self": { id: "V0GUfk7uwMz5sWiM", macro: awakenedAstralSelf },
   "guardian-coil": { id: "9Plsb93N8fdRkpoo", macro: guardianCoil },
   "drunken-technique": { id: "nuM7CwcvvLx2uQaO", macro: drunkenTechnique },
   "shadow-lore": { id: "m9IA0eF0U0iEV2cv", macro: shadowLore },

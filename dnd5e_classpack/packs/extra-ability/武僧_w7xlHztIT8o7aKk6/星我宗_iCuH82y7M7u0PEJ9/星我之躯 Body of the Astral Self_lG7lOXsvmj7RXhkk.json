@@ -9,7 +9,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p>当你的@UUID[Compendium.dnd5e_classpack.extra-ability.Item.Qctmiuim4M9SfU1E]{星我之臂}和@UUID[Compendium.dnd5e_classpack.extra-ability.Item.vimr3VI7xsnK1ydv]{星我之容}同时存在时，你可以使你的星我之躯也出现（无需任何动作），这个幽光般的躯体如同一件盔甲般覆盖着你的物理躯体，与星我之臂和星我之容相连。它的外观由你决定。</p>\n<p>星我之躯存在期间，你将获得如下增益：</p>\n<ul><li><p><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.netuqZjIWaWRbWpJ]{拨挡能量}Deflect Energy。</strong>当你受到强酸、寒冷、火焰、力场、闪电、或雷鸣伤害时，你可以用你的反应来拨挡它。当你这么做时，你所受的伤害减少 [[/r 1D10]]{1d10}+你的感知调整值点（至少减少1点）。</p>\n</li><li><p><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.K9VJGTVBvQ5PiwIW]{猛力之臂}Empowered Arms。</strong>当你在自己回合用星我之臂攻击命中目标时，你可以对目标造成额外伤害，其数值相当于你的武艺骰。这种额外伤害每回合只能产生一次。</p></li></ul>",
+      "value": "<p>当你的@UUID[Compendium.dnd5e_classpack.extra-ability.Item.Qctmiuim4M9SfU1E]{星我之臂}和@UUID[Compendium.dnd5e_classpack.extra-ability.Item.vimr3VI7xsnK1ydv]{星我之容}同时存在时，你可以使你的星我之躯也出现（无需任何动作），这个幽光般的躯体如同一件盔甲般覆盖着你的物理躯体，与星我之臂和星我之容相连。它的外观由你决定。</p>\n<p>星我之躯存在期间，你将获得如下增益：</p>\n<ul><li><p><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.lG7lOXsvmj7RXhkk.Activity.astralDeflect000]{拨挡能量}Deflect Energy。</strong>当你受到强酸、寒冷、火焰、力场、闪电、或雷鸣伤害时，你可以用你的反应来拨挡它。当你这么做时，你所受的伤害减少 [[/r 1D10]]{1d10}+你的感知调整值点（至少减少1点）。</p>\n</li><li><p><strong>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.lG7lOXsvmj7RXhkk.Activity.astralPower00000]{猛力之臂}Empowered Arms。</strong>当你在自己回合用星我之臂攻击命中目标时，你可以对目标造成额外伤害，其数值相当于你的武艺骰。这种额外伤害每回合只能产生一次。</p></li></ul>",
       "chat": ""
     },
     "source": {
@@ -23,7 +23,352 @@
       "recovery": []
     },
     "requirements": "星我宗等级 11",
-    "activities": {},
+    "activities": {
+      "astralDeflect000": {
+        "_id": "astralDeflect000",
+        "type": "utility",
+        "activation": {
+          "type": "reaction",
+          "value": 0,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "roll": {
+          "formula": "max(1,1d10 + @abilities.wis.mod)",
+          "prompt": false,
+          "visible": false
+        },
+        "sort": 0,
+        "name": "拨挡能量",
+        "img": "",
+        "useConditionText": "actor.appliedEffects.some(effect => effect.active && effect.flags.dnd5e_classpack?.astralArms) && actor.appliedEffects.some(effect => effect.active && effect.flags.cat?.identifier === \"astral-visage\")",
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "deflect-energy",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true
+      },
+      "astralPower00000": {
+        "_id": "astralPower00000",
+        "type": "damage",
+        "activation": {
+          "type": "",
+          "value": 0,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "turn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "damage": {
+          "critical": {
+            "allow": false,
+            "bonus": ""
+          },
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.monk.die"
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        },
+        "sort": 0,
+        "img": null,
+        "behaviors": [],
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "actor.appliedEffects.some(effect => effect.active && effect.flags.dnd5e_classpack?.astralArms) && actor.appliedEffects.some(effect => effect.active && effect.flags.cat?.identifier === \"astral-visage\")",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "empowered-arms",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "name": "猛力之臂"
+      }
+    },
     "identifier": "body-of-the-astral-self",
     "advancement": {},
     "cover": null,
@@ -66,7 +411,23 @@
       "effectCondition": "",
       "reactionCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "body-of-the-astral-self",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

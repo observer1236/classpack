@@ -68,6 +68,14 @@
             "_id": "uccizkzfb6kIK7L1",
             "uuid": null,
             "level": {}
+          },
+          {
+            "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.Qctmiuim4M9SfU1E.ActiveEffect.6FVRjD5up1T80SJ5",
+            "level": {}
+          },
+          {
+            "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.vimr3VI7xsnK1ydv.ActiveEffect.x8KUn9QtAhrUt90L",
+            "level": {}
           }
         ],
         "range": {
@@ -149,7 +157,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "awaken-astral-self",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -192,6 +200,159 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true
+      },
+      "astralBarrage000": {
+        "_id": "astralBarrage000",
+        "type": "utility",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "value": "",
+          "concentration": false,
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": false,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "roll": {
+          "formula": "",
+          "name": "",
+          "prompt": false,
+          "visible": false
+        },
+        "sort": 100000,
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "actor.appliedEffects.some(effect => effect.active && effect.flags.cat?.identifier === \"astral-awakening\") && (!combat?.started || isCombatTurn)",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "astral-barrage",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "name": "星之连击"
       }
     },
     "identifier": "awakened-astral-self",
@@ -235,6 +396,17 @@
         },
         "core": {
           "overlay": false
+        },
+        "cat": {
+          "specialDuration": [
+            "incapacitated",
+            "dead",
+            "unconscious",
+            "paralyzed",
+            "petrified",
+            "stunned"
+          ],
+          "identifier": "astral-awakening"
         }
       },
       "tint": "#ffffff",
@@ -314,7 +486,23 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "awakened-astral-self",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

@@ -5,12 +5,32 @@ import {kenseiGroups, migrateKenseiAdvancements} from "./kensei.mjs";
 const MODULE = "dnd5e_classpack";
 const SETTING = "mergedFeatureActivitiesMigrated";
 const KENSEI_SETTING = "kenseiActivitiesMigrated";
+const ASTRAL_ARMS_SETTING = "astralArmsActivitiesMigrated";
 const DEFAULT = "dnd5eactivity000";
 const SECOND = "dnd5eactivity100";
 const phb = "Compendium.dnd5e_classpack.class-abilityphb.Item.";
 const expanded = "Compendium.dnd5e_classpack.extra-ability.Item.";
 const subclass = "Compendium.dnd5e_classpack.subclass.Item.";
 const scale = "starryFormScale0";
+const astralArms = "Qctmiuim4M9SfU1E";
+const astralArmsAttack = "rhC5PiTqnzPHvDo8";
+const astralArmsEffect = "6FVRjD5up1T80SJ5";
+const astralVisage = "vimr3VI7xsnK1ydv";
+const astralVisageEffect = "x8KUn9QtAhrUt90L";
+const astralVisageSight = "token.detectionModes.devilsSight.range";
+const astralAwakening = "V0GUfk7uwMz5sWiM";
+const astralAwakeningEffect = "uccizkzfb6kIK7L1";
+const astralBarrage = "astralBarrage000";
+const astralEndingStatuses = ["incapacitated", "dead", "unconscious", "paralyzed", "petrified", "stunned"];
+const astralArmsGroups = [{
+  pack: expanded, main: astralArms, owner: "UdiF2PfBvmVstQ09", level: 3,
+  mainActivities: {[SECOND]: DEFAULT},
+  variants: {[astralArmsAttack]: "astralArmsAtk000"},
+  variantActivities: {[astralArmsAttack]: {[DEFAULT]: "astralArmsAtk000", [SECOND]: "astralArmsAtk010"}}
+}, {
+  pack: expanded, main: "lG7lOXsvmj7RXhkk", owner: "UdiF2PfBvmVstQ09", level: 11,
+  variants: {netuqZjIWaWRbWpJ: "astralDeflect000", K9VJGTVBvQ5PiwIW: "astralPower00000"}
+}];
 const groups = [
   {pack: phb, main: "0rjI9c9iLX50a2CN", owner: "UdiF2PfBvmVstQ01", level: 17, mainActivities: {[SECOND]: DEFAULT},
     variants: {uUIQb5UtAyYzbujL: "uUIQb5UtAyYzbujL"}},
@@ -45,7 +65,8 @@ function lookupContents(actor, group, bySource) {
 
 function mapActivity(group, sourceId, oldId, activities) {
   const candidate = sourceId === group.main ? group.mainActivities?.[oldId]
-    : (!group.variantBaseOnly || oldId === DEFAULT) ? group.variants[sourceId] : undefined;
+    : group.variantActivities?.[sourceId]?.[oldId]
+      ?? ((!group.variantBaseOnly || oldId === DEFAULT) ? group.variants[sourceId] : undefined);
   return activityOf(activities, candidate) ?? activityOf(activities, oldId);
 }
 
@@ -136,6 +157,10 @@ async function prepare(actor, group, items, template) {
       if (oldActivity.macroData?.command) target.macroData = structuredClone(oldActivity.macroData);
       if (oldActivity.description?.value) target.description.value = oldActivity.description.value;
       if (target.uses) target.uses.spent = Math.max(spend(target.uses), spend(oldActivity.uses));
+    }
+    // The only remaining item can already have the new actions if a prior run stopped before rewriting favorites.
+    for (const [oldId, id] of Object.entries(group.variantActivities?.[sourceId] ?? {})) {
+      if (activities[id]) link.activities.set(oldId, id);
     }
     const counterId = group.activityCounters?.[sourceId];
     if (!applied && counterId && activities[counterId]?.uses) {
@@ -228,7 +253,7 @@ function updateSubclass(item, plans, templates, bySource, byOwner) {
 }
 
 export function registerMergedFeatureMigration() {
-  for (const setting of [SETTING, KENSEI_SETTING]) {
+  for (const setting of [SETTING, KENSEI_SETTING, ASTRAL_ARMS_SETTING]) {
     game.settings.register(MODULE, setting, {scope: "world", config: false, type: Boolean, default: false});
   }
 }
@@ -241,6 +266,10 @@ export function kenseiMigrationPending() {
   return !game.settings.get(MODULE, KENSEI_SETTING);
 }
 
+export function astralArmsMigrationPending() {
+  return !game.settings.get(MODULE, ASTRAL_ARMS_SETTING);
+}
+
 let running = false;
 export async function migrateMergedFeaturesOnReady() {
   return migrateFeatureGroupsOnReady(SETTING, groups);
@@ -248,6 +277,98 @@ export async function migrateMergedFeaturesOnReady() {
 
 export async function migrateKenseiOnReady() {
   return migrateFeatureGroupsOnReady(KENSEI_SETTING, kenseiGroups, migrateKenseiAdvancements);
+}
+
+export async function migrateAstralArmsOnReady() {
+  return migrateFeatureGroupsOnReady(ASTRAL_ARMS_SETTING, astralArmsGroups, updateAstralArmsEffects);
+}
+
+async function updateAstralArmsEffects({actor, assertWriter, load, report}) {
+  const armsSource = expanded + astralArms;
+  const visageSource = expanded + astralVisage;
+  const awakeningSource = expanded + astralAwakening;
+  const arms = contents(actor.items).find(item => source(item) === armsSource);
+  const visage = contents(actor.items).find(item => source(item) === visageSource);
+  const awakening = contents(actor.items).find(item => source(item) === awakeningSource);
+  const visionChange = async () => (await load(visageSource)).effects
+    .find(effect => effect._id === astralVisageEffect).system.changes.find(change => change.key === astralVisageSight);
+  const definitions = [
+    [arms, armsSource, astralArmsEffect], [visage, visageSource, astralVisageEffect],
+    [awakening, awakeningSource, astralAwakeningEffect]
+  ];
+  for (const [item, uuid, id] of definitions) {
+    const marker = item?.effects.get(id);
+    if (!marker) continue;
+    const definition = (await load(uuid)).effects.find(effect => effect._id === id);
+    const patch = {"flags.cat.specialDuration": astralEndingStatuses, "duration.expiry": definition.duration.expiry};
+    if (item === arms) {
+      patch["flags.dnd5e_classpack.astralArms"] = true;
+      for (const key of ["selfTarget", "selfTargetAlways", "stackable", "disableIncapacitated"]) {
+        patch["flags.dae." + key] = definition.flags.dae[key];
+      }
+    } else patch["flags.cat.identifier"] = definition.flags.cat.identifier;
+    if (item === visage) {
+      const changes = marker.toObject(true).system.changes ?? [];
+      const kept = changes.filter(change => change.key !== "macro.itemMacro");
+      if (!kept.some(change => change.key === astralVisageSight)) kept.push(await visionChange());
+      if (!equal(changes, kept)) patch["system.changes"] = kept;
+    }
+    if (Object.entries(patch).some(([key, value]) => !equal(foundry.utils.getProperty(marker.toObject(true), key), value))) {
+      assertWriter();
+      await marker.update(patch);
+      report.effects++;
+    }
+  }
+
+  const awakeningAction = awakening?.toObject(true).system.activities?.[DEFAULT];
+  if (awakeningAction) {
+    const expected = await load(awakeningSource);
+    const existing = awakening.toObject(true);
+    const updates = {};
+    const path = "system.activities." + DEFAULT;
+    const linked = awakeningAction.effects ?? [];
+    const added = expected.system.activities[DEFAULT].effects.filter(ref => ref.uuid && !linked.some(effect => effect.uuid === ref.uuid));
+    if (added.length) updates[path + ".effects"] = [...linked, ...added];
+    if (!awakeningAction.midiProperties?.identifier) updates[path + ".midiProperties.identifier"] = "awaken-astral-self";
+    if (!existing.system.activities[astralBarrage]) {
+      updates["system.activities." + astralBarrage] = expected.system.activities[astralBarrage];
+    }
+    if (!existing.flags?.cat?.macros?.roll?.some(macro => macro.identifier === "awakened-astral-self")) {
+      updates["flags.cat.macros.roll"] = [...(existing.flags?.cat?.macros?.roll ?? []), ...expected.flags.cat.macros.roll];
+    }
+    if (Object.keys(updates).length) {
+      assertWriter();
+      await awakening.update(updates);
+      report.updated++;
+    }
+  }
+
+  // Keep existing durations and distinguish the awakening's AC effect from the arms.
+  for (const effect of contents(actor.effects)) {
+    const data = effect.toObject(true);
+    const origins = [data.system?.origin?.effect, data._stats?.duplicateSource, data.origin,
+      data.flags?.dae?.itemUuid, data.system?.origin?.item, data.system?.origin?.activity].filter(value => typeof value === "string");
+    const sourceMatch = (item, uuid) => origins.some(origin => [item?.uuid, uuid].some(value =>
+      value && (origin === value || origin.startsWith(value + "."))));
+    const originEffect = origins.map(getId).find(id => [astralArmsEffect, astralVisageEffect, astralAwakeningEffect].includes(id));
+    let updates;
+    if (originEffect === astralArmsEffect || data.flags?.dnd5e_classpack?.astralArms || (!originEffect && sourceMatch(arms, armsSource))) {
+      updates = {"flags.dnd5e_classpack.astralArms": true, "flags.dae.disableIncapacitated": true};
+    } else if (originEffect === astralVisageEffect || data.flags?.dnd5e_classpack?.astralVisage || (!originEffect && sourceMatch(visage, visageSource))) {
+      updates = {"flags.cat.identifier": "astral-visage"};
+      const changes = data.system?.changes ?? [];
+      const kept = changes.filter(change => change.key !== "macro.itemMacro");
+      if (!kept.some(change => change.key === astralVisageSight)) kept.push(await visionChange());
+      if (!equal(changes, kept)) updates["system.changes"] = kept;
+    } else if (originEffect === astralAwakeningEffect || sourceMatch(awakening, awakeningSource)) {
+      updates = {"flags.cat.identifier": "astral-awakening"};
+    }
+    if (!updates) continue;
+    updates["flags.cat.specialDuration"] = astralEndingStatuses;
+    assertWriter();
+    await effect.update(updates);
+    report.effects++;
+  }
 }
 
 async function migrateFeatureGroupsOnReady(setting, selectedGroups, migrateAdvancements) {
@@ -300,7 +421,8 @@ async function migrateFeatureGroupsOnReady(setting, selectedGroups, migrateAdvan
       const group = target?.group;
       if (!group) return _match;
       const replacement = group.pack + group.main;
-      const targetId = activityOf(templates.get(replacement)?.system.activities ?? {}, target.activity);
+      const action = group.variantActivities?.[id]?.[activity] ?? target.activity;
+      const targetId = activityOf(templates.get(replacement)?.system.activities ?? {}, action);
       return targetId ? replacement + ".Activity." + targetId : replacement;
     };
     const update = async (document, updates) => {

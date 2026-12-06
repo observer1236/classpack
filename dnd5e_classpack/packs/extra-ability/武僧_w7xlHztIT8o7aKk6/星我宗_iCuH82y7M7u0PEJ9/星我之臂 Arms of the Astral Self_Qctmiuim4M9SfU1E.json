@@ -26,11 +26,11 @@
     "activities": {
       "dnd5eactivity000": {
         "_id": "dnd5eactivity000",
-        "type": "damage",
+        "type": "utility",
         "activation": {
           "type": "bonus",
           "value": 1,
-          "condition": "1 点气。",
+          "condition": "",
           "override": false
         },
         "consumption": {
@@ -49,7 +49,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -71,61 +71,22 @@
           }
         ],
         "range": {
-          "value": "10",
           "units": "self",
-          "special": "",
-          "override": false
+          "override": true
         },
         "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "radius",
-            "size": "10",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
           "affects": {
+            "type": "self",
             "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
+            "choice": false
           },
-          "prompt": true,
-          "override": false
+          "prompt": false,
+          "override": true
         },
         "uses": {
           "spent": 0,
           "max": "",
           "recovery": []
-        },
-        "damage": {
-          "critical": {
-            "allow": false,
-            "bonus": ""
-          },
-          "parts": [
-            {
-              "number": null,
-              "denomination": null,
-              "bonus": "",
-              "types": [
-                "force"
-              ],
-              "custom": {
-                "enabled": true,
-                "formula": "2@scale.monk.die"
-              },
-              "scaling": {
-                "mode": "whole",
-                "number": null,
-                "formula": ""
-              },
-              "modifiers": []
-            }
-          ]
         },
         "sort": 0,
         "img": null,
@@ -170,7 +131,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "summon-astral-arms",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -211,34 +172,24 @@
           "animationType": "",
           "animationSpeed": 5,
           "animationIntensity": 5
-        }
+        },
+        "name": "召唤"
       },
       "dnd5eactivity100": {
         "_id": "dnd5eactivity100",
         "type": "save",
         "activation": {
-          "type": "bonus",
-          "value": 1,
-          "condition": "1 点气。",
-          "override": false
+          "type": "special",
+          "value": null,
+          "override": true
         },
         "consumption": {
-          "targets": [
-            {
-              "type": "itemUses",
-              "target": "feat:ki",
-              "value": "1",
-              "scaling": {
-                "mode": "",
-                "formula": ""
-              }
-            }
-          ],
+          "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -252,39 +203,20 @@
           "override": false,
           "expiry": null
         },
-        "effects": [
-          {
-            "_id": "6FVRjD5up1T80SJ5",
-            "onSave": false,
-            "uuid": null,
-            "level": {}
-          }
-        ],
+        "effects": [],
         "range": {
+          "units": "ft",
           "value": "10",
-          "units": "self",
-          "special": "",
-          "override": false
+          "override": true
         },
         "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "radius",
-            "size": "10",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
           "affects": {
+            "type": "creature",
             "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
+            "choice": false
           },
-          "prompt": true,
-          "override": false
+          "prompt": false,
+          "override": true
         },
         "uses": {
           "spent": 0,
@@ -292,7 +224,7 @@
           "recovery": []
         },
         "damage": {
-          "onSave": "half",
+          "onSave": "none",
           "parts": [
             {
               "number": null,
@@ -331,7 +263,11 @@
         "sort": 0,
         "img": null,
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -371,7 +307,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "astral-arms-burst",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -414,7 +350,398 @@
           "animationIntensity": 5
         },
         "otherActivityAsParentType": true,
-        "friendlySave": "default"
+        "friendlySave": "default",
+        "name": "召唤伤害"
+      },
+      "astralArmsAtk000": {
+        "_id": "astralArmsAtk000",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "value": "5",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "1@scale.monk.die + @mod"
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "includeBase": false
+        },
+        "sort": 100000,
+        "img": null,
+        "behaviors": [],
+        "flags": {
+          "cat": {
+            "otherAbilities": {
+              "value": [
+                "dex",
+                "wis"
+              ]
+            }
+          }
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "workflow.actor.appliedEffects.some(effect => effect.active && effect.flags.dnd5e_classpack?.astralArms)",
+        "useConditionReason": "星我之臂生效时才能使用这项攻击。",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "astral-arms-strike",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "name": "徒手打击",
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "unarmed"
+          }
+        }
+      },
+      "astralArmsAtk010": {
+        "_id": "astralArmsAtk010",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "value": "10",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "force"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "1@scale.monk.die + @mod"
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {},
+          "includeBase": false
+        },
+        "sort": 200000,
+        "img": null,
+        "behaviors": [],
+        "flags": {
+          "cat": {
+            "otherAbilities": {
+              "value": [
+                "dex",
+                "wis"
+              ]
+            }
+          }
+        },
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "workflow.actor.appliedEffects.some(effect => effect.active && effect.flags.dnd5e_classpack?.astralArms) && (!combat?.started || isCombatTurn)",
+        "useConditionReason": "星我之臂生效且在你自己的回合时，才能使用延伸触及。",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "astral-arms-reach",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "otherActivityAsParentType": true,
+        "friendlySave": "default",
+        "name": "延伸打击",
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "unarmed"
+          }
+        }
       }
     },
     "identifier": "arms-of-the-astral-self",
@@ -438,7 +765,7 @@
       "duration": {
         "value": 600,
         "units": "seconds",
-        "expiry": "turnStart",
+        "expiry": null,
         "expired": false
       },
       "disabled": false,
@@ -446,18 +773,31 @@
         "dnd5e": {},
         "dae": {
           "disableCondition": "",
-          "disableIncapacitated": false,
-          "stackable": "noneName",
+          "disableIncapacitated": true,
+          "stackable": "noneNameOnly",
           "showIcon": false,
           "durationExpression": "",
           "specialDuration": [],
           "enableCondition": "",
-          "selfTarget": false,
-          "selfTargetAlways": false,
+          "selfTarget": true,
+          "selfTargetAlways": true,
           "dontApply": false
         },
         "core": {
           "overlay": false
+        },
+        "dnd5e_classpack": {
+          "astralArms": true
+        },
+        "cat": {
+          "specialDuration": [
+            "incapacitated",
+            "dead",
+            "unconscious",
+            "paralyzed",
+            "petrified",
+            "stunned"
+          ]
         }
       },
       "_id": "6FVRjD5up1T80SJ5",
@@ -534,7 +874,51 @@
       "idv": false,
       "ida": false
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "arms-of-the-astral-self",
+            "rules": "2014"
+          }
+        ],
+        "check": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "arms-of-the-astral-self",
+            "rules": "2014"
+          }
+        ],
+        "skill": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "arms-of-the-astral-self",
+            "rules": "2014"
+          }
+        ],
+        "tool": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "arms-of-the-astral-self",
+            "rules": "2014"
+          }
+        ],
+        "save": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "arms-of-the-astral-self",
+            "rules": "2014"
+          }
+        ]
+      },
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",
