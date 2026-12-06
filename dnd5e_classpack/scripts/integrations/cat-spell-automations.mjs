@@ -70,8 +70,32 @@ import { bulwark } from "./bulwark.mjs";
 import { arcaneCharge } from "./arcane-charge.mjs";
 import { rallyingCry } from "./rallying-cry.mjs";
 import { inspiringSurge } from "./inspiring-surge.mjs";
+import { shadowyDodge } from "./shadowy-dodge.mjs";
+import { spectralDefense } from "./spectral-defense.mjs";
+import { skirmisher } from "./skirmisher.mjs";
+import { stalkersFlurry } from "./stalkers-flurry.mjs";
+import { distantStrike } from "./distant-strike.mjs";
+import { masterDuelist } from "./master-duelist.mjs";
+import { ambushMaster } from "./ambush-master.mjs";
+import { suddenStrike } from "./sudden-strike.mjs";
+import { mistyWanderer } from "./misty-wanderer.mjs";
+import { elegantManeuver } from "./elegant-maneuver.mjs";
+import { planarWarrior, planarWarriorMark } from "./planar-warrior.mjs";
+import { feyReinforcements } from "./fey-reinforcements.mjs";
 
 const features = {
+  "fey-reinforcements": { id: "DcQOhZPhVZbslq9W", macro: feyReinforcements },
+  "shadowy-dodge": { id: "PdBrw1PES4UJnlVT", macro: shadowyDodge },
+  "stalkers-flurry": { id: "lvgd0LAWO41fbYRk", macro: stalkersFlurry },
+  "misty-wanderer": { id: "zQWK8f7vSXGh4fp4", macro: mistyWanderer },
+  "planar-warrior": { id: "7BefhtXtZoz4BHvd", macro: planarWarrior },
+  "distant-strike": { id: "pe25DA4ut0EIbs7s", macro: distantStrike },
+  "spectral-defense": { id: "SFFwY3txdXNZ2f9z", macro: spectralDefense },
+  "ambush-master": { id: "bOFe0xoSUxAi6tVB", macro: ambushMaster },
+  "skirmisher": { id: "WPcWzlID9ERHe7Ed", macro: skirmisher },
+  "sudden-strike": { id: "OnxBC6Vx8CVxOc5c", macro: suddenStrike },
+  "master-duelist": { id: "eS7Ex4p5Yh3jDtSb", macro: masterDuelist },
+  "elegant-maneuver": { id: "x59pCLlBTi0kYjkD", macro: elegantManeuver },
   "ferocious-charger": { id: "70pWX5593uWhDFSO", macro: ferociousCharger },
   "unwavering-mark": { id: "LqBlv1BYu1IQVkgj", macro: unwaveringMark },
   "warding-maneuver": { id: "iWd81TlNiudP2qNo", macro: wardingManeuver },
@@ -161,6 +185,7 @@ Hooks.once("setup", () => {
   if (!game.modules.get("cat")?.active) return;
   registerTravelerExpiry();
   cat.api.registerFnMacro(ravenousVoid);
+  cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "planar-warrior-mark", ...planarWarriorMark });
   registerUnwaveringMarkCleanup();
   cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "unwavering-mark-effect", ...unwaveringMarkEffect });
   cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "dispel-magic", ...dispelMagic });
@@ -184,6 +209,7 @@ Hooks.once("catReady", () => {
     { identifier: "silvery-barbs", uuid: "Compendium.dnd5e_classpack.spell.Item.SRXFuIkZsIJecpSi", type: "spell", version },
     { identifier: "ravenous-void", uuid: "Compendium.dnd5e_classpack.spell.Item.jW7PSiC6nwFx2zyV", type: "spell", version },
     { identifier: "dispel-magic", uuid: "Compendium.dnd5e_classpack.spell.Item.as6xgBANCbyoWPXX", type: "spell", version: dispelMagic.version },
+
     ...(game.modules.get("chris-premades")?.active ? [
       { identifier: "benign-transposition", uuid: "Compendium.dnd5e_classpack.class-abilityphb.Item.HgAQFcV5JFxGLmKf", type: "feat", featType: "class", version },
       { identifier: "superiority-dice", uuid: "Compendium.dnd5e_classpack.class-abilityphb.Item.etA1oLtnnD27jna2", type: "feat", featType: "class", version },

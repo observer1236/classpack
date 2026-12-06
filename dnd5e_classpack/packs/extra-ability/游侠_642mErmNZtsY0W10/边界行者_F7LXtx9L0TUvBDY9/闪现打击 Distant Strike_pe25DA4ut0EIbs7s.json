@@ -25,7 +25,35 @@
       "subtype": ""
     },
     "requirements": "边界行者等级 11",
-    "activities": {},
+    "activities": {
+      "8e781285cfbad4c6": {
+        "_id": "8e781285cfbad4c6",
+        "type": "utility",
+        "name": "攻击动作",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": []
+        },
+        "target": {
+          "override": true,
+          "prompt": false,
+          "affects": {
+            "count": "",
+            "type": "self",
+            "choice": false
+          }
+        },
+        "range": {
+          "override": true,
+          "units": "self"
+        }
+      }
+    },
     "identifier": "distant-strike",
     "advancement": {},
     "enchant": {},
@@ -57,6 +85,23 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "distant-strike",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "distant-strike",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "ownership": {

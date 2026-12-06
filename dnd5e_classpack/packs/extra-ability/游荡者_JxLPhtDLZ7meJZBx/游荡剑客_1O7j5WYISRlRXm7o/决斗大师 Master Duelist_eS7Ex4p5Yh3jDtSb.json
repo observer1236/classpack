@@ -39,12 +39,18 @@
           "override": false
         },
         "consumption": {
-          "targets": [],
+          "spellSlot": false,
           "scaling": {
-            "allowed": false,
-            "max": ""
+            "allowed": false
           },
-          "spellSlot": true
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {}
+            }
+          ]
         },
         "description": {
           "chatFlavor": "",
@@ -59,29 +65,17 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
-          "special": "",
-          "override": false
+          "override": true,
+          "units": "self"
         },
         "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
+          "override": true,
+          "prompt": false,
           "affects": {
             "count": "",
-            "type": "enemy",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
+            "type": "self",
+            "choice": false
+          }
         },
         "uses": {
           "spent": 0,
@@ -215,6 +209,23 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "master-duelist",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "master-duelist",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

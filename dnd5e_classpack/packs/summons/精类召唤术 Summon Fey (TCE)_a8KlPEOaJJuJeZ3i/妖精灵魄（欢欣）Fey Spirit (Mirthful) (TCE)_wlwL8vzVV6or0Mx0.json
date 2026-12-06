@@ -477,7 +477,7 @@
           "unarmored",
           "armored"
         ],
-        "override": null
+        "override": 15
       },
       "init": {
         "ability": "dex",
@@ -994,7 +994,7 @@
           "s6qhK6GlKBr0vhjR": {
             "_id": "s6qhK6GlKBr0vhjR",
             "type": "attack",
-            "name": "Attack: 1d6 Piercing Damage",
+            "name": "",
             "activation": {
               "type": "action",
               "value": 1,
@@ -1032,7 +1032,7 @@
                   ],
                   "number": 1,
                   "denomination": 6,
-                  "bonus": "3 + 3",
+                  "bonus": "3 + max(3, @flags.dnd5e.summon.level)",
                   "scaling": {
                     "mode": "",
                     "number": 1
@@ -1041,163 +1041,7 @@
                     "enabled": false
                   },
                   "modifiers": []
-                }
-              ],
-              "critical": {},
-              "includeBase": true
-            },
-            "sort": 0,
-            "consumption": {
-              "scaling": {
-                "allowed": false
-              },
-              "spellSlot": true,
-              "targets": []
-            },
-            "description": {
-              "value": ""
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false,
-              "expiry": null
-            },
-            "effects": [],
-            "range": {
-              "override": false,
-              "units": "self"
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": []
-            },
-            "useConditionText": "",
-            "useConditionReason": "",
-            "effectConditionText": "",
-            "macroData": {
-              "name": "",
-              "command": ""
-            },
-            "ignoreTraits": {
-              "idi": false,
-              "idr": false,
-              "idv": false,
-              "ida": false,
-              "idm": false
-            },
-            "midiProperties": {
-              "ignoreTraits": [],
-              "triggeredActivityId": "none",
-              "triggeredActivityConditionText": "",
-              "triggeredActivityTargets": "targets",
-              "triggeredActivityRollAs": "self",
-              "confirmTargets": "default",
-              "autoTargetType": "any",
-              "autoTargetAction": "default",
-              "automationOnly": false,
-              "otherActivityCompatible": true,
-              "identifier": "",
-              "displayActivityName": false,
-              "rollMode": "default",
-              "chooseEffects": false,
-              "toggleEffect": false,
-              "ignoreFullCover": false,
-              "triggeredActivityConsume": true,
-              "triggeredActivityConfigure": true,
-              "autoConsume": false,
-              "forceConsumeDialog": "default",
-              "forceRollDialog": "default",
-              "forceDamageDialog": "default",
-              "otherActivityAsParentType": true,
-              "removeChatButtons": "default",
-              "magicEffect": false,
-              "magicDamage": false,
-              "noConcentrationCheck": false,
-              "skipConcentrationCheck": false,
-              "autoCEEffects": "default"
-            },
-            "isOverTimeFlag": false,
-            "overTimeProperties": {
-              "saveRemoves": true,
-              "preRemoveConditionText": "",
-              "postRemoveConditionText": "",
-              "rollAs": "target"
-            },
-            "otherActivityId": "",
-            "attackMode": "oneHanded",
-            "ammunition": "",
-            "otherActivityUuid": "",
-            "img": null,
-            "behaviors": [],
-            "flags": {},
-            "visibility": {
-              "level": {},
-              "requireAttunement": false,
-              "requireIdentification": false,
-              "requireMagic": false
-            },
-            "regionBehavior": {
-              "enabled": false,
-              "dispositionFilter": -1,
-              "excludeSource": true,
-              "oncePerTurn": true,
-              "wallRestriction": "none",
-              "regionVisibility": 2,
-              "attachToken": "default",
-              "templateOrigin": "default",
-              "rules": []
-            },
-            "regionLight": {
-              "enabled": false,
-              "dim": 0,
-              "bright": 0,
-              "color": null,
-              "alpha": 0.5,
-              "luminosity": 0.5,
-              "animationType": "",
-              "animationSpeed": 5,
-              "animationIntensity": 5
-            },
-            "otherActivityAsParentType": true,
-            "attackRollPerTarget": "default",
-            "fumbleThreshold": 1
-          },
-          "xYtYeuJkcwVlBPP4": {
-            "_id": "xYtYeuJkcwVlBPP4",
-            "type": "attack",
-            "name": "Attack: 1d6 Force Damage",
-            "activation": {
-              "type": "action",
-              "value": 1,
-              "override": false
-            },
-            "target": {
-              "prompt": true,
-              "template": {
-                "contiguous": false,
-                "units": "ft",
-                "stationary": false
-              },
-              "affects": {
-                "choice": false
-              },
-              "override": false
-            },
-            "attack": {
-              "flat": true,
-              "type": {
-                "value": "melee",
-                "classification": ""
-              },
-              "ability": "none",
-              "bonus": "+ @srd5e.userchar.spellAttackRanged",
-              "critical": {
-                "threshold": null
-              }
-            },
-            "damage": {
-              "parts": [
+                },
                 {
                   "types": [
                     "force"

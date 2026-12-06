@@ -9,7 +9,7 @@
       "subtype": ""
     },
     "description": {
-      "value": "<p>从13级起，你精通于引领伏击战，在战斗中率先行动。</p>\n<p>你进行的先攻检定具有优势。此外，在战斗中的第一轮被你击中的生物将更容易遭受攻击；直到你的下个回合开始前，任何以这些生物为目标的攻击都将具有优势。</p>",
+      "value": "<p>从13级起，你精通于引领伏击战，在战斗中率先行动。</p>\n<p>你进行的先攻检定具有优势。此外，战斗第一轮中你命中的第一个生物将更容易遭受攻击；直到你的下个回合开始前，任何以该生物为目标的攻击都具有优势。</p>",
       "chat": ""
     },
     "source": {
@@ -99,6 +99,42 @@
         }
       },
       "_key": "!items.effects!bOFe0xoSUxAi6tVB.RBCSsZJEDtb16goY"
+    },
+    {
+      "_id": "849e1b191125366c",
+      "name": "伏击大师 Ambush Master",
+      "img": "icons/skills/melee/strike-dagger-skull-white.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": 0,
+        "units": "turns",
+        "expiry": "sourceStart",
+        "expired": false
+      },
+      "system": {
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.extra-ability.Item.bOFe0xoSUxAi6tVB"
+        },
+        "changes": [
+          {
+            "_id": "64fd4bef84d76832",
+            "key": "flags.midi-qol.grants.advantage.attack.all",
+            "value": 1,
+            "type": "custom",
+            "phase": "initial",
+            "priority": 20
+          }
+        ],
+        "conditions": "{}"
+      },
+      "flags": {
+        "cat": {
+          "identifier": "ambush-master-hit"
+        }
+      },
+      "_key": "!items.effects!bOFe0xoSUxAi6tVB.849e1b191125366c"
     }
   ],
   "folder": "76DibarHVTaLqKPV",
@@ -121,6 +157,23 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "ambush-master",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "ambush-master",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

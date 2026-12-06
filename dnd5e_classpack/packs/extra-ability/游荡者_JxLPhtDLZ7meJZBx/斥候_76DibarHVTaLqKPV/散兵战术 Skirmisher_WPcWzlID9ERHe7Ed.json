@@ -54,9 +54,9 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
-          "special": "",
-          "override": false
+          "units": "ft",
+          "value": "5",
+          "override": true
         },
         "target": {
           "template": {
@@ -70,12 +70,11 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
-            "type": "self",
-            "choice": false,
-            "special": ""
+            "type": "enemy",
+            "count": "1",
+            "choice": false
           },
-          "prompt": true,
+          "prompt": false,
           "override": false
         },
         "uses": {
@@ -92,7 +91,32 @@
         "sort": 0,
         "img": null,
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "macros": {
+              "combat": [
+                {
+                  "source": "chris-premades",
+                  "rules": "all",
+                  "identifier": "useOnEvent"
+                }
+              ]
+            },
+            "genericConfig": {
+              "chris-premades": {
+                "useOnEvent": {
+                  "events": [
+                    "nearbyTurnEnd"
+                  ],
+                  "range": 5,
+                  "disposition": "enemy",
+                  "requireReaction": true,
+                  "confirm": true
+                }
+              }
+            }
+          }
+        },
         "visibility": {
           "level": {},
           "requireAttunement": false,
@@ -210,6 +234,30 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "skirmisher",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "combat": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "skirmisher",
+            "rules": "2014"
+          }
+        ],
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "skirmisher",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

@@ -37,11 +37,11 @@
             "override": false
           },
           "properties": [
-            "vocal",
-            "somatic",
             "material"
           ],
-          "spellbook": true
+          "spellbook": true,
+          "ability": "wis",
+          "level": 3
         },
         "_id": "0XTD2r75qv70o5h2",
         "img": null,
@@ -55,7 +55,7 @@
           "scaling": {
             "allowed": false
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": [
             {
               "type": "itemUses",
@@ -182,7 +182,8 @@
           "animationType": "",
           "animationSpeed": 5,
           "animationIntensity": 5
-        }
+        },
+        "name": ""
       }
     },
     "identifier": "fey-reinforcements",
@@ -202,7 +203,9 @@
           "optional": false,
           "sorting": "m",
           "spell": {
-            "ability": [],
+            "ability": [
+              "wis"
+            ],
             "method": "spell",
             "uses": {
               "max": "",
@@ -234,7 +237,24 @@
   "folder": "GoWqtrzbwAjcDL22",
   "sort": 15300000,
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "fey-reinforcements",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "fey-reinforcements",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

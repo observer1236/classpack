@@ -53,31 +53,25 @@
           "override": false,
           "expiry": null
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "94fcc5c24f74658b",
+            "uuid": null,
+            "level": {}
+          }
+        ],
         "range": {
-          "units": "self",
-          "special": "",
-          "override": false
+          "override": true,
+          "units": "self"
         },
         "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
+          "override": true,
+          "prompt": false,
           "affects": {
             "count": "",
             "type": "self",
-            "choice": false,
-            "special": ""
-          },
-          "prompt": true,
-          "override": false
+            "choice": false
+          }
         },
         "uses": {
           "spent": 0,
@@ -190,7 +184,44 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "94fcc5c24f74658b",
+      "name": "优雅战技 Elegant Maneuver",
+      "img": "icons/skills/melee/sword-twirl-orange.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": 0,
+        "units": "turns",
+        "expiry": "turnEnd",
+        "expired": false
+      },
+      "system": {
+        "origin": {
+          "item": "Compendium.dnd5e_classpack.extra-ability.Item.x59pCLlBTi0kYjkD"
+        },
+        "changes": [],
+        "conditions": "{}"
+      },
+      "flags": {
+        "cat": {
+          "identifier": "elegant-maneuver",
+          "macros": {
+            "skill": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "elegant-maneuver",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "_key": "!items.effects!x59pCLlBTi0kYjkD.94fcc5c24f74658b"
+    }
+  ],
   "folder": "1O7j5WYISRlRXm7o",
   "sort": 50200000,
   "flags": {
@@ -211,6 +242,14 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "elegant-maneuver",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
     }
   },
   "_stats": {
