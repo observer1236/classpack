@@ -1,0 +1,141 @@
+{
+  "_id": "fc47ca690869c153",
+  "name": "虚构英雄 Hero of Fable",
+  "folder": "adedd64dada1575a",
+  "type": "spell",
+  "img": "icons/magic/control/buff-flight-wings-runes-purple-orange.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "enc",
+    "level": 5,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一顶月桂树叶制作的王冠",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>五环 惑控（妖精；吟游诗人、牧师、圣武士）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、M（一顶月桂树叶制作的王冠）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你让一个生物变得就像一名故事书中的勇士般能做出一番伟业，同时让该生物的敌人值得被英雄所关注。你选择施法距离内的一名生物，在法术持续时间内，其所有的属性、攻击和豁免检定均具有优势。同时，其他生物在攻击你指定的目标生物，或其他生物抵抗你指定的目标生物所施展的法术或其他效应所进行的豁免也具有优势。若目标生物非自愿，其需成功通过一次魅力豁免以避免该效应。<strong><br></strong><strong>升环施法。</strong>当你用七环或更高环阶的法术位施展该法术时，每比六环高一环，便可额外指定一名生物为目标。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "d0604a804eb48043": {
+        "_id": "d0604a804eb48043",
+        "type": "save",
+        "name": "虚构英雄 Hero of Fable",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "hero-of-fable",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!fc47ca690869c153"
+}

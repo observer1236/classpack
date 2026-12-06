@@ -1,0 +1,167 @@
+{
+  "_id": "8e4f3685ab589949",
+  "name": "风暴之门 Storm Door",
+  "folder": "52484fa7e0f4272a",
+  "type": "spell",
+  "img": "icons/equipment/shield/wardoor-wooden-boss-brown.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "10",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一块闪电熔岩",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 咒法（阈限、天气；牧师、德鲁伊、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身\n<br><strong>法术成分：</strong>V、S、M（一块闪电熔岩）\n<br><strong>持续时间：</strong>专注，至多10分钟\n<br>随着噼啪作响的闪电，你传送到120尺内的一处可见未占据空间，距离你离开的起点和目的地5尺内的每个生物都必须进行一次敏捷豁免，豁免失败者受到1d12点闪电伤害，豁免成功伤害减半。\n<br>在法术持续时间内你的每个回合里，你都可以使用附赠动作唤起闪电并再次这样打开风暴之门，但每次都要选择不同的地点为目的地。如果你在户外施法，风暴会在一分钟内逐渐发展并跟随你，在这种情况下，法术的伤害会增加到2d12，你可以至多传送240尺。\n<br><strong>升环施法。</strong>当你使用五环或更高环阶的法术位施展此法术时，你可以选择距离你5尺内的一个生物与你一同传送。同行的生物不会受到闪电伤害。</p>\n<p><strong>设计者注：风暴之门</strong>\n<br>这个法术的灵感显然来自于更常见的<u><em>召雷术Call \nLightning</em></u>和<u><em>迷踪步Misty \nStep</em></u>效果的启发，但它在降低伤害的同时加强了迷踪步的元素，范围更大一些。 虽然在原始伤害方面没有那么有效，但它在战场移动上有着更多的可能性。 \n它还是恶棍施法者的绝佳逃跑机制。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "475ea33094b37d81": {
+        "_id": "475ea33094b37d81",
+        "type": "save",
+        "name": "风暴之门 Storm Door",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 12,
+              "bonus": "",
+              "types": [
+                "lightning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "half",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "storm-door",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!8e4f3685ab589949"
+}

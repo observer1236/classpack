@@ -1,0 +1,106 @@
+{
+  "_id": "e9d46dd6bfb4c154",
+  "name": "夜之珠 Orb of Night",
+  "folder": "be3eb99051eee196",
+  "type": "feat",
+  "img": "icons/magic/control/debuff-chains-orb-movement-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>6级起，你的暗影共生体可以扩展来帮助你躲避敌人。当一名生物对你进行攻击检定时，你能够以反应将自己包裹在半径10尺的球状魔法黑暗中（若该生物无法看穿魔法黑暗，则其攻击具有劣势）。若触发目标以攻击命中你，则直至你完成长休你无法再对攻击者使用该特性。黑暗持续至你的下个回合开始。<br>你必须在知晓攻击命中或失手前决定是否使用该特性。不依赖视觉的生物免疫此特性。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影 Shadow 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "1d119c0a3d1ae044": {
+        "_id": "1d119c0a3d1ae044",
+        "type": "utility",
+        "name": "夜之珠 Orb of Night",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "在知晓攻击命中前使用，维持至下回合开始。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "10"
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "shadow-orb-of-night",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e9d46dd6bfb4c154"
+}

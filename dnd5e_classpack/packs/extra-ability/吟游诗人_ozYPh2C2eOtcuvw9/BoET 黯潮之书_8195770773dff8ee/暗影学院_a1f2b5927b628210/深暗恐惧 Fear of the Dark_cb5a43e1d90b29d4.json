@@ -1,0 +1,84 @@
+{
+  "_id": "cb5a43e1d90b29d4",
+  "name": "深暗恐惧 Fear of the Dark",
+  "folder": "a1f2b5927b628210",
+  "type": "feat",
+  "img": "icons/creatures/magical/spirit-fear-energy-pink.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>3级起，你对黑暗的深入了解让你能够最大限度的激发其令人恐惧的特性，并令你的伙伴保持平静。若身处微光光照或黑暗，你和任意你可见的盟友对抗恐慌效应时具有优势（译注：原文如此）。此外，任意可以看见你的敌对生物对抗恐慌效应时具有劣势。  </p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影学院 College of Shadow 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "8805896b06db031e": {
+        "_id": "8805896b06db031e",
+        "type": "utility",
+        "name": "深暗恐惧：确认豁免修正",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "微光或黑暗中，你和可见盟友对抗恐慌具有优势；可见你的敌人对抗恐慌具有劣势。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-shadow-fear-of-the-dark",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!cb5a43e1d90b29d4"
+}

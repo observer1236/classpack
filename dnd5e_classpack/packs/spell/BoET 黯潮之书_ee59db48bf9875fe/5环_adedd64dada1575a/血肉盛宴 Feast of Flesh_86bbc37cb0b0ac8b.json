@@ -1,0 +1,141 @@
+{
+  "_id": "86bbc37cb0b0ac8b",
+  "name": "血肉盛宴 Feast of Flesh",
+  "folder": "adedd64dada1575a",
+  "type": "spell",
+  "img": "icons/magic/acid/dissolve-arm-flesh.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 5,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一颗动物牙齿和你的一滴血",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>五环 变化（吟游诗人、术士、魔契师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>30尺\n<br><strong>法术成分：</strong>V、M（一颗动物牙齿和你的一滴血）。\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你选择施法距离内的一种生物令其被吞噬同类血肉的欲望所覆盖。目标必须通过一次魅力豁免，否则它的牙齿会变成针状，并且它能通过气味锁定150尺内的同类生物。轮到它的回合时，该生物必须以最快的速度向最近的同类生物移动。如果它在5尺内有着同类型的生物，它必须使用附赠动作对其进行啃咬攻击。目标熟练啃咬攻击，并造成伤害1d6+力量调整值的伤害。如果周围150尺内没有同类型的生物，它必须攻击距离它最近的生物。 \n<br>在其每个回合结束时，以及每次受到伤害时，目标都可以重新豁免。如果豁免是由伤害触发的，则目标在豁免时具有优势。如果成功，法术结束，目标会中毒1小时。除非它是食人魔或来自食人文化。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9a767c89eaea076a": {
+        "_id": "9a767c89eaea076a",
+        "type": "save",
+        "name": "血肉盛宴 Feast of Flesh",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "feast-of-flesh",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!86bbc37cb0b0ac8b"
+}

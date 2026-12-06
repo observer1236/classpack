@@ -1,0 +1,142 @@
+{
+  "_id": "c1378ac09838aefd",
+  "name": "叠石之灾 Doom of Stacked Stones",
+  "folder": "2d77773679da2c23",
+  "type": "spell",
+  "img": "icons/creatures/magical/spirit-poison-smoke-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 6,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一块花岗鹅卵石",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>六环 变化（德鲁伊、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>30尺\n<br><strong>法术成分：</strong>V、S、M（一块花岗鹅卵石）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>当施展该法术时，你和你选择的施法距离内的三名生物必须通过一次体质豁免，并且在该法术生效时，在其每个回合开始时再进行一次体质豁免。豁免失败的生物会被束缚。若三个目标生物之一未能通过此豁免，且另两个初始目标若在豁免失败者30尺内也需再次进行豁免。一个被束缚的目标需在其每个回合继续重复豁免，每次豁免失败都会令其情况恶化：\n</p><table>\n<tbody><tr><th>受影响的回合数</th><th>状态</th></tr>\n<tr><td>1（即施法回合）</td><td>束缚</td></tr>\n<tr><td>2</td><td>失能</td></tr>\n<tr><td>3</td><td>震慑</td></tr>\n<tr><td>4</td><td>麻痹</td></tr>\n<tr><td>5</td><td>石化（变成石头）</td></tr></tbody></table>\n<br>每次豁免失败，就会恶化先前的情况。新的豁免成功时，受影响目标的状况的严重程度降低一级。如果除你以外的目标在被束缚时豁免成功，则对该目标的法术结束。（你必须每轮进行一次豁免。）\n<br>与所有专注法术一样，你可以随时结束该法术（无需任何动作）。如果你被变成石头，则该法术在所有受影响的生物进行豁免后结束。生物在法术结束后立即恢复，但变成石头的生物除外，它们会一直保持这种状态，直到效果被移除。\n<br>变成石头的生物可以正常地看、听和闻，但它们不需要吃东西或呼吸。如果对石化生物施放<u><em>粉碎音波Shatter</em></u>，该生物必须通过一次体质豁免对抗施法者的法术豁免DC，否则将被杀死。\n<br>变成石头的生物可以用<u><em>解除魔法Dispel \nMagic</em></u>、<u><em>高等复原术Greater Restoration</em></u>或类似的魔法恢复 。",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "a985de108117ab19": {
+        "_id": "a985de108117ab19",
+        "type": "save",
+        "name": "叠石之灾 Doom of Stacked Stones",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "doom-of-stacked-stones",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!c1378ac09838aefd"
+}

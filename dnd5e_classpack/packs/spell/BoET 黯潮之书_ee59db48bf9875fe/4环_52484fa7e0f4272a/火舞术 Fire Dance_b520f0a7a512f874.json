@@ -1,0 +1,142 @@
+{
+  "_id": "b520f0a7a512f874",
+  "name": "火舞术 Fire Dance",
+  "folder": "52484fa7e0f4272a",
+  "type": "spell",
+  "img": "icons/magic/fire/dagger-rune-enchant-flame-purple-orange.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "ill",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 120,
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一团燃烧的破布、一对火把或类似的双手火源",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 幻术（元素；吟游诗人、术士、魔契师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>120尺\n<br><strong>法术成分：</strong>V、S、M（一团燃烧的破布、一对火把或类似的双手火源）\n<br><strong>持续时间：</strong>专注，至多1小时\n<br>你快速舞动和旋转两个火源，留下发光的轨迹。你在施法距离内选择的看到你的火舞的生物必须进行一次感知豁免。任何不能被魅惑的生物都会自动豁免成功。 如果你或你的同伴正在与一个生物战斗，它在豁免时具有优势。 豁免失败的目标会在法术持续时间内被魅惑。在被此法术魅惑期间，该生物会陷入失能，速度变为0。\n<br>如果受影响的生物受到任何伤害，或者其他生物使用动作将该生物唤醒时，该法术对其终止。 如果你失能，法术也会结束。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "14957817946d4ac1": {
+        "_id": "14957817946d4ac1",
+        "type": "save",
+        "name": "火舞术 Fire Dance",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "fire-dance",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!b520f0a7a512f874"
+}

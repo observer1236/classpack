@@ -1,0 +1,142 @@
+{
+  "_id": "cd233fa4e972de10",
+  "name": "丑小鸭 Ugly Duckling",
+  "folder": "be6be340d24c6467",
+  "type": "spell",
+  "img": "icons/magic/control/buff-flight-wings-runes-blue-white.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "enc",
+    "level": 2,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一面镜子",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>二环 惑控（妖精；吟游诗人、术士、法师</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>30尺\n<br><strong>法术成分：</strong>V、S、M（一面镜子）\n<br><strong>持续时间：</strong>专注，至多1小时\n<br>你选择的施法距离内一生物，其必须进行一次魅力豁免。豁免失败时，目标在所有魅力检定上都具有劣势，与之交谈的人在法术持续时间内对其漠不关心。如果目标在此法术效应下成功通过一次魅力检定，则可以进行一次新的魅力豁免以克服该效果。\n<br><strong>升环施法。</strong>当你用三环或更高环阶的法术位施展该法术时，每比二环高一环，便可额外指定一名目标。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "c3b09d2ff8f5ba73": {
+        "_id": "c3b09d2ff8f5ba73",
+        "type": "save",
+        "name": "丑小鸭 Ugly Duckling",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "ugly-duckling",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!cd233fa4e972de10"
+}

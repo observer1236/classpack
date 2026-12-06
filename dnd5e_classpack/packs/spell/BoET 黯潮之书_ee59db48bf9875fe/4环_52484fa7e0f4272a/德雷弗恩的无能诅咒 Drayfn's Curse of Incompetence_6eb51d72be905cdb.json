@@ -1,0 +1,142 @@
+{
+  "_id": "6eb51d72be905cdb",
+  "name": "德雷弗恩的无能诅咒 Drayfn's Curse of Incompetence",
+  "folder": "52484fa7e0f4272a",
+  "type": "spell",
+  "img": "icons/magic/death/projectile-skull-flaming-yellow.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一滴泪珠",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 死灵（吟游诗人、牧师、圣武士、德鲁伊、术士、魔契师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>30尺\n<br><strong>法术成分：</strong>V、S、M（一滴泪珠）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你的目标暂时忘记了他自己的技术能力。选择施法距离内一个智力为3或更高的生物。目标必须通过一次智力豁免，否则无法将其熟练加值加到其所进行的任何属性检定、攻击检定或豁免中。受影响的生物可以在其每个回合结束时重复豁免，成功后恢复其熟练加值。\n<br><strong>升环施法。</strong>当你使用五环法术位施展该法术时，法术持续时间变为专注，至多10分钟；当你使用六环法术位施展该法术时，法术持续时间变为专注，至多1小时；当你使用七环法术位施展该法术时，法术持续时间变为1小时。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "dd7b9f3d8e0c38b2": {
+        "_id": "dd7b9f3d8e0c38b2",
+        "type": "save",
+        "name": "德雷弗恩的无能诅咒 Drayfn's Curse of Incompetence",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "drayfns-curse-of-incompetence",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!6eb51d72be905cdb"
+}

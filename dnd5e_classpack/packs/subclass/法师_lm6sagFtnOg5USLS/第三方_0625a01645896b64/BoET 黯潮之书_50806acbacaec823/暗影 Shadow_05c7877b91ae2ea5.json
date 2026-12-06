@@ -1,0 +1,120 @@
+{
+  "_id": "05c7877b91ae2ea5",
+  "name": "暗影 Shadow",
+  "folder": "50806acbacaec823",
+  "type": "subclass",
+  "img": "icons/magic/acid/orb-bubble-smoke-drip.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>暗影的力量是接受暗影奥术传承的法师痴迷的东西。因为他们了解暗影的诱人——并且渴望更多——这些学者将自身与暗影融合，以亲身探索其秘密。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.8b2e808c1f1f46ab]{暗影共生 Shadow Symbiote}</h3><p>2级起，一个活着的影子与你的身体相结合，如同你的第二层皮肤一般被你穿着。当你以此法与其结合期间，你获得以下效应。</p><ul>\n  <li>\n你获得60尺黑暗视觉，若你已拥有黑暗视觉，其范围提升60尺。\n  </li><li>\n你可以在魔法黑暗中视物，距离为30尺。\n  </li><li>\n你对阳光很敏感，且若身处阳光下，你的攻击检定和依赖视觉的感知（察觉）检定具有劣势。</li></ul><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.2f42e7837a9358f8]{黑暗灌注 Dark Transfusion}</h3><p>2级起，你可以向共生体注入能量来转变能量的形态。以一个附赠动作，你能够消耗两枚法术位来恢复一枚等于或小于两枚法术位环阶总和的法术位。例如，你可以消耗一枚一环法术位和一枚二环法术位以恢复一枚三环法术位。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.e9d46dd6bfb4c154]{夜之珠 Orb of Night}</h3><p>6级起，你的暗影共生体可以扩展来帮助你躲避敌人。当一名生物对你进行攻击检定时，你能够以反应将自己包裹在半径10尺的球状魔法黑暗中（若该生物无法看穿魔法黑暗，则其攻击具有劣势）。若触发目标以攻击命中你，则直至你完成长休你无法再对攻击者使用该特性。黑暗持续至你的下个回合开始。<br>你必须在知晓攻击命中或失手前决定是否使用该特性。不依赖视觉的生物免疫此特性。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.879c009e0b0558ae]{潜伏于影 From the Shadows}</h3><p>10级起，你的暗影共生体将为你伪装，让你能先发制人一击制敌。每当你身处微光光照或黑暗进行先攻掷骰时，你将自动对距离你至少10尺的所有生物躲藏。若你移动、发动攻击或施展法术，你将不再躲藏。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.572d2f2d0f616783]{第二皮肤 Second Skin}</h3><p>14级起，你的暗影共生体与你共同承受苦难。若你身处微光光照或黑暗中，你的AC获得+2加值，且你获得对钝击、穿刺和挥砍伤害的抗性。</p>",
+      "chat": ""
+    },
+    "classIdentifier": "wizard",
+    "advancement": {
+      "9513fbc412622fcc": {
+        "_id": "9513fbc412622fcc",
+        "type": "ItemGrant",
+        "level": 2,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.8b2e808c1f1f46ab",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.2f42e7837a9358f8",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "a374ddda42fe71ea": {
+        "_id": "a374ddda42fe71ea",
+        "type": "ItemGrant",
+        "level": 6,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e9d46dd6bfb4c154",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "611a0a64ac25503f": {
+        "_id": "611a0a64ac25503f",
+        "type": "ItemGrant",
+        "level": 10,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.879c009e0b0558ae",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "d7d92e174d88695e": {
+        "_id": "d7d92e174d88695e",
+        "type": "ItemGrant",
+        "level": 14,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.572d2f2d0f616783",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {}
+    },
+    "identifier": "shadow",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!05c7877b91ae2ea5"
+}

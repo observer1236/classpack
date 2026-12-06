@@ -1,0 +1,191 @@
+{
+  "_id": "30359c82c80cfd1c",
+  "name": "吞噬众暗 Consume Darkness",
+  "folder": "8f6a61616d827b1c",
+  "type": "feat",
+  "img": "icons/consumables/meat/heart-organ-realistic-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>10级起，狂暴期间，你可以吞噬暗影来恢复活力。若你身处微光光照或黑暗下，你能够以附赠动作恢复生命值，数值等于1d12+你的体质调整值。在你的狂暴持续时间内（至多1分钟），你在你的回合开始时恢复1生命值。<br>此特性一经使用，直至你完成短休或长休都无法再次使用。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "噬影徒 Shadow Gnawer 10级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "01cf3be489d149aa": {
+        "_id": "01cf3be489d149aa",
+        "type": "heal",
+        "name": "吞噬众暗 Consume Darkness",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "狂暴期间且身处微光或黑暗。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "healing": {
+          "number": 1,
+          "denomination": 12,
+          "bonus": "@abilities.con.mod",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      },
+      "cc1b6d4d75ef0632": {
+        "_id": "cc1b6d4d75ef0632",
+        "type": "heal",
+        "name": "吞噬众暗：回合开始恢复 1 点生命值",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "本次吞噬众暗仍有效，且你仍在这次狂暴中。无需再次消耗次数。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "1"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "shadow-gnawer-consume-darkness",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!30359c82c80cfd1c"
+}

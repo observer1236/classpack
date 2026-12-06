@@ -1,0 +1,168 @@
+{
+  "_id": "16a719de5c0fcf5d",
+  "name": "厄运将至 Doom of poor fortune",
+  "folder": "b4536571e7d78c93",
+  "type": "spell",
+  "img": "icons/magic/death/projectile-skull-fire-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 1,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一朵死掉的三叶草clover",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>一环 死灵（吟游诗人、圣武士、术士、法师）</em>\n<br><strong>施法时间：</strong>1 动作\n<br><strong>施法距离：</strong>30尺\n<br><strong>法术成分：</strong>V、S、M（一朵死掉的三叶草clover）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你扭转施法距离内一可见生物的好运。当目标进行属性检定时必须先进行一次魅力豁免，豁免失败则检定直接失败。此法术一旦施展就会持续生效，即使目标移出范围外也是如此。如果使用更高环阶的法术位施放，每一个后续效果都会添加到上述效果中。\n<br>如果目标最终检定成功（或在升环施法效果中的最终攻击或豁免成功），那么你会受到1点心灵伤害。如果你失去了对该法术的专注，则会受到1d4点心灵伤害。\n<br><strong>升环施法。</strong>当你使用二环或更高环阶的法术位施展该法术时，当目标进行豁免时，它必须以魅力豁免代替该豁免，除非原豁免更为困难。当你使用四环或更高环阶的法术位施展该法术时，当目标进行攻击前必须进行一次魅力豁免，豁免失败攻击直接失手。当你使用八环法术位施展该法术时，此法术则无需专注。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "a48020412d7cca17": {
+        "_id": "a48020412d7cca17",
+        "type": "save",
+        "name": "厄运将至 Doom of poor fortune",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 4,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "doom-of-poor-fortune",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!16a719de5c0fcf5d"
+}

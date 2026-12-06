@@ -1,0 +1,133 @@
+{
+  "_id": "8cc6ff59c729aa60",
+  "name": "悲伤之触 Touch of Sorrow",
+  "folder": "b3f313ec8373b770",
+  "type": "feat",
+  "img": "icons/creatures/webs/web-spider-caught-hand-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>14级起，当你以攻击命中生物时，你能够以此特性将你的悲伤注入目标。目标必须进行一次感知豁免，否则陷入麻痹和中毒，持续24小时。生物将维持麻痹状态直至其受到任何伤害或不再陷入中毒，<br>你必须完成短休或长休才能再次使用该特性。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "悲伤之母 Mother of Sorrows 14级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "d73706a14fd94ba2": {
+        "_id": "d73706a14fd94ba2",
+        "type": "save",
+        "name": "悲伤之触 Touch of Sorrow",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "以攻击命中目标时。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "hour",
+          "value": "24",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "mother-of-sorrows-touch-of-sorrow",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!8cc6ff59c729aa60"
+}

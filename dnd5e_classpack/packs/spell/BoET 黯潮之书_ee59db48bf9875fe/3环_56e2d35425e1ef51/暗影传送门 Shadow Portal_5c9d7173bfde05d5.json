@@ -1,0 +1,131 @@
+{
+  "_id": "5c9d7173bfde05d5",
+  "name": "暗影传送门 Shadow Portal",
+  "folder": "56e2d35425e1ef51",
+  "type": "spell",
+  "img": "icons/magic/control/fear-fright-shadow-monster-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 3,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 200,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一个价值50gp的银门栓，施法时消耗",
+      "consumed": true,
+      "cost": 50,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 咒法（阈限、暗影；吟游诗人、术士、魔契师、法师）</em> \n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>200尺\n<br><strong>法术成分：</strong>V、S、M（一个价值50gp的银门栓，施法时消耗）\n<br><strong>持续时间：</strong>1分钟\n<br>你可以在最近的墙壁、悬崖、树木或类似结构上创建一扇门。它将立即与200尺内的一处相似的门相连。近处的门必须在10尺内，而远处的门可以是你可以看到的地方，也可以是您可以通过说明距离和方向来描述的地方，例如向正下100尺或西北向上45度50尺。\n<br>咒唤出门后，你可以以动作打开并通过近处的传送门，这会立即将你传送到远处的传送门。其他生物也可以这样做，直到法术持续时间结束或当有人以一个附赠动作将远处的门关闭后结束。\n<br><strong>升环施法。</strong>如果以五环法术位施展该法术，此法术可以打开通往暗影之路shadow road的门。 这可能需要 额外的姿势或材料成分。 如果缺少这些成分，法术就会失效并被浪费。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "171be724a9c20be8": {
+        "_id": "171be724a9c20be8",
+        "type": "utility",
+        "name": "暗影传送门 Shadow Portal",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "shadow-portal",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!5c9d7173bfde05d5"
+}

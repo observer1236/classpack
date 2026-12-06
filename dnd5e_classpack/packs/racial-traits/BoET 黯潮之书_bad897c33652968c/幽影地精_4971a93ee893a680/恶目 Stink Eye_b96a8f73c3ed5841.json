@@ -1,0 +1,115 @@
+{
+  "_id": "b96a8f73c3ed5841",
+  "name": "恶目 Stink Eye",
+  "folder": "4971a93ee893a680",
+  "type": "feat",
+  "img": "icons/skills/ranged/target-bullseye-archer-orange.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>  \n以一个动作，你可以做出一系列粗鲁的手势和声音来分散30尺内一个你能看见的生物的注意力。如果目标能听见并看见你，它必须进行一次魅力豁免（DC为8 + \n你的魅力调整值 + 你的熟练加值）。若豁免失败，该生物在你下回合开始前进行的下一次属性检定、攻击检定或豁免具有劣势。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "幽影地精 Shadow Goblins",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "049c58e9abadaf70": {
+        "_id": "049c58e9abadaf70",
+        "type": "save",
+        "name": "恶目 Stink Eye",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "cha",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "shadow-goblins-p5-stink-eye",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!b96a8f73c3ed5841"
+}

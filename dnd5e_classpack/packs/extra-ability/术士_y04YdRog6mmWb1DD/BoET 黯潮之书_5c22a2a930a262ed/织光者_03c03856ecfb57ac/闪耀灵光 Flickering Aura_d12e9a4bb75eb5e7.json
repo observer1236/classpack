@@ -1,0 +1,149 @@
+{
+  "_id": "d12e9a4bb75eb5e7",
+  "name": "闪耀灵光 Flickering Aura",
+  "folder": "03c03856ecfb57ac",
+  "type": "feat",
+  "img": "icons/equipment/head/glasses-sun-aviator.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>1级起，你可以选择你的魔法属于光移或暗移。你可以在长休结束时改变你的选择。<br>光移期间，你能够以动作在以自身为中心半径15尺的球状区域内释放明亮光照的灵光。灵光持续期间，你能够以附赠动作将明亮光照扩大或缩小5尺，至大30尺，至小10尺。<br>暗移期间你获得相同的能力，但你释放的是非魔法黑暗。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "织光者 Light Weaver 1级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "850c530adffc3a0c": {
+        "_id": "850c530adffc3a0c",
+        "type": "utility",
+        "name": "闪耀灵光 Flickering Aura",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "根据长休时选择的光移或暗移建立明亮光照或非魔法黑暗。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "15"
+          },
+          "override": true
+        },
+        "visibility": {
+          "identifier": "sorcerer",
+          "level": {
+            "min": 1,
+            "max": 13
+          }
+        }
+      },
+      "61fb9842699962da": {
+        "_id": "61fb9842699962da",
+        "type": "utility",
+        "name": "调整光／暗灵光",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "最小 10 尺，最大 30 尺。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "5",
+          "name": "半径调整（尺）",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "light-weaver-flickering-aura",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!d12e9a4bb75eb5e7"
+}

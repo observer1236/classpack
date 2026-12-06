@@ -1,0 +1,116 @@
+{
+  "_id": "ed3ebc397013fe34",
+  "name": "腐蚀雾霭 Corrosive Haze",
+  "folder": "8f6a61616d827b1c",
+  "type": "feat",
+  "img": "icons/magic/acid/dissolve-arm-flesh.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>14级起，你的暗影之霾的效果更加强大。任何进入或在影霾中开始其回合的敌对生物必须成功通过一次体质检定，否则陷入目盲直至其下个回合开始。豁免DC等于8+你的熟练加值+你的体质调整值。不依赖视觉的生物免疫此效应。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "噬影徒 Shadow Gnawer 14级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "14d2e22930481cc0": {
+        "_id": "14d2e22930481cc0",
+        "type": "save",
+        "name": "腐蚀雾霭 Corrosive Haze",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "敌人进入或在影霾中开始其回合；译文的「检定」与后文标明的豁免 DC 同列，按体质豁免配置。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "con",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "10"
+          },
+          "override": true
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "shadow-gnawer-corrosive-haze",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!ed3ebc397013fe34"
+}

@@ -1,0 +1,133 @@
+{
+  "_id": "ef744c5d4aa1c2d6",
+  "name": "引导神力：神圣引导 Divine Initiative",
+  "folder": "afa32f609c14d181",
+  "type": "feat",
+  "img": "icons/equipment/head/glasses-sun-aviator.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>2级起，你可以使用引导神力增强盟友的潜能。<br>以一个动作，你展示圣徽，选择位于你60尺内一定数量你可见且能看见你的生物，至多等于你的感知调整值名（至少1名）。每个生物获得5临时生命值。且当目标获得此临时生命值时，其能够立即以反应发动一次武器攻击。<br>该临时生命值会在职业达到特定等级时提升，6级时提升至8，8级时提升至11，17级时提升至14。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "监管领域 Keeper Domain 2级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "19055a25617810c4": {
+        "_id": "19055a25617810c4",
+        "type": "heal",
+        "name": "引导神力：神圣引导 Divine Initiative",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "目标在 60 尺内，你与每个目标须彼此可见。获得临时生命值的生物可立即以自己的反应进行一次武器攻击。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "max(1, @abilities.wis.mod)",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@scale.keeper-domain.initiative-temp-hp"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "keeper-domain-divine-initiative",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!ef744c5d4aa1c2d6"
+}

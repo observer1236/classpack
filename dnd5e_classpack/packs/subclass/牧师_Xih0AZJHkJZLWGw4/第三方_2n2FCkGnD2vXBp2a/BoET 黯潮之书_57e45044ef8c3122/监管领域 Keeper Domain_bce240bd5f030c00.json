@@ -1,0 +1,326 @@
+{
+  "_id": "bce240bd5f030c00",
+  "name": "监管领域 Keeper Domain",
+  "folder": "57e45044ef8c3122",
+  "type": "subclass",
+  "img": "icons/equipment/shield/buckler-wooden-boss-glowing-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>监管领域的牧师专注于社会纽带和有秩序的社群。小至冒险者小队，大到整座城市，都需要安全与舒适的条件来繁荣发展。监管领域的牧师在领导岗位表现卓越，当家园或伙伴需要保护时，他们总是率先拿起武器。</p><p><strong>监管领域法术 Keeper Domain \nSpells \n </strong>\n</p><table>\n<tbody><tr><th><strong>牧师等级</strong></th><td><strong>法术</strong></td></tr>\n<tr><th>1级</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.Ja6HpsLeGA9MQ0Rm]{命令术 Command}，@UUID[Compendium.dnd5e_classpack.spell.Item.EvKYUkiYevVt0lkq]{猎人印记 Hunter's Mark} </td></tr>\n<tr><th>3级</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.6MYwBtZurc8Zw1ac]{安定心神 Calm Emotions}，@UUID[Compendium.dnd5e_classpack.spell.Item.DLyjjM6qTHBCSFCx]{守护之链 Warding Bond}  </td></tr>\n<tr><th>5级</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.dU8oQCE5dA1qZ6TD]{希望信标 Beacon of Hope}，@UUID[Compendium.dnd5e_classpack.spell.Item.SrPArp6F9Ixot8Mh]{灵体卫士 Spirit Guardians}   </td></tr>\n<tr><th>7级</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.4gLdaCM7rxoNhj8d]{防死结界 Death Ward}，@UUID[Compendium.dnd5e_classpack.spell.Item.LPXdi1HhVx8kJWYy]{信仰守卫 Guardian of Faith}   </td></tr>\n<tr><th>9级</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.ZQnZLHUxTFdRi2ig]{圣居 Hallow}，@UUID[Compendium.dnd5e_classpack.spell.Item.mdnvLsKRorF3cx5S]{拉瑞心灵联结 Rary's Telepathic Bond}  </td></tr></tbody></table><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.6e16c4586510e704]{天选赐福 Blessed Chosen}</h3><p>1级起，你能够以神圣意志的宣言保护盟友。当位于你30尺内你可见的敌人对一名你的盟友发动攻击时，你能够以反应在攻击命中或失手前，令此次攻击具有劣势。<br>你能使用此特性的次数等于你的感知调整值（至少一次）。当你完成长休时重获所有已消耗的使用次数。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.2e380c98afb3c7ce]{附赠熟练 Bonus Proficiencies}</h3><p>同样1级起，你获得军用武器熟练。你还会获得游说技能熟练。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.ef744c5d4aa1c2d6]{引导神力：神圣引导 Divine Initiative}</h3><p>2级起，你可以使用引导神力增强盟友的潜能。<br>以一个动作，你展示圣徽，选择位于你60尺内一定数量你可见且能看见你的生物，至多等于你的感知调整值名（至少1名）。每个生物获得5临时生命值。且当目标获得此临时生命值时，其能够立即以反应发动一次武器攻击。<br>该临时生命值会在职业达到特定等级时提升，6级时提升至8，8级时提升至11，17级时提升至14。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.e8fea2a9ffe4fb0f]{角斗场 Fighting Pit}</h3><p>6级起，你能够作为你盟友的后备力量支撑他们。以一个反应，当你或一名位于你30尺内你可见的盟友陷入魅惑、恐慌、麻痹或震慑时，你移除该状态。<br>你能够使用该特性的次数等于你的感知调整值（至少1次）。当你完成长休时你重获所有已消耗的使用次数。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.0e3f4e603d4ab5ec]{蹒跚打击 Hobbling Strike}</h3><p>8级起，你能将神圣能量注入你的武器打击。每个你的回合一次，当你以武器攻击命中生物时，目标必须进行一次对抗你法术豁免DC的力量豁免检定，否则应击倒地。当你到达14级时，目标的速度也会减半直至你的下个回合开始。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.e7f93bdfe74af5e7]{责不容死 Duty Over Death}</h3><p>17级起，你可以运用你的力量将伙伴自死亡中拉回。当一名位于你60尺内你可见的盟友生命值降至0且没有被直接杀死时，其保持清醒且恢复等于其生命值上限一半的生命值。失能期间，你无法使用该特性。此特性一经使用，直至你完成短休或长休都无法再次使用。</p>",
+      "chat": ""
+    },
+    "classIdentifier": "cleric",
+    "advancement": {
+      "8f48571f7b81fd8f": {
+        "_id": "8f48571f7b81fd8f",
+        "type": "Trait",
+        "level": 1,
+        "configuration": {
+          "grants": [
+            "weapon:mar",
+            "skills:per"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "附赠熟练 Bonus Proficiencies"
+      },
+      "e01dc015825ced7c": {
+        "_id": "e01dc015825ced7c",
+        "type": "ItemGrant",
+        "level": 1,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.Ja6HpsLeGA9MQ0Rm",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.EvKYUkiYevVt0lkq",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "始终准备的法术"
+      },
+      "49b795549aee9627": {
+        "_id": "49b795549aee9627",
+        "type": "ItemGrant",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.6MYwBtZurc8Zw1ac",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.DLyjjM6qTHBCSFCx",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "始终准备的法术"
+      },
+      "9712edfdb3ecde4f": {
+        "_id": "9712edfdb3ecde4f",
+        "type": "ItemGrant",
+        "level": 5,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.dU8oQCE5dA1qZ6TD",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.SrPArp6F9Ixot8Mh",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "始终准备的法术"
+      },
+      "adeee740fde4bce7": {
+        "_id": "adeee740fde4bce7",
+        "type": "ItemGrant",
+        "level": 7,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.4gLdaCM7rxoNhj8d",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.LPXdi1HhVx8kJWYy",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "始终准备的法术"
+      },
+      "e4471a26e50fb059": {
+        "_id": "e4471a26e50fb059",
+        "type": "ItemGrant",
+        "level": 9,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.ZQnZLHUxTFdRi2ig",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.spell.Item.mdnvLsKRorF3cx5S",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "method": "spell",
+            "prepared": 2
+          }
+        },
+        "value": {},
+        "name": "始终准备的法术"
+      },
+      "e62e599a0e276d16": {
+        "_id": "e62e599a0e276d16",
+        "type": "ItemGrant",
+        "level": 1,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.6e16c4586510e704",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.2e380c98afb3c7ce",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "1e16b4de8c59ae5f": {
+        "_id": "1e16b4de8c59ae5f",
+        "type": "ItemGrant",
+        "level": 2,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.ef744c5d4aa1c2d6",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "8314596ff920ef9f": {
+        "_id": "8314596ff920ef9f",
+        "type": "ItemGrant",
+        "level": 6,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e8fea2a9ffe4fb0f",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "2dcc7ea813588832": {
+        "_id": "2dcc7ea813588832",
+        "type": "ItemGrant",
+        "level": 8,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.0e3f4e603d4ab5ec",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "9bf6bb15d02da72c": {
+        "_id": "9bf6bb15d02da72c",
+        "type": "ItemGrant",
+        "level": 17,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e7f93bdfe74af5e7",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "971cbf41e4122f5c": {
+        "_id": "971cbf41e4122f5c",
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "initiative-temp-hp",
+          "type": "number",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "2": {
+              "value": 5
+            },
+            "6": {
+              "value": 8
+            },
+            "8": {
+              "value": 11
+            },
+            "17": {
+              "value": 14
+            }
+          }
+        },
+        "value": {},
+        "name": "神圣引导临时生命值"
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {}
+    },
+    "identifier": "keeper-domain",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!bce240bd5f030c00"
+}

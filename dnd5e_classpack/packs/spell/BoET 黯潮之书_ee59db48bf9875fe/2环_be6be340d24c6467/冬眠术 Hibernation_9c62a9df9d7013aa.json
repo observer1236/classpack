@@ -1,0 +1,139 @@
+{
+  "_id": "9c62a9df9d7013aa",
+  "name": "冬眠术 Hibernation",
+  "folder": "be6be340d24c6467",
+  "type": "spell",
+  "img": "icons/magic/death/projectile-skull-fire-orange-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 2,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material"
+    ],
+    "materials": {
+      "value": "一束熊毛",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>二环 死灵（德鲁伊、游侠）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>触碰\n<br><strong>法术成分：</strong> V，M（一束熊毛）\n<br><strong>持续时间：</strong>1小时（见法术说明）\n<br>你哼着舒缓的旋律，丢下一点熊毛，它会诱导你触碰的下一个生物进入一种令人昏昏欲睡的治疗状态。目标恢复1d6点生命值，每恢复一点生命值就陷入10分钟的睡眠。如果该生物非自愿，则必须通过一次体质豁免，否则会在法术持续时间内陷入睡眠。 \n在其每个回合结束时，目标可以重复豁免。成功则目标身上的法术效应结束。\n<br>每个受此法术影响的生物都会陷入昏迷，直到法术结束、冬眠的生物受到伤害，或有人使用动作摇醒或拍醒冬眠的生物。 \n亡灵和免疫魅惑的生物不受此法术的影响。\n<br><strong>升环施法。</strong>当你用三环或更高环阶的法术位施展该法术时，每比一环高环，便可额外触碰一个自愿生物作为冬眠术的目标。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "becb1a46909d8f4a": {
+        "_id": "becb1a46909d8f4a",
+        "type": "save",
+        "name": "冬眠术 Hibernation",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "hibernation",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9c62a9df9d7013aa"
+}

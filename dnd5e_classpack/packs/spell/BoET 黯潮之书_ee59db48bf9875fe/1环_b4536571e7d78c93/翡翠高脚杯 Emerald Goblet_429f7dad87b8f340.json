@@ -1,0 +1,130 @@
+{
+  "_id": "429f7dad87b8f340",
+  "name": "翡翠高脚杯 Emerald Goblet",
+  "folder": "b4536571e7d78c93",
+  "type": "spell",
+  "img": "icons/magic/defensive/shield-barrier-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "abj",
+    "level": 1,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "24",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一把橡子粉，施法时消耗，和一个饮酒器皿",
+      "consumed": true,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>一环 防护（妖精；牧师、圣武士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>触碰\n<br><strong>法术成分：</strong>V、S、M（一把橡子粉，施法时消耗，和一个饮酒器皿）\n<br><strong>持续时间：</strong>24小时\n<br>你摸碰一个酒器，并将橡子粉撒入其中，令其变成一个闪闪发光的绿色容器，里面装满了绿色药水。任何从酒杯中饮酒的生物能在1天内免受暗影侵蚀。这种保护会带来一些额外的好处： \n<br>在影域内采集食物时进行的检定具优势，并获得30尺黑暗视觉（或将你现有的黑暗视觉增加30尺）。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "4e3f353cb787163b": {
+        "_id": "4e3f353cb787163b",
+        "type": "utility",
+        "name": "翡翠高脚杯 Emerald Goblet",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "emerald-goblet",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!429f7dad87b8f340"
+}

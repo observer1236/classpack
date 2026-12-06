@@ -1,0 +1,95 @@
+{
+  "_id": "c0a98094f766d623",
+  "name": "阴影魅力 Shadow Glamour",
+  "folder": "14116c6af10271fe",
+  "type": "feat",
+  "img": "icons/magic/perception/shadow-stealth-eyes-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>    你可以以一个动作随意施放易容术。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "影蚀人类 Umbral Humans",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "3b973f56656e741f": {
+        "_id": "3b973f56656e741f",
+        "type": "cast",
+        "name": "易容术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.ju3LXSi72l6vso3l",
+          "level": 1,
+          "ability": "",
+          "spellbook": false,
+          "properties": [],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "umbral-humans-p7-shadow-glamour",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!c0a98094f766d623"
+}

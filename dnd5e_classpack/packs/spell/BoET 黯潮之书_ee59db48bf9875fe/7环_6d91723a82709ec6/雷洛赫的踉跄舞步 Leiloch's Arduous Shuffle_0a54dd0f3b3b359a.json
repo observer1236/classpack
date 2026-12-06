@@ -1,0 +1,134 @@
+{
+  "_id": "0a54dd0f3b3b359a",
+  "name": "雷洛赫的踉跄舞步 Leiloch's Arduous Shuffle",
+  "folder": "6d91723a82709ec6",
+  "type": "spell",
+  "img": "icons/magic/control/buff-flight-wings-runes-red-yellow.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "enc",
+    "level": 7,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一条灰色缎带",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>七环 惑控（妖精；吟游诗人、魔契师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身（半径20尺）\n<br><strong>法术成分：</strong>V、M（一条灰色缎带）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>以你为中心半径20尺内在你施法时所有生命值低于你的生物都会被魅惑跳起曳步舞。任何无法被魅惑的生物都对该法术的效果免疫。受影响的生物移动速度减半，不能使用反应，且在其回合内只能进行一次武器或法术攻击。在其回合开始时，一个在该区域内的生物可以选择受到1d4级力竭来结束此法术对自身的影响。从该法术中获得力竭等级的生物可以在完成一次短休后清除所有这些力竭。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false,
+        "type": "radius",
+        "size": "20"
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9f53dd33cc439820": {
+        "_id": "9f53dd33cc439820",
+        "type": "utility",
+        "name": "雷洛赫的踉跄舞步 Leiloch's Arduous Shuffle",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "20"
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "leilochs-arduous-shuffle",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!0a54dd0f3b3b359a"
+}

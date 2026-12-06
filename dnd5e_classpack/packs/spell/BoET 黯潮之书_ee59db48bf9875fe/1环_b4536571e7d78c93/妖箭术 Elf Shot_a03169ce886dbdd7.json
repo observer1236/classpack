@@ -1,0 +1,144 @@
+{
+  "_id": "a03169ce886dbdd7",
+  "name": "妖箭术 Elf Shot",
+  "folder": "b4536571e7d78c93",
+  "type": "spell",
+  "img": "icons/magic/control/buff-flight-wings-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "enc",
+    "level": 1,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一根皮克精的箭",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>一环 惑控（妖精；吟游诗人、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、S、M（一根皮克精的箭）\n<br><strong>持续时间：</strong>专注，至多一分钟\n<br>你装作以一把微型弓箭射箭。对施法距离内的一名生物进行一次远程法术攻击。被命中的目标生物会向一个随机方向（掷d8并为每个骰面指定一个方向）踉跄的被推向该方向5尺，其速度变为0，直到其下一回合结束。在本法术结束前，你可以在每个回合中以一个动作再次这样攻击。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "b53b588aee200505": {
+        "_id": "b53b588aee200505",
+        "type": "attack",
+        "name": "妖箭术 Elf Shot",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "spell",
+            "value": "ranged"
+          }
+        }
+      }
+    },
+    "identifier": "elf-shot",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!a03169ce886dbdd7"
+}

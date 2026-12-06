@@ -1,0 +1,164 @@
+{
+  "_id": "058fa519f14883af",
+  "name": "暗精灵 Sable Elf",
+  "folder": "738a213d391702ee",
+  "type": "race",
+  "img": "icons/consumables/eggs/egg-cracked-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>在精灵衰落之际，有人选择坚守阵地，有人接受了阴影的契约。而暗精灵，他们只是选择了逃避。可悲的是，这群犹豫不决的精灵很快就四面楚歌，更遭到那些抓住机遇与暗影结约的精灵同族的鄙夷。如今，这些暗精灵流落各界，永背耻辱，无处可归。然而，他们仍有一处庇护所——金橡宫廷The \nCourt Of Golden \nOak（详见第六章）。<br>残存的寥寥数名暗精灵，守护着最后一缕曾塑造世界雏形的强大精灵魔法。他们在孤寂中秘而不宣。由于人丁寥寥，他们仅存一个可称之为族群的聚落，暗精灵的血脉也因此正在迅速消亡。他们的力量使这些古老精灵能在几乎任何环境中生存，而影域的幽暗森林Dark \nForest中，也栖息着少数这样的流浪者。<br> \n   暗精灵拥有漆黑的眼眸，常见赤发或鸦黑秀发，肤色如银。他们的体型高挑纤细，与其他精灵族相仿。大多数暗精灵身上都萦绕着一种难以抑制的厌世气息。</p>\n<h3>暗精灵名字 Sable Elf Names</h3>\n<p>暗精灵的命名遵循古代精灵的传统，包括一个出生时赐予的名字和一个后来采用的通用名。然而，他们不采用一些精灵所用的第三个名字，即家族名。以反映自己的耻辱身份。</p>\n<h3>暗精灵特质 Sable Elf Traits</h3><p>你对精灵魔法有着更深的亲和力，这使你与大多数其他精灵不同。<br>（译注：暗精灵仍属于精灵亚种，但原书遗漏了“暗精灵拥有精灵的基础种族特质”的描述。）</p><h3>属性值提升 Ability Score Increase</h3><p>   \n你的智力加2，敏捷减1。</p><h3>阵营 Alignment</h3><p> \n由于流亡的身份，暗精灵已失去了对许多精灵传统的依恋。数个世纪的孤独将残存的暗精灵推向了不同的方向，因此他们的阵营多种多样。</p><h3>@UUID[Compendium.dnd5e_classpack.racial-traits.Item.643399e4190b6e2f]{血脉亲和 Blood Affinity}</h3><p> \n \n选择一个你天生亲和的魔法学派。你从该学派学会一个自选的戏法。当你达到3级时，从同一学派选择一个一环法术；当你达到5级时，从同一学派选择一个三环法术。你学会这些法术，并可以用它们的最低环位施放。使用此特性施放其中一个法术后，你必须完成一次长休才能再次用此特性施放该法术。你施放这些法术的关键属性为智力。</p><h3>语言 Language</h3><p> \n你可以说、读、写精灵语和阴影语。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "",
+      "custom": ""
+    },
+    "advancement": {
+      "124362d5af527c0c": {
+        "_id": "124362d5af527c0c",
+        "type": "Size",
+        "level": 0,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {
+          "size": "med"
+        }
+      },
+      "f77006dfecb4fe29": {
+        "_id": "f77006dfecb4fe29",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 1,
+            "con": 0,
+            "int": 2,
+            "wis": 0,
+            "cha": 0
+          },
+          "points": 0,
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {
+          "type": "asi"
+        },
+        "name": "2014 种族属性值"
+      },
+      "5221aef71659b13c": {
+        "_id": "5221aef71659b13c",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [
+            "languages:standard:elvish"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "系统收录的语言"
+      },
+      "f261057db404cda9": {
+        "_id": "f261057db404cda9",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.r5U4Rbi5g79JaBQ8",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.SlAHjdynfDVK5w6O",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "精灵基础特质"
+      },
+      "20d6d975f1884066": {
+        "_id": "20d6d975f1884066",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [
+            "skills:prc"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "精灵基础：敏锐感官"
+      },
+      "f1ca4de5da2c3d91": {
+        "_id": "f1ca4de5da2c3d91",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.643399e4190b6e2f",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "种族特质"
+      }
+    },
+    "movement": {
+      "units": "ft",
+      "speeds": {
+        "walk": "30"
+      },
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {
+        "darkvision": "60"
+      },
+      "units": "ft",
+      "special": ""
+    },
+    "identifier": "sable-elf",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!058fa519f14883af"
+}

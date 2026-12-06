@@ -1,0 +1,138 @@
+{
+  "_id": "571c9bcb6bb39ae8",
+  "name": "克拉尔之裂 Krail's Rupture",
+  "folder": "be6be340d24c6467",
+  "type": "spell",
+  "img": "icons/magic/death/projectile-skull-fire-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 2,
+    "activation": {
+      "type": "reaction",
+      "value": 1,
+      "condition": "当你将被擒抱或吞咽时"
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "duration": {
+      "units": "inst",
+      "value": "",
+      "expiry": null
+    },
+    "properties": [
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>二环 死灵（德鲁伊、圣武士、游侠，术士、魔契师、法师）</em> \n<br><strong>施法时间：</strong>1反应，当你将被擒抱或吞咽时\n<br><strong>施法距离：</strong>触碰\n<br><strong>法术成分：</strong>S\n<br><strong>持续时间：</strong>立即\n<br>你用手指做出一个切割动作，魔法地进入将你擒抱或吞咽生物的身体，并从背面离开。你立即解除目标生物对你的擒抱，且该生物必须进行一次体质豁免，豁免失败受到3d12点暗蚀伤害，豁免成功伤害减半。\n<br>如果是在被吞咽的情况下施展该法术，不管你对它造成了多少伤害，你都会离开触发生物的身体。倒地并出现在触发反应的生物10尺内的一处未占据空间。\n<br><strong>升环施法。</strong>当你使用三环或者更高环阶的法术位施展此法术时，每比二环高一环，造成的伤害增加1d12。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "67bf1e077d044e59": {
+        "_id": "67bf1e077d044e59",
+        "type": "save",
+        "name": "克拉尔之裂 Krail's Rupture",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "krails-rupture",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!571c9bcb6bb39ae8"
+}

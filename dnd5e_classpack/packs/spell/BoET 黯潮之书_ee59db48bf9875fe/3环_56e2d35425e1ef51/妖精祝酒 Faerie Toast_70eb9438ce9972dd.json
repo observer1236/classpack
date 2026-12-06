@@ -1,0 +1,186 @@
+{
+  "_id": "70eb9438ce9972dd",
+  "name": "妖精祝酒 Faerie Toast",
+  "folder": "56e2d35425e1ef51",
+  "type": "spell",
+  "img": "icons/creatures/magical/humanoid-silhouette-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 3,
+    "activation": {
+      "type": "minute",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "8",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "ritual"
+    ],
+    "materials": {
+      "value": "价值100GP的葡萄酒，施法时消耗，以及每个参与者一个杯子",
+      "consumed": true,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 变化（妖精、仪式；吟游诗人、牧师、德鲁伊、圣武士、游侠）</em>\n<br><strong>施法时间：</strong>1分钟\n<br><strong>施法距离：</strong>触碰\n<br><strong>法术成分：</strong>V、S、M（价值100GP的葡萄酒，施法时消耗，以及每个参与者一个杯子）\n<br><strong>持续时间：</strong>8小时\n<br>你和最多五个其他生物向妖精王庭的领主和女领主们敬酒。从以下祝酒词中选择之一，目标必须在施法过程中距离你10尺内。 \n<br><strong>惺惺相惜Commiseration。</strong>施法者可以组建或加入一个鬼婆集会。在集会中，每个成员之间可以共享法术位。法术持续期间，鬼婆集会中一名成员知晓的法术所有成员都会知晓，并且可以使用任何共享的法术位施展。\n<br><strong>友谊Friendship。</strong>每个参加祝酒会的生物在法术持续时间内变成妖精生物，取代他们原来的生物类型，当他们处于影域或曙光之地Bright Lands时，他们的地位status*会增加 2d6。 （见第一章[不全书暂无]）\n<br><strong>畜牧Husbandry。</strong>在法术持续时间内，参与者可以与野兽交流，就像他们有共通的语言一样（尽管他们不会获得影响野兽的魔法能力）。<strong> \n<br>噩梦Nightmares。</strong> 在法术持续时间内，生物首次靠近其中一名参与者30尺内时，它必须通过一次感知豁免，否则会在1分钟内对所有参与者恐慌。\n<br><strong>嬉戏Playfulness。</strong> 每个参与者都会长出翅膀，并在持续时间内的10轮内，他们会获得等同于步行速度的飞行速度。如果参与者在回合结束时没有站在水平面上，回合结束时就会倒地。\n<br><strong>宁静Restfulness。</strong> 每个参与者在法术持续时间内在对抗魅惑或陷入睡眠的法术和其他魔法效应时具有优势。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "87334d4332f36323": {
+        "_id": "87334d4332f36323",
+        "type": "utility",
+        "name": "妖精祝酒 Faerie Toast",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      },
+      "f74a3c1e0285d489": {
+        "_id": "f74a3c1e0285d489",
+        "type": "save",
+        "name": "选择噩梦祝酒词时的感知豁免",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "仅按正文的对应触发时机进行。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "faerie-toast",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!70eb9438ce9972dd"
+}

@@ -1,0 +1,118 @@
+{
+  "_id": "7bcd59dd96894699",
+  "name": "幽魂之躯 Ghostly Flesh",
+  "folder": "a023bdc6a4adf58a",
+  "type": "feat",
+  "img": "icons/magic/acid/dissolve-arm-flesh.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p> \n从3级开始，你可以用一个动作将实体溶解为灵体物质。你变得半透明且失去颜色，周围的空气变得寒冷。变形持续1分钟或直到你以附赠动作终止为止。在此期间，你获得30尺飞行速度和悬浮能力，且对非魔法且非镀银武器造成的钝击、穿刺和挥砍伤害具有抗性。此外，你在逃脱擒抱或对抗束缚状态的属性检定和豁免检定上具有优势，且可以将生物和固体物体视为困难地形通过。如果你在物体内结束回合，你将受到1d10力场伤害。使用此特质后，你必须完成一次长休才能再次使用。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "冥河幽影 Stygian Shade",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "c275f439bd3ce877": {
+        "_id": "c275f439bd3ce877",
+        "type": "utility",
+        "name": "幽魂之躯 Ghostly Flesh",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "visibility": {
+          "level": {
+            "min": 3
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "stygian-shade-p5-ghostly-flesh",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!7bcd59dd96894699"
+}

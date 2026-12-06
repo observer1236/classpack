@@ -1,0 +1,130 @@
+{
+  "_id": "1ae372ffb1a3d293",
+  "name": "月光遣魔 Moonlight Sending",
+  "folder": "52484fa7e0f4272a",
+  "type": "spell",
+  "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "inst",
+      "value": "",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "价值至少400gp的宝石、熏香和精油作为祭品，施法时消耗，在一个白玉碗中点燃",
+      "consumed": true,
+      "cost": 400,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 咒法（妖精；牧师、德鲁伊、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身\n<br><strong>法术成分：</strong>V、S、M（价值至少400gp的宝石、熏香和精油作为祭品，施法时消耗，在一个白玉碗中点燃）\n<br><strong>持续时间：</strong>立即\n<br>你怂恿邪魔攻击远方的敌人。在提供祭品后，进行一次法术攻击检定以确定召唤哪个邪魔：</p>\n<table>\n<tbody><tr><th>D20</th><th>结果</th><th>CR</th></tr>\n<tr><td>1-4</td><td>献祭失败</td><td>——</td></tr>\n<tr><td>5-8</td><td><strong><u>风魔Wind Demon</u></strong>（见《生物抄本Creature \n      Codex》）或<strong><u>小恶魔Quasit</u></strong>  </td><td>1-2</td></tr>\n<tr><td>9-12</td><td><strong><u>鼠疴魔Rattok \n      Demon</u></strong>（见生物抄本）或<strong><u>须魔Bearded Devil</u></strong>  </td><td>3-4</td></tr>\n<tr><td>13-16</td><td><strong><u>次级月魔Lesser Lunar \n      Devil</u></strong>（见第九章）或<strong><u>鹫魔Vrock</u></strong>  </td><td>4-6</td></tr>\n<tr><td>17-20</td><td><strong><u>月魔Lunar \n      Devil</u></strong>（见万兽图志）或<strong><u>狂蟾魔Hezrou</u></strong> </td><td>8</td></tr>\n<tr><td>21+</td><td><strong><u>阿尔奈蛇魔Alnaar</u></strong>（见生物抄本）或<strong><u>角魔Horned \n      Devil</u></strong> </td><td>9-11</td></tr>\n</tbody></table>\n\n\n<p>\n\n召唤后，你必须强迫邪魔寻找你选择的与你处于同一位面的特定生物。 你必须通过一次DC10的魅力（游说）检定。 \n\n成功后，邪魔就会悄悄溜到它的目标处，通常但不总是在晚上。如果检定失败，邪魔会拒绝，祭品和碗会在施法过程中消耗掉。\n<br>\n\n召唤出的邪魔可能会发现目标被守护、无法接近或根本难以找到 \n（无论是因为隐形还是其他原因）。在这种情况下，你必须进行一次DC15的魅力 （游说）检定，如果成功，邪魔会返回以报告失败，不再要求献祭然后消失。 \n如果检定失败，邪魔会返回并要求你再次献祭。 如果没有立即献祭，它就会攻击你。<br>译注：风魔、鼠疴魔和阿尔奈蛇魔数据卡见后文引用怪物\n\n \n  \n \n\n</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "c46abef4f881a990": {
+        "_id": "c46abef4f881a990",
+        "type": "utility",
+        "name": "月光遣魔 Moonlight Sending",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "moonlight-sending",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!1ae372ffb1a3d293"
+}

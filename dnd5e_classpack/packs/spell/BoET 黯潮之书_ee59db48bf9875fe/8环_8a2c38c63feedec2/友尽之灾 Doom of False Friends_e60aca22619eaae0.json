@@ -1,0 +1,142 @@
+{
+  "_id": "e60aca22619eaae0",
+  "name": "友尽之灾 Doom of False Friends",
+  "folder": "8a2c38c63feedec2",
+  "type": "spell",
+  "img": "icons/magic/control/buff-flight-wings-runes-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "enc",
+    "level": 8,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一片粉玫瑰花瓣",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>八环 惑控（吟游诗人、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、S、M（一片粉玫瑰花瓣）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你切断了目标之间的友谊和感情。你选择施法距离内两个可以看到你并听到你的生物。每个目标必须进行一次魅力豁免。豁免失败的目标必须使用其移动力和动作向该法术的另一个目标移动并攻击。如果一个未受该法术影响的目标移动到施法距离之外，另一个目标必须尽一切努力找到并攻击它。在目标每个回合结束时，若一个目标看不到另一个目标，则可以重复本豁免，豁免成功则解除控制。<br><strong>升环施法。</strong>若你以九环法术位施展该法术，你可以额外再选择两名生物。每个目标均可在自身的回合中决定当下要攻击其余目标中的哪一个，或通过其他方式对其采取敌对行动。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "67667a43e70f5656": {
+        "_id": "67667a43e70f5656",
+        "type": "save",
+        "name": "友尽之灾 Doom of False Friends",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "doom-of-false-friends",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e60aca22619eaae0"
+}

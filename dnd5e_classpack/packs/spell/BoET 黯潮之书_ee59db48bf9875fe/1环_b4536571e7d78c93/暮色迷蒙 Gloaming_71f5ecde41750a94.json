@@ -1,0 +1,131 @@
+{
+  "_id": "71f5ecde41750a94",
+  "name": "暮色迷蒙 Gloaming",
+  "folder": "b4536571e7d78c93",
+  "type": "spell",
+  "img": "icons/magic/water/projectiles-ice-explosion.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "evo",
+    "level": 1,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一片烟色玻璃",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>一环 塑能（暗影；术士、魔契师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、M（一片烟色玻璃）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>魔法的暮色从你选择的一点为中心半径50尺的球体内在法术持续期间弥散。逐渐弥散的暮色会蔓延到区域内的角落。<br>拥有黑暗视觉的生物可以看穿它，任何普通光照都能照亮它。任何穿过暮色朦胧区域的远程攻击具有劣势。<br>  如果你将法术目标设置于你正持握或未被穿着携带的物件，则暮色将从物件周围漫出并跟随物件移动。将该物件完全掩盖时（比如用碗或头盔盖住），也会将其漫出的暮色隔绝。\n<br>如果该法术区域与任何二环或更高环阶法术创造的光亮区域重叠，则该法术效应会被解除。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "07e9b8da6546e689": {
+        "_id": "07e9b8da6546e689",
+        "type": "utility",
+        "name": "暮色迷蒙 Gloaming",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "gloaming",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!71f5ecde41750a94"
+}

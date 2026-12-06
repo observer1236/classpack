@@ -1,0 +1,190 @@
+{
+  "_id": "bd9d2ae54ecffb24",
+  "name": "停灵飨 Charnel Banquet",
+  "folder": "6d91723a82709ec6",
+  "type": "spell",
+  "img": "icons/magic/death/skeleton-skull-soul-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 7,
+    "activation": {
+      "type": "minute",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "10",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "ritual"
+    ],
+    "materials": {
+      "value": "一块丝质手帕",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>七环 死灵（仪式；吟游诗人、术士、法师）</em>\n<br><strong>施法时间：</strong>1分钟\n<br><strong>施法距离：</strong>自身（半径30尺）\n<br><strong>法术成分：</strong>V、S、M（一块丝质手帕）\n<br><strong>持续时间：</strong>10分钟\n<br>此法术能将一片腐肉地变成一场充满力量的盛宴。在持续时间内，你选择的任意生物都可以食用任何生物的腐肉。当法术持续时间结束时，如果一个生物在整个持续时间内都吃了腐肉，其会恢复10d6点生命值，恢复一半已消耗的生命骰（至少1）。移除其一半的力竭等级（至少1）并获得完成一次短休的所有好处。生物必须在法术结束时通过一次体质豁免，否则陷入中毒1小时。\n<br><strong>升环施法。</strong>如果使用9环法术位施展该法术，受影响的生物会移除所有力竭等级并恢复所有消耗的生命骰。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false,
+        "type": "radius",
+        "size": "30"
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "39ba14da2926aca9": {
+        "_id": "39ba14da2926aca9",
+        "type": "utility",
+        "name": "停灵飨 Charnel Banquet",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "30"
+          },
+          "override": false
+        }
+      },
+      "2f64b2ea60a53321": {
+        "_id": "2f64b2ea60a53321",
+        "type": "save",
+        "name": "持续时间结束的体质豁免",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "仅按正文的对应触发时机进行。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "charnel-banquet",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!bd9d2ae54ecffb24"
+}

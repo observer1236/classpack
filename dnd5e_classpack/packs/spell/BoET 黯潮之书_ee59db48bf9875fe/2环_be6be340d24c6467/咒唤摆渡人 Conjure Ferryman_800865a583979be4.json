@@ -1,0 +1,132 @@
+{
+  "_id": "800865a583979be4",
+  "name": "咒唤摆渡人 Conjure Ferryman",
+  "folder": "be6be340d24c6467",
+  "type": "spell",
+  "img": "icons/creatures/magical/construct-golem-robot-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 2,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 90,
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "几枚铜币",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>二环 咒法（牧师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>90尺\n<br><strong>法术成分：</strong>V、S、M（几枚铜币）\n<br><strong>持续时间：</strong>专注，至多1小时\n<br>当你站在河岸或其他水域的岸边时，你召唤一个摆渡灵魄和它的船，它会出现在施法距离内一处可见未占据空间里。当它的生命值降为0或法术结束时，灵魄就会消失。灵魄对你和你的同伴友好。你需为该生物投掷先攻，该生物有自己的回合。它能带你和本法术每环阶最多1名同伴穿过河流或水体（不需要你的任何动作）或沿着同一水域的其他地点。如果你不发出任何命令，它会保护自己免受敌对生物的攻击，否则不会采取任何动作。\n<br>如果你的专注被打破，渡船和摆渡人不会消失。相反，你失去了对被召唤的灵魄的控制，它变得对你和你的同伴充满敌意，它可能会攻击你。一个不受控制的摆渡人不能被你解散，在你召唤它1小时后就会消失。DM掌握摆渡灵魄的数据（使用<strong><u>次级月魔Lesser \nLunar Devil</u></strong> \n，见第九章，或<strong><u>须魔Bearded Devil</u></strong>\n\n \n\n    \n\n的数据）。\n<br><strong>升环施法。</strong>当你用三环或更高环阶的法术位施展该法术时，船可以带你和你的同伴穿过一个位面边界进入以太位面，然后在另一处水体处离开（使用<strong><u>猬魔Barbed \nDevil</u></strong>的数据）。当你使用五环或更环阶的法术位施展此法术时，它可以穿越冥河River \nStyx，将你和你的同伴带到多元宇宙的远处（使用<strong><u>月魔Lunar \nDevil</u></strong>（见《万兽图志》）或<strong><u>骨魔Bone Devil</u></strong> 的数据）。 \n  \n </p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "0ca20703d272606a": {
+        "_id": "0ca20703d272606a",
+        "type": "utility",
+        "name": "咒唤摆渡人 Conjure Ferryman",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "conjure-ferryman",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!800865a583979be4"
+}

@@ -1,0 +1,141 @@
+{
+  "_id": "6b5b6ba3c26bb199",
+  "name": "蜘蛛之歌 Spider Song",
+  "folder": "52484fa7e0f4272a",
+  "type": "spell",
+  "img": "icons/magic/control/encase-creature-spider-hold.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "10",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一条唱歌蜘蛛的腿或一把缠绕着蛛网的微型鲁特琴",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 咒法（暗影；吟游诗人、术士、魔契师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、M（一条唱歌蜘蛛的腿或一把缠绕着蛛网的微型鲁特琴）\n<br><strong>持续时间：</strong>专注，至多10分钟\n<br>你唱着尖利的曲调，将暗影编织成一张巨大的、不断增长的网。\n<br>你选择施法距离内一点，该区域20尺立方的区域充满了暗影，该区域被轻微遮蔽，并为里面的任何生物提供了半身掩护。你可以在专注期间每隔一轮在施法距离内创造一个新的立方体（译注：即施法开始后的第1、3、5...轮），在这种情况下，前一个立方体在1轮后消失。立方体可以重叠，但效果不会叠加。\n<br>每个进入该区域或在其回合开始时处于该区域的生物必须进行一次敏捷豁免。豁免失败则只要该生物仍处于暗影中，其就陷入失能，持续至其挣脱为止。因暗影而失能的生物每轮可以进行一次力量检定，对抗你的法术豁免DC。若检定成功，它不再失能。\n<br><u><em>昼明术Daylight</em></u>可以移除一处单一的20尺立方体暗影。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "f05b47ab5d41e644": {
+        "_id": "f05b47ab5d41e644",
+        "type": "save",
+        "name": "蜘蛛之歌 Spider Song",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "spider-song",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!6b5b6ba3c26bb199"
+}

@@ -1,0 +1,185 @@
+{
+  "_id": "1069841c49c529f7",
+  "name": "晦明之子 Child of Light and Darkness",
+  "folder": "8a2c38c63feedec2",
+  "type": "spell",
+  "img": "icons/magic/life/heart-hand-gold-green-light.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 8,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一块来自影域Shadow Realm内被落在太阳下的鹅卵石",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>八环 变化（遥辉；吟游诗人、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身\n<br><strong>法术成分：</strong>V、S、M（一块来自影域Shadow \nRealm内被落在太阳下的鹅卵石）。<br><strong>持续时间：</strong>1分钟\n<br>在法术持续期间，在你的每个回合结束时掷一颗d20。结果为1-10时，你会变成一个由纯粹灼热的光组成的人形生物。结果为11-20时，你会变成一个由刺骨的暗黑组成的人形生物。在这两种形态下，你都免疫非魔法攻击的钝击、穿刺和挥砍伤害，攻击你的生物在攻击检定上具有劣势。无论哪种形态，你都可以获得额外的好处。\n<br>在光明形态下：你散发出半径60尺的明亮光照和该范围外60尺的微光光照，你免疫火焰伤害，对光耀伤害具有抗性。每回合一次，以一个附赠动作，你可以传送到你的光照范围内一处可见未占据空间。\n<br>在黑暗形态下。你免疫寒冷伤害，对暗蚀伤害具有抗性。每回合一次，以一个附赠动作，你可以选择距离你30尺内至多三名不超过大型的生物。每个目标必须通过一次力量豁免，否则被你直线推离/拉近你20尺（由你选择）。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "c55a595c2d8a1ff7": {
+        "_id": "c55a595c2d8a1ff7",
+        "type": "utility",
+        "name": "晦明之子 Child of Light and Darkness",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      },
+      "fced346d1b4411da": {
+        "_id": "fced346d1b4411da",
+        "type": "save",
+        "name": "黑暗形态推离或拉近",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "仅按正文的对应触发时机进行。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "child-of-light-and-darkness",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!1069841c49c529f7"
+}

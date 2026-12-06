@@ -1,0 +1,129 @@
+{
+  "_id": "2900a3458c431b05",
+  "name": "灵光闪耀 Bright Sparks",
+  "folder": "8041139f036d4433",
+  "type": "spell",
+  "img": "icons/magic/fire/projectile-fireball-sparks-orange.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "evo",
+    "level": 0,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material"
+    ],
+    "materials": {
+      "value": "燧石和钢",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>戏法 塑能（遥辉；吟游诗人、牧师、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身\n<br><strong>法术成分：</strong>V、M（燧石和钢）\n<br><strong>持续时间：</strong>1轮\n<br>刹那间，火花从你的手指间飞出，发出明亮的蓝光。这将照亮你周围60英尺的区域，直到你的下一个回合开始。对发现躲藏在阴影中的生物所进行的感知（察觉）检定具有优势。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "26bb4c26abb3119f": {
+        "_id": "26bb4c26abb3119f",
+        "type": "utility",
+        "name": "灵光闪耀 Bright Sparks",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "bright-sparks",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!2900a3458c431b05"
+}

@@ -1,0 +1,140 @@
+{
+  "_id": "6beff7f8e03f9870",
+  "name": "开花 Flowering",
+  "folder": "8041139f036d4433",
+  "type": "spell",
+  "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 0,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 20,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>戏法 变化（妖精；牧师、德鲁伊）</em>\n<br><strong>施法时间：</strong>1 \n动作<br><strong>施法距离：</strong>20尺\n<br><strong>法术成分：</strong>V\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你可以让施法距离内一个非魔法，无生命的物件上长出芳香的花朵，如果该物件被非自愿生物生物持有，它可以通过一次成功的敏捷豁免来抵抗此效果。如果法术维持到最大持续时间结束，花朵会散发出愉悦的香味，并可能吸引蜜蜂、蜂鸟或其他授粉者。如果物件正常情况下无法维持鲜花，则鲜花会在 24 小时后枯萎。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "d30bdc3a5cdf9f85": {
+        "_id": "d30bdc3a5cdf9f85",
+        "type": "save",
+        "name": "开花 Flowering",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "flowering",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!6beff7f8e03f9870"
+}

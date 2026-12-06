@@ -1,0 +1,131 @@
+{
+  "_id": "ae0b204e0e709ade",
+  "name": "严峻之影 Grim Shadows",
+  "folder": "56e2d35425e1ef51",
+  "type": "spell",
+  "img": "icons/creatures/magical/construct-golem-stone-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 3,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 咒法（魔契师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、S\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你选择施法距离内地面可见一点，尖锐的矛状阴影覆盖地面15尺立方的区域。 在法术持续时间内，这些阴影会遮蔽该范围内的生物，为他们提供半身掩护。当生物在一个回合中首次进入受影响的区域或在其中开始其回合时，该生物必须通过一次敏捷豁免，否则会受到1d8点穿刺伤害并目盲，直到法术结束。 \n<br>在该区域开始回合的生物如果已经目盲会受到1d8点穿刺伤害。\n<br>因暗影目盲的生物可以使用其动作进行一次敏捷或感知豁免（由其选择）以对抗你的法术豁免DC。如果成功，它则恢复视力。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "2a8eb356e8549976": {
+        "_id": "2a8eb356e8549976",
+        "type": "utility",
+        "name": "严峻之影 Grim Shadows",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "grim-shadows",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!ae0b204e0e709ade"
+}

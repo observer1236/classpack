@@ -1,0 +1,120 @@
+{
+  "_id": "cecb100893e10f3d",
+  "name": "蔓延之雾 Creeping Fog",
+  "folder": "8f6a61616d827b1c",
+  "type": "feat",
+  "img": "icons/magic/movement/portal-vortex-orange.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>6级起，你可以暴散成一片原始暗影的薄雾，然后在其他地方重组。以一个动作，你魔法性的传送至多60尺，连同你穿着或携带的任何装备，至一处你可见的未占据空间。你可以在传送前或传送后发动一次近战攻击。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "噬影徒 Shadow Gnawer 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "d6bfb1159039b3b8": {
+        "_id": "d6bfb1159039b3b8",
+        "type": "utility",
+        "name": "蔓延之雾 Creeping Fog",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "传送前或后可进行一次近战攻击。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "special": "",
+          "override": true
+        }
+      },
+      "2a870abf41d4fe90": {
+        "_id": "2a870abf41d4fe90",
+        "type": "utility",
+        "name": "蔓延之雾：传送前后的近战攻击",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "使用蔓延之雾的动作时，可在传送前或后从武器栏进行一次近战攻击。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "shadow-gnawer-creeping-fog",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!cecb100893e10f3d"
+}

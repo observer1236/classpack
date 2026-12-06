@@ -1,0 +1,105 @@
+{
+  "_id": "935726fb57ffe59b",
+  "name": "阴影延展 Lengthen Shadow",
+  "folder": "d828d0536b97b8ed",
+  "type": "feat",
+  "img": "icons/creatures/webs/web-spider-caught-hand-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>1级起，你可以操纵影子来延长你的触及范围。当你施展施法距离为触碰的法术时，你的影子可以如同你一般施展该法术。目标必须位于你15尺内且你必须能看见目标。即使你所在的区域没有影子，你也可以使用此特性。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影领域 Shadow Domain 1级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "08100cdd3ad97bd4": {
+        "_id": "08100cdd3ad97bd4",
+        "type": "utility",
+        "name": "阴影延展：触碰法术至 15 尺",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "仅可见目标。仍须按原法术消耗法术位。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "15",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "shadow-domain-lengthen-shadow",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!935726fb57ffe59b"
+}

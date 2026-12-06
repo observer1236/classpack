@@ -1,0 +1,142 @@
+{
+  "_id": "371d4993cb33cde1",
+  "name": "德雷弗恩的钝刃术 Drayfn's Blunted Blade",
+  "folder": "be6be340d24c6467",
+  "type": "spell",
+  "img": "icons/magic/defensive/shield-barrier-blades-teal.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 2,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一块生锈的铁片",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>二环 变化（吟游诗人、牧师、圣武士、游侠，术士、魔契师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>30尺\n<br><strong>法术成分：</strong>V、S、M（一块生锈的铁片）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你让目标的武器迅速腐蚀。你选择施法距离内一持用锻造的，非魔法武器的生物，其必须成功通过一次力量豁免。如果失败则目标所有武器伤害掷骰必须投掷两次取较低的结果，如果法术在1分钟内结束，目标的武器将恢复正常状态。否则，武器会分解变成一堆铁锈或木屑（视情况而定）。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "0b00c72ae21fbd57": {
+        "_id": "0b00c72ae21fbd57",
+        "type": "save",
+        "name": "德雷弗恩的钝刃术 Drayfn's Blunted Blade",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "drayfns-blunted-blade",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!371d4993cb33cde1"
+}

@@ -1,0 +1,337 @@
+{
+  "_id": "52bd0e88af6688d6",
+  "name": "影灵形态 Umbral Form",
+  "folder": "28ec35a98c430ca5",
+  "type": "feat",
+  "img": "icons/creatures/magical/spirit-poison-smoke-green.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "11250af1676bed53",
+      "name": "集聚群影：飞行与悬浮",
+      "img": "icons/creatures/magical/spirit-poison-smoke-green.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "flags": {},
+      "description": "按原文处理形态提前结束与非魔法物理伤害抗性。",
+      "statuses": [],
+      "duration": {
+        "value": 10,
+        "units": "minutes",
+        "expiry": null
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "800e9d62d2da1051",
+            "key": "system.attributes.movement.speeds.fly",
+            "value": "@attributes.movement.speeds.walk",
+            "type": "override",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "9a2f2781234725fa",
+            "key": "system.attributes.movement.hover",
+            "value": "true",
+            "type": "override",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": true
+      },
+      "_key": "!items.effects!52bd0e88af6688d6.11250af1676bed53"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>2级起，以一个附赠动作，你可以消耗一次荒野变形特性的使用次数来变身为如同阴影一般的影灵形态，而非变为野兽。<br>当你处于影灵形态下，你保留你的游戏数据，但你的身体形态变得如同烟雾。形态持续10分钟，或在你陷入失能、死亡、再次使用此特性或解除其（无需动作）时提前结束。<br>当你处于影灵形态，你获得以下特性：</p><ul>\n  <li>\n若你身处微光光照或黑暗，你能够以附赠动作执行躲藏\n  </li><li>\n你可以移动穿过最窄1寸宽的空间而无需跻身。\n  </li><li>\n当一名你可见的生物以近战攻击命中你时，你能够以反应对其造成等于你熟练加值的寒冷伤害。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影结社 Circle of Shadows 2级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "d9edc61d07fc54ca": {
+        "_id": "d9edc61d07fc54ca",
+        "type": "utility",
+        "name": "影灵形态 Umbral Form",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:wild-shape",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "visibility": {
+          "identifier": "druid",
+          "level": {
+            "min": 2,
+            "max": 9
+          }
+        }
+      },
+      "c3cf5cc80c09aa9c": {
+        "_id": "c3cf5cc80c09aa9c",
+        "type": "damage",
+        "name": "影灵形态：寒冷反击",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "影灵形态下，被你可见的生物以近战攻击命中。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "cold"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@prof"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      },
+      "681bb087aa749209": {
+        "_id": "681bb087aa749209",
+        "type": "utility",
+        "name": "影灵形态：10 级集聚群影",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "消耗一次荒野变形。提前结束影灵形态时移除飞行与悬浮效果。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:wild-shape",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "11250af1676bed53",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "visibility": {
+          "identifier": "druid",
+          "level": {
+            "min": 10,
+            "max": null
+          }
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "dd8d8c2a9236722f": {
+        "_id": "dd8d8c2a9236722f",
+        "type": "utility",
+        "name": "影灵形态：微光或黑暗中躲藏",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "处于影灵形态并位于微光或黑暗中。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "circle-of-shadows-umbral-form",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!52bd0e88af6688d6"
+}

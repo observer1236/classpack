@@ -1,0 +1,130 @@
+{
+  "_id": "9538ce8e167ccf28",
+  "name": "深根入月 Deep Roots of the Moon",
+  "folder": "56e2d35425e1ef51",
+  "type": "spell",
+  "img": "icons/magic/fire/projectile-feathers-embers-gold.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "evo",
+    "level": 3,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "spec",
+      "special": "10英里/每个施法等级"
+    },
+    "duration": {
+      "units": "perm",
+      "value": "",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material",
+      "ritual"
+    ],
+    "materials": {
+      "value": "一套价值至少每英里50gp的月长石用于一条完全在影域内的路，或者一套价值至少每英里500gp的蛋白石用于一条延伸到另一个位面的路",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 塑能（仪式；牧师、德鲁伊）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>10英里/每个施法等级\n<br><strong>法术成分：</strong>V、M（一套价值至少每英里50gp的月长石用于一条完全在影域内的路，或者一套价值至少每英里500gp的蛋白石用于一条延伸到另一个位面的路）\n<br><strong>持续时间：</strong>永久\n<br>你将暗影物质绑定至一条附魔的妖精之路上，固定两点之间的道路，以抵御普通天气和世俗的变化，并在暗影潮汐中伸展和弯曲。这被称为暗影之路，它会受到正常的磨损，会被那些有工具的人破坏，也会被敌对力量的魔法破坏，比如<u><em>解除魔法Dispel \nMagic</em></u> 。\n<br>如果你愿意，法术可以包含一个祷词或祭品作为关键词。这条道路的秘密允许任何知道并使用它的人在道路上添加一到两个效果，例如在道路上更快地行走（最高可达到通常允许的陆上速度的两倍）或锁定和解锁影域Shadow Realm之外的道路。那些不知道祷词、仪式或祭品的人不能从影域之外进入这条路。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "ee421d648295b314": {
+        "_id": "ee421d648295b314",
+        "type": "utility",
+        "name": "深根入月 Deep Roots of the Moon",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "deep-roots-of-the-moon",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9538ce8e167ccf28"
+}

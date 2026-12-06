@@ -1,0 +1,140 @@
+{
+  "_id": "bc1c75ff42bc3bd5",
+  "name": "迷失 Lost",
+  "folder": "56e2d35425e1ef51",
+  "type": "spell",
+  "img": "icons/magic/control/buff-flight-wings-runes-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "enc",
+    "level": 3,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 惑控（妖精；吟游诗人、牧师、德鲁伊）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>30尺\n<br><strong>法术成分：</strong>V、S\n<br><strong>持续时间：</strong>1小时\n<br>你试图迷惑一个生物的方向感。目标必须进行一次感知豁免，如果豁免失败，则法术会消除所有关于特定地点的记忆、地标和路线的记忆——即使是众所周知的地点，如城市内的地点、 森林之家、著名的山丘和道路。 \n<br><u><em>移除诅咒Remove \nCurse</em></u>或<u><em>高等复原术Greater Restoration</em></u>   会终止此效果。 \n<br><strong>升环施法。</strong>当你使用四环或更高的法术位施放此法术时，每比三环高一环便可额外指定一名生物为目标。这些生物必须相距在30尺内。如果你使用五环或更高环阶的法术位，法术持续时间变为8小时。七环改为24小时。如果你使用9环法术位施展该法术，法术持续时间变为直到被解除。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "fe42852ddc3d57c5": {
+        "_id": "fe42852ddc3d57c5",
+        "type": "save",
+        "name": "迷失 Lost",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "lost",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!bc1c75ff42bc3bd5"
+}

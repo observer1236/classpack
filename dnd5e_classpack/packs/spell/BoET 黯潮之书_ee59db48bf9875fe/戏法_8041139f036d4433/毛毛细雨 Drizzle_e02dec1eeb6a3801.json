@@ -1,0 +1,130 @@
+{
+  "_id": "e02dec1eeb6a3801",
+  "name": "毛毛细雨 Drizzle",
+  "folder": "8041139f036d4433",
+  "type": "spell",
+  "img": "icons/creatures/magical/construct-face-stone-pink.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 0,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 20,
+      "special": ""
+    },
+    "duration": {
+      "units": "spec",
+      "value": "",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>戏法 咒法（天气；德鲁伊、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>20尺\n<br><strong>法术成分：</strong>V、S\n<br><strong>持续时间：</strong>专注（译注：原文如此）\n<br>你召唤出一场非常小的雨，足以湿润你周围20尺内的地面，但不足以饮用或熄灭任何比蜡烛或火柴大的火焰。如果持续1分钟，地面触感会变得湿润、如果持续10分钟，受影响区域会轻微泥泞或湿滑，但不足以阻碍行动。在寒冷的天气里，这可能会产生一层薄冰。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9b8e712c3081124d": {
+        "_id": "9b8e712c3081124d",
+        "type": "utility",
+        "name": "毛毛细雨 Drizzle",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "drizzle",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e02dec1eeb6a3801"
+}

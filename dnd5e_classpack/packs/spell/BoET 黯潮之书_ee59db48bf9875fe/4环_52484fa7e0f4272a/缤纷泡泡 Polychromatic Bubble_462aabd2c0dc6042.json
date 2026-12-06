@@ -1,0 +1,142 @@
+{
+  "_id": "462aabd2c0dc6042",
+  "name": "缤纷泡泡 Polychromatic Bubble",
+  "folder": "52484fa7e0f4272a",
+  "type": "spell",
+  "img": "icons/magic/acid/dissolve-pool-bubbles.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 90,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一块肥皂和一滴油",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 咒法（妖精；吟游诗人、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>90尺\n<br><strong>法术成分：</strong>V、S、M（一块肥皂和一滴油）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你在施法距离内的一个大型或更小的生物或物件周围产生一个闪闪发光的五彩气泡。气泡是一个半径5尺的球体，拥有10点生命值和与你的法术豁免DC相等的护甲等级。在你的每个回合开始时，气泡和其内容物会升高10尺，至多30尺。被困在气泡中的生物无法看到或听到气泡外的任何东西。且必须在其回合开始时进行一次感知豁免，否则就会被你和气泡魅惑，直到其下一回合开始，泡泡外的生物攻击泡泡前必须通过一次感知豁免，否则会被你和泡泡魅惑，直到其下一回合开始。\n<br><strong>升环施法。</strong>当你用五环或更高环阶的法术位施展该法术时，每比四环高一环，便可额外创造一个泡泡。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "98b08bee0a0dfe82": {
+        "_id": "98b08bee0a0dfe82",
+        "type": "save",
+        "name": "缤纷泡泡 Polychromatic Bubble",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "polychromatic-bubble",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!462aabd2c0dc6042"
+}

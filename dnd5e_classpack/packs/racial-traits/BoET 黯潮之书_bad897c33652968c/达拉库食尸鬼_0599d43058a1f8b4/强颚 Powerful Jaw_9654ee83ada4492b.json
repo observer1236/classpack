@@ -1,0 +1,140 @@
+{
+  "_id": "9654ee83ada4492b",
+  "name": "强颚 Powerful Jaw",
+  "folder": "0599d43058a1f8b4",
+  "type": "feat",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-large-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p> \n 你沉重的下颚强大到足以将骨头碾成粉末。你的利齿被视为天生武器，可用于进行徒手打击。命中时，你的啃咬造成1d4 + \n你的力量调整值的穿刺伤害，而非普通徒手打击的钝击伤害。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "达拉库食尸鬼 Darakhul",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "16fced6fc8639bd6": {
+        "_id": "16fced6fc8639bd6",
+        "type": "attack",
+        "name": "强颚 Powerful Jaw",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "str",
+          "bonus": "",
+          "flat": false,
+          "critical": {
+            "threshold": null
+          },
+          "type": {
+            "classification": "unarmed",
+            "value": "melee"
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": true
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "piercing"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "1d4 + @abilities.str.mod"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "darakhul-p12-powerful-jaw",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9654ee83ada4492b"
+}

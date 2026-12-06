@@ -1,0 +1,130 @@
+{
+  "_id": "4b5c1129b302bc80",
+  "name": "混淆物件 Obfuscate Object",
+  "folder": "8041139f036d4433",
+  "type": "spell",
+  "img": "icons/magic/control/fear-fright-shadow-monster-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "ill",
+    "level": 0,
+    "activation": {
+      "type": "bonus",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 10,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "somatic",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>戏法 幻术（暗影；吟游诗人、魔契师）</em>\n<br><strong>施法时间：</strong>1附赠动作\n<br><strong>施法距离：</strong>10尺\n<br><strong>法术成分：</strong>S\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>在微光光照下，你可以使施法距离内的一个物件变得不显眼，使其无法被其他生物的视线所覆盖。在法术持续时间内，你对隐藏物件所进行的敏捷（巧手）检定具有优势。该物件不能大于一把短剑，而且必须是在你身上、手中或无他人看管的物件。\n<br>当你到达5/11/17级时，你可以影响2/3/4个物件。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "176e62a537f50534": {
+        "_id": "176e62a537f50534",
+        "type": "utility",
+        "name": "混淆物件 Obfuscate Object",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "obfuscate-object",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!4b5c1129b302bc80"
+}

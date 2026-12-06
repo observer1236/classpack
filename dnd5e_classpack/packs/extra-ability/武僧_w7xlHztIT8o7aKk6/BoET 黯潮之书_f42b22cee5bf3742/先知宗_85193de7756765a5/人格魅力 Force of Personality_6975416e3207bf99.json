@@ -1,0 +1,126 @@
+{
+  "_id": "6975416e3207bf99",
+  "name": "人格魅力 Force of Personality",
+  "folder": "85193de7756765a5",
+  "type": "feat",
+  "img": "icons/creatures/magical/spirit-undead-masked-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>17级起，每当任意生物在某个回合中首次尝试对你发动攻击时，你能够以反应进行一次魅力（游说或表演）检定。若你的检定总值高于该生物的感知属性值，其本回合无法对你发动攻击，且其必须为此次攻击选择新的目标，否则该次攻击被浪费。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "先知宗 Way of the Prophet 17级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "54024a261f5495dd": {
+        "_id": "54024a261f5495dd",
+        "type": "utility",
+        "name": "游说",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "当该生物回合内首次尝试攻击你时，结果与该生物的感知属性值比较。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "1d20 + @skills.per.total",
+          "name": "游说",
+          "prompt": false,
+          "visible": true
+        }
+      },
+      "0b6d148d4a45167e": {
+        "_id": "0b6d148d4a45167e",
+        "type": "utility",
+        "name": "表演",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "当该生物回合内首次尝试攻击你时，结果与该生物的感知属性值比较。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "1d20 + @skills.prf.total",
+          "name": "表演",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "way-of-the-prophet-force-of-personality",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!6975416e3207bf99"
+}

@@ -1,0 +1,140 @@
+{
+  "_id": "df887e783143ae29",
+  "name": "死亡之面 Death Mask",
+  "folder": "a023bdc6a4adf58a",
+  "type": "feat",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p> \n 以一个动作，你可以剥去生者的伪装，展露真实的幽魂面容。30尺内能看见你的所有非亡灵必须通过DC \n13的感知豁免，否则将陷入恐慌1分钟。被恐慌的目标可以在其每回合结束时重复豁免，成功则终止恐慌状态。如果目标豁免成功或效果结束，该目标在接下来24小时内免疫你的死亡之面特质。你每天可使用此特质的次数等于你的体质调整值。（此特质替换基础幽影的生命汲取特质。）</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "冥河幽影 Stygian Shade",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "c1b7f700bfb27419": {
+        "_id": "c1b7f700bfb27419",
+        "type": "save",
+        "name": "死亡之面 Death Mask",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "看得见你的非亡灵。每个目标的免疫期按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "30"
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "13"
+          },
+          "visible": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "max(0, @abilities.con.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "day",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "stygian-shade-p5-death-mask",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!df887e783143ae29"
+}

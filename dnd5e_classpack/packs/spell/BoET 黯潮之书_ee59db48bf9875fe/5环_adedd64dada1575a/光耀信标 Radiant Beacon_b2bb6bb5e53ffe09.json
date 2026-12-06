@@ -1,0 +1,171 @@
+{
+  "_id": "b2bb6bb5e53ffe09",
+  "name": "光耀信标 Radiant Beacon",
+  "folder": "adedd64dada1575a",
+  "type": "spell",
+  "img": "icons/magic/earth/barrier-stone-explosion-spiked.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "evo",
+    "level": 5,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一片琥珀",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>五环 塑能（遥辉；德鲁伊、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身（半径5尺）\n<br><strong>法术成分：</strong>V、S、M（一片琥珀）\n<br><strong>持续时间：</strong>专注，至多一分钟\n<br>一道光柱从空中落下，填满你所在的方格周围5尺内的区域。区域内的其他生物都必须进行一次体质豁免，豁免失败的生物会受到4d8点光耀伤害并目盲到你的下一回合开始。豁免成功者所受伤害减半且不会目盲。亡灵和泥怪在此豁免中具有劣势。\n<br>法术持续时间内，一道绚丽的光柱会在你周围闪耀，并随你移动。它提供半径10尺的明亮光照和该范围外20尺的微光光照。该光照是阳光。\n<br>该法术的光线在夜间可从10里外的地方看到，在黄昏时可从5里外的地方看到。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false,
+        "type": "radius",
+        "size": "5"
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "9f55ffd6cbb281fa": {
+        "_id": "9f55ffd6cbb281fa",
+        "type": "save",
+        "name": "光耀信标 Radiant Beacon",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "5"
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "radiant"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "half",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "radiant-beacon",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!b2bb6bb5e53ffe09"
+}

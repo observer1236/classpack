@@ -1,0 +1,124 @@
+{
+  "_id": "073d2ed144275070",
+  "name": "舞动之影 Dancing Shadows",
+  "folder": "a1f2b5927b628210",
+  "type": "feat",
+  "img": "icons/creatures/mammals/wolf-shadow-black.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>当你3级加入暗影学院时，你获得编织阴影之袋的能力。<br>以一个附赠动作，你可以消耗一枚诗人激励骰，以你为中心，创造一个由不断舞动的阴影组成的半径20尺的球状区域。区域随你移动，且会绕过转角，区域持续1分钟或在你失能或死亡时提前结束。<br>球状区域内的盟友生物（包括你）具有半身掩护，且区域外的生物为感知区域内的任何事物所进行的感知（察觉）检定具有劣势。黑暗视觉无法忽视该效应。不依赖视觉感知的生物忽视该效应。<br>若该区域与任何二环或更低环阶法术创造的光照区域重叠，则这些造光的法术将被解除。  </p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影学院 College of Shadow 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "64ba72454e1d2aae": {
+        "_id": "64ba72454e1d2aae",
+        "type": "utility",
+        "name": "舞动之影 Dancing Shadows",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "20"
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-shadow-dancing-shadows",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!073d2ed144275070"
+}

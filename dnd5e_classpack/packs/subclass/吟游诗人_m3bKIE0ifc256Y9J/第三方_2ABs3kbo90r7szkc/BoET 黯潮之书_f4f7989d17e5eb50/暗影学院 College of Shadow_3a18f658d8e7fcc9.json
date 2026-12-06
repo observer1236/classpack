@@ -1,0 +1,102 @@
+{
+  "_id": "3a18f658d8e7fcc9",
+  "name": "暗影学院 College of Shadow",
+  "folder": "f4f7989d17e5eb50",
+  "type": "subclass",
+  "img": "icons/skills/trades/music-notes-sound-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>对黑暗的恐惧，最原始的情感，暗影学院操纵这种情绪以提升他们的艺术。这些吟游诗人编织光与暗的灰色边界来恐吓或激励被他们俘虏的观众。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.073d2ed144275070]{舞动之影 Dancing Shadows}</h3><p>当你3级加入暗影学院时，你获得编织阴影之袋的能力。<br>以一个附赠动作，你可以消耗一枚诗人激励骰，以你为中心，创造一个由不断舞动的阴影组成的半径20尺的球状区域。区域随你移动，且会绕过转角，区域持续1分钟或在你失能或死亡时提前结束。<br>球状区域内的盟友生物（包括你）具有半身掩护，且区域外的生物为感知区域内的任何事物所进行的感知（察觉）检定具有劣势。黑暗视觉无法忽视该效应。不依赖视觉感知的生物忽视该效应。<br>若该区域与任何二环或更低环阶法术创造的光照区域重叠，则这些造光的法术将被解除。  </p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.cb5a43e1d90b29d4]{深暗恐惧 Fear of the Dark}</h3><p>3级起，你对黑暗的深入了解让你能够最大限度的激发其令人恐惧的特性，并令你的伙伴保持平静。若身处微光光照或黑暗，你和任意你可见的盟友对抗恐慌效应时具有优势（译注：原文如此）。此外，任意可以看见你的敌对生物对抗恐慌效应时具有劣势。  </p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.c64237de19e3a61d]{阴影步 Shade Step}</h3><p>6级起， \n阴影聚集在你的激励对象周围。当一名生物将你的诗人激励骰加入其属性、攻击或豁免检定后，其可以立即魔法性的传送至多30尺至一处其可见的未占据空间。以此方式移动不会引发借机攻击。  </p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.97ed33148a77ff15]{夜曲 Night Music}</h3><p>14级起，你可以将夜之力量与畏怖注入施法。当你施展法术时，你能够以反应选择一定数量的位于你60尺内能够看见或听见你施法的生物，熟练至多等于你的魅力调整值。每名目标必须成功通过一次对抗你法术豁免DC的魅力豁免，否则陷入恐慌，持续1分钟。生物可以在其每个回合结束时重复豁免，成功则终止其身上的该效应。<br>此特性一经使用，直至你完成短休或长休都无法再次使用。  </p>",
+      "chat": ""
+    },
+    "classIdentifier": "bard",
+    "advancement": {
+      "9aa9354711eb46f6": {
+        "_id": "9aa9354711eb46f6",
+        "type": "ItemGrant",
+        "level": 3,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.073d2ed144275070",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.cb5a43e1d90b29d4",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "5aa4ede2a1e048eb": {
+        "_id": "5aa4ede2a1e048eb",
+        "type": "ItemGrant",
+        "level": 6,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.c64237de19e3a61d",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "a59ae5e991215303": {
+        "_id": "a59ae5e991215303",
+        "type": "ItemGrant",
+        "level": 14,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.97ed33148a77ff15",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {}
+    },
+    "identifier": "college-of-shadow",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!3a18f658d8e7fcc9"
+}

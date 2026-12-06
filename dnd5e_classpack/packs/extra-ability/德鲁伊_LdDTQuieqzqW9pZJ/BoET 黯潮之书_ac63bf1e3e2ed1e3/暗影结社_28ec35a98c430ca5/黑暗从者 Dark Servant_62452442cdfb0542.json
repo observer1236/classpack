@@ -1,0 +1,174 @@
+{
+  "_id": "62452442cdfb0542",
+  "name": "黑暗从者 Dark Servant",
+  "folder": "28ec35a98c430ca5",
+  "type": "feat",
+  "img": "icons/consumables/drinks/alcohol-jar-spirits-gray.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>6级起，你获得唤醒阴影使其遵从你的命令的能力。以一个附赠动作，你可以指定一名位于你30尺内的你可见的生物为目标。该生物的影子活化为一名独立生物，使用<strong><u>幽影Shadow</u></strong>的数据卡。幽影出现在位于目标5尺内的未占据空间中且可以立即行动。幽影使用你的先攻，其必须在其整个回合中以最直接的路径向目标直线移动，然后其能够以动作攻击，但仅可攻击该目标（指挥幽影无需消耗你的动作）。若幽影的攻击命中，其不会造成任何伤害，而是令目标在幽影的下个回合开始前进行的下次攻击或豁免具有劣势。<br>幽影的生命值降至0时、目标的生命值降至0时或幽影持续达5分钟时，幽影消失。<br>你能够使用此特性的次数等于你的感知调整值（至少一次），当你完成长休时，你重获所有已消耗的使用次数。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影结社 Circle of Shadows 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "81e944dc4da00096": {
+        "_id": "81e944dc4da00096",
+        "type": "utility",
+        "name": "黑暗从者 Dark Servant",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "使用正文指定的幽影数据卡及该特性的行动、伤害例外。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "5",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "155276ab8328da42": {
+        "_id": "155276ab8328da42",
+        "type": "utility",
+        "name": "黑暗从者：命中后的劣势",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "活化影子以攻击命中指定目标时不造成伤害。标示目标的下次攻击或豁免劣势。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "max(1, @abilities.wis.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "circle-of-shadows-dark-servant",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!62452442cdfb0542"
+}

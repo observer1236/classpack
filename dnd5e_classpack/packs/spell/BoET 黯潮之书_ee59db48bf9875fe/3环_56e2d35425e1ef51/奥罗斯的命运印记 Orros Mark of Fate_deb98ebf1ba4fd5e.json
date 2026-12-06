@@ -1,0 +1,130 @@
+{
+  "_id": "deb98ebf1ba4fd5e",
+  "name": "奥罗斯的命运印记 Orros Mark of Fate",
+  "folder": "56e2d35425e1ef51",
+  "type": "spell",
+  "img": "icons/magic/death/projectile-skull-flaming-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 3,
+    "activation": {
+      "type": "reaction",
+      "value": 1,
+      "condition": "当你在一次豁免中失败时"
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "inst",
+      "value": "",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一面小铁盾",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 死灵（牧师、术士、法师）</em>\n<br><strong>施法时间：</strong>1反应，当你在一次豁免中失败时\n<br><strong>施法距离：</strong>自身\n<br><strong>法术成分：</strong>V、S、M（一面小铁盾）\n<br><strong>持续时间：</strong>立即\n<br>如果你豁免失败，你可以选择改为成功。然后选择距离你30尺内的一可见生物，令其受到你豁免失败的效应的影响，目标可以对此进行豁免，如同它是豁免的原始目标一样，但该豁免具有劣势。你仍会受到豁免成功的效果（若有）。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "c4445278e554db72": {
+        "_id": "c4445278e554db72",
+        "type": "utility",
+        "name": "奥罗斯的命运印记 Orros Mark of Fate",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "orros-mark-of-fate",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!deb98ebf1ba4fd5e"
+}

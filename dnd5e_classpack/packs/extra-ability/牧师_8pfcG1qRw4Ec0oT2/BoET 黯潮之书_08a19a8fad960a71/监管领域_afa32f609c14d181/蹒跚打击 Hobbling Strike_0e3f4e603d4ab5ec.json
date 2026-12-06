@@ -1,0 +1,296 @@
+{
+  "_id": "0e3f4e603d4ab5ec",
+  "name": "蹒跚打击 Hobbling Strike",
+  "folder": "afa32f609c14d181",
+  "type": "feat",
+  "img": "icons/consumables/food/cooked-chicken-turkey-leg-brown.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "220714834324c453",
+      "name": "蹒跚打击：倒地",
+      "img": "icons/consumables/food/cooked-chicken-turkey-leg-brown.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "flags": {},
+      "description": "",
+      "statuses": [
+        "prone"
+      ],
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "system": {
+        "changes": [],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": false
+      },
+      "_key": "!items.effects!0e3f4e603d4ab5ec.220714834324c453"
+    },
+    {
+      "_id": "0b8c868ae20391cd",
+      "name": "蹒跚打击：速度减半",
+      "img": "icons/consumables/food/cooked-chicken-turkey-leg-brown.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "flags": {},
+      "description": "在监管领域牧师下个回合开始时结束。",
+      "statuses": [],
+      "duration": {
+        "value": 1,
+        "units": "turns",
+        "expiry": "turnStart"
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "76e5cd4231ca39cd",
+            "key": "system.attributes.movement.multiplier",
+            "value": "0.5",
+            "type": "multiply",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": false
+      },
+      "_key": "!items.effects!0e3f4e603d4ab5ec.0b8c868ae20391cd"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>8级起，你能将神圣能量注入你的武器打击。每个你的回合一次，当你以武器攻击命中生物时，目标必须进行一次对抗你法术豁免DC的力量豁免检定，否则应击倒地。当你到达14级时，目标的速度也会减半直至你的下个回合开始。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "监管领域 Keeper Domain 8级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "77096dd0494b698b": {
+        "_id": "77096dd0494b698b",
+        "type": "save",
+        "name": "蹒跚打击 Hobbling Strike",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "每个你的回合一次，武器命中后。14 级的附加效果按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "220714834324c453",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 8,
+            "max": 13
+          }
+        }
+      },
+      "3b3d15ff256cf234": {
+        "_id": "3b3d15ff256cf234",
+        "type": "save",
+        "name": "蹒跚打击：14 级跌倒和减速",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "每个你的回合一次，以武器命中生物。目标豁免失败则倒地，14 级的速度减半直至你的下个回合开始。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "220714834324c453",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          },
+          {
+            "_id": "0b8c868ae20391cd",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 14,
+            "max": null
+          }
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "turnStart",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "keeper-domain-hobbling-strike",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!0e3f4e603d4ab5ec"
+}

@@ -1,0 +1,142 @@
+{
+  "_id": "63e1f70cbe2b5678",
+  "name": "克拉尔之腐 Krail's Rot",
+  "folder": "adedd64dada1575a",
+  "type": "spell",
+  "img": "icons/magic/death/skeleton-dinosaur-skull-tan.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 5,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一滴血，一块肉和一撮骨粉",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>五环 死灵（牧师、德鲁伊、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、S、M（一滴血，一块肉和一撮骨粉）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你选择施法距离内一可见目标消耗其血肉。你的目标在法术持续期间必须在其每个回合开始时通过一次体质豁免，否则受到3d8点暗蚀伤害。在此法术作用下，生命值降为0的目标在死亡豁免上具有劣势。如果你的目标死亡，你可以在你的回合以附赠动作将其复活为<strong><u>丧尸Zombie</u></strong>，并且只要你在它60尺内，你就可以在随后的每个回合使用一个附赠动作来精神指挥它。如果你因多次施放此法术或类似法术（如<u><em>活化死尸Animate \nDead</em></u> ）而命令多个亡灵，你可以使用相同的附赠动作同时命令其中任何一个或所有亡灵生物，对每个亡灵生物发出相同的命令。你决定该生物在下一回合将采取什么动作以及它将移动到哪里，或者你可以发出一般命令，例如守卫一个特定的房间或走廊。如果你不发出命令，该生物只会自卫敌对生物。一旦接到命令，这种生物就会继续执行，直到任务完成。\n<br>该生物在你的控制下24小时，之后它将不再服从你给它的任何命令。若要继续控制该生物24小时，你必须在当前的24小时时段结束前使用一个五环或更高的法术位。\n<br><strong>升环施法。</strong>当你用七环或更高环阶的法术位施展该法术时，你的目标在其每个回合开始时受到6d8点暗蚀伤害，如果它死亡，则以<strong><u>食尸鬼Ghoul</u></strong>的形式复活。当你用9环法术位施展该法术时，你的目标在其每个回合开始时受到9d8点暗蚀伤害，如果它死亡，则以<strong><u>妖鬼Ghast</u></strong>的形式复活。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "3dcde0ff106c09ef": {
+        "_id": "3dcde0ff106c09ef",
+        "type": "save",
+        "name": "克拉尔之腐 Krail's Rot",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "krails-rot",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!63e1f70cbe2b5678"
+}

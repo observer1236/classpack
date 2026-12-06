@@ -1,0 +1,84 @@
+{
+  "_id": "7bed93c51d5cbb6b",
+  "name": "夜之斗篷 Cloak of Night",
+  "folder": "204c7f596aa92997",
+  "type": "feat",
+  "img": "icons/magic/time/day-night-sun-moon.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>  身处微光或黑暗期间，你的敏捷（隐匿）检定具有优势，并且能够以附赠动作执行躲藏动作。\n</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "熊民 Bearfolk",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "388c147abd06bca5": {
+        "_id": "388c147abd06bca5",
+        "type": "utility",
+        "name": "夜之斗篷 Cloak of Night",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "仅在微光或黑暗中躲藏。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "bearfolk-p6-cloak-of-night",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!7bed93c51d5cbb6b"
+}

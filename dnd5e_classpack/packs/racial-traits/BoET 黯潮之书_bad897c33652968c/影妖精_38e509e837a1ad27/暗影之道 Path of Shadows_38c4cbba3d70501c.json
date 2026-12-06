@@ -1,0 +1,113 @@
+{
+  "_id": "38c4cbba3d70501c",
+  "name": "暗影之道 Path of Shadows",
+  "folder": "38e509e837a1ad27",
+  "type": "feat",
+  "img": "icons/creatures/mammals/wolf-shadow-black.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p> \n当你处于黑暗中、微光下或足以覆盖你身体的阴影中时，你可以施放法术@UUID[Compendium.dnd5e_classpack.spell.Item.Cnzcy1Tu7gt6xYHm]{迷踪步 Misty Step}   \n。你每天可以使用此能力的次数等于你的魅力调整值（最少1次），并在完成一次长休后恢复所有已使用的次数。魅力是你施放此法术的施法关键属性。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "影妖精 Shadow Fey",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "c395ebdf9a2ce83b": {
+        "_id": "c395ebdf9a2ce83b",
+        "type": "cast",
+        "name": "迷踪步",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "身处黑暗、微光或能覆盖全身的阴影时。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Cnzcy1Tu7gt6xYHm",
+          "level": 2,
+          "ability": "cha",
+          "spellbook": false,
+          "properties": [
+            "vocal"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "max(1, @abilities.cha.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "shadow-fey-p5-path-of-shadows",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!38c4cbba3d70501c"
+}

@@ -1,0 +1,224 @@
+{
+  "_id": "791de173dff71f69",
+  "name": "天生预言师 Natural Diviner",
+  "folder": "ef9452d5af365899",
+  "type": "feat",
+  "img": "icons/skills/trades/academics-book-study-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你天生就能洞察世界，瞥见宇宙的奥秘。你习得戏法@UUID[Compendium.dnd5e_classpack.spell.Item.QiU2ZZ09lBye0Iy4]{神导术 Guidance}。当你达到3级时，你可以通过此特质施放法术@UUID[Compendium.dnd5e_classpack.spell.Item.tyshE8ZcV1Xniej3]{鉴定术 Identify}，无需材料成分；当你达到5级时，你可以通过此特质施放法术@UUID[Compendium.dnd5e_classpack.spell.Item.umqpL5B9ccbkpJtJ]{卜筮术 Augury} \n。使用此特质施放非戏法法术后，你需要完成一次长休后才能再次使用。这些法术的施法关键属性为感知。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "玄命侏儒 Wyrd Gnome",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "28f74019b156b7d0": {
+        "_id": "28f74019b156b7d0",
+        "type": "cast",
+        "name": "神导术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.QiU2ZZ09lBye0Iy4",
+          "level": 0,
+          "ability": "wis",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "concentration"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "de5f62343347e1ea": {
+        "_id": "de5f62343347e1ea",
+        "type": "cast",
+        "name": "鉴定术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {
+            "min": 3
+          }
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.tyshE8ZcV1Xniej3",
+          "level": 1,
+          "ability": "wis",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "9d535623381e948c": {
+        "_id": "9d535623381e948c",
+        "type": "cast",
+        "name": "卜筮术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "level": {
+            "min": 5
+          }
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.umqpL5B9ccbkpJtJ",
+          "level": 2,
+          "ability": "wis",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "wyrd-gnome-p5-natural-diviner",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!791de173dff71f69"
+}

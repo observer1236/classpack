@@ -1,0 +1,113 @@
+{
+  "_id": "102f175c64bfe9ea",
+  "name": "惊人速度 Startling Speed",
+  "folder": "716ab016a8222a5b",
+  "type": "feat",
+  "img": "icons/magic/movement/acceleration-speed-tech-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p> \n你的动作十分迅疾，移动时几近无形。如果你在自己回合中移动了至少10尺，那么在你下个回合开始前，对你发动的攻击检定具有劣势。当你陷入失能或束缚状态时，此特质无效。你每天可以使用此能力的轮数等同于你的等级。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "疾步族 Quicksteps",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "5c3414a692f0755e": {
+        "_id": "5c3414a692f0755e",
+        "type": "utility",
+        "name": "惊人速度 Startling Speed",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "本回合移动了至少 10 尺且未失能或束缚；逐轮消耗。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "round",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "@details.level",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "day",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "quicksteps-p5-startling-speed",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!102f175c64bfe9ea"
+}

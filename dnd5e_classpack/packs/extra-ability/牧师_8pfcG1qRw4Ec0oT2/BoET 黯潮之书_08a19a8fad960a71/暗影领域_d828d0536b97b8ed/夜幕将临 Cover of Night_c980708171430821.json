@@ -1,0 +1,279 @@
+{
+  "_id": "c980708171430821",
+  "name": "夜幕将临 Cover of Night",
+  "folder": "d828d0536b97b8ed",
+  "type": "feat",
+  "img": "icons/magic/air/weather-clouds-rain.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "6aded66b2fb94fb5",
+      "name": "原本无黑暗视觉：获得 60 尺",
+      "img": "icons/magic/air/weather-clouds-rain.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "flags": {},
+      "description": "只使用适用于角色的一个活动。",
+      "statuses": [],
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "b92586afadf84f24",
+            "key": "system.attributes.senses.ranges.darkvision",
+            "value": "60",
+            "type": "upgrade",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": false
+      },
+      "_key": "!items.effects!c980708171430821.6aded66b2fb94fb5"
+    },
+    {
+      "_id": "f628ed930917b55d",
+      "name": "原有黑暗视觉：额外 30 尺",
+      "img": "icons/magic/air/weather-clouds-rain.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "flags": {},
+      "description": "只使用适用于角色的一个活动。",
+      "statuses": [],
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "351e43008ebb696e",
+            "key": "system.attributes.senses.ranges.darkvision",
+            "value": "30",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": false
+      },
+      "_key": "!items.effects!c980708171430821.f628ed930917b55d"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>当你在1级选择该领域时，你获得隐匿技能熟练与60尺黑暗视觉。若你已拥有黑暗视觉，其范围增加30尺。此外，当你身处微光光照或黑暗中时，你能够以附赠动作执行躲藏。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影领域 Shadow Domain 1级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "4bb8799086b79716": {
+        "_id": "4bb8799086b79716",
+        "type": "utility",
+        "name": "夜幕将临 Cover of Night",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "在微光或黑暗中躲藏。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      },
+      "d7b140dfae0b0f5e": {
+        "_id": "d7b140dfae0b0f5e",
+        "type": "utility",
+        "name": "原本无黑暗视觉：获得 60 尺",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "只应用适用的一项；需要更换时先移除旧效果。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "6aded66b2fb94fb5",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "715434a22f7266de": {
+        "_id": "715434a22f7266de",
+        "type": "utility",
+        "name": "原有黑暗视觉：额外 30 尺",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "只应用适用的一项；需要更换时先移除旧效果。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "f628ed930917b55d",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "shadow-domain-cover-of-night",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!c980708171430821"
+}

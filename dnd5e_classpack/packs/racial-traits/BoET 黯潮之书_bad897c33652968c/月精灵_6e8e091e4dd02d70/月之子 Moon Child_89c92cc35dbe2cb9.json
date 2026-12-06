@@ -1,0 +1,116 @@
+{
+  "_id": "89c92cc35dbe2cb9",
+  "name": "月之子 Moon Child",
+  "folder": "6e8e091e4dd02d70",
+  "type": "feat",
+  "img": "icons/skills/movement/arrow-down-pink.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p> \n当处于黑暗中、微光下或足以覆盖你身体的阴影中时，你可以施放@UUID[Compendium.dnd5e_classpack.spell.Item.Vf5ZLLqRsGSy5ckY]{月华之光 Moonbeam} \n \n法术。你每天可以使用此能力的次数等于你的感知调整值（最少1次），并在完成一次长休后恢复所有已使用的次数。感知是你施放此法术的施法关键属性。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "月精灵 Lunar Elf",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "ec1acb968aff5c9a": {
+        "_id": "ec1acb968aff5c9a",
+        "type": "cast",
+        "name": "月华之光",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "身处黑暗、微光或能覆盖全身的阴影时。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Vf5ZLLqRsGSy5ckY",
+          "level": 2,
+          "ability": "wis",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "max(1, @abilities.wis.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "lunar-elf-p5-moon-child",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!89c92cc35dbe2cb9"
+}

@@ -1,0 +1,131 @@
+{
+  "_id": "b0e1ba52b5365dfa",
+  "name": "波尔朵之门 Portho's Portal",
+  "folder": "52484fa7e0f4272a",
+  "type": "spell",
+  "img": "icons/skills/movement/portal-silhouette-pink.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 4,
+    "activation": {
+      "type": "hour",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 10,
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "24",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "价值100gp的银锁扣或钥匙，施法时消耗",
+      "consumed": true,
+      "cost": 100,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 咒法（阈限；牧师、术士、法师）</em>\n<br><strong>施法时间：</strong>1小时\n<br><strong>施法距离：</strong>10尺\n<br><strong>法术成分：</strong> V、S、M（价值100gp的银锁扣或钥匙，施法时消耗）\n<br><strong>持续时间：</strong>24 小时\n<br>你召唤出一个传送门或门道，将施法距离内一处可见未占据空间与物质位面或妖精领域fey realms中的精确位置--如米德加德、影域Shadow Realm或盛夏之地Summer Lands——一个你曾经待过的地方。传送门是一个半圆形的开口，直径在5到20尺之间，甚至可以是大树的树根或树枝下。你可以将入口朝向你选择的任何方向。在它出现的每个位面上都有正面和背面。 穿越传送门只能通过它的正面。 这样做的任何东西都会立即传送到另一个位面，出现在离传送门最近的未占据空间里，传送门会持续很长一段时间。\n<br>神祗和其他位面统治者可以阻止此法术创建的传送门在他们面前或在其领域内的任何地方开启。\n<br><strong>升环施法。</strong>当你用五环或更高环阶的法术位施展该法术时可以使传送门在创建后持续一周，如果使用六环级或更高法术位施展的传送门是永久的，直到用法术<u><em>光耀信标Radiant \nBeacon</em></u>（见下文）或<u><em>祈愿术Wish</em></u> 解除。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "923ff63e26e76712": {
+        "_id": "923ff63e26e76712",
+        "type": "utility",
+        "name": "波尔朵之门 Portho's Portal",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "porthos-portal",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!b0e1ba52b5365dfa"
+}

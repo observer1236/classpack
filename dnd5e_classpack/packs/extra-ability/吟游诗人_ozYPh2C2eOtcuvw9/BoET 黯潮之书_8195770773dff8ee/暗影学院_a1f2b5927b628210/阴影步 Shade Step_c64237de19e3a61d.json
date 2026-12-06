@@ -1,0 +1,104 @@
+{
+  "_id": "c64237de19e3a61d",
+  "name": "阴影步 Shade Step",
+  "folder": "a1f2b5927b628210",
+  "type": "feat",
+  "img": "icons/equipment/feet/boots-armored-banded-steel.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>6级起， \n阴影聚集在你的激励对象周围。当一名生物将你的诗人激励骰加入其属性、攻击或豁免检定后，其可以立即魔法性的传送至多30尺至一处其可见的未占据空间。以此方式移动不会引发借机攻击。  </p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影学院 College of Shadow 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "ec86d405cd8b6598": {
+        "_id": "ec86d405cd8b6598",
+        "type": "utility",
+        "name": "阴影步 Shade Step",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "该生物使用你的诗人激励骰后。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "spec",
+          "special": "距受益者至多 30 尺的可见未占据空间",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": "刚使用你的诗人激励骰的受益者"
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-shadow-shade-step",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!c64237de19e3a61d"
+}

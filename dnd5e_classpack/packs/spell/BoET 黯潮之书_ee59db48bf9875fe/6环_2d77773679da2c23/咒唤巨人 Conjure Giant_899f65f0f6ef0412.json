@@ -1,0 +1,186 @@
+{
+  "_id": "899f65f0f6ef0412",
+  "name": "咒唤巨人 Conjure Giant",
+  "folder": "2d77773679da2c23",
+  "type": "spell",
+  "img": "icons/creatures/magical/humanoid-giant-forest-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 6,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 90,
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>六环 咒法（德鲁伊、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>90尺\n<br><strong>法术成分：</strong>V、S\n<br><strong>持续时间：</strong>专注，至多1小时\n<br>你召唤一个挑战等级为7或更低的巨人生物，出现在施法距离内一处可见的未占据空间。当他们的生命值降至0或法术结束时，巨人就会消失。巨人对你和你的同伴友好。巨人需投掷先攻，它有自己的回合，服从你的任何口头命令（不需要你的任何动作），只要这些命令不违背其阵营。如果你不发出任何命令，它会保护自己免受敌对生物的攻击，否则不会采取任何动作。\n<br>如果你的专注被打破，巨人不会消失。相反，你失去了对巨人的控制，它变得对你和你的同伴充满敌意，可能会攻击你。不受控制的巨人不能被你解散，它在召唤后1小时消失。巨人的具体数值由DM掌握。\n<br><strong>升环施法。</strong>当你用七环或更高环阶的法术位施展该法术时，每比六环高一环，可召唤的最高巨人挑战等级加1。</p>\n<p><strong>妖精指挥巨人 Fey Commanding \nGiants</strong><br>\n虽然大多数施法者更喜欢召唤巨人并使用传统的方式来控制他们，但妖精生物能够召唤出比法术通常允许的挑战等级高1的巨人，尽管这需要代价，讨论或超出常规法术的废话，以使巨人为妖精服务。此讨论需要一整轮，最后巨人需进行一次感知豁免。若豁免成功，施法者就失去了对巨人的控制，就如同施法者专注被打破一样。如果巨人失败了，它将在法术持续期间为施法者服务，并且必须给予些什么表示感谢。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "2d1c942d29a2c1bf": {
+        "_id": "2d1c942d29a2c1bf",
+        "type": "utility",
+        "name": "咒唤巨人 Conjure Giant",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      },
+      "b47bf741a637bc2f": {
+        "_id": "b47bf741a637bc2f",
+        "type": "save",
+        "name": "妖精特别指挥时的感知豁免",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "仅按正文的对应触发时机进行。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "identifier": "conjure-giant",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!899f65f0f6ef0412"
+}

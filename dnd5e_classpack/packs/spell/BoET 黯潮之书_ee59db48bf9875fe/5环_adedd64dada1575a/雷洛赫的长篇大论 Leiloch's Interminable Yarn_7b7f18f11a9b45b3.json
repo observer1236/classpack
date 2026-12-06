@@ -1,0 +1,144 @@
+{
+  "_id": "7b7f18f11a9b45b3",
+  "name": "雷洛赫的长篇大论 Leiloch's Interminable Yarn",
+  "folder": "adedd64dada1575a",
+  "type": "spell",
+  "img": "icons/magic/control/buff-flight-wings-runes-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "enc",
+    "level": 5,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "10",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一张卷轴，包含已经准备好的一段演讲",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>五环 惑控（妖精；吟游诗人、魔契师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身（半径20尺）\n<br><strong>法术成分：</strong>V、M（一张卷轴，包含已经准备好的一段演讲）\n<br><strong>持续时间：</strong>专注，至多10分钟\n<br>你讲述的故事蜿蜒曲折，充满了旁白和离题，以至于听众都不知道故事的重点在哪里。任何陷入耳聋或无法被魅惑的生物都免疫此法术的效果。\n<br>你选择距离你20尺内任意名生物，他们被迫停下手中的工作，聆听你的故事。当他们被你的话所吸引时、它们会在智力（调查）和感知（洞悉和察觉）检定中自动失败，且他们在这些技能上的被动检定结果会变为0。生物可以选择离开你的表演，但必须先通过一次感知豁免，否则会陷入昏迷1分钟。如果你失能或不再说话，此法术就会终止。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false,
+        "type": "radius",
+        "size": "20"
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "b0a5199023514782": {
+        "_id": "b0a5199023514782",
+        "type": "save",
+        "name": "雷洛赫的长篇大论 Leiloch's Interminable Yarn",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "20"
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "leilochs-interminable-yarn",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!7b7f18f11a9b45b3"
+}

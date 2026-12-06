@@ -1,0 +1,173 @@
+{
+  "_id": "21bda66770bee47c",
+  "name": "刺骨寒风 Bitter Wind",
+  "folder": "56e2d35425e1ef51",
+  "type": "spell",
+  "img": "icons/magic/air/weather-wind-gust.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "evo",
+    "level": 3,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一把桦木扇",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 塑能（天气；德鲁伊、术士、魔契师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身（120尺线状）\n<br><strong>法术成分：</strong>V、S、M（一把桦木扇）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>一阵冰冷的风形成一条120尺长，20尺宽的线状区域，在法术持续时间内从你的位置吹向你选择的方向。每一个在该线状区域中开始其回合生物必须通过一次力量豁免，否则将被你推离30尺。豁免失败的生物也会受到1d12点寒冷伤害并应击倒地。如果在寒冷天气或是黑暗或阴影的状态下施展，豁免将处于劣势。该区域中的任何生物在靠近你时每移动1尺，就必须消耗2尺的移动力。\n<br>在法术结束前的每个回合，你都可以一个附赠动作，改变线状区域从你身上喷出的方向。\n<br>刺骨寒风会吹散气体或蒸汽，它会熄灭该区域的蜡烛、火把、灯笼和类似的火焰。\n<br><strong>升环施法。</strong>当你用四环或更高环阶的法术位施展该法术时，豁免具有劣势，并且每比三环高一环，伤害增加1d12点。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false,
+        "type": "line",
+        "size": "120",
+        "width": "20"
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "7a78266e18034535": {
+        "_id": "7a78266e18034535",
+        "type": "save",
+        "name": "刺骨寒风 Bitter Wind",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "line",
+            "size": "120",
+            "width": "20"
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 12,
+              "bonus": "",
+              "types": [
+                "cold"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole",
+                "number": 1,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "identifier": "bitter-wind",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!21bda66770bee47c"
+}

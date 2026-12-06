@@ -1,0 +1,130 @@
+{
+  "_id": "2cfec38980e404da",
+  "name": "糗态百出 Pratfall",
+  "folder": "b4536571e7d78c93",
+  "type": "spell",
+  "img": "icons/creatures/magical/construct-gargoyle-stone-gray.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 1,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "inst",
+      "value": "",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>一环 咒法（吟游诗人、术士、魔契师、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>法术成分：</strong>V、S\n<br><strong>持续时间：</strong>立即\n<br>你为一个生物带来一点坏运气，让它看起来滑稽可笑。创造以下效果之一：</p>\n<ul>\n  <li>\n一个小小的油性水坑出现在你的目标的脚下，导致它失去平衡。目标必须成功通过一次敏捷豁免，否则无法在其下一回合使用附赠动作，因为它需重新站稳。\n  </li><li>\n微小的颗粒吹到你的目标脸上，导致它打喷嚏。目标必须通过一次体质豁免，否则在其下一回合的第一次攻击具有劣势。\n  </li><li>\n闪光灯在目标眼前短暂闪烁，造成其视力障碍。目标必须通过一次体质豁免，否则其被动察觉减半，直到其下回合结束。\n  </li><li>\n目标感到耳朵上有一种快速、温和的拍打感，使其短暂迷失方向。目标必须通过一次体质豁免才能维持专注。\n  </li><li>\n一股看不见的力量猛拉着目标的裤子，导致他们的衣服滑落。目标必须通过一次敏捷豁免，否则目标在其下回合结束前的下一次使用双手武器的攻击具有劣势，或者在下一回合结束前失去其盾牌提供的护甲等级加值，因为它需使用单手提裤子。</li></ul>\n<p>同一时间只能对一个生物使用其中一种效果。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "ab751f36e361aa0d": {
+        "_id": "ab751f36e361aa0d",
+        "type": "utility",
+        "name": "糗态百出 Pratfall",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "pratfall",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!2cfec38980e404da"
+}

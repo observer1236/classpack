@@ -1,0 +1,299 @@
+{
+  "_id": "af0ac93e9cc7b87d",
+  "name": "缚影 Shadow Bind",
+  "folder": "15863eb18edc6c20",
+  "type": "feat",
+  "img": "icons/equipment/waist/belt-rope.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "573a28345e9bd3b7",
+      "name": "缚影：半身掩护",
+      "img": "icons/equipment/waist/belt-rope.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "flags": {},
+      "description": "",
+      "statuses": [
+        "coverHalf"
+      ],
+      "duration": {
+        "value": 1,
+        "units": "turns",
+        "expiry": "turnStart"
+      },
+      "system": {
+        "changes": [],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": false
+      },
+      "_key": "!items.effects!af0ac93e9cc7b87d.573a28345e9bd3b7"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>3级起，你能够以秘仪吸取暗影之力将其束缚于身。你可以在长休期间进行该仪式。执行该仪式需要在非魔法的黑暗环境冥想至少1小时。仪式结束时，你选择以下效应之一，该效应持续24小时或在你再次执行该仪式时提前结束：</p><ul>\n  <li>\n当你身处微光光照或黑暗时，作为你移动的一部分，你可以传送至多等于你速度一半的距离至一处你可见的、同样处于微光光照或黑暗的未占据空间。然后直到你回合结束前，你进行的敏捷（隐匿）检定具有优势。\n  </li><li>\n当你身处微光光照或黑暗时，若你移动了至少等于你速度一半的距离，你获得永久的半身掩护直至你的下个回合开始（你的AC和敏捷豁免获得+2加值。）\n  </li><li>\n当你的近战或远程武器攻击命中时，你可以令此次攻击额外造成等于你熟练加值的寒冷伤害。此特性仅能在每个你的回合使用一次。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "缚影使 Umbral Binder 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "c0129e2067e9ef00": {
+        "_id": "c0129e2067e9ef00",
+        "type": "utility",
+        "name": "缚影：长休中的一小时仪式",
+        "sort": 0,
+        "activation": {
+          "type": "hour",
+          "value": 1,
+          "condition": "必须在非魔法的黑暗中。仪式完成后只选择以下一项效应。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "duration": {
+          "units": "hour",
+          "value": "24",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        }
+      },
+      "7fee7cce20e8d5db": {
+        "_id": "7fee7cce20e8d5db",
+        "type": "utility",
+        "name": "缚影：半速传送",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "已选本分支且起点和终点均为微光或黑暗。随后本回合的敏捷（隐匿）检定具有优势。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "至多可传送尺数",
+          "formula": "floor(@attributes.movement.speeds.walk / 2)",
+          "visible": true,
+          "prompt": false
+        }
+      },
+      "ad06589901125c5e": {
+        "_id": "ad06589901125c5e",
+        "type": "utility",
+        "name": "缚影：移动后的半身掩护",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "已选本分支且身处微光或黑暗。满足距离时获得半身掩护，直至你的下个回合开始。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "573a28345e9bd3b7",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "roll": {
+          "name": "至少移动尺数",
+          "formula": "floor(@attributes.movement.speeds.walk / 2)",
+          "visible": true,
+          "prompt": false
+        }
+      },
+      "d6641cefba7a7f67": {
+        "_id": "d6641cefba7a7f67",
+        "type": "damage",
+        "name": "缚影：武器命中附伤",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "已选本分支。每个你的回合一次。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "cold"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@prof"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "turnStart",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "umbral-binder-shadow-bind",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!af0ac93e9cc7b87d"
+}

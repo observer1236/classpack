@@ -1,0 +1,130 @@
+{
+  "_id": "169d9db614178fc7",
+  "name": "渊闇降临 Darkness Falls",
+  "folder": "28ec35a98c430ca5",
+  "type": "feat",
+  "img": "icons/consumables/fruit/black-currant-leaf-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>14级起，你能够以动作撑起半径15尺的以你为中心的球状魔法黑暗区域。区域随你一起移动，其黑暗将绕过拐角扩散。当你创建该区域时，你可以指定任意数量的生物令他们能够看穿该黑暗。除这些生物外的生物即使具有黑暗视觉也无法看穿该黑暗，且非魔法的光照无法照亮该区域。区域维持1分钟，或在你陷入失能、或区域接触到阳光时提前结束。若该区域与任何七环及以下法术创造的光照区域重叠，该法术被驱散。<br>此特性一经使用，直至你完成短休或长休都无法再次使用。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影结社 Circle of Shadows 14级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "e7260624c1c836af": {
+        "_id": "e7260624c1c836af",
+        "type": "utility",
+        "name": "渊闇降临 Darkness Falls",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "15"
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "circle-of-shadows-darkness-falls",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!169d9db614178fc7"
+}

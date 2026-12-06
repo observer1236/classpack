@@ -1,0 +1,142 @@
+{
+  "_id": "7a2e5c33ad495254",
+  "name": "夏年厄运 Doom of Summer Years",
+  "folder": "6d91723a82709ec6",
+  "type": "spell",
+  "img": "icons/magic/acid/dissolve-vomit-green-brown.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 7,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 30,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一撮来自沙漏的沙子",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>七环 变化（牧师、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>30尺\n<br><strong>法术成分：</strong>V、S、M（一撮来自沙漏的沙子）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你能迅速降低目标的年龄。选择施法距离内一生物。在施法时，以及在你的每个回合开始时、你的目标必须进行一次体质豁免、若豁免成功，其年龄会减少1d4+1岁，如果失败则减少1岁。目标一旦降到婴儿期，就会停止衰老过程。被减龄的生物会保留其所有记忆、属性值和特性，但每减龄5年就会获得1级力竭，降到孩童期的中型生物不能使用带有重型属性的武器。降到婴儿期的中型生物不能挥舞武器或使用工具。 如果法术在1分钟内结束，目标恢复到其真实年龄。否则，目标会永久降为新的年龄。<u><em>移除诅咒Remove \nCurse</em></u>或<u><em>高等复原术Greater Restoration</em></u>可将生物恢复到其真实年龄。\n<br>如果你失去了对本法术的专注，你就会获得等同于目标从该法术获得的等额力竭等级。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "e5cdb3288335b7c9": {
+        "_id": "e5cdb3288335b7c9",
+        "type": "save",
+        "name": "夏年厄运 Doom of Summer Years",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "doom-of-summer-years",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!7a2e5c33ad495254"
+}

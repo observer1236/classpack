@@ -1,0 +1,197 @@
+{
+  "_id": "4c67a37b759a4474",
+  "name": "月精灵 Lunar Elf",
+  "folder": "738a213d391702ee",
+  "type": "race",
+  "img": "icons/creatures/abilities/wolf-howl-moon-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>月精灵是影妖精的一个罕见分支，他们的诞生常被视为祥瑞之兆。若说影妖精的起源已是谜团，那么月精灵的来历则更是神秘莫测。近来，流放在外的月光之王Moon \nlit \nKing引起了许多月精灵的注目，他们纷纷寻觅这位被逐的君主。这些精灵总是在满月的华光中降生，仿佛浸染了月辉的精华。<br>虽然月精灵并未被影妖精宫廷明确排斥，但多数人宁愿选择远离影妖精贵族所觊觎的职位：或为月光林隙Moonlit \nGlades担任使节，或在星辰宫廷Starry Court安居，或训练成为猎杀当地野兽的猎手。这些选择往往比承受夜与魔法之后Queen of Night and \nMagic疑虑的目光更为可取。<br> \n 外观上，月精灵与影妖精无异，唯独皮肤能在黑暗中发光，瞳孔中有银辉闪烁。尽管他们能学会抑制这种光芒，但情绪激荡时，其真实本性往往会不经意间流露。月精灵的角通常修长、螺旋，散发着珍珠般的光泽。</p>\n<h3>月精灵名字 Lunar Elf Names</h3>\n<p>希望留在影妖精上流社会的月精灵会采用典型的影妖精名字。然而，那些选择拥抱自身的独特的月精灵则会以星辰命名，这些星辰在阴郁的暗影天空中难得一见。他们认为采用这些天体的名字是真正独立的象征。<br><strong>示例名字。</strong>阿尔德巴Aldebaar、贝琳Belline、卡洛帕Caropa、塞琳Celene、莱斯特拉Lestra、明特拉Mintella、夸格尔Quogel、索拉里斯Solaris、托卢布Tollub、维尔吉什Virgesh。</p>\n<h3>月精灵特质 Lunar Elf Traits</h3><p>月精灵是精灵的一个亚种。他们拥有精灵的基础种族特质，以及以下亚种特质。</p><h3>属性值提升 Ability Score Increase</h3><p>   你的感知加1。</p><h3>阵营 Alignment</h3><p> \n尽管影妖精有着邪恶的名声，但他们并非天生邪恶。他们倾向于混乱中立，却不拘泥于这一阵营。</p><h3>@UUID[Compendium.dnd5e_classpack.racial-traits.Item.b58de08b48fabb71]{辉光 Luminous}</h3><p> \n你散发出15尺半径的明亮光照，以及额外15尺的微光光照。你可以选择将此效果抑制为仅15尺半径的微光光照，或完全抑制，也可以随时激活它而无需消耗动作。（此效果的等级等于你的熟练加值，如果其范围与同等级或更低等级法术创造的黑暗区域重叠，创造黑暗的法术将被驱散。）</p><h3>@UUID[Compendium.dnd5e_classpack.racial-traits.Item.89c92cc35dbe2cb9]{月之子 Moon Child}</h3><p> \n当处于黑暗中、微光下或足以覆盖你身体的阴影中时，你可以施放@UUID[Compendium.dnd5e_classpack.spell.Item.Vf5ZLLqRsGSy5ckY]{月华之光 Moonbeam} \n \n法术。你每天可以使用此能力的次数等于你的感知调整值（最少1次），并在完成一次长休后恢复所有已使用的次数。感知是你施放此法术的施法关键属性。</p><h3>@UUID[Compendium.dnd5e_classpack.racial-traits.Item.70f21bfa1c8776c9]{影妖精武器训练 Shadow Fey Weapon Training}</h3><p> \n   你拥有刺剑、短剑、短弓和长弓的熟练项。</p><h3>@UUID[Compendium.dnd5e_classpack.racial-traits.Item.fbc11b3e83c7a4ac]{日照敏感 Sunlight Sensitivity}</h3><p>  \n当你、你攻击的目标或你试图感知的事物处于阳光直射下时，你的攻击检定和依赖视觉的感知（察觉）检定有劣势。</p><h3>语言 Language</h3><p> 你可以说、读、写精灵语和阴影语。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "humanoid",
+      "subtype": "",
+      "custom": ""
+    },
+    "advancement": {
+      "ef5f0969d5f53e75": {
+        "_id": "ef5f0969d5f53e75",
+        "type": "Size",
+        "level": 0,
+        "configuration": {
+          "sizes": [
+            "med"
+          ]
+        },
+        "value": {
+          "size": "med"
+        }
+      },
+      "1418020d7fae6f2d": {
+        "_id": "1418020d7fae6f2d",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "fixed": {
+            "str": 0,
+            "dex": 2,
+            "con": 0,
+            "int": 0,
+            "wis": 1,
+            "cha": 0
+          },
+          "points": 0,
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {
+          "type": "asi"
+        },
+        "name": "2014 种族属性值"
+      },
+      "c315f7dbe4e4e518": {
+        "_id": "c315f7dbe4e4e518",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [
+            "languages:standard:elvish"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "系统收录的语言"
+      },
+      "16935f9beaf77858": {
+        "_id": "16935f9beaf77858",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.r5U4Rbi5g79JaBQ8",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.SlAHjdynfDVK5w6O",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "精灵基础特质"
+      },
+      "cdf628e4a5a0f96c": {
+        "_id": "cdf628e4a5a0f96c",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [
+            "skills:prc"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "精灵基础：敏锐感官"
+      },
+      "5e11c0c8e862ed2c": {
+        "_id": "5e11c0c8e862ed2c",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [
+            "weapon:mar:rapier",
+            "weapon:mar:shortsword",
+            "weapon:mar:longbow",
+            "weapon:sim:shortbow"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "影妖精武器训练 Shadow Fey Weapon Training"
+      },
+      "a27962869ff2ae3c": {
+        "_id": "a27962869ff2ae3c",
+        "type": "ItemGrant",
+        "level": 0,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.b58de08b48fabb71",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.89c92cc35dbe2cb9",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.70f21bfa1c8776c9",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.racial-traits.Item.fbc11b3e83c7a4ac",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "种族特质"
+      }
+    },
+    "movement": {
+      "units": "ft",
+      "speeds": {
+        "walk": "30"
+      },
+      "hover": false,
+      "ignoredDifficultTerrain": []
+    },
+    "senses": {
+      "ranges": {
+        "darkvision": "60"
+      },
+      "units": "ft",
+      "special": ""
+    },
+    "identifier": "lunar-elf",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!4c67a37b759a4474"
+}

@@ -1,0 +1,132 @@
+{
+  "_id": "8b85b4c5cef087aa",
+  "name": "黯潮 Ebon Tide",
+  "folder": "6d91723a82709ec6",
+  "type": "spell",
+  "img": "icons/magic/earth/explosion-lava-orange.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "evo",
+    "level": 7,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 500,
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一瓶暗影",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>七环 塑能（牧师、德鲁伊、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>500尺\n<br><strong>法术成分：</strong>V、S、M（一瓶暗影）\n<br><strong>持续时间：</strong>专注，至多1分钟\n<br>你选择施法距离内地面上可见一点的，法术持续期间，黑风和暗影物质流以该点为中心，在半径100尺的范围内呼啸着改变地形，有时还会淹没该区域内的生物。\n<br>该区域变为困难地形。每个触碰该区域的生物都必须进行一次体质豁免。若豁免失败，则该生物提升一级力竭。当你施展此法术时，以及在专注此法术的每个回合结束时，该区域地面上的每个生物都必须进行一次敏捷豁免。 豁免失败的生物会应击倒地。\n<br>黑檀之潮会在法术结束前在你的每个回合开始时对该区域内任何与地面接触的建筑物造成30钝击伤害。如果建筑物的生命值为0，则会沉入地底，被影域吞噬。建筑物内的任何生物必须进行一次体质豁免，豁免失败的生物会受到2d12暗蚀伤害，倒地并陷入目盲一轮。豁免成功者所受伤害减半且不会目盲和倒地。\n<br>此法术会根据该区域的地形而产生额外效果，由DM决定。下列效果中，一次施展的“黑檀之潮”的效果不能超过两种。\n<br><strong>丘陵和裂谷Hills and \nHollows。</strong>   在你施法后的你的下一个回合开始时，地面上升或下沉。 这些变化以山丘、断层（新的悬崖）或空洞。一共有 1d4个这样的山丘、断层或凹洞在地点生成。 空洞或断层会导致建筑物自动坍塌（见上文）。空洞或山丘可以改变当地水流，如护城河、溪流或湖泊。\n<br><strong>河流、海岸和水域Rivers, Shores, and Waters。</strong>    该地区的水流可以沿用原来的河道（如扭弯），或被卷入新的河道。 施法后只能改变一种水的要素。（例如，你不能同时改变一片湖泊和一条溪流）。\n<br><strong>暗影泥沼Shadow \nMire。</strong>  受术范围内的所有地面在法术持续时间内变成暗影泥沼shadow mire（见第五章）。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "95a3c69622014c3b": {
+        "_id": "95a3c69622014c3b",
+        "type": "utility",
+        "name": "黯潮 Ebon Tide",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "ebon-tide",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!8b85b4c5cef087aa"
+}

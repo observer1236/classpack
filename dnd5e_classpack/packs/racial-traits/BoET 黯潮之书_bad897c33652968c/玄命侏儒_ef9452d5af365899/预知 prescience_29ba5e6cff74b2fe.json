@@ -1,0 +1,90 @@
+{
+  "_id": "29ba5e6cff74b2fe",
+  "name": "预知 prescience",
+  "folder": "ef9452d5af365899",
+  "type": "feat",
+  "img": "icons/creatures/eyes/humanoid-single-purple-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>当你完成一次长休时，投掷一个d20并记录结果。在你下次长休之前，你可以用这个预知掷骰替换你自己或你能看见的生物进行的一次攻击检定、豁免检定或属性检定。你必须在相关检定开始前决定是否使用预知骰。<br>如果在你进行预知掷骰时，半里内有20位玄命侏儒在场，你可以在结果上额外加1。每当附近玄命侏儒的数量翻倍时，你获得额外的+1加值（40位侏儒时+2，80位时+3，以此类推），最高加值为+5。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "玄命侏儒 Wyrd Gnome",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "1fd84bd064249c8a": {
+        "_id": "1fd84bd064249c8a",
+        "type": "utility",
+        "name": "预知 prescience",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "长休后投掷，协同条件和检定替换按原文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "1d20",
+          "name": "记录预知骰",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "wyrd-gnome-p5-prescience",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!29ba5e6cff74b2fe"
+}

@@ -1,0 +1,149 @@
+{
+  "_id": "2670c53ef6a0bdc1",
+  "name": "黑暗魔法 Black Magic",
+  "folder": "15863eb18edc6c20",
+  "type": "feat",
+  "img": "icons/equipment/finger/ring-band-engraved-scrolls-bronze.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>13级起，你可以吸引更多暗影的力量束缚于身。以一个附赠动作，你可以无需材料成分的施展@UUID[Compendium.dnd5e_classpack.spell.Item.UyQ9nYcQlFdEbmeV]{黑暗术 Darkness}。此特性至多使用三次，当你完成长休时才能再次使用此特性。<br>此外，当你身处微光光照或黑暗区域时，你能够以动作变得隐形。隐形状态持续至你发动攻击、施展法术或身处明亮光照。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "缚影使 Umbral Binder 13级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "9eecdb28b149c859": {
+        "_id": "9eecdb28b149c859",
+        "type": "cast",
+        "name": "黑暗术",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.UyQ9nYcQlFdEbmeV",
+          "level": 2,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "concentration"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "c9f1875bda5be3ba": {
+        "_id": "c9f1875bda5be3ba",
+        "type": "utility",
+        "name": "融入暗影",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "身处微光或黑暗中；攻击、施法或进入明亮光照时结束。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "umbral-binder-black-magic",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!2670c53ef6a0bdc1"
+}

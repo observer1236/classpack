@@ -1,0 +1,168 @@
+{
+  "_id": "a84cfb593a0ca3b8",
+  "name": "猛毒印 Venomous Mark",
+  "folder": "b3f313ec8373b770",
+  "type": "feat",
+  "img": "icons/creatures/mammals/elk-moose-marked-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>同样1级起，以一个附赠动作，选择一名位于你30尺内你可见的生物为目标。目标被诅咒，持续1分钟。若目标死亡、你死亡或你陷入失能状态，诅咒提前结束。诅咒结束前，每当你以法术攻击命中目标时，目标额外受到1d6毒素伤害（即使某法术有多次法术攻击实例——例如@UUID[Compendium.dnd5e_classpack.spell.Item.DREvt1bRjuglegTh]{魔能爆 Eldritch Blast}——你的每个法术也仅能造成一次该伤害。）<br>若目标的生命值在诅咒结束前降至0，你能在你随后的回合中以附赠动作诅咒一名新的生物。任何时间都只会有一名生物受到猛毒印效应影响。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "悲伤之母 Mother of Sorrows 1级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "9024b1b9f7c1a362": {
+        "_id": "9024b1b9f7c1a362",
+        "type": "utility",
+        "name": "施加或转移猛毒印",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      },
+      "30b83b209f8b9d7e": {
+        "_id": "30b83b209f8b9d7e",
+        "type": "damage",
+        "name": "猛毒印附伤",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "以法术攻击命中被标记目标；每个法术一次。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "poison"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "mother-of-sorrows-venomous-mark",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!a84cfb593a0ca3b8"
+}

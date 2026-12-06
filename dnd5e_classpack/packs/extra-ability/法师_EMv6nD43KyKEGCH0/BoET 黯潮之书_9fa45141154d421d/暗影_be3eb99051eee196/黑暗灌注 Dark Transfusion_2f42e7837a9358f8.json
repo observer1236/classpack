@@ -1,0 +1,84 @@
+{
+  "_id": "2f42e7837a9358f8",
+  "name": "黑暗灌注 Dark Transfusion",
+  "folder": "be3eb99051eee196",
+  "type": "feat",
+  "img": "icons/creatures/abilities/fang-tooth-blood-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>2级起，你可以向共生体注入能量来转变能量的形态。以一个附赠动作，你能够消耗两枚法术位来恢复一枚等于或小于两枚法术位环阶总和的法术位。例如，你可以消耗一枚一环法术位和一枚二环法术位以恢复一枚三环法术位。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影 Shadow 2级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "c40403b03865162f": {
+        "_id": "c40403b03865162f",
+        "type": "utility",
+        "name": "黑暗灌注 Dark Transfusion",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "按正文选择两枚法术位并恢复一枚法术位。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "shadow-dark-transfusion",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!2f42e7837a9358f8"
+}

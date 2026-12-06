@@ -1,0 +1,137 @@
+{
+  "_id": "119b05dee2a8302a",
+  "name": "悲伤之母 Mother of Sorrows",
+  "folder": "916d2eee8588c924",
+  "type": "subclass",
+  "img": "icons/consumables/potions/bottle-conical-corked-labeled-skull-poison-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>普世的苦难催生出了一位名为“悲伤之母”的神秘存在，那些与她结下契约的魔契师试图传播她恶毒的报复。“悲伤之母”诞生于那些因瘟疫、疾病和背叛而失去子女的父母的痛苦，她的赠礼赋予那些魔契师力量，为她承受的苦难复仇。</p><p><strong>扩展法术列表 Expanded Spell \nList</strong> <br>当你学习魔契师法术时，“悲伤之母”会为你提供扩展法术列表供你选择，以下法术添加到你的魔契师法术列表中。</p><p><strong>扩展法术列表Expanded Spell List</strong>   </p><table>\n<tbody><tr><th><strong>环阶</strong></th><td><strong>法术</strong></td></tr>\n<tr><th>一环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.V3BKvj7g0q2XO0cg]{侦测毒性和疾病 Detect Poison And Disease}，@UUID[Compendium.dnd5e_classpack.spell.Item.Fl4lOWHo82WLp3g7]{致伤术 Inflict Wounds}    </td></tr>\n<tr><th>二环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.VRvKmIZL44nZWKaa]{衰弱射线 Ray Of Enfeeblement}，@UUID[Compendium.dnd5e_classpack.spell.Item.K8KLs8zFHqBZittr]{沉默术 Silence}  </td></tr>\n<tr><th>三环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.GensV9GQoTT2acka]{臭云术 Stinking Cloud}，@UUID[Compendium.dnd5e_classpack.spell.Item.FKjra48NDHtB4518]{汲血之触 Vampiric Touch}  \n  </td></tr>\n<tr><th>四环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.Au584WRiGch84PXI]{高等隐形术 Greater Invisibility}，@UUID[Compendium.dnd5e_classpack.spell.Item.BLNE7S7l2uTkx7w6]{魅影杀手 Phantasmal Killer}  </td></tr>\n<tr><th>五环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.T39k39dbE2poIFc5]{死云术 Cloudkill}，@UUID[Compendium.dnd5e_classpack.spell.Item.gbHBG4jYU3I06JQO]{疫病术 Contagion}</td></tr></tbody></table>   <h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.9307c436904bb3eb]{毒之魂 Poison Soul}</h3><p>1级起，你获得超自然的毒素亲和力。你造成的毒素伤害忽视抗性和免疫。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.a84cfb593a0ca3b8]{猛毒印 Venomous Mark}</h3><p>同样1级起，以一个附赠动作，选择一名位于你30尺内你可见的生物为目标。目标被诅咒，持续1分钟。若目标死亡、你死亡或你陷入失能状态，诅咒提前结束。诅咒结束前，每当你以法术攻击命中目标时，目标额外受到1d6毒素伤害（即使某法术有多次法术攻击实例——例如@UUID[Compendium.dnd5e_classpack.spell.Item.DREvt1bRjuglegTh]{魔能爆 Eldritch Blast}——你的每个法术也仅能造成一次该伤害。）<br>若目标的生命值在诅咒结束前降至0，你能在你随后的回合中以附赠动作诅咒一名新的生物。任何时间都只会有一名生物受到猛毒印效应影响。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.e59bb36547de7eb6]{病态报偿 Sickening Revenge}</h3><p>6级起，你可以对伤害你的生物进行复仇。当你受到伤害时，你能够以反应毒害伤害你的生物。触发者必须进行一次对抗你魔契师法术豁免DC的体质豁免，否则陷入中毒，持续1分钟。受影响生物在其每个回合结束时重复豁免，成功则终止其身上的该效应。<br>此特性一经使用，直至你完成短休或长休都无法再次使用。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.1b50fae3e1c33d9e]{黑暗疫苗 Dark Inoculation}</h3><p>10级起，你的毒魔法注入体内。你免疫疾病、毒素伤害和中毒状态。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.8cc6ff59c729aa60]{悲伤之触 Touch of Sorrow}</h3><p>14级起，当你以攻击命中生物时，你能够以此特性将你的悲伤注入目标。目标必须进行一次感知豁免，否则陷入麻痹和中毒，持续24小时。生物将维持麻痹状态直至其受到任何伤害或不再陷入中毒，<br>你必须完成短休或长休才能再次使用该特性。</p><p>@UUID[Compendium.dnd5e_classpack.spell-table.JournalEntry.06efe913eb279e0c.JournalEntryPage.c6f5d6aa5b611fa8]{悲伤之母扩展法术}</p>",
+      "chat": ""
+    },
+    "classIdentifier": "warlock",
+    "advancement": {
+      "cf655f3aed046f43": {
+        "_id": "cf655f3aed046f43",
+        "type": "Trait",
+        "level": 10,
+        "configuration": {
+          "grants": [
+            "di:poison",
+            "ci:poisoned",
+            "ci:diseased"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "黑暗疫苗 Dark Inoculation"
+      },
+      "8f57051bb5de0efe": {
+        "_id": "8f57051bb5de0efe",
+        "type": "ItemGrant",
+        "level": 1,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.9307c436904bb3eb",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.a84cfb593a0ca3b8",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "056a3f9cf74dd7a7": {
+        "_id": "056a3f9cf74dd7a7",
+        "type": "ItemGrant",
+        "level": 6,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.e59bb36547de7eb6",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "19a8501e0ac229d7": {
+        "_id": "19a8501e0ac229d7",
+        "type": "ItemGrant",
+        "level": 10,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.1b50fae3e1c33d9e",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "d05f685078921cf0": {
+        "_id": "d05f685078921cf0",
+        "type": "ItemGrant",
+        "level": 14,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.8cc6ff59c729aa60",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {}
+    },
+    "identifier": "mother-of-sorrows",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!119b05dee2a8302a"
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "fcc1fbda3534cc68",
+  "name": "夜之眸 Eyes in the Dark",
+  "folder": "15863eb18edc6c20",
+  "type": "feat",
+  "img": "icons/creatures/eyes/human-single-blue.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "8fce693e4cf20dbc",
+      "type": "base",
+      "name": "夜之眸",
+      "img": "icons/creatures/eyes/lizard-single-slit-green.webp",
+      "transfer": true,
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds"
+      },
+      "flags": {},
+      "description": "",
+      "system": {
+        "changes": [
+          {
+            "_id": "fd54656b5ecfa70a",
+            "key": "system.attributes.senses.ranges.darkvision",
+            "value": "120",
+            "type": "upgrade",
+            "phase": "initial",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": false
+      },
+      "_key": "!items.effects!fcc1fbda3534cc68.8fce693e4cf20dbc"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>当你在3级选择此范型时，你对暗影魔法法则的经验将影响你的感官。你获得120尺黑暗视觉。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "缚影使 Umbral Binder 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "umbral-binder-eyes-in-the-dark",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!fcc1fbda3534cc68"
+}

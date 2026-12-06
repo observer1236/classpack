@@ -1,0 +1,106 @@
+{
+  "_id": "e8fea2a9ffe4fb0f",
+  "name": "角斗场 Fighting Pit",
+  "folder": "afa32f609c14d181",
+  "type": "feat",
+  "img": "icons/magic/light/swords-light-glowing-white.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>6级起，你能够作为你盟友的后备力量支撑他们。以一个反应，当你或一名位于你30尺内你可见的盟友陷入魅惑、恐慌、麻痹或震慑时，你移除该状态。<br>你能够使用该特性的次数等于你的感知调整值（至少1次）。当你完成长休时你重获所有已消耗的使用次数。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "监管领域 Keeper Domain 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "7b2f70e1a82c12e9": {
+        "_id": "7b2f70e1a82c12e9",
+        "type": "utility",
+        "name": "角斗场 Fighting Pit",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "max(1, @abilities.wis.mod)",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "keeper-domain-fighting-pit",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e8fea2a9ffe4fb0f"
+}

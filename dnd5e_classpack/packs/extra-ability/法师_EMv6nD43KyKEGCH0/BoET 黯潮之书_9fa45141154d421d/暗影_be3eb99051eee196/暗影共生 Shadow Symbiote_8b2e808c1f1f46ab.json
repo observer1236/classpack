@@ -1,0 +1,94 @@
+{
+  "_id": "8b2e808c1f1f46ab",
+  "name": "暗影共生 Shadow Symbiote",
+  "folder": "be3eb99051eee196",
+  "type": "feat",
+  "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "77cbf735e4ddf064",
+      "name": "暗影共生：额外 60 尺黑暗视觉",
+      "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": true,
+      "flags": {},
+      "description": "另有 30 尺魔法黑暗视觉。日照劣势留在规则说明中。",
+      "statuses": [],
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "831228df1ecb1648",
+            "key": "system.attributes.senses.ranges.darkvision",
+            "value": "60",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": false
+      },
+      "_key": "!items.effects!8b2e808c1f1f46ab.77cbf735e4ddf064"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>2级起，一个活着的影子与你的身体相结合，如同你的第二层皮肤一般被你穿着。当你以此法与其结合期间，你获得以下效应。</p><ul>\n  <li>\n你获得60尺黑暗视觉，若你已拥有黑暗视觉，其范围提升60尺。\n  </li><li>\n你可以在魔法黑暗中视物，距离为30尺。\n  </li><li>\n你对阳光很敏感，且若身处阳光下，你的攻击检定和依赖视觉的感知（察觉）检定具有劣势。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "暗影 Shadow 2级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "shadow-shadow-symbiote",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!8b2e808c1f1f46ab"
+}

@@ -1,0 +1,158 @@
+{
+  "_id": "9b4a19058b5d4e8c",
+  "name": "灵光增效 Aura Magnification",
+  "folder": "03c03856ecfb57ac",
+  "type": "feat",
+  "img": "icons/equipment/body/suit-military-flight.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>14级起，你对光线的操纵变得炉火纯青。光移期间，你的闪耀灵光产生阳光，暗移期间，你的闪耀灵光产生魔法黑暗。<br>若灵光区域与任何使用不高于你能够使用的最高环阶的法术位的法术创造的光照或黑暗区域重叠，则这些法术将被解除。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "织光者 Light Weaver 14级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "b042979dbc9c5660": {
+        "_id": "b042979dbc9c5660",
+        "type": "utility",
+        "name": "光移：阳光",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "按长休选择建立此灵光。附赠动作每次调整 5 尺，范围 10–30 尺。重叠法术的环阶条件按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "15"
+          },
+          "override": true
+        }
+      },
+      "d3d0caf45be217a7": {
+        "_id": "d3d0caf45be217a7",
+        "type": "utility",
+        "name": "暗移：魔法黑暗",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "按长休选择建立此灵光。附赠动作每次调整 5 尺，范围 10–30 尺。重叠法术的环阶条件按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "15"
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "light-weaver-aura-magnification",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9b4a19058b5d4e8c"
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "9307c436904bb3eb",
+  "name": "毒之魂 Poison Soul",
+  "folder": "b3f313ec8373b770",
+  "type": "feat",
+  "img": "icons/consumables/potions/potion-bottle-skull-label-poison-teal.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>1级起，你获得超自然的毒素亲和力。你造成的毒素伤害忽视抗性和免疫。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "悲伤之母 Mother of Sorrows 1级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "3b2511984b92f84b": {
+        "_id": "3b2511984b92f84b",
+        "type": "utility",
+        "name": "毒之魂：标示本次毒素伤害",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "你此次造成的毒素伤害忽视抗性、免疫。其他伤害类型照常结算。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "mother-of-sorrows-poison-soul",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9307c436904bb3eb"
+}

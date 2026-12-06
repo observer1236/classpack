@@ -1,0 +1,120 @@
+{
+  "_id": "e3a83695c0cab654",
+  "name": "织光者 Light Weaver",
+  "folder": "3fe8053d1b3039bd",
+  "type": "subclass",
+  "img": "icons/magic/light/torch-fire-hand-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你的力量源于你内心的光之火花。在极度的黑暗中，总有人天生对光明情有独钟，每个阴影都有其对应的光源。你的内在魔法代表着宇宙的平衡，如同光一样，你的魔法在黑暗与光明间闪耀。</p><p><strong>遥辉魔法 Illumination Magic</strong> <br>若你同时在使用《深层魔法Deep \nMagic》一书，你可以考虑赋予织光者遥辉学派的法术。这些法术与光明、星辰和黑暗相关，从故事性和角色主题的角度来说，他们完美契合。  </p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.90aea99535723041]{光之诡计 Trick of the Light}</h3><p>1级起，你可以在黑暗中正常视物，无论黑暗是魔法的还是非魔法的，距离为60尺。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.d12e9a4bb75eb5e7]{闪耀灵光 Flickering Aura}</h3><p>1级起，你可以选择你的魔法属于光移或暗移。你可以在长休结束时改变你的选择。<br>光移期间，你能够以动作在以自身为中心半径15尺的球状区域内释放明亮光照的灵光。灵光持续期间，你能够以附赠动作将明亮光照扩大或缩小5尺，至大30尺，至小10尺。<br>暗移期间你获得相同的能力，但你释放的是非魔法黑暗。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.4974e65d813f6aba]{折曜之盾 Refraction Shield}</h3><p>6级起，你可以操控身周的光线保护自己。以一个附赠动作，你可以消耗3术法点魔法性的创造光之护盾。光盾生效期间，每当位于你5尺内的生物以近战攻击命中你时，光盾闪烁灼热的能量，若你属于光移，攻击者受到2d8光耀伤害，若你属于暗移，攻击者受到2d8暗蚀伤害。光盾持续10分钟，或在你昏迷时提前消失。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.9b4a19058b5d4e8c]{灵光增效 Aura Magnification}</h3><p>14级起，你对光线的操纵变得炉火纯青。光移期间，你的闪耀灵光产生阳光，暗移期间，你的闪耀灵光产生魔法黑暗。<br>若灵光区域与任何使用不高于你能够使用的最高环阶的法术位的法术创造的光照或黑暗区域重叠，则这些法术将被解除。</p><h3>@UUID[Compendium.dnd5e_classpack.extra-ability.Item.c4f448a71ee3dc5a]{法术致盲 Spell Blind}</h3><p>18级起，你的法术能量将压制目标的感知。以一个动作，你能够消耗5术法点增强你的闪耀灵光。持续1分钟或在你失去专注（如同你正在施展专注法术）时提前结束，每名在你60尺内开始其回合的敌对生物必须成功进行一次体质豁免，否则陷入目盲直至灵光结束。</p>",
+      "chat": ""
+    },
+    "classIdentifier": "sorcerer",
+    "advancement": {
+      "fe42aabbba32af98": {
+        "_id": "fe42aabbba32af98",
+        "type": "ItemGrant",
+        "level": 1,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.90aea99535723041",
+              "optional": false,
+              "sort": 0
+            },
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.d12e9a4bb75eb5e7",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "293a4a5d1bac3a09": {
+        "_id": "293a4a5d1bac3a09",
+        "type": "ItemGrant",
+        "level": 6,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.4974e65d813f6aba",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "ecd2c00d57283e75": {
+        "_id": "ecd2c00d57283e75",
+        "type": "ItemGrant",
+        "level": 14,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.9b4a19058b5d4e8c",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      },
+      "be15b53af242f447": {
+        "_id": "be15b53af242f447",
+        "type": "ItemGrant",
+        "level": 18,
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.dnd5e_classpack.extra-ability.Item.c4f448a71ee3dc5a",
+              "optional": false,
+              "sort": 0
+            }
+          ],
+          "optional": false,
+          "spell": null
+        },
+        "value": {},
+        "name": "子职特性"
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {}
+    },
+    "identifier": "light-weaver",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e3a83695c0cab654"
+}

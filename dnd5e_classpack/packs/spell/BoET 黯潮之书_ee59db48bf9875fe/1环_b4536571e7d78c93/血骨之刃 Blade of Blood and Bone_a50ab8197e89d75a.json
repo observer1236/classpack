@@ -1,0 +1,130 @@
+{
+  "_id": "a50ab8197e89d75a",
+  "name": "血骨之刃 Blade of Blood and Bone",
+  "folder": "b4536571e7d78c93",
+  "type": "spell",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 1,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "24",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一把匕首或短剑，施法时不消耗",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>一环 死灵（圣武士、游侠、魔契师)</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>自身\n<br><strong>法术成分：</strong>V、S、M（一把匕首或短剑，施法时不消耗）\n<br><strong>持续时间：</strong>24小时\n<br>当你施展此法术时，你会用材料成分切割你的身体，你的生命值上限减少3点，材料成分消失。在法术持续期间，你可以使用一个附赠动作从你身上抽出一把由你自己的骨头、血液和肌腱制成的剑。这是一种魔法武器，当你使用它攻击时使用你的法术攻击加值，并在命中时造成1d6点挥砍伤害。你视为熟练这把武器。作为附赠动作，你可以将剑刃滑回身体以隐藏它。当持续时间结束时，你身体上的切口消失，你的最大值生命值恢复，材料成分重新出现。\n<br><strong>升环施法。</strong>当你用三环或更高环阶的法术位施展该法术时，每比一环高二环，该武器命中额外造成1d6点伤害，且你的生命值上限额外减少，等同所用的法术位的环阶。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "1a7a17a4b0b88208": {
+        "_id": "1a7a17a4b0b88208",
+        "type": "utility",
+        "name": "血骨之刃 Blade of Blood and Bone",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "blade-of-blood-and-bone",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!a50ab8197e89d75a"
+}

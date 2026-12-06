@@ -1,0 +1,141 @@
+{
+  "_id": "fbc0c9738cc4cdc0",
+  "name": "命运之刃 Knife of Fate",
+  "folder": "52484fa7e0f4272a",
+  "type": "spell",
+  "img": "icons/magic/death/skeleton-bird-skull-gray.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "nec",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "ft",
+      "value": 60,
+      "special": ""
+    },
+    "duration": {
+      "units": "disp",
+      "value": "",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一把银匕首",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 死灵（牧师、德鲁伊、术士、法师）</em>\n<br><strong>施法时间：</strong>1动作\n<br><strong>施法距离：</strong>60尺\n<br><strong>施法距离：</strong>V、S、M（一把银匕首）\n<br><strong>持续时间：</strong>直到被解除\n<br>你说出一个束缚命运的词，并用你的匕首指向60尺内一你可见的生物，其必须进行一次感知豁免，若豁免失败，目标的命运则与其一名随机盟友绑定。目标承受的任何伤害或状态都会改为施加于其受到绑定的盟友身上，反之亦然。一个生物同时只能绑定一个其他生物。该效果会持续到受影响的生物中的任何一个提升等级，或成为<u><em>医疗术Heal</em></u>的目标，或参加<u><em>英雄宴Heroes' Feast</em></u> 来解除本效果。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "1",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "34f6ca787c32ed63": {
+        "_id": "34f6ca787c32ed63",
+        "type": "save",
+        "name": "命运之刃 Knife of Fate",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "knife-of-fate",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!fbc0c9738cc4cdc0"
+}

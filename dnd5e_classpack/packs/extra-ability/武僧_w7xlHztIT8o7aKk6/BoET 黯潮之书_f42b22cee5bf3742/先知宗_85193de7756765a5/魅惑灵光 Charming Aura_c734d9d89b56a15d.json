@@ -1,0 +1,216 @@
+{
+  "_id": "c734d9d89b56a15d",
+  "name": "魅惑灵光 Charming Aura",
+  "folder": "85193de7756765a5",
+  "type": "feat",
+  "img": "icons/consumables/meat/heart-organ-realistic-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "BoET",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>此外，当你在3级选择该宗派时，你能够使用你的气复制特定的法术效应。以一个动作，你能够消耗1点气施展法术@UUID[Compendium.dnd5e_classpack.spell.Item.QFBZcGORjnBRgAYo]{魅惑类人 Charm Person}或@UUID[Compendium.dnd5e_classpack.spell.Item.Ja6HpsLeGA9MQ0Rm]{命令术 Command}，或消耗2点气施展@UUID[Compendium.dnd5e_classpack.spell.Item.Ubl35siOKv9ihW2M]{暗示术 Suggestion}。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "先知宗 Way of the Prophet 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "0027a6d3ae0d69ea": {
+        "_id": "0027a6d3ae0d69ea",
+        "type": "cast",
+        "name": "魅惑类人",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:ki",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.QFBZcGORjnBRgAYo",
+          "level": 1,
+          "ability": "wis",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "a48f9322f482b447": {
+        "_id": "a48f9322f482b447",
+        "type": "cast",
+        "name": "命令术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:ki",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Ja6HpsLeGA9MQ0Rm",
+          "level": 1,
+          "ability": "wis",
+          "spellbook": false,
+          "properties": [
+            "vocal"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "42d4c470b3fae51a": {
+        "_id": "42d4c470b3fae51a",
+        "type": "cast",
+        "name": "暗示术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:ki",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Ubl35siOKv9ihW2M",
+          "level": 2,
+          "ability": "wis",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "material",
+            "concentration"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "way-of-the-prophet-charming-aura",
+    "source": {
+      "book": "BoET",
+      "rules": "2014",
+      "custom": "黯潮之书",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!c734d9d89b56a15d"
+}
