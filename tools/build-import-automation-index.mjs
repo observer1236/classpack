@@ -2,7 +2,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { CPR, GPS, builtInAutomation, hasExternalAutomation, isPortent, supportedRules } from "../dnd5e_classpack/scripts/integrations/imported-automation-policy.mjs";
-import { gambitsOverrides } from "../dnd5e_classpack/scripts/integrations/imported-automation-gambits-overrides.mjs";
 import { reviewGambitsImport } from "./review-gambits-imports.mjs";
 
 const [cprRoot, gpsRoot, cprVersion, reportFile] = process.argv.slice(2);
@@ -61,15 +60,13 @@ function scan(doc, pack, actor) {
     && (!sourceType || !match.sourceType || match.sourceType === sourceType)
     && (!match.monsterIdentifier || !actor || (actor.type === "npc" && actor.system?.identifier === match.monsterIdentifier)));
   const native = builtInAutomation(doc);
-  const override = gambitsOverrides.get(uuid);
-  const gambitsReplacesNative = override?.identifier === identifier && override.rules === rules;
   const coverageReview = native.length && matches.some(match => match.source === GPS)
     ? reviewGambitsImport(identifier, rules, pack.name, uuid) : undefined;
-  const gambitsReview = coverageReview && { ...coverageReview, preferGambits: gambitsReplacesNative };
+  const gambitsReview = coverageReview && { ...coverageReview, preferGambits: false };
   const skip = isPortent(doc) ? "portent-excluded"
     : hasExternalAutomation(doc) ? "existing-external" : doc.flags?.cat?.ignoreItem ? "ignored" : "";
   const sources = skip ? [] : [CPR, GPS].filter(source =>
-    matches.some(match => match.source === source) && (source === CPR || !native.length || gambitsReplacesNative));
+    matches.some(match => match.source === source) && (source === CPR || !native.length));
   const reason = skip || (sources.length ? "eligible"
     : matches.length && native.length ? "preserve-classpack"
     : !identifier ? "missing-identifier"

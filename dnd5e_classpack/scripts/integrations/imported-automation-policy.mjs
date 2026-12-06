@@ -1,6 +1,7 @@
 export const CPR = "chris-premades";
 export const GPS = "gambits-premades";
 export const supportedRules = new Set(["2014", "2024"]);
+const classpackAutomationSources = new Set(["dnd5e_classpack", "classpack-automation"]);
 
 export function isPortent(item) {
   return item.type === "feat" && item.system?.identifier === "portent";
@@ -8,7 +9,7 @@ export function isPortent(item) {
 
 export function hasExternalAutomation(item) {
   const flags = item.flags ?? {};
-  return Boolean((flags.cat?.automation && flags.cat.automation.source !== "dnd5e_classpack")
+  return Boolean((flags.cat?.automation && !classpackAutomationSources.has(flags.cat.automation.source))
     || flags["chris-premades"]?.info || flags[GPS]?.gpsUuid);
 }
 
@@ -28,6 +29,7 @@ export function automationBindings({ flags = {}, system = {} }) {
 
 export function builtInAutomation(item, { omitEffectId } = {}) {
   const reasons = [];
+  if (classpackAutomationSources.has(item.flags?.cat?.automation?.source)) reasons.push("classpack-automation");
   const bindings = automationBindings(item);
   if (Object.entries(bindings).some(([key, value]) => key !== "identifier" && value
     && (typeof value !== "object" || Object.keys(value).length))) reasons.push("macro-or-module-config");

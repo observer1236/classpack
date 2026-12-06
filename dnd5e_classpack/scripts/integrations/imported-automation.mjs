@@ -1,7 +1,6 @@
 import { MODULE_ID, log, sleep } from "../api/utils.mjs";
 import { canonicalUuid } from "../content-sources/policy.mjs";
 import { equal } from "../migrations/patches.mjs";
-import { gambitsOverrides } from "./imported-automation-gambits-overrides.mjs";
 import { CPR, GPS, automationBindings, builtInAutomation, hasExternalAutomation, isPortent, supportedRules } from "./imported-automation-policy.mjs";
 
 const SETTING = "autoApplyImportedAutomation";
@@ -18,10 +17,9 @@ function hasAutomationModules() {
     && sources.some(source => game.modules.get(source)?.active);
 }
 
-function enabledSources(gambitsSetting) {
+function enabledSources() {
   const settings = game.settings.get("cat", "automationSources");
-  return sources.filter(source => game.modules.get(source)?.active && settings?.[source]?.enabled !== false
-    && (source !== GPS || !gambitsSetting || game.settings.get(GPS, gambitsSetting)));
+  return sources.filter(source => game.modules.get(source)?.active && settings?.[source]?.enabled !== false);
 }
 
 function provenance(item) {
@@ -57,12 +55,10 @@ function candidate(item) {
   if (cast && !linkedUuid.startsWith("Compendium.")) source = itemProvenance(fromUuidSync(linkedUuid));
   const prefix = "Compendium." + MODULE_ID + ".";
   if (!source?.startsWith(prefix)) return;
-  const override = gambitsOverrides.get(source.slice(prefix.length));
-  const gambitsOverride = override?.identifier === identifier && override.rules === rules ? override : null;
   const useNativeTotem = rules === "2014" && nativeRageTotems.has(identifier)
     && game.modules.get(CPR)?.version === "2.1.12";
-  const providers = enabledSources(gambitsOverride?.setting).filter(provider => provider !== CPR || !useNativeTotem);
-  return { source, rules, providers, gambitsOverride, cast };
+  const providers = enabledSources().filter(provider => provider !== CPR || !useNativeTotem);
+  return { source, rules, providers, cast };
 }
 
 function comparableEffects(effects, omitId) {
@@ -98,7 +94,7 @@ async function apply(item) {
     || !equal(comparableEffects(data.effects, enchantmentId), comparableEffects(original.effects))
     || !equal(automationBindings(data), automationBindings(original)) || hasExternalAutomation(original)) return;
   const hasBuiltIn = builtInAutomation(original).length > 0;
-  const providers = match.providers.filter(source => source !== GPS || !hasBuiltIn || match.gambitsOverride);
+  const providers = match.providers.filter(source => source !== GPS || !hasBuiltIn);
   if (!providers.length) return;
 
   // CAT builds its compendium indexes before notifying CPR and Gambits.

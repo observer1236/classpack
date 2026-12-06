@@ -6,7 +6,9 @@ async function offerCounterspell({ document: spell, workflow, token }) {
   const { activity, workflowOptions } = workflow;
   if (activity.midiProperties?.automationOnly || activity.isOverTimeFlag || workflowOptions.isOverTime
       || (activity.flags.cat?.hidden && !activity.consumption.spellSlot)) return;
-  const { actorUtils, activityUtils, dialogUtils, itemUtils, queryUtils, tokenUtils, workflowUtils } = cat.utils;
+  const { actorUtils, activityUtils, automationUtils, dialogUtils, itemUtils, queryUtils, tokenUtils, workflowUtils } = cat.utils;
+  const immunity = String(token.actor.flags.cat?.FI?.counterspell).split(",");
+  if (actorUtils.hasAntimagic(token.actor) || immunity.some(value => /^(1|true)$/i.test(value.trim()))) return;
 
   const components = workflow.item.system.properties;
   const visibleComponents = components.has("somatic") || components.has("material");
@@ -26,6 +28,10 @@ async function offerCounterspell({ document: spell, workflow, token }) {
     && tokenUtils.isWithinDistance(candidate, token, 60) && tokenUtils.canSee(candidate, token)
     && (visibleComponents || !candidate.hasStatusEffect("deafened")));
   if (!reactor) return;
+  if (await automationUtils.calledEvent("counterspellImmunity", token.actor, {
+    canOverlap: true,
+    data: { workflow, activity: counter, sourceToken: reactor, targetToken: token }
+  })) return;
 
   const userId = queryUtils.firstOwner(actor, true);
   const casterName = foundry.utils.escapeHTML(dialogUtils.getTokenName(token));
@@ -49,7 +55,7 @@ async function offerCounterspell({ document: spell, workflow, token }) {
   workflow.aborted = true;
   const concentrationId = workflow.concentrationId;
   if (concentrationId) await workflow.actor.endConcentration(concentrationId);
-  await cat.utils.automationUtils.calledEvent("spellEndedByCounterOrDispel", actor, {
+  await automationUtils.calledEvent("spellEndedByCounterOrDispel", actor, {
     data: { workflow: result, targetUuid: token.uuid }
   });
   return true;
