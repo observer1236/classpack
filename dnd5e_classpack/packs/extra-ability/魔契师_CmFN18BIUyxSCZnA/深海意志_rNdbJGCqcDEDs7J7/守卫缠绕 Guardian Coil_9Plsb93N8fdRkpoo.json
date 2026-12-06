@@ -34,12 +34,12 @@
           "override": false
         },
         "consumption": {
+          "spellSlot": false,
           "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
-          },
-          "spellSlot": true
+          }
         },
         "description": {
           "chatFlavor": "",
@@ -71,11 +71,11 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
-          "prompt": true,
+          "prompt": false,
           "override": false
         },
         "uses": {
@@ -84,7 +84,7 @@
           "recovery": []
         },
         "roll": {
-          "formula": "(min((ceil(@classes.warlock.levels/9)),2))d8",
+          "formula": "(1 + floor(min(@classes.warlock.levels, 10) / 10))d8",
           "name": "",
           "prompt": false,
           "visible": false
@@ -212,6 +212,22 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "guardian-coil",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

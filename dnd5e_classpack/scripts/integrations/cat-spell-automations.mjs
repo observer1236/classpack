@@ -43,6 +43,10 @@ import { embodimentOfTheLaw } from "./embodiment-of-the-law.mjs";
 import { voiceOfAuthority } from "./voice-of-authority.mjs";
 import { ordersWrath } from "./orders-wrath.mjs";
 import { moonFire } from "./moon-fire.mjs";
+import { graspingTentacles, registerGraspingTentaclesProtection } from "./grasping-tentacles.mjs";
+import { celestialResilience } from "./celestial-resilience.mjs";
+import { guardianCoil } from "./guardian-coil.mjs";
+import { searingVengeance } from "./searing-vengeance.mjs";
 import { lunarBoons, lunarEmbodiment, waxingAndWaning, lunarEmpowerment, lunarPhenomenon } from "./lunar-sorcery.mjs";
 
 const features = {
@@ -51,7 +55,11 @@ const features = {
   "waxing-and-waning": { id: "uaTAid19VLIGlP7S", macro: waxingAndWaning },
   "lunar-boons": { id: "BNNaDgv2YRadqPgX", macro: lunarBoons },
   "lunar-embodiment": { id: "93SWuqQa3gbWs70m", macro: lunarEmbodiment },
+  "searing-vengeance": { id: "c0gGX4Cu8ZXvxR8f", macro: searingVengeance },
+  "guardian-coil": { id: "9Plsb93N8fdRkpoo", macro: guardianCoil },
   "moon-fire": { id: "Jgr0YniF73oALVYy", macro: moonFire },
+  "grasping-tentacles": { id: "aJhiEEOneWfQG6Ge", macro: graspingTentacles },
+  "celestial-resilience": { id: "c9cngYUCPCjGvMOi", macro: celestialResilience },
   "sharpen-the-blade": { id: "7ShzwIqbtJW9M2cg", macro: sharpenTheBlade },
   "unerring-accuracy": { id: "gRkU4RaaZC8IY85b", macro: unerringAccuracy },
   "mortal-bulwark": { id: "rt2w2oWZgdNmOm3n", macro: mortalBulwark },
@@ -99,6 +107,7 @@ const features = {
 };
 
 Hooks.once("setup", () => {
+  registerGraspingTentaclesProtection();
   if (!game.modules.get("cat")?.active) return;
   cat.api.registerFnMacro(ravenousVoid);
   cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "dispel-magic", ...dispelMagic });
