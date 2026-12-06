@@ -61,7 +61,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "name": "增加 10 尺步行速度",
+      "name": "优异灵活",
       "img": "icons/skills/movement/figure-running-gray.webp",
       "type": "base",
       "system": {
@@ -73,6 +73,26 @@
             "type": "add",
             "phase": "initial",
             "_id": "VTkkBK041kStNRcj",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.attributes.movement.speeds.climb",
+            "value": 10,
+            "priority": null,
+            "type": "classpackAddExistingSpeed",
+            "phase": "initial",
+            "_id": "superMobClimb001",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.attributes.movement.speeds.swim",
+            "value": 10,
+            "priority": null,
+            "type": "classpackAddExistingSpeed",
+            "phase": "initial",
+            "_id": "superMobSwim0001",
             "conditions": "{}",
             "replacement": ""
           }

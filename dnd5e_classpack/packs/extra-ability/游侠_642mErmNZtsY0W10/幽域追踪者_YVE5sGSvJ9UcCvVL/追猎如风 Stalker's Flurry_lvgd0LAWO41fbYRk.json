@@ -18,9 +18,14 @@
       "rules": "2014"
     },
     "uses": {
-      "max": "",
-      "spent": null,
-      "recovery": []
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "turnStart",
+          "type": "recoverAll"
+        }
+      ]
     },
     "requirements": "幽域追踪者等级 11",
     "activities": {},

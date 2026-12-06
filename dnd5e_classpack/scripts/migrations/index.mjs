@@ -3,6 +3,7 @@ import {registerBarbarianMigrationSetting, barbarianMigrationPending} from "./ba
 import {catalog} from "./catalog.mjs";
 import {migrateCompendiumReferences, placementOperations} from "./compendium-placement.mjs";
 import {registerClassFeatureMigrationSetting, classFeatureMigrationPending} from "./class-features.mjs";
+import {source} from "./feature-variants.mjs";
 import {registerMercyActivities, mercyMigrationPending} from "./way-of-mercy.mjs";
 import {registerPsiWarriorMigrationSetting, psiWarriorMigrationPending} from "./psi-warrior.mjs";
 import {soulknifeEnergyOperations} from "./soulknife-energy.mjs";
@@ -17,7 +18,8 @@ export const registry = Object.freeze([
   {version: 1, id: "new-icon-to-spell"},
   {version: 2, id: "fvtt14-dnd6-reviewed-fields"},
   {version: 3, id: "compendium-feature-placement"},
-  {version: 4, id: "soulknife-psionic-energy"}
+  {version: 4, id: "soulknife-psionic-energy"},
+  {version: 5, id: "stalkers-flurry-uses"}
 ]);
 const bySource = new Map(catalog.entries.map(entry => [entry.source, entry]));
 for (const entry of catalog.entries) {
@@ -123,6 +125,21 @@ function semanticGroups(docs) {
 function publicOperation(operation) {
   return {uuid:operation.document.uuid,updates:operation.updates,before:operation.before};
 }
+function stalkersFlurryOperations(docs) {
+  const operations = [];
+  for (const document of docs) {
+    if (document.documentName !== "Item" || document.system.identifier !== "stalkers-flurry") continue;
+    const data = document.toObject(true);
+    if (source(data) !== "Compendium.dnd5e_classpack.extra-ability.Item.lvgd0LAWO41fbYRk") continue;
+    const {uses} = data.system;
+    if (uses.max || uses.recovery?.length) continue;
+    const updates = {"system.uses.max": "1", "system.uses.recovery": [{period: "turnStart", type: "recoverAll"}]};
+    const before = Object.fromEntries(Object.keys(updates).map(path => [path, fieldState(data, path)]));
+    const expected = Object.entries(updates).map(([path, value]) => ({path, state: {present: true, value}}));
+    operations.push({document, updates, before, expected});
+  }
+  return operations;
+}
 async function writeOperation(operation, report) {
   requireWriter();
   const original = operation.document.toObject(true);
@@ -171,6 +188,9 @@ export async function checkWorldMigrations() {
     report.soulknifeEnergy = {operations: energy.operations.map(publicOperation), reviews: energy.reviews};
     report.reviews.push(...energy.reviews);
   }
+  if (report.versionBefore < 5) report.stalkersFlurry = {
+    operations: stalkersFlurryOperations(docs).map(publicOperation)
+  };
   report.worldDocumentsWritten = 0;
   return report;
 }
@@ -228,6 +248,18 @@ async function applyWorldMigrations(mode) {
       report.reviews.push(...reviews);
       if (report.versionAfter >= 3 && !report.errors.length && !reviews.length) {
         requireWriter(); await game.settings.set(MODULE_ID,VERSION,4); report.versionAfter = 4;
+      }
+    }
+    if (report.versionBefore < 5 && !report.errors.length) {
+      for (const synthetic of [false, true]) {
+        const flurry = documents().filter(document => Boolean(document.parent?.isToken) === synthetic);
+        for (const operation of stalkersFlurryOperations(flurry)) {
+          try {await writeOperation(operation,report);}
+          catch (e) {report.errors.push({uuid:operation.document.uuid,message:e.message});}
+        }
+      }
+      if (report.versionAfter >= 4 && !report.errors.length) {
+        requireWriter(); await game.settings.set(MODULE_ID,VERSION,5); report.versionAfter = 5;
       }
     }
     if (mode === "startup" && !report.errors.length) {

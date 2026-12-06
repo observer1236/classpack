@@ -212,6 +212,17 @@ api.lucky2014 = registerLucky2014(api);
  * -------------------------------------------------------------------------- */
 
 Hooks.once("init", () => {
+  CONFIG.ActiveEffect.changeTypes.classpackAddExistingSpeed = {
+    label: "增加已有移动速度",
+    defaultPriority: 1000,
+    handler(actor, change, options) {
+      if (!change.key.startsWith("system.attributes.movement.speeds.")) return;
+      const speed = foundry.utils.getProperty(actor, change.key);
+      if (dnd5e.utils.simplifyBonus(speed, options.replacementData) > 0) {
+        ActiveEffect.implementation.applyChangeField(actor, {...change, type: "add"}, options);
+      }
+    }
+  };
   if (game.modules.get("midi-qol")?.active) {
     registerWildMagicSurgeTurnEffects();
     game.settings.register(MODULE_ID, "wildMagicSurgeGMConfirmation", {
