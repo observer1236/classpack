@@ -1,0 +1,111 @@
+{
+  "_id": "adc734c3f882483d",
+  "name": "涤瑕蹈隙 Blindside",
+  "folder": "ca1e43dd69f87855",
+  "type": "feat",
+  "img": "icons/magic/fire/dagger-rune-enchant-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>达到第10级后，你开始真正掌握如何利用敌人松懈的瞬间发动攻击，趁其不备，就虚避实，用迅速且致命的攻击击溃敌人。你可以对两种攻击目标发动弱点打击：一种是在战斗中还未进行回合的生物，另一种是在同一回合中被你虚晃过的生物使用这一特技。若你发动的攻击检定具有优势，你也可以发动弱点打击，不论目标。本次攻击命中时，你可以利用目标防御的空隙击溃目标，对该生物额外造成5d6点伤害。一旦你使用了此特性，直到你完成一次短休或长休为止你都无法再次使用它。<br>\n达到第15级后，你弱点打击造成的伤害增加至7d6点。<br>\n达到第18级后，你弱点打击造成的伤害增加至9d6点。此外，若你在战斗开始时已无法使用此特性，你会重新获得一次它的使用权。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "法外狂徒 Scofflaw 10级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "788a5834180b7ab6": {
+        "_id": "788a5834180b7ab6",
+        "type": "utility",
+        "name": "涤瑕蹈隙 Blindside",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "符合弱点打击触发条件。附加伤害沿用该次攻击的伤害形式。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "@scale.scofflaw.blindside",
+          "name": "额外伤害",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        },
+        {
+          "period": "initiative",
+          "type": "formula",
+          "formula": "floor(@classes.fighter.levels / 18)"
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "scofflaw-blindside",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!adc734c3f882483d"
+}

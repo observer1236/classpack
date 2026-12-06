@@ -1,0 +1,298 @@
+{
+  "_id": "0084a78e8f5f7d16",
+  "name": "北极天光 The Borealus",
+  "folder": "e16e85382ecc8cea",
+  "type": "equipment",
+  "img": "icons/magic/death/skull-weapon-staff-glow-pink.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "9498c9ced6cafc68",
+      "name": "火焰抗性与寒冷免疫",
+      "img": "icons/magic/death/skull-weapon-staff-glow-pink.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": true,
+      "flags": {},
+      "description": "",
+      "statuses": [],
+      "system": {
+        "magical": true,
+        "changes": [
+          {
+            "_id": "956545ec67c091bd",
+            "key": "system.traits.dr.value",
+            "value": "fire",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "a78262241c49f441",
+            "key": "system.traits.di.value",
+            "value": "cold",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      },
+      "_key": "!items.effects!0084a78e8f5f7d16.9498c9ced6cafc68"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>法杖，神器（需同调）</em><br>这件传说中的神器是由一位强大的法师创造的，以一个高大、古老的霜元素的手指制作而成。它极致的冰冷会让任何生物的皮肤在接触后，都因受冻而麻木，即使与之同调的角色免疫于此类效应。 \n<br><strong>白霜之赠Gifts of the \nRime。</strong>只要你与北极天光同调，你就会获得以下好处：</p>\n<ul>\n  <li>\n你具有对火焰伤害的抗性\n  </li><li>\n你具有对寒冷伤害的免疫\n  </li><li>\n你习得戏法@UUID[Compendium.dnd5e_classpack.spell.Item.tJzKo2vpEhXZfuJO]{冷冻射线 ray of frost}</li></ul>\n<p><strong>凛冬之息Breath of Winter。</strong>   \n当持有这根法杖时，你可以用一个动作从你张开的嘴里喷薄出冰冷的暴风雪。白霜将覆盖你所选方向100尺锥形的区域，区域内的所有生物进行一次DC18的体质豁免，豁免失败者受到9d8点寒冷伤害，豁免成功则受到一半伤害。之后直至下个黎明前，你不能再使用该特性。 \n<br><strong>冰川监牢Glacial Prison。</strong>以一个动作用这根法杖触碰一个表面，你可以在该表面上200尺内你可见的位置凭空塑造一道冰墙。此效应类同于以六环形式施放的@UUID[Compendium.dnd5e_classpack.spell.Item.kZ9PSqGyiR7bGViM]{冰墙术 Wall of Ice}，此效应造成的所有豁免检定DC为18。之后你不能再使用该特性直至三天过去。\n<br><strong>残酷寒风Cruel Winds。</strong>无论法杖身处何方，它都会伴随着一股刺骨的北风。北风间歇地在与法杖同调的角色的周身30尺范围内纵横，并扑灭它接触到的所有非魔法火焰。 \n<br><strong>摧毁魔杖Destroying the Staff。</strong>法杖可以通过暴露在与它的制造者同等力量的火元素的火焰中而被摧毁。经过几个世纪的炙烤，它终究会融化成虚无。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "identified": true,
+    "equipped": false,
+    "type": {
+      "value": "staff",
+      "baseItem": ""
+    },
+    "rarities": [
+      "artifact"
+    ],
+    "attunement": "required",
+    "attuned": false,
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "cc2ebbb6baec0158": {
+        "_id": "cc2ebbb6baec0158",
+        "type": "cast",
+        "name": "冷冻射线",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.tJzKo2vpEhXZfuJO",
+          "level": 0,
+          "ability": "",
+          "spellbook": false,
+          "properties": [],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "2d85e82e9fa2153c": {
+        "_id": "2d85e82e9fa2153c",
+        "type": "save",
+        "name": "凛冬之息",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "cone",
+            "size": "100"
+          },
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": "18"
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 9,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "cold"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "half",
+          "critical": {
+            "allow": false
+          }
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      },
+      "228b4c0e86edb6e4": {
+        "_id": "228b4c0e86edb6e4",
+        "type": "cast",
+        "name": "冰川监牢",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "以法杖触碰表面；三日后可再次使用。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "200",
+          "special": "",
+          "override": true
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.kZ9PSqGyiR7bGViM",
+          "level": 6,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "18"
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "identifier": "the-borealus",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!0084a78e8f5f7d16"
+}

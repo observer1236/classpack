@@ -1,0 +1,75 @@
+{
+  "_id": "e438fcba4cd87605",
+  "name": "林木之睿 Woodwise",
+  "folder": "e6f54e088bf65614",
+  "type": "feat",
+  "img": "icons/consumables/drinks/alcohol-beer-stein-wooden-brown.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你一生都生活在各种参天木林之间，你是寻路的专家，即使是最为险峻的地形你也有自信能够找到路。你获得下列增益：</p><ul>\n  <li>\n  你获得求生技能或自然技能的熟练。\n  </li><li>\n  你无视困难地形。\n  </li><li>\n  除非受魔法效应影响，否则你不会在自然环境中迷路。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "b452768bd84bc800": {
+        "_id": "b452768bd84bc800",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:sur",
+                "skills:nat"
+              ]
+            }
+          ],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "求生或自然熟练"
+      }
+    },
+    "identifier": "woodwise",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e438fcba4cd87605"
+}

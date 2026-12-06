@@ -1,0 +1,96 @@
+{
+  "_id": "9e89a4c708ac777e",
+  "name": "亡灵之书：古鸦禁咒 Necronomicon Ex Corvis",
+  "folder": "e16e85382ecc8cea",
+  "type": "equipment",
+  "img": "icons/skills/trades/academics-book-study-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>奇物，神器（需同调）</em><br>这本黑暗死灵法术的传奇卷册，由夜之呼唤Night's \nCall所属的疯狂鸦族死灵师拉瑟斯Lathrus撰写。这本书独一无二，它承载着可怖死灵法术之奥秘。《亡灵之书：古鸦禁咒》作为一本法术书，只有法师才能真正受益于对其中黑暗秘密的研究。 \n<br><strong>深渊隐秘Abyssal \nSecrets。</strong>  \n通过花整整一周的时间研究这本书中的黑暗秘密，你的智力属性值将增加2。然而，这些秘密折磨着你的心智，你的感知属性值会减少1。 <br><strong>掌控幽影Grasp of \nShadows。</strong>通过花至少一分钟吟诵书中列出的仪式，你可以召唤出1d4+2个<strong><u>幽影shadow</u></strong> \n  \n。这些生物忠诚于你，能理解你给它们下达的任何指令。它们会尽其所能地执行这些指令。该特性每周只能使用一次。 \n<br><strong>超越理性的知识Knowledge Beyond \nReason。</strong>   \n你可以将下列法术添加到你的法术书中。不过，这本书去除了要求你能够准备和施放这些法术的限制。实际上，你现在可以将这些法术抄写到你的法术书中，尽管只有当你达到可以使用它们的等级时才能使用它们。<br>此外，你将这本法术书中的任何法术抄写到你的法术书中时，可以选择替代不支付金币，而是对自己造成1点伤害，并承受1级力竭，来用自己的鲜血抄录这些法术。\n</p><table><tbody><tr><th><strong>环阶</strong></th><td><strong>法术</strong></td></tr>\n<tr><th>三环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.xYpJGRI4xcMa41kO]{活化死尸 animate dead}，@UUID[Compendium.dnd5e_classpack.spell.Item.kqh0eV640hXk4flg]{降咒 bestow curse}，@UUID[Compendium.dnd5e_classpack.spell.Item.FKjra48NDHtB4518]{汲血之触 vampiric touch}   </td></tr>\n<tr><th>四环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.AVumturalJuP4paw]{枯萎术 blight}</td></tr>\n<tr><th>五环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.clm1RBYSIaV4pelJ]{死亡法阵 circle of death}，@UUID[Compendium.dnd5e_classpack.spell.Item.SWopkvFFxAkCwG7W]{魔魂壶 magic jar}   </td></tr>\n<tr><th>七环</th><td>@UUID[Compendium.dnd5e_classpack.spell.Item.r5y9Q7FglPwcglKB]{死亡一指 finger of death}  </td></tr></tbody></table><strong>鸦族诅咒The Corvum's \nCurse。</strong>你从该法术书抄写至少一个法术到你的法术书后，你必须成功通过一次DC \n16的感知豁免，否则将被诅咒（如同@UUID[Compendium.dnd5e_classpack.spell.Item.kqh0eV640hXk4flg]{降咒 bestow curse}     \n \n），诅咒的效果由DM决定。<br>诅咒持续2d4天，但它的持续时间会在你从本书中抄写法术时重置。否则，只有使用5环或更高法术位施放的@UUID[Compendium.dnd5e_classpack.spell.Item.ewDH2w8w2yLSM021]{移除诅咒 remove curse} \n法术才能解除此效果。 <br><strong>摧毁古鸦禁咒Destroying the \nBook。</strong>与其他神器不同，这本书并不免疫于伤害。从书中取出的书页将在一天内失去魔力。此外，将该书暴露在阳光直射下至少8小时将导致书中的黑暗魔法消散，使其失去效用。\n",
+      "chat": ""
+    },
+    "quantity": 1,
+    "identified": true,
+    "equipped": false,
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "rarities": [
+      "artifact"
+    ],
+    "attunement": "required",
+    "attuned": false,
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "7d562ea316ae2857": {
+        "_id": "7d562ea316ae2857",
+        "type": "utility",
+        "name": "吟诵召唤仪式",
+        "sort": 0,
+        "activation": {
+          "type": "minute",
+          "value": 1,
+          "condition": "每周一次。吟诵至少 1 分钟，使用已有的幽影数据卡。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "1d4 + 2",
+          "name": "召唤数量",
+          "visible": true,
+          "prompt": false
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "identifier": "necronomicon-ex-corvis",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9e89a4c708ac777e"
+}

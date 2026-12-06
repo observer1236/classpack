@@ -1,0 +1,73 @@
+{
+  "_id": "54b1f65a3a5d0300",
+  "name": "完美着陆 Perfect Landing",
+  "folder": "e6f54e088bf65614",
+  "type": "feat",
+  "img": "icons/equipment/feet/boots-armored-banded-steel.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你这些年在高处的生活令你习得了如何更为优雅的落地。你获得下列增益：</p><ul>\n  <li>\n  你的敏捷增加1，上限为20。\n  </li><li>\n  坠落伤害的伤害骰从d6减少至d4。\n  </li><li>\n  在受到坠落伤害后，你不会因此进入倒地状态。\n  </li><li>\n  计算坠落伤害时，你可以无视至多30尺的坠落高度。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "c117aeebf794d0d5": {
+        "_id": "c117aeebf794d0d5",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "points": 0,
+          "fixed": {
+            "dex": 1
+          },
+          "cap": 1,
+          "max": 20,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {
+          "type": "asi"
+        },
+        "name": "属性值提升"
+      }
+    },
+    "identifier": "perfect-landing",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!54b1f65a3a5d0300"
+}

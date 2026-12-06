@@ -1,0 +1,129 @@
+{
+  "_id": "426745f394a9e705",
+  "name": "恒星之躯 Stellar Bodies",
+  "folder": "94f315b8e586272f",
+  "type": "spell",
+  "img": "icons/magic/light/projectile-flare-explosion-yellow.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "evo",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "spec",
+      "special": "特殊，见正文"
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 塑能（德鲁伊、游侠、术士、法师）</em>  <br><strong>施法时间：</strong> \n动作<br><strong>施法距离：</strong>特殊，见正文<br><strong>法术成分：</strong>V、S<br><strong>持续时间：</strong>1分钟<br>你创造出两颗围绕你运转的小星星。它们会在以你为中心的10尺范围内散发出微光光照。星星会保护你，如果你周围5尺内的生物以近战攻击命中你，它必须成功进行一次感知豁免，否则每颗环绕你的星星都会对其造成 \n1d8的光耀伤害。<br>每回合一次，在你的回合里，你可以使用你的动作使一颗星星向敌人飞去，让它在刺眼的闪光中爆炸并消耗它的能量。你对120尺内一敌人进行一次远程法术攻击，命中造成 \n4d8的光耀伤害，然后目标必须成功进行一次体质豁免，否则会陷入目盲，直到你的下一回合开始。<br>当法术持续时间结束、你陷入昏迷或者你耗尽了所有的星星时法术结束。<br><strong>升环施法。</strong>当你使用5环或更高环阶的法术位施展该法术时，每比4环高1环，你便可额外创造一颗星星，每增加一颗星星会令以你为中心的微光光照半径增加5尺。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "27db36a2bba7275b": {
+        "_id": "27db36a2bba7275b",
+        "type": "utility",
+        "name": "恒星之躯 Stellar Bodies",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "stellar-bodies",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!426745f394a9e705"
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "ba38cdcc4a9f145e",
+  "name": "附赠熟练：赌具",
+  "folder": "615ad1eebfaaa2ce",
+  "type": "feat",
+  "img": "icons/skills/trades/gaming-gambling-dice-gray.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>选择一套赌具，获得其熟练。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "85b7558fe05a2bed": {
+        "_id": "85b7558fe05a2bed",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "tool:game"
+              ]
+            }
+          ],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "赌具"
+      }
+    },
+    "identifier": "college-of-the-road-bonus-games",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!ba38cdcc4a9f145e"
+}

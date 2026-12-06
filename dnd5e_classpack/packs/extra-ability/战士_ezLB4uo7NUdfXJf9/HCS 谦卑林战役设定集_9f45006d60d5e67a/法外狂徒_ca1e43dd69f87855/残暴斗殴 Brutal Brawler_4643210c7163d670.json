@@ -1,0 +1,134 @@
+{
+  "_id": "4643210c7163d670",
+  "name": "残暴斗殴 Brutal Brawler",
+  "folder": "ca1e43dd69f87855",
+  "type": "feat",
+  "img": "icons/skills/melee/strike-club-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>在第3级时，你在酒馆之间的混战经验使你随手抓个东西来“打伤害”的能力愈发精进，令你可以用任何趁手的玩意来痛殴你的敌人。你熟练于任何临时武器，且由你手持的任何临时武器对于你而言均视为具有灵巧属性。<br>\n此外，当你用临时武器命中目标时，你可以消耗一次附赠动作来对你的敌人造成更多伤害。此举会导致武器损坏，但会本次伤害掷骰中武器的所有伤害骰均视为骰出了最大值（任何加入到本次攻击的伤害掷骰中的额外骰子均不受此能力影响）。<br>\n当你达到第10级后，在你手中挥舞着的临时武器变得更加致命。当你消耗附赠动作，摧毁临时武器对你的敌人造成额外伤害时，那把临时武器的基础伤害骰额外增加2d6。<br>\n当你达到第18级后，你用任何临时武器发动的攻击都将具有优势。<br>\n（译注：并不知晓10级特性强化给的2d6是否能被取满，他还特地给你说了加的骰无效）</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "法外狂徒 Scofflaw 3级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "5164fa59ae5f1eb4": {
+        "_id": "5164fa59ae5f1eb4",
+        "type": "utility",
+        "name": "残暴斗殴：摧毁临时武器",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "临时武器命中后。按正文取武器基础骰最大值，摧毁该临时武器。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "fighter",
+          "level": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      },
+      "5d0e8d9235a33d8b": {
+        "_id": "5d0e8d9235a33d8b",
+        "type": "utility",
+        "name": "残暴斗殴：10 级强化",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "临时武器命中后。摧毁武器；2d6 与取最大值的关系按原文译注由桌面裁定。18 级起临时武器攻击另有优势。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "fighter",
+          "level": {
+            "min": 10,
+            "max": null
+          }
+        },
+        "roll": {
+          "name": "额外基础伤害骰",
+          "formula": "2d6",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "scofflaw-brutal-brawler",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!4643210c7163d670"
+}

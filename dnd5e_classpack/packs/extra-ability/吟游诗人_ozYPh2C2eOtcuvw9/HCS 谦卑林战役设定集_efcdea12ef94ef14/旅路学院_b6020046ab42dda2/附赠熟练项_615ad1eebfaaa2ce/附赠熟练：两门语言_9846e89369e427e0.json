@@ -1,0 +1,74 @@
+{
+  "_id": "9846e89369e427e0",
+  "name": "附赠熟练：两门语言",
+  "folder": "615ad1eebfaaa2ce",
+  "type": "feat",
+  "img": "icons/equipment/finger/ring-band-engraved-scrolls-gold.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>学会自选的两门语言。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "cee0ad543d7e2f2a": {
+        "_id": "cee0ad543d7e2f2a",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [],
+          "choices": [
+            {
+              "count": 2,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "两门语言"
+      }
+    },
+    "identifier": "college-of-the-road-bonus-languages",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9846e89369e427e0"
+}

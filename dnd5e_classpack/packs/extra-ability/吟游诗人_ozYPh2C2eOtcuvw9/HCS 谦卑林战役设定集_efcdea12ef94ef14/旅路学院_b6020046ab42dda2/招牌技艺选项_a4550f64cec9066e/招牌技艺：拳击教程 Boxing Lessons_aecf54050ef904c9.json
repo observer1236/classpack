@@ -1,0 +1,102 @@
+{
+  "_id": "aecf54050ef904c9",
+  "name": "招牌技艺：拳击教程 Boxing Lessons",
+  "folder": "a4550f64cec9066e",
+  "type": "feat",
+  "img": "icons/weapons/fist/claws-glove.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>选为招牌技艺后，可使用先攻时恢复的招牌激励来施展 @UUID[Compendium.dnd5e_classpack.extra-ability.Item.fb3b923b8bcacc06]{拳击教程 Boxing Lessons}。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "feat:college-of-the-road-boxing-lessons"
+      ]
+    },
+    "activities": {
+      "a47cb94f90ceb156": {
+        "_id": "a47cb94f90ceb156",
+        "type": "utility",
+        "name": "拳击教程 Boxing Lessons",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "执行攻击动作后，作两次徒手打击。可用敏捷代替力量；6 级起本回合不触发借机攻击。 本活动只使用先攻时取得的招牌激励储备。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:college-of-the-road-favorite-trick",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "每次徒手打击的伤害骰",
+          "formula": "@scale.bard.inspiration",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-favorite-boxing-lessons",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!aecf54050ef904c9"
+}

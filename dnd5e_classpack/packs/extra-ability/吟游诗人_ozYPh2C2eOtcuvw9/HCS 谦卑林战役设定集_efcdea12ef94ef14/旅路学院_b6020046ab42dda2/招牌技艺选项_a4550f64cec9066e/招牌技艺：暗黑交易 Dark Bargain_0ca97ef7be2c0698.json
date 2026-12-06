@@ -1,0 +1,205 @@
+{
+  "_id": "0ca97ef7be2c0698",
+  "name": "招牌技艺：暗黑交易* Dark Bargain*",
+  "folder": "a4550f64cec9066e",
+  "type": "feat",
+  "img": "icons/equipment/finger/ring-band-engraved-scrolls-bronze.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>选为招牌技艺后，可使用先攻时恢复的招牌激励来施展 @UUID[Compendium.dnd5e_classpack.extra-ability.Item.c39904f7b0c2c94d]{暗黑交易* Dark Bargain*}。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "feat:college-of-the-road-dark-bargain"
+      ]
+    },
+    "activities": {
+      "3afdf423ad22bccd": {
+        "_id": "3afdf423ad22bccd",
+        "type": "utility",
+        "name": "暗黑交易* Dark Bargain*",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "6、14 级的强化和招牌技艺限制按正文。 本活动只使用先攻时取得的招牌激励储备。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:college-of-the-road-favorite-trick",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "@scale.bard.inspiration",
+          "name": "暗蚀代价",
+          "prompt": false,
+          "visible": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      },
+      "1b806962dfb30e5f": {
+        "_id": "1b806962dfb30e5f",
+        "type": "damage",
+        "name": "暗黑交易：加深契约",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "一次投骰，承受双倍暗蚀伤害。已选祈唤的增益延长至一小时。 本活动只使用先攻时取得的招牌激励储备。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:college-of-the-road-favorite-trick",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 6,
+            "max": null
+          }
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "2 * (@scale.bard.inspiration)"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-favorite-dark-bargain",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!0ca97ef7be2c0698"
+}

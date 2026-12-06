@@ -1,0 +1,60 @@
+{
+  "_id": "378e43caf5b3e24e",
+  "name": "飞翔专家 Aerial Expert",
+  "folder": "e6f54e088bf65614",
+  "type": "feat",
+  "img": "icons/creatures/abilities/wings-birdlike-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>先决条件：具有 滑翔Glide 特质</em><br>\n  经过多年的练习或自发的天赋，使你精通了如何滑翔。你获得下列增益：</p><ul>\n  <li>当你进行跳高或跳远时，你不再需要进行至少10尺的助跑。此外，你可以选择使用你的力量属性或敏捷属性来决定跳跃的高度或距离，无论如何选择，你的最大跳跃距离提升至原本的两倍。\n  </li><li>\n  你可以在滑翔期间执行疾走动作，以此额外滑行等同于你滑翔速度的距离。\n  </li><li>\n  你可以在滑翔期间自由改变方向，且在滑翔结束前仅一次可以使自己向上抬升10尺高度。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "具有滑翔（Glide）特质",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "feat:glide",
+        "feat:raptor-p5-glide",
+        "feat:gallus-p5-glide",
+        "feat:corvum-p5-glide",
+        "feat:strig-p5-glide",
+        "feat:luma-p5-glide"
+      ]
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "aerial-expert",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!378e43caf5b3e24e"
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "e882690d56471b63",
+  "name": "空中堡垒 Heavy Glider",
+  "folder": "e6f54e088bf65614",
+  "type": "feat",
+  "img": "icons/equipment/shield/buckler-wooden-boss-glowing-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>先决条件：具有滑翔特质<br>\n也许是生来就有的强大力量，也许是你不断艰苦训练的结果，你获得了超脱大众想象的滑翔能力。你获得下列增益：</p><ul>\n  <li>\n  只要你未处于重载，你就可以在持握重型武器且穿着重甲的情况下滑翔。\n  </li><li>滑翔期间，你可以选择在一个由不超过大型的敌对生物所占据的空间中降落。此时，你需要与该生物进行一次力量检定对抗。如果此次对抗成功，你降落时的冲击力会将该生物推离10尺并击入倒地 \n  。如果此次对抗失败，你会落在原定降落地点最近的一处未占据空间内。</li></ul>\n<p>\n（译注1：对，第一效果原文写的是 且and ，而非 或or。）<br>\n （译注2：未写明对抗相同的情况下会发生什么...理论上是，继续滑翔？）</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "具有滑翔（Glide）特质",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "feat:glide",
+        "feat:raptor-p5-glide",
+        "feat:gallus-p5-glide",
+        "feat:corvum-p5-glide",
+        "feat:strig-p5-glide",
+        "feat:luma-p5-glide"
+      ]
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "heavy-glider",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e882690d56471b63"
+}

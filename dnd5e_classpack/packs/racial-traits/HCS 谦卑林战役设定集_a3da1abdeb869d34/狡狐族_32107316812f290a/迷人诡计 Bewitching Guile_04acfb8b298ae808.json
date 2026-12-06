@@ -1,0 +1,251 @@
+{
+  "_id": "04acfb8b298ae808",
+  "name": "迷人诡计 Bewitching Guile",
+  "folder": "32107316812f290a",
+  "type": "feat",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-large-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你可以用此特质免费施展1次一环法术 <em>魅惑类人Charm \nPerson</em> 。达到3级后，你可以用此特质免费施展1次二环法术 <em>伏击猎物Ambush \nPrey</em> （法术见后文）。完成一次长休后你重获以此免费施展这个法术的权利。达到5级后，你可以用此特质免费施展1次3环法术 \n<em>恐惧术Fear</em> \n。完成一次长休后你重获以此免费施展这个法术的权利。与该特质相关的施法关键属性为智力。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "狡狐族 Vulpin",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "c0ed4f846a194b5c": {
+        "_id": "c0ed4f846a194b5c",
+        "type": "cast",
+        "name": "魅惑类人",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "level": {
+            "min": 0
+          }
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.QFBZcGORjnBRgAYo",
+          "level": 1,
+          "ability": "int",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "f0905eb5b625d8ea": {
+        "_id": "f0905eb5b625d8ea",
+        "type": "cast",
+        "name": "伏击猎物",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "level": {
+            "min": 3
+          }
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.4f9febb78402c957",
+          "level": 2,
+          "ability": "int",
+          "spellbook": false,
+          "properties": [
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "cb5ae75c83b58ded": {
+        "_id": "cb5ae75c83b58ded",
+        "type": "cast",
+        "name": "恐惧术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "1",
+          "spent": 0,
+          "recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        },
+        "visibility": {
+          "level": {
+            "min": 5
+          }
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.wnJNHkm5kThiJixx",
+          "level": 3,
+          "ability": "int",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material",
+            "concentration"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "vulpin-p5-bewitching-guile",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!04acfb8b298ae808"
+}

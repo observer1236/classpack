@@ -1,0 +1,213 @@
+{
+  "_id": "ff3e83f55d9c9a89",
+  "name": "林地之剑 Blade of the Wood",
+  "folder": "a8efa96ea91d3f2f",
+  "type": "equipment",
+  "img": "icons/consumables/plants/fern-sword-green.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "fef8d1fa2618e135",
+      "name": "林地之剑 Blade of the Wood",
+      "img": "icons/consumables/plants/fern-sword-green.webp",
+      "type": "enchantment",
+      "disabled": true,
+      "transfer": false,
+      "flags": {},
+      "description": "",
+      "statuses": [],
+      "system": {
+        "magical": true,
+        "changes": [
+          {
+            "_id": "7ee4bf4f3448c615",
+            "key": "system.properties",
+            "value": "mgc",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "bbe53fe3cf36267d",
+            "key": "system.magicalBonus",
+            "value": "1",
+            "type": "override",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      },
+      "_key": "!items.effects!ff3e83f55d9c9a89.fef8d1fa2618e135"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>武器（任意剑），珍稀（需同调）</em><br>一把制作精良、雕刻精美的剑，剑身回响着微弱的生命之声。 \n<br>你使用此魔法武器进行的攻击检定和伤害掷骰获得+1加值。 \n<br>林地之剑有2发充能。你可以使用1发充能并念出它的命令词，以你为中心施放法术：荆棘丛生spike growth（豁免DC \n16）。你自己可以不受影响地穿过这片地形。 <br>林地之剑在每天黎明时恢复一发充能。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "identified": true,
+    "equipped": false,
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "rarities": [
+      "rare"
+    ],
+    "attunement": "required",
+    "attuned": false,
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "19ef5395ab2d35e2": {
+        "_id": "19ef5395ab2d35e2",
+        "type": "enchant",
+        "name": "应用至选定的武器",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "只应用于剑。选定底材后，按本条目的活动结算荆棘丛生。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "fef8d1fa2618e135",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "riders": {
+              "activity": [],
+              "effect": [],
+              "item": []
+            },
+            "uuid": null
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "enchant": {
+          "self": false
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": false,
+          "categories": [],
+          "properties": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      },
+      "13b19c9a9662f48e": {
+        "_id": "13b19c9a9662f48e",
+        "type": "cast",
+        "name": "荆棘丛生",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.1oL8DBOVZMuhaKpw",
+          "level": 2,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "2",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1"
+        }
+      ]
+    },
+    "identifier": "blade-of-the-wood",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!ff3e83f55d9c9a89"
+}

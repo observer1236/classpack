@@ -1,0 +1,192 @@
+{
+  "_id": "e1d5d95a4580226f",
+  "name": "臭名远扬 Infamy",
+  "folder": "ca1e43dd69f87855",
+  "type": "feat",
+  "img": "icons/consumables/potions/bottle-conical-corked-labeled-skull-poison-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>在第15级时，你远扬的臭名令世人皆知，任何愚蠢到与你为敌的人在面对你时都会心生畏惧。作为你攻击动作的一部分，你可以恐吓你周围30尺范围内的一个目标，对其发出致命的威胁，迫使其通过一次感知豁免（豁免DC=8+你的熟练加值+你的力量或敏捷调整值），若豁免失败将陷入对你的 <strong>恐慌Frightened</strong> ，持续1分钟。任何亲眼见过你残忍无情的手段，或曾听闻过你的恐怖事迹的生物进行此次感知豁免时具有劣势。受恐慌的生物可以在每个自己的回合结束时重复此豁免检定，直至豁免成功提前结束此恐慌状态。<br>\n若你要想以此恐吓一个生物，该生物必须能够看到你、听到你、或以其他方式理解你的行为。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "法外狂徒 Scofflaw 15级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "d7636c830d6cdbdd": {
+        "_id": "d7636c830d6cdbdd",
+        "type": "save",
+        "name": "臭名远扬 Infamy（力量 DC）",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "str",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      },
+      "a6a6b7ceb58018a9": {
+        "_id": "a6a6b7ceb58018a9",
+        "type": "save",
+        "name": "臭名远扬 Infamy（敏捷 DC）",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "dex",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "scofflaw-infamy",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e1d5d95a4580226f"
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "0b7942455e8c1597",
+  "name": "见机行窃 Opportunistic Thief",
+  "folder": "e6f54e088bf65614",
+  "type": "feat",
+  "img": "icons/creatures/webs/web-spider-caught-hand-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你已经参悟了偷窃技术的窍门，不论在战斗内外你都能抓住一切机会顺走点东西。你获得下列增益：</p><ul>\n  <li>\n  你的敏捷增加1，上限为20。\n  </li><li>在战斗中，当一个生物向你发起的近战攻击检定失手时，你可以对其进行一次敏捷（巧手）检定（DC=\n  10+目标的敏捷调整值）。若检定成功，你可以偷取任何一件目标身上的一件物件（无法偷窃正被目标持握或装着的物件）。\n  </li><li>\n  在战斗之外，当你使用你的巧手技能成功偷取到一件物件时，你可以立即将它完美地隐藏在你的身上，或者将你拥有的另一件物件放回在偷取物品原先所处的位置上。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "8684a7cbb8a30101": {
+        "_id": "8684a7cbb8a30101",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "points": 0,
+          "fixed": {
+            "dex": 1
+          },
+          "cap": 1,
+          "max": 20,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {
+          "type": "asi"
+        },
+        "name": "属性值提升"
+      }
+    },
+    "identifier": "opportunistic-thief",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!0b7942455e8c1597"
+}

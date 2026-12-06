@@ -1,0 +1,115 @@
+{
+  "_id": "97771183e363bc4b",
+  "name": "招牌技艺 Favorite Trick",
+  "folder": "b6020046ab42dda2",
+  "type": "feat",
+  "img": "icons/consumables/food/sausage-bratwurst-mustard-red-yellow.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>达到第6级时，你充分掌握了一项旅者技艺，使你可以在需要的时候随意使用它。<br>\n你可以指定一项你已习得的旅者技艺，将其指定为你的招牌技艺。如果你在投掷先攻时没有可用的诗人激励使用次数，则你重获一次使用次数——不过以此获得的吟游诗人激励使用次数只能用于使用你选择招牌技艺。<br>\n在14级时，你可以再指定你第二项已习得的旅者技艺，作为你的招牌技艺。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院 College of the Road 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "86cb604c406820bb": {
+        "_id": "86cb604c406820bb",
+        "type": "utility",
+        "name": "投先攻时启用招牌激励储备",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "投掷先攻且普通诗人激励次数为 0 时使用。不能补充普通激励池。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "activityUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            },
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "-min(1, @item.uses.spent)",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "1",
+          "spent": 1,
+          "recovery": [
+            {
+              "period": "initiative",
+              "type": "recoverAll",
+              "formula": ""
+            }
+          ]
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 1,
+      "recovery": [
+        {
+          "period": "initiative",
+          "type": "loseAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-favorite-trick",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!97771183e363bc4b"
+}

@@ -1,0 +1,176 @@
+{
+  "_id": "d35610bce1d3b3e4",
+  "name": "弄虚作假 Misdirection",
+  "folder": "ca1e43dd69f87855",
+  "type": "feat",
+  "img": "icons/creatures/magical/spirit-undead-masked-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>达到第7级时，你习得了如何利用语言与假动作，或诱导或欺骗你的敌人，令他们的丧失理智。利用这种手段，你可以诱使你的敌人以某种攻击方式误伤他的队友，或者使他的攻击浪费，成为无法格挡的待宰羔羊。<br>\n以一个附赠动作，你可以虚晃你周围5尺范围内的一名敌人。迫使该目标通过一次智力豁免（豁免DC=8+你的熟练加值+你的力量或敏捷调整值）。若豁免失败，该生物必须用自己的反应对其周围5尺范围内由你选择的另一个生物发动一次攻击。或者如果其周围5尺内没有除你以外的其他生物，该生物就会浪费其反应来攻击你曾经所占据过空间的“空气”。<br>\n若你要想以此虚晃一个生物，该生物必须能够看到你、听到你、或以其他方式理解你的行为。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "法外狂徒 Scofflaw 7级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "743215fe1768d3b7": {
+        "_id": "743215fe1768d3b7",
+        "type": "save",
+        "name": "弄虚作假 Misdirection（力量 DC）",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "str",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "b338c83c5aea7551": {
+        "_id": "b338c83c5aea7551",
+        "type": "save",
+        "name": "弄虚作假 Misdirection（敏捷 DC）",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "dex",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "scofflaw-misdirection",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!d35610bce1d3b3e4"
+}

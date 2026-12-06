@@ -1,0 +1,135 @@
+{
+  "_id": "5c5922c667290839",
+  "name": "招牌技艺：伤口包扎术 Bind the Wound",
+  "folder": "a4550f64cec9066e",
+  "type": "feat",
+  "img": "icons/equipment/shield/kite-bronze-boss-brown.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>选为招牌技艺后，可使用先攻时恢复的招牌激励来施展 @UUID[Compendium.dnd5e_classpack.extra-ability.Item.a759ccf5f7d3e823]{伤口包扎术 Bind the Wound}。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "feat:college-of-the-road-bind-the-wound"
+      ]
+    },
+    "activities": {
+      "9c0b9b4fc18b643b": {
+        "_id": "9c0b9b4fc18b643b",
+        "type": "heal",
+        "name": "伤口包扎术 Bind the Wound",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "你或 5 尺内盟友接受治疗时，且你有一只空手。 本活动只使用先攻时取得的招牌激励储备。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:college-of-the-road-favorite-trick",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": true
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@scale.bard.inspiration + max(1, @abilities.wis.mod)"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "ally",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-favorite-bind-the-wound",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!5c5922c667290839"
+}

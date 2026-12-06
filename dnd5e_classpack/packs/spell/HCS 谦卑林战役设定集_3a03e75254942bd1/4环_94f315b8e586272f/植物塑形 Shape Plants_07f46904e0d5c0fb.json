@@ -1,0 +1,129 @@
+{
+  "_id": "07f46904e0d5c0fb",
+  "name": "植物塑形 Shape Plants",
+  "folder": "94f315b8e586272f",
+  "type": "spell",
+  "img": "icons/consumables/plants/aloe-succulent-green-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 4,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "touch",
+      "special": ""
+    },
+    "duration": {
+      "units": "inst",
+      "value": "",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>四环 变化（吟游诗人、牧师、德鲁伊）<br></em><strong>施法时间：</strong>动作<br><strong>施法距离：</strong>触碰<br><strong>法术成分：</strong>V、S<br><strong>持续时间：</strong>立即（特殊，见正文）<br>你号令温和的自然魔法来改变植物的生长。你可以在5尺的立方区域内看到的任何植物都可以呈现出你想要的任何形状。此外，如果植物是荆棘或能够生长荆棘，你可以将受影响的范围变成困难地形。<br>在你改变的地形内，目标每移动5尺将受到2d4穿刺伤害。<br>你也可以增加或减少由你产生的任何形状的植物的花、藤、叶、刺、枝、果实的数量。<br>一小时后，你的魔法消失，植物恢复正常形状。如果你能使用法术<u><em>植物交谈 Speak with \nPlants</em></u>（或类似的能力）来与植物交流，你也许能会说服它保留其新的形式。不同的植物有不同的情感和态度。<br>如果变形后的形态与它自然的形态大保留不相符，它保留该形态的兴致会下降。若植物同意，在dm决定下，它将保留该形态。在这种情况下，该法术将造成永久效果。<br><strong>升环施法。</strong>当你使用5环或更高环阶的法术位施展该法术时，你使用的法术位每比4环高一环，就可以多5立方尺影响范围。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "d21e26a44b735215": {
+        "_id": "d21e26a44b735215",
+        "type": "utility",
+        "name": "植物塑形 Shape Plants",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "shape-plants",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!07f46904e0d5c0fb"
+}

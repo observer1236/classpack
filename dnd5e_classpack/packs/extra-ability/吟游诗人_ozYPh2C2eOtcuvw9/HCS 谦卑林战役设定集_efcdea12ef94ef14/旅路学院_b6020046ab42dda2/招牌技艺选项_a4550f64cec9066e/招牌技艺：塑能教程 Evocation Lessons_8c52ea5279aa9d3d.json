@@ -1,0 +1,102 @@
+{
+  "_id": "8c52ea5279aa9d3d",
+  "name": "招牌技艺：塑能教程* Evocation Lessons*",
+  "folder": "a4550f64cec9066e",
+  "type": "feat",
+  "img": "icons/magic/acid/projectile-flame-smoke-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>选为招牌技艺后，可使用先攻时恢复的招牌激励来施展 @UUID[Compendium.dnd5e_classpack.extra-ability.Item.fc15b3c67e087d14]{塑能教程* Evocation Lessons*}。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "feat:college-of-the-road-evocation-lessons"
+      ]
+    },
+    "activities": {
+      "f643b39fffb781fb": {
+        "_id": "f643b39fffb781fb",
+        "type": "utility",
+        "name": "塑能教程* Evocation Lessons*",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "6、14 级的强化和招牌技艺限制按正文。 本活动只使用先攻时取得的招牌激励储备。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:college-of-the-road-favorite-trick",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "@scale.bard.inspiration + max(1, @abilities.wis.mod)",
+          "name": "伤害加值",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-favorite-evocation-lessons",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!8c52ea5279aa9d3d"
+}

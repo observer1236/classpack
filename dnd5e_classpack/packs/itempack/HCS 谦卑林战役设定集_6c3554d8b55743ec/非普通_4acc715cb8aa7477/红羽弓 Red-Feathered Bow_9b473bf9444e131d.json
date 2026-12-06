@@ -1,0 +1,200 @@
+{
+  "_id": "9b473bf9444e131d",
+  "name": "红羽弓 Red-Feathered Bow",
+  "folder": "4acc715cb8aa7477",
+  "type": "equipment",
+  "img": "icons/consumables/food/berries-cream-bowl-mint-red.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "e1441a375265bd24",
+      "name": "红羽弓 Red-Feathered Bow",
+      "img": "icons/consumables/food/berries-cream-bowl-mint-red.webp",
+      "type": "enchantment",
+      "disabled": true,
+      "transfer": false,
+      "flags": {},
+      "description": "",
+      "statuses": [],
+      "system": {
+        "magical": true,
+        "changes": [
+          {
+            "_id": "3c43bd52781da584",
+            "key": "system.properties",
+            "value": "mgc",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "_id": "f55a2f24e40ceef9",
+            "key": "system.magicalBonus",
+            "value": "1",
+            "type": "override",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ]
+      },
+      "_key": "!items.effects!9b473bf9444e131d.e1441a375265bd24"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>武器（任意弓），非普通（需同调）<br></em>这把弓是风隼族珍贵的狩猎武器，它被施加了魔法，帮助持弓者从远处看到猎物。 \n<br>你使用此魔法武器进行的攻击检定和伤害掷骰获得+1加值。 \n<br>红羽弓有3发充能。当你从这把弓上射出一支箭时，你可以用一个附赠动作说出它的命令词并消耗1发充能，来通过箭矢的视角进行观察。你可以从箭矢落地的点观察周围环境，如同你就在那里，持续1分钟。如果箭矢命中一个生物，你会在同等持续时间里看到受击者所看到的景象。<br>   \n红羽弓在每天黎明时恢复1d3发充能。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "identified": true,
+    "equipped": false,
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "rarities": [
+      "uncommon"
+    ],
+    "attunement": "required",
+    "attuned": false,
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "097053e2f91b66ab": {
+        "_id": "097053e2f91b66ab",
+        "type": "enchant",
+        "name": "应用至选定的武器",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "只应用于弓。选定底材后，按本条目的活动结算观察箭。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "e1441a375265bd24",
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "riders": {
+              "activity": [],
+              "effect": [],
+              "item": []
+            },
+            "uuid": null
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "enchant": {
+          "self": false
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": false,
+          "categories": [],
+          "properties": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      },
+      "4f1782bb7b5d8d7e": {
+        "_id": "4f1782bb7b5d8d7e",
+        "type": "utility",
+        "name": "观察箭",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "从此弓射箭时说出命令词；命中与落地两种效果按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d3"
+        }
+      ]
+    },
+    "identifier": "red-feathered-bow",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9b473bf9444e131d"
+}

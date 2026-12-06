@@ -1,0 +1,73 @@
+{
+  "_id": "eedb4b313d2214b2",
+  "name": "远古野兽之语 Speech of the Ancient Beasts",
+  "folder": "e6f54e088bf65614",
+  "type": "feat",
+  "img": "icons/creatures/abilities/bear-roar-bite-brown-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你与自然世界有一种特殊的联系。巨大的野兽将你视为他们的血亲，而你拥有与他们交流的语言——那是这个世界上最为强大，最为神秘的能力。你获得下列增益：</p><ul>\n  <li>你的魅力增加1，上限为20。\n  </li><li>任何体型为大型或更大的野兽对你的初始态度为友好——除非你攻击了它。\n  </li><li>你对任何体型为大型或更大的野兽进行的魅力检定具有优势。\n  </li><li>\n  你可以说并理解巨鹰语、巨赤鹿语和巨猫头鹰语。此外，任何体型为大型或更大的野兽都可以听懂你的话语（无论它们是否能理解某种语言）。不过智力值为不超过4的野兽可能只能从你的话语中理解一些简单的意思。</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "eaa0519569c2a86f": {
+        "_id": "eaa0519569c2a86f",
+        "type": "AbilityScoreImprovement",
+        "level": 0,
+        "configuration": {
+          "points": 0,
+          "fixed": {
+            "cha": 1
+          },
+          "cap": 1,
+          "max": 20,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {
+          "type": "asi"
+        },
+        "name": "属性值提升"
+      }
+    },
+    "identifier": "speech-of-the-ancient-beasts",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!eedb4b313d2214b2"
+}

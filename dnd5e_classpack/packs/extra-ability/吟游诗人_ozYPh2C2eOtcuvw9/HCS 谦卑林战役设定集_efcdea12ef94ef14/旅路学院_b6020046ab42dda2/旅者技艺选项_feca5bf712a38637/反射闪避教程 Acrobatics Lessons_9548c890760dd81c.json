@@ -1,0 +1,106 @@
+{
+  "_id": "9548c890760dd81c",
+  "name": "反射闪避教程 Acrobatics Lessons",
+  "folder": "feca5bf712a38637",
+  "type": "feat",
+  "img": "icons/equipment/back/cloak-collared-feathers-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>一名狡猾的游荡者曾经给予了你一些关于闪躲与避险的指导。当你或你周围60尺范围内的一个盟友进行一次敏捷豁免时，你可以消耗一次诗人激励的使用次数，投掷你的诗人激励骰，并将骰值加入到那次豁免检定上。盟友必须可以听见你或看见你才能受益于此特性。<br>达到第6级之后，豁免成功时，如果此次豁免的效应是一次“豁免成功只受到半数伤害”的效应，那么技艺目标豁免成功将不受任何伤害。<br>达到第14级之后，即使技艺目标的豁免失败，它所受的伤害也会减半。<br>（译注：14级强化效果没有提及必须得是6级那样的特定豁免才能生效。）</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院 College of the Road",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "dd605cfd41c3c6c9": {
+        "_id": "dd605cfd41c3c6c9",
+        "type": "utility",
+        "name": "反射闪避教程 Acrobatics Lessons",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "6、14 级的强化和招牌技艺限制按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "special": "",
+          "override": true
+        },
+        "roll": {
+          "formula": "@scale.bard.inspiration",
+          "name": "敏捷豁免加值",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-acrobatics-lessons",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!9548c890760dd81c"
+}

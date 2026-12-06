@@ -1,0 +1,552 @@
+{
+  "_id": "7fc5155c9cfe2ddc",
+  "name": "羽冠 Feathered Helm",
+  "folder": "a8efa96ea91d3f2f",
+  "type": "equipment",
+  "img": "icons/magic/fire/projectile-feathers-embers-gold.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>奇物，珍稀（需同调）</em><br>羽冠本身只是一个由简单的皮革、兽皮、鳞片或甲壳构成的头盔，但其上的羽毛赋予了它魔力。对谦卑林的鸟族而言，赠予一根羽毛，是个人可以给予的最高荣誉之一，它代表着永恒的纽带或深深的感激。 \n<br>羽冠有3发充能，当戴上它时，你可以用充能激活它的能力。根据赋予羽毛的鸟族类型，这顶头盔具有不同的特性。<br><strong>鸦族Corvum。</strong>你可以消耗1发充能施放@UUID[Compendium.dnd5e_classpack.spell.Item.n9RjfSJ88RfFhO1T]{塔莎狂笑术 tasha's hideous laughter}（豁免DC 16），或消耗2发充能施放@UUID[Compendium.dnd5e_classpack.spell.Item.YuGbz9k5JXA0kIgT]{侦测思想 detect thoughts} \n   （豁免DC \n16）。<br><strong>雉族Gallus。</strong>你可以消耗1发充能施放@UUID[Compendium.dnd5e_classpack.spell.Item.U1GNY4potyr0c6mq]{祝福术 bless} ，或消耗2发充能施放援助术aid。<br><strong>鸽族Luma。</strong> \n你可以消耗1发充能从术士法术列表中随机施放一个1环法术，然后投掷一个20面骰。如果投出20，则你可以再次使用这个能力而无需消耗1发充能；如果投出1，则法术也会将你自己作为目标，除非你已经是该法术唯一的目标，这种情况下法术将无效。使用这顶头盔施放的任何需要豁免的法术，豁免DC为16。<br><strong>隼族Raptor。</strong>你可以消耗1发充能施放@UUID[Compendium.dnd5e_classpack.spell.Item.EvKYUkiYevVt0lkq]{猎人印记 hunter's mark}，或消耗2发充能施放@UUID[Compendium.dnd5e_classpack.spell.Item.14a3v5NF5h5Lgm9J]{魔化武器 magic weapon} \n  。<br><strong>鸮族Strig。</strong>你可以消耗1发充能施放@UUID[Compendium.dnd5e_classpack.spell.Item.tT6AXKxZZGclrwhr]{神恩 divine favor}，或消耗2发充能施放@UUID[Compendium.dnd5e_classpack.spell.Item.lPGqq33qbJb90exM]{行动无踪 pass without trace} \n   \n。<br>羽冠在每天黎明时恢复1d3发充能。</p>\n<p><strong>真挚的礼物 A \nTrue Gift   </strong><br>无论你是正在经历谦卑林冒险，还是在林中进行自己的战役，都应寻找角色与鸟族间的有机关联。如果某种关联特别突出，就用它来决定玩家所获得羽冠中羽毛的类型。此外，如果某个玩家的角色本身就是鸟族，他们可能希望亲自制作这份礼物。务必在该角色及其分享羽毛的对象之间建立一个叙事上的羁绊——赠送羽毛可不是一件可以轻易做出的事情。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "identified": true,
+    "equipped": false,
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "rarities": [
+      "rare"
+    ],
+    "attunement": "required",
+    "attuned": false,
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "5c0d2e8be9c183bb": {
+        "_id": "5c0d2e8be9c183bb",
+        "type": "cast",
+        "name": "鸦族：塔莎狂笑术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅限由鸦族羽毛制成的羽冠。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.n9RjfSJ88RfFhO1T",
+          "level": 1,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      },
+      "b7da186d2475dbe9": {
+        "_id": "b7da186d2475dbe9",
+        "type": "cast",
+        "name": "鸦族：侦测思想",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅限由鸦族羽毛制成的羽冠。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.YuGbz9k5JXA0kIgT",
+          "level": 2,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      },
+      "9303e0e745344a1e": {
+        "_id": "9303e0e745344a1e",
+        "type": "cast",
+        "name": "雉族：祝福术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅限由雉族羽毛制成的羽冠。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.U1GNY4potyr0c6mq",
+          "level": 1,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      },
+      "8dc064d25d160181": {
+        "_id": "8dc064d25d160181",
+        "type": "cast",
+        "name": "雉族：援助术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅限由雉族羽毛制成的羽冠。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.hAL0Dxp9w7gvkfZm",
+          "level": 2,
+          "ability": "",
+          "spellbook": false,
+          "properties": [],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      },
+      "1300e0b8d0fede43": {
+        "_id": "1300e0b8d0fede43",
+        "type": "cast",
+        "name": "隼族：猎人印记",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅限由隼族羽毛制成的羽冠。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.EvKYUkiYevVt0lkq",
+          "level": 1,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      },
+      "6c6969e13064dde4": {
+        "_id": "6c6969e13064dde4",
+        "type": "cast",
+        "name": "隼族：魔化武器",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅限由隼族羽毛制成的羽冠。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.14a3v5NF5h5Lgm9J",
+          "level": 2,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      },
+      "a59f21c515e0a25c": {
+        "_id": "a59f21c515e0a25c",
+        "type": "cast",
+        "name": "鸮族：神恩",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅限由鸮族羽毛制成的羽冠。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.tT6AXKxZZGclrwhr",
+          "level": 1,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      },
+      "462fbb052ad4df90": {
+        "_id": "462fbb052ad4df90",
+        "type": "cast",
+        "name": "鸮族：行动无踪",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "仅限由鸮族羽毛制成的羽冠。",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "2",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.lPGqq33qbJb90exM",
+          "level": 2,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "16"
+          }
+        }
+      },
+      "656b660f6a6e3377": {
+        "_id": "656b660f6a6e3377",
+        "type": "utility",
+        "name": "鸽族：随机一环术士法术",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "仅限鸽族羽毛，随机施放以及额外 d20 判定按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        }
+      }
+    },
+    "uses": {
+      "max": "3",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "formula",
+          "formula": "1d3"
+        }
+      ]
+    },
+    "identifier": "feathered-helm",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!7fc5155c9cfe2ddc"
+}

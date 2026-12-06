@@ -1,0 +1,106 @@
+{
+  "_id": "15f2cd94acc4ffd8",
+  "name": "强盗狡诈 Bandit Cunning",
+  "folder": "e6f54e088bf65614",
+  "type": "feat",
+  "img": "icons/magic/fire/dagger-rune-enchant-blue-gray.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你曾经当过强盗，而这段经历赋予了你对“危险”的感知能力，让你得以快速判断出你对手的实力。你获得下列增益：</p><ul>\n  <li>当你被要求进行一次豁免检定时，你可以用反应将你的智力调整值加入到你的豁免检定中。使用后你必须完成一次长休后才能再次使用此能力。\n  </li><li>在战斗中，以一个动作，你可以仔细调查你在这场战斗中曾见过的任何一个生物，对其进行一次智力（调查）检定（DC为10+该生物的挑战等级），若检定成功，你将得知该生物能力的一项有用的情报，从以下选项中选择：\n  </li><li>\n          一种伤害的抗性（或免疫）\n  </li><li>\n          一项状态的免疫\n  </li><li>该生物具有的一种可以造成伤害（或是减少伤害）的特殊能力\n  </li><li>\n          该生物具有的一个动作项（攻击、传奇动作、或反应）\n  </li><li>\n          该生物具有的一项特殊的感官</li></ul>",
+      "chat": ""
+    },
+    "type": {
+      "value": "feat",
+      "subtype": ""
+    },
+    "requirements": "",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "f9380d604a37fab5": {
+        "_id": "f9380d604a37fab5",
+        "type": "utility",
+        "name": "智力加值",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "被要求进行一次豁免检定时。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "@abilities.int.mod",
+          "name": "智力调整值",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "bandit-cunning",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!15f2cd94acc4ffd8"
+}

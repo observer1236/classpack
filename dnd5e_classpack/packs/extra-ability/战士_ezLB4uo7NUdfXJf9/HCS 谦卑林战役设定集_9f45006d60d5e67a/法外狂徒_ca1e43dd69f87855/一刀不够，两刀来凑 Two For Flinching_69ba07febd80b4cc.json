@@ -1,0 +1,84 @@
+{
+  "_id": "69ba07febd80b4cc",
+  "name": "一刀不够，两刀来凑 Two For Flinching",
+  "folder": "ca1e43dd69f87855",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-black-gray.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>到达第18级时，你已习得利用敌人弱点的完美艺术。当你对本回合成功被你虚晃过的敌人、或遭受任何一种异常状态影响的敌人执行攻击动作时，你可以对该敌人额外发动一次攻击。<br>\n每轮你只能使用此特性一次。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "法外狂徒 Scofflaw 18级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "4e74b26b136f370f": {
+        "_id": "4e74b26b136f370f",
+        "type": "utility",
+        "name": "一刀不够，两刀来凑",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "对本回合成功虚晃过的目标或处于异常状态的目标执行攻击动作时，追加一次攻击。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "scofflaw-two-for-flinching",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!69ba07febd80b4cc"
+}

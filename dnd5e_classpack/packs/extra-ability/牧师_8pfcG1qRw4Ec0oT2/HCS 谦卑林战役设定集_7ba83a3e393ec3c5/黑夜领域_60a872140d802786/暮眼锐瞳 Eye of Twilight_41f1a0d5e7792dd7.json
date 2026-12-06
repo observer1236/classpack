@@ -1,0 +1,206 @@
+{
+  "_id": "41f1a0d5e7792dd7",
+  "name": "暮眼锐瞳 Eye of Twilight",
+  "folder": "60a872140d802786",
+  "type": "feat",
+  "img": "icons/creatures/eyes/human-single-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>在第1级时，神圣的祝福赐予了你能清晰看破黑暗与微光环境的双瞳。你可以如同明亮环境一般看见你周围60尺内微光环境中的事物；你可以如同微光环境一般看见你周围60尺内的黑暗环境（不论是否魔法）中的事物。你无法以此在黑暗中分辨颜色，只能看到有灰度的黑白画面。<br>\n当你达到6级后，你可以如同明亮环境一般看见你周围120尺内微光环境中的事物；你可以如同微光环境一般看见你周围120尺内的黑暗环境（不论是否魔法）中的事物。你无法以此在黑暗中分辨颜色，只能看到有灰度的黑白画面。<br>\n当你达到8级后，你可以如同明亮环境一般看见你周围120尺内的黑暗环境（不论是否魔法）下的事物。<br>\n最后，当你达到17级后，你的双瞳能够看出掩盖在黑暗之下的真实。你可以呼唤你信仰的那位神祇的神力，让祂赋予你120尺的真实视觉，持续等同于你的感知调整值分钟（至少1分钟）。不过，以此获得的真实视觉只有观察处于黑暗环境（不论是否魔法）中的事物时才能发挥作用。<br>\n一旦你使用了这个特性，直到你完成一次长休前你都不能再次使用它。<br>\n（译注：好啰嗦！这个特性它不是黑暗视觉。PHB的黑暗视觉译文有点问题，你有无黑暗视觉不影响这个特性的17级效果正常生效。）</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "黑夜领域 Night Domain 1级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "5a0a5389fa78848b": {
+        "_id": "5a0a5389fa78848b",
+        "type": "utility",
+        "name": "暮眼锐瞳：获得真实视觉",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "真实视觉只用于观察处于黑暗中的事物。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "max(1, @abilities.wis.mod)",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 17,
+            "max": null
+          }
+        }
+      },
+      "0386bad1c4386dcd": {
+        "_id": "0386bad1c4386dcd",
+        "type": "utility",
+        "name": "暮眼锐瞳：查看黑暗中的视距",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "视微光为明亮，视魔法或非魔法黑暗为微光。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 1,
+            "max": 7
+          }
+        },
+        "roll": {
+          "name": "视距（尺）",
+          "formula": "@scale.night-domain.eye-distance",
+          "visible": true,
+          "prompt": false
+        }
+      },
+      "3e8153cb5745e711": {
+        "_id": "3e8153cb5745e711",
+        "type": "utility",
+        "name": "暮眼锐瞳：8 级明视",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "范围内魔法或非魔法黑暗均视为明亮。17 级真实视觉的次数单独结算。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 8,
+            "max": null
+          }
+        },
+        "roll": {
+          "name": "视距（尺）",
+          "formula": "@scale.night-domain.eye-distance",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "night-domain-eye-of-twilight",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!41f1a0d5e7792dd7"
+}

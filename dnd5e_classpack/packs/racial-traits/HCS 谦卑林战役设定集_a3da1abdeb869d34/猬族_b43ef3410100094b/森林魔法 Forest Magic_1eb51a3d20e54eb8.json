@@ -1,0 +1,159 @@
+{
+  "_id": "1eb51a3d20e54eb8",
+  "name": "森林魔法 Forest Magic",
+  "folder": "b43ef3410100094b",
+  "type": "feat",
+  "img": "icons/creatures/magical/humanoid-giant-forest-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>你和森林的魔法有很深的联系。你习得戏法 德鲁伊伎俩Druidcraft 。此外，你可以用此特质免费施展1次二环法术 \n<em>动物信使Animal Messenger</em> \n，你必须完成一次长休或短休才能再次从这个特性中施展此法术。与该特质相关的施法关键属性为魅力。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "race",
+      "subtype": ""
+    },
+    "requirements": "猬族 Hedge",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "6d5d8a6c85f9b663": {
+        "_id": "6d5d8a6c85f9b663",
+        "type": "cast",
+        "name": "德鲁伊伎俩",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.Q6muyDarRcXMcuKv",
+          "level": 0,
+          "ability": "cha",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      },
+      "cd6b5737bdfc6f94": {
+        "_id": "cd6b5737bdfc6f94",
+        "type": "cast",
+        "name": "动物信使",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.9IngOEqWWDsYnzCJ",
+          "level": 2,
+          "ability": "cha",
+          "spellbook": false,
+          "properties": [
+            "vocal",
+            "somatic",
+            "material"
+          ],
+          "challenge": {
+            "override": false,
+            "attack": "",
+            "save": ""
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "advancement": {},
+    "identifier": "hedge-p6-forest-magic",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!1eb51a3d20e54eb8"
+}

@@ -1,0 +1,162 @@
+{
+  "_id": "fb3b923b8bcacc06",
+  "name": "拳击教程 Boxing Lessons",
+  "folder": "feca5bf712a38637",
+  "type": "feat",
+  "img": "icons/weapons/fist/boxing-gloves.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>一名悟道的武僧很乐意向你分享拳击与化劲的基本武艺。执行 攻击Attack \n动作后，你可以消耗一次诗人激励的使用次数，迅速对你触及范围内的一个（或多个）生物发起两次徒手打击。以此发动的这些徒手打击的攻击检定与伤害掷骰中你可以使用的你的敏捷调整值，以代替力量调整值；此外，这些徒手打击所使用的伤害骰与你的诗人激励骰相同。<br></p><p>达到第6级之后，你终于掌握如何利用武艺之中的“化劲”功法。本回合内，你不会引发任何因借机而发动的攻击。<br>达到第14级之后，你的刻苦练习终于得到了回报，现在开始你可以在你的攻击中注入“气”。当你用这些徒手打击命中目标时，你可以尝试对其进行震慑打击。迫使目标通过一次体质豁免，若豁免失败将陷入 <strong>震慑Stunned</strong> 状态，持续直至你的下一回合结束为止。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院 College of the Road",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "47d9d39add785f89": {
+        "_id": "47d9d39add785f89",
+        "type": "utility",
+        "name": "拳击教程 Boxing Lessons",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "执行攻击动作后，作两次徒手打击。可用敏捷代替力量；6 级起本回合不触发借机攻击。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "每次徒手打击的伤害骰",
+          "formula": "@scale.bard.inspiration",
+          "visible": true,
+          "prompt": false
+        }
+      },
+      "fd877090c9959370": {
+        "_id": "fd877090c9959370",
+        "type": "save",
+        "name": "拳击教程：震慑打击",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "以这项技艺的徒手打击命中时。失败者震慑，持续至你的下回合结束。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 14,
+            "max": null
+          }
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "wis",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-boxing-lessons",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!fb3b923b8bcacc06"
+}

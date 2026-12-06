@@ -1,0 +1,130 @@
+{
+  "_id": "5904f6ff361f61f2",
+  "name": "祈求永荣者 Invoke the Amaranthine",
+  "folder": "ebb0c697feefefa9",
+  "type": "spell",
+  "img": "icons/magic/perception/third-eye-blue-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "div",
+    "level": 3,
+    "activation": {
+      "type": "minute",
+      "value": 10,
+      "condition": "特殊，见正文"
+    },
+    "range": {
+      "units": "self",
+      "special": "自身；特殊，见正文"
+    },
+    "duration": {
+      "units": "hour",
+      "value": "24",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一个阿玛兰的圣徽",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 预言（牧师、圣武士）</em> <br><strong>施法时间：</strong>10 \n分钟；特殊，见正文<br><strong>施法距离：</strong>自身；特殊，见正文<br><strong>法术成分：</strong>V、S、M（一个阿玛兰的圣徽）；特殊，见正文<br><strong>持续时间：</strong>24 \n小时<br> \n你呼唤永荣者的力量，令自身获得洞察万物运动的伟大韵律。当你施展该法术时，掷两个d20，并记录掷出的结果。为每个骰子选择应用在攻击检定、技能检定或豁免检定中的一项。同一选项可以应用给多个骰子。在接下来的 24 \n小时内，你能将60尺内你可见的一名盟友或敌人的任意掷骰结果改为你记录的骰子之一，但被修改的结果与你记录骰子的检定类型必须相同（攻击检定，技能检定或豁免检定）。目标仍会在该数字上加上任何相关的调整值，但在其他情况下会将替换后的数字视为其掷出的数字。<br>要如此做，你必须以你的反应出示你的圣徽，并唤起你所用能量所属永荣者的名字。你可以在攻击检定，技能检定或豁免检定掷出之后、但在事件结果确定之前如此做。法术会在24小时后结束，或者当两个骰子被消耗时法术提前结束。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "e7d4ce2cd2556cf1": {
+        "_id": "e7d4ce2cd2556cf1",
+        "type": "utility",
+        "name": "祈求永荣者 Invoke the Amaranthine",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "invoke-the-amaranthine",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!5904f6ff361f61f2"
+}

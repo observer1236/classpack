@@ -1,0 +1,233 @@
+{
+  "_id": "8756a17f043390fc",
+  "name": "引导神力：宏伟盛宴 Channel Divinity: Magnificent Feast",
+  "folder": "7e073fca386caaca",
+  "type": "feat",
+  "img": "icons/consumables/food/berries-cream-bowl-mint-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>自2级起，你可以引导神力咒唤出魔法性的盛宴，为你们前行道路之上即将遭遇的那些坎坷做足准备。使用此引导神力需要花费10分钟的时间，完成后，你将创造出一定数量的美味的、精致的、不过还是偏简易的食物，其数量等同于你的感知调整值（至少1份）。每一份食物都可以持续存在8小时（不过会在你完成一次休息之后提前消失），但它们绝对不会变质。食用以此创造的食物需要一个动作，食用后它将恢复 2d4+你的牧师等级 点生命值，并可以消除该生物正遭受着的一项特定负面状态（<strong>恐慌Frightened</strong> 或 <strong>中毒Poisoned</strong>；由食用者在食用时选择）。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "团队领域 Community Domain 2级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "22e3b58671ffd90f": {
+        "_id": "22e3b58671ffd90f",
+        "type": "utility",
+        "name": "准备盛宴",
+        "sort": 0,
+        "activation": {
+          "type": "minute",
+          "value": 10,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "duration": {
+          "units": "hour",
+          "value": "8",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "roll": {
+          "formula": "max(1, @abilities.wis.mod) * @scale.community-domain.feast-portions",
+          "name": "食物份数",
+          "prompt": false,
+          "visible": true
+        }
+      },
+      "bec0942b5ceda774": {
+        "_id": "bec0942b5ceda774",
+        "type": "heal",
+        "name": "食用一份盛宴",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "食用一份盛宴，并按原文选择要移除的状态。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "healing": {
+          "number": 2,
+          "denomination": 4,
+          "bonus": "@classes.cleric.levels",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 2,
+            "max": 16
+          }
+        }
+      },
+      "f6efacf3c98c3088": {
+        "_id": "f6efacf3c98c3088",
+        "type": "heal",
+        "name": "人民楷模：享用盛宴",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "食用一份盛宴。按正文选择移除恐慌或中毒，并可额外移除一项诅咒或疾病，包括对受诅咒物品的同调。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "cleric",
+          "level": {
+            "min": 17,
+            "max": null
+          }
+        },
+        "healing": {
+          "number": 2,
+          "denomination": 4,
+          "bonus": "@classes.cleric.levels",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "community-domain-channel-divinity-magnificent-feast",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!8756a17f043390fc"
+}

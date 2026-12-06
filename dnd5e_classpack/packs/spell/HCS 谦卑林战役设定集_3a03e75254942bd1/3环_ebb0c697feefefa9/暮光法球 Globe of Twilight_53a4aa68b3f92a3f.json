@@ -1,0 +1,147 @@
+{
+  "_id": "53a4aa68b3f92a3f",
+  "name": "暮光法球 Globe of Twilight",
+  "folder": "ebb0c697feefefa9",
+  "type": "spell",
+  "img": "icons/magic/movement/portal-vortex-orange.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "con",
+    "level": 3,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "10",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material",
+      "concentration"
+    ],
+    "materials": {
+      "value": "一滴沥青和一袋闪亮的沙子",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 咒法（德鲁伊、游侠、魔契师）</em> <br><strong>施法时间：</strong> 动作<br><strong>施法距离：</strong> \n自身（半径15尺，高15尺）<br><strong>法术成分：</strong>V、S、M（一滴沥青和一袋闪亮的沙子）<br><strong>持续时间：</strong>专注，至多10分钟<br>你将周围的区域笼罩在一个球形的点缀着微星的夜空中。暮色掩盖了你的盟友，却清晰地照亮了你的敌人。<br>受此法术影响的区域会因魔法阴影处于轻微遮蔽，其中的小星座柔和地闪烁。除了这些星星之外，只有由三环或更高的法术产生的光才能照亮球内的任何区域。非魔法光照在球体内不起作用，所有其他形式的魔法光照只能在其5尺内提供微光光照。<br>施放此法术时，你可以指定任意数量的生物在球体内被超自然的阴影遮蔽。被选择的生物在球体内时，在敏捷（隐匿）检定上具有优势，并可在任何时候尝试躲藏。在该法术范围外生物在对其感知（察觉）检定上具有劣势。<br>该区域内的所有其他生物都会被微缩星星的光芒所晕眩，导致它在球体内部的所有察觉检定具有劣势。当这些生物首次进入法术区域，或在该区域开始回合时、其必须进行一次感知豁免，否则就会陷入目盲，直到其回合结束。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "creature",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false,
+        "type": "cylinder",
+        "size": "15",
+        "height": "15"
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "632d140c25a40692": {
+        "_id": "632d140c25a40692",
+        "type": "save",
+        "name": "暮光法球 Globe of Twilight",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "cylinder",
+            "size": "15",
+            "height": "15"
+          },
+          "override": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        }
+      }
+    },
+    "identifier": "globe-of-twilight",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!53a4aa68b3f92a3f"
+}

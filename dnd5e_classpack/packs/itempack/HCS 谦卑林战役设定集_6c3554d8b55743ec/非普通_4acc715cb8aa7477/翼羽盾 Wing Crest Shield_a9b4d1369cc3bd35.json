@@ -1,0 +1,123 @@
+{
+  "_id": "a9b4d1369cc3bd35",
+  "name": "翼羽盾 Wing Crest Shield",
+  "folder": "4acc715cb8aa7477",
+  "type": "equipment",
+  "img": "icons/equipment/shield/pavise-wooden-wings-blue-white.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>护甲（盾牌），非普通（需同调）</em><br>当挥舞这面盾牌时，你的AC获得+1加值。 \n<br>你可以以一个动作说出其命令词来施放@UUID[Compendium.dnd5e_classpack.spell.Item.cGIrpk6h4Rf8QKV6]{造风术 gust of wind}  （豁免DC \n15）。一旦该盾牌被用来施放了这个法术，之后直至下个黎明前，它都不能再被用来施放这个法术。</p>",
+      "chat": ""
+    },
+    "quantity": 1,
+    "identified": true,
+    "equipped": false,
+    "type": {
+      "value": "shield",
+      "baseItem": "shield"
+    },
+    "rarities": [
+      "uncommon"
+    ],
+    "attunement": "required",
+    "attuned": false,
+    "properties": [
+      "mgc"
+    ],
+    "activities": {
+      "f90352aa9fcc71a6": {
+        "_id": "f90352aa9fcc71a6",
+        "type": "cast",
+        "name": "造风术",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "requireAttunement": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.cGIrpk6h4Rf8QKV6",
+          "level": 2,
+          "ability": "",
+          "spellbook": false,
+          "properties": [
+            "concentration"
+          ],
+          "challenge": {
+            "override": true,
+            "attack": "",
+            "save": "15"
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "1",
+      "spent": 0,
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ]
+    },
+    "armor": {
+      "value": 3,
+      "dex": null
+    },
+    "identifier": "wing-crest-shield",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!a9b4d1369cc3bd35"
+}

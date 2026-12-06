@@ -1,0 +1,242 @@
+{
+  "_id": "60a68151d246e7c5",
+  "name": "狩猎教程* Hunting Lessons*",
+  "folder": "feca5bf712a38637",
+  "type": "feat",
+  "img": "icons/consumables/food/berries-cream-bowl-mint-red.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>一名熟练的游侠教会了你如何利用你的魔法来找寻猎物身上的弱点。你可以消耗一次诗人激励的使用次数，将你周围90尺范围内能看到的一个生物作为你的猎物。此技艺需要你为其保持专注，至多可持续1小时。期间，你对猎物发动的所有武器攻击都会造成等同于你的吟游诗人激励骰的额外伤害。<br>达到第6级之后，你将这一技艺磨练至得以轻松追踪猎物的程度。技艺效应期间，只要你与猎物同处一个位面，你就能得知你与目标的大致方向与距离。<br>达到第14级之后，只要你的专注未中断，此技艺就可以持续至多24小时。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院 College of the Road",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "0765e5719d90c11b": {
+        "_id": "0765e5719d90c11b",
+        "type": "utility",
+        "name": "狩猎教程* Hunting Lessons*",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "6、14 级的强化和招牌技艺限制按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "90",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1",
+          "override": true,
+          "concentration": true,
+          "special": "",
+          "expiry": null
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 3,
+            "max": 13
+          }
+        }
+      },
+      "d2d10e3e9320f222": {
+        "_id": "d2d10e3e9320f222",
+        "type": "utility",
+        "name": "狩猎教程：维持至多 24 小时",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "选择一个可见生物作为猎物。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 14,
+            "max": null
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "90",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "duration": {
+          "units": "hour",
+          "value": "24",
+          "override": true,
+          "concentration": true,
+          "special": "",
+          "expiry": null
+        }
+      },
+      "e438b4c3a1b62270": {
+        "_id": "e438b4c3a1b62270",
+        "type": "utility",
+        "name": "狩猎教程：命中猎物的额外骰",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "标记仍持续，并且你以武器命中当前猎物。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "额外伤害骰",
+          "formula": "@scale.bard.inspiration",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-hunting-lessons",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!60a68151d246e7c5"
+}

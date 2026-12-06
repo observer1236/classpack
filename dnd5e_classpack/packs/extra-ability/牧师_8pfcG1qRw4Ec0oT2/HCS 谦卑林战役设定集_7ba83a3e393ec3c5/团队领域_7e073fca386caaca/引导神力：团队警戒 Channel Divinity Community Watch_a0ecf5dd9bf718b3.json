@@ -1,0 +1,195 @@
+{
+  "_id": "a0ecf5dd9bf718b3",
+  "name": "引导神力：团队警戒 Channel Divinity: Community Watch",
+  "folder": "7e073fca386caaca",
+  "type": "feat",
+  "img": "icons/equipment/shield/targe-copper-eye.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>自6级起，你可以引导神力，让你的队伍获得强烈的提防之心。此时，你将给予你自己、以及至多等同于你感知调整值名盟友（至少1名）来自你信仰神祇的恩惠。为获得恩惠，盟友必须可以看见你，并身处你周围30尺范围内。<br>\n每轮一次，受益于此恩惠的生物进行属性检定、豁免检定、或攻击检定时，如果该生物可以看见至少一名它自己的盟友，那么它就可以投掷一枚d6，并将骰值加入到检定中。<br>\n此恩惠将持续等同于你的感知调整值（至少1轮）轮。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "团队领域 Community Domain 6级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "933352c5a538cd60": {
+        "_id": "933352c5a538cd60",
+        "type": "utility",
+        "name": "赋予恩惠",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1, @abilities.wis.mod)",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "ally",
+            "count": "max(1, @abilities.wis.mod)",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "86739440795cdcc6": {
+        "_id": "86739440795cdcc6",
+        "type": "utility",
+        "name": "投掷团队警戒骰",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "受益者能看见自己的盟友时，本轮尚有可用的恩惠骰。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "1d6",
+          "name": "每轮恩惠骰",
+          "prompt": false,
+          "visible": true
+        }
+      },
+      "2dc6b13abc4cc277": {
+        "_id": "2dc6b13abc4cc277",
+        "type": "utility",
+        "name": "查看每轮可用恩惠骰数",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "每轮可用恩惠骰数",
+          "formula": "@scale.community-domain.watch-dice-per-round",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "community-domain-channel-divinity-community-watch",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!a0ecf5dd9bf718b3"
+}

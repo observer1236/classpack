@@ -1,0 +1,129 @@
+{
+  "_id": "b447d280cb6ef2e3",
+  "name": "羽化 Feathered Reach",
+  "folder": "ebb0c697feefefa9",
+  "type": "spell",
+  "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "trs",
+    "level": 3,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一根小羽毛",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>三环 变化（德鲁伊、游侠）</em> <br><strong>施法时间：</strong>动作<br><strong>施法距离：</strong>自身<br><strong>法术成分：</strong>S、M（一根小羽毛）<br><strong>持续时间：</strong>1 \n分钟<br>你的双臂会变成强有力的翅膀，你的手指变成长而优美的羽毛。此法术的效果持续1分钟，之后羽毛会逐渐脱落、当你的双臂恢复原状时，你会轻轻地漂浮到地面上。这个法术会给施法者带来以下增益：<br>以一个附赠动作，你可以飞行至多等同于你移动速度两倍的距离。你必须在移动结束后着陆，不过在此法术生效时，你不会受到坠落伤害，因为你的羽毛手臂会将你轻轻的带到地面上。<br>你可以用有力的羽臂将自己向上推，距离相当于你移动速度的一半。<br>在你的回合中可以使用一次此效果，并且可以与普通跳跃同时使用。<br>坠落时，你可以利用反作用力收紧双臂，在风中滑行。你可以向任何方向至多等同你移动速度的距离飞行，并选择落脚点。<br>在进行跳远或跳高时，你在所有的运动检定中具有优势。跳跃前不需要移动10尺，跳远的距离是正常情况下的三倍。<br>要使用此法术，你的双手必须必须没有持有盾牌和重型武器，也不能超载。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "3eb56358ef8967be": {
+        "_id": "3eb56358ef8967be",
+        "type": "utility",
+        "name": "羽化 Feathered Reach",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "feathered-reach",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!b447d280cb6ef2e3"
+}

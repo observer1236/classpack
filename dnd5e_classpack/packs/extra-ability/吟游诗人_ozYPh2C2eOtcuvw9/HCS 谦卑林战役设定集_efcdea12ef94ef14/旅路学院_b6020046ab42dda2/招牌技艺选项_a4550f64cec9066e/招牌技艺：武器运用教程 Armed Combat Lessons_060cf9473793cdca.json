@@ -1,0 +1,182 @@
+{
+  "_id": "060cf9473793cdca",
+  "name": "招牌技艺：武器运用教程 Armed Combat Lessons",
+  "folder": "a4550f64cec9066e",
+  "type": "feat",
+  "img": "icons/equipment/shield/heater-wooden-sword-green.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "8be5a4750cf7a8f1",
+      "name": "武器运用：防御站姿",
+      "img": "icons/equipment/shield/heater-wooden-sword-green.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "flags": {},
+      "description": "",
+      "statuses": [],
+      "duration": {
+        "value": 10,
+        "units": "minutes",
+        "expiry": null
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "168001f7da0fe2af",
+            "key": "system.attributes.ac.bonus",
+            "value": "+1",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": false
+      },
+      "_key": "!items.effects!060cf9473793cdca.8be5a4750cf7a8f1"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>选为招牌技艺后，可使用先攻时恢复的招牌激励来施展 @UUID[Compendium.dnd5e_classpack.extra-ability.Item.ddde86058142d9fd]{武器运用教程 Armed Combat Lessons}。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": [
+        "feat:college-of-the-road-armed-combat-lessons"
+      ]
+    },
+    "activities": {
+      "28015b66db0d8013": {
+        "_id": "28015b66db0d8013",
+        "type": "utility",
+        "name": "武器运用教程 Armed Combat Lessons",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "武器攻击时使用。选择将激励骰加到攻击骰或伤害骰，并应用事先选好的战斗风格。 本活动只使用先攻时取得的招牌激励储备。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:college-of-the-road-favorite-trick",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "8be5a4750cf7a8f1",
+            "uuid": null,
+            "level": {
+              "min": 14
+            },
+            "onSave": false
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "roll": {
+          "formula": "@scale.bard.inspiration",
+          "name": "攻击或伤害加值",
+          "prompt": false,
+          "visible": true
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 3,
+            "max": null
+          }
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-favorite-armed-combat-lessons",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!060cf9473793cdca"
+}

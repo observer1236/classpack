@@ -1,0 +1,223 @@
+{
+  "_id": "ddde86058142d9fd",
+  "name": "武器运用教程 Armed Combat Lessons",
+  "folder": "feca5bf712a38637",
+  "type": "feat",
+  "img": "icons/equipment/shield/heater-steel-sword-yellow-black.webp",
+  "sort": 0,
+  "effects": [
+    {
+      "_id": "7a4f6766e082c5ea",
+      "name": "武器运用：防御站姿",
+      "img": "icons/equipment/shield/heater-steel-sword-yellow-black.webp",
+      "type": "base",
+      "disabled": false,
+      "transfer": false,
+      "flags": {},
+      "description": "",
+      "statuses": [],
+      "duration": {
+        "value": 10,
+        "units": "minutes",
+        "expiry": null
+      },
+      "system": {
+        "changes": [
+          {
+            "_id": "168001f7da0fe2af",
+            "key": "system.attributes.ac.bonus",
+            "value": "+1",
+            "type": "add",
+            "phase": "initial",
+            "priority": 20,
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "conditions": "{}",
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "magical": false
+      },
+      "_key": "!items.effects!ddde86058142d9fd.7a4f6766e082c5ea"
+    }
+  ],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>一名老练的战士教会了你如何利用一些简单的战斗姿态，使你更好运用你手中的武器。当你获得这一旅者技艺时，从以下 \n战斗风格Fighting Styles \n中选择一项：<br> · <strong>箭术Archery</strong>：你使用远程武器进行攻击检定时具有+2加值。<br> · <strong>对决Dueling</strong>：单手持用一把近战武器，且并未同时持用其他武器时，你使用该武器进行攻击的伤害掷骰获得+2加值。<br> · <strong>巨武器战斗Great \nWeapon \nFighting</strong>：当你双手持用一把近战武器发动攻击时，如果你的伤害掷骰掷出1或2，则可以选择重掷。不过哪怕其仍是1或2，你都必须接受重掷的数值。此外，该武器必须具有双手或多用词条。<br> · <strong>双武器战斗Two-Weapon \nFighting</strong>：使用双持武器战斗时，你可以将相应属性调整值加到第二次攻击的伤害上。<br>当你进行一次武器攻击时，你可以消耗一次诗人激励的使用次数，并将你的诗人激励骰加入到此次攻击的攻击检定或伤害掷骰中。此外，你还将获得前文你所选择的那一项战斗风格的增益，持续10分钟。<br>达到第6级之后，你学会了如何调整你的姿态发起连续的攻击，以此形成一串致命的连击。当你处于战斗风格增益期间，你在你的回合中执行 <strong>攻击Attack</strong> 动作时可以发动两次攻击（而非原本的一次）。<br>达到第14级之后，你学会了如何利用战斗姿态掩盖自己的防御弱点。当你处于战斗风格增益期间，你的AC获得+1加值。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院 College of the Road",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "612a5596afb1d037": {
+        "_id": "612a5596afb1d037",
+        "type": "utility",
+        "name": "武器运用教程 Armed Combat Lessons",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "武器攻击时使用。选择将激励骰加到攻击骰或伤害骰，并应用事先选好的战斗风格。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [
+          {
+            "_id": "7a4f6766e082c5ea",
+            "uuid": null,
+            "level": {
+              "min": 14
+            },
+            "onSave": false
+          }
+        ],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        },
+        "roll": {
+          "formula": "@scale.bard.inspiration",
+          "name": "攻击或伤害加值",
+          "prompt": false,
+          "visible": true
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 3,
+            "max": null
+          }
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "0ffe59ffaef83b6d": {
+        "_id": "0ffe59ffaef83b6d",
+        "type": "utility",
+        "name": "武器运用：确认可攻击次数",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "战斗风格增益持续期间。14 级起同一增益也令 AC +1。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 6,
+            "max": null
+          }
+        },
+        "roll": {
+          "name": "本次攻击动作的攻击次数",
+          "formula": "2",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-armed-combat-lessons",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!ddde86058142d9fd"
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "466a72affbd1e45d",
+  "name": "提升视力 Elevated Sight",
+  "folder": "2f7c078c5ec177b2",
+  "type": "spell",
+  "img": "icons/magic/perception/hand-eye-fire-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "div",
+    "level": 1,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "concentration"
+    ],
+    "materials": {
+      "value": "",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>一环 预言（牧师、德鲁伊、游侠、魔契师、法师）</em> <br><strong>施法时间：</strong> \n动作<br><strong>施法距离：</strong>自身<br><strong>法术成分：</strong>V、S<br><strong>持续时间：</strong>专注，至多1分钟<br>你将目光投向天空，从更高有利位置观测。你通过一个隐形的传感器投射你的视野，该感应器会出现在你上方 \n120 尺处的位置。你可以如同正飞行一样透过传感器进行观察、从传感器的位置可以 \n360度全方位观察。传感器会随着你的移动而移动，并保持相对于你的高度。你可以使用附赠动作调整传感器的高度，但最多只能调整到距离你120尺的高度。<br>通过传感器观察时，你会陷入目盲，但你可以在通过传感器或通过自己的眼睛观察之间切换。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "aa4c63ed5c428e17": {
+        "_id": "aa4c63ed5c428e17",
+        "type": "utility",
+        "name": "提升视力 Elevated Sight",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "elevated-sight",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!466a72affbd1e45d"
+}

@@ -1,0 +1,189 @@
+{
+  "_id": "405885771ca8ffc0",
+  "name": "引导神力：圣夜祈唤 Channel Divinity: Invocation of Night",
+  "folder": "60a872140d802786",
+  "type": "feat",
+  "img": "icons/equipment/body/suit-military-flight.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>自2级起，你可以引导神力，驾驭夜幕之力，将敌人的视野笼罩在黑暗之下。<br>\n以一个动作，你展示自己的圣徽，使你周围30尺内的任何光源（不论是平庸光源还是魔法光源）熄灭。此外，任何身处你周围30尺范围内的敌对生物都必须各通过一次体质豁免。豁免失败的生物将陷入 目盲Blinded ，持续等同于你的牧师等级轮。因此目盲的生物可以在每个自己的回合结束时重新进行此豁免，直至豁免成功结束自己的目盲状态。对你而言处于 全身掩护Total Cover 的生物不会受到此特性的影响。<br>\n（译注：不写 非魔法Nonmagical，写 平庸Mundane，还得是它。）</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "黑夜领域 Night Domain 2级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "bbca47c0fcab11b4": {
+        "_id": "bbca47c0fcab11b4",
+        "type": "save",
+        "name": "引导神力：圣夜祈唤 Channel Divinity: Invocation of Night",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:channel-divinity",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false,
+            "type": "radius",
+            "size": "30"
+          },
+          "override": true
+        },
+        "range": {
+          "units": "self",
+          "special": "",
+          "override": true
+        },
+        "duration": {
+          "units": "round",
+          "value": "@classes.cleric.levels",
+          "override": true,
+          "concentration": false,
+          "special": "",
+          "expiry": null
+        }
+      },
+      "43c9a5dda7c5d251": {
+        "_id": "43c9a5dda7c5d251",
+        "type": "save",
+        "name": "圣夜祈唤：目标回合结束时重掷",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "仅仍因本特性目盲的目标重掷。成功后结束目盲。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "night-domain-channel-divinity-invocation-of-night",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!405885771ca8ffc0"
+}

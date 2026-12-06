@@ -1,0 +1,90 @@
+{
+  "_id": "55892f71aece5a39",
+  "name": "幻梦之纱 Veil of Dreams",
+  "folder": "60a872140d802786",
+  "type": "feat",
+  "img": "icons/magic/control/sleep-bubble-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>当你达到8级时，你完全精通了魔法睡眠的技艺。当你施展法术 <em>睡眠术Sleep</em> 时，决定该法术能影响多少点生命值的生物的那次掷骰中，你可以加入你的牧师等级作为加值。<br>\n此外，你可以自由决定法术范围内生物受到该法术影响的顺序。如果由你选择的某个生物其的生命值过高，无法被法术影响，那么该法术将略过它，尝试去影响顺序内下一个生物，依此类推。<br>\n不仅如此，任何陷入睡眠的生物还将无法被唤醒，持续直到你下一回合开始。<br>\n除上述变化之外，法术 <em>睡眠术Sleep</em> 的效应与原本相同。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "黑夜领域 Night Domain 8级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "96327b427615ab04": {
+        "_id": "96327b427615ab04",
+        "type": "utility",
+        "name": "计算睡眠术的生命值总量",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "缩放值选择施展睡眠术的环阶。施法时另按睡眠术消耗法术位；受影响顺序按本特性正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": true,
+            "max": "9"
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "name": "受影响的生命值总量",
+          "formula": "(3 + 2 * @scaling.value)d8 + @classes.cleric.levels",
+          "visible": true,
+          "prompt": false
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "night-domain-veil-of-dreams",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!55892f71aece5a39"
+}

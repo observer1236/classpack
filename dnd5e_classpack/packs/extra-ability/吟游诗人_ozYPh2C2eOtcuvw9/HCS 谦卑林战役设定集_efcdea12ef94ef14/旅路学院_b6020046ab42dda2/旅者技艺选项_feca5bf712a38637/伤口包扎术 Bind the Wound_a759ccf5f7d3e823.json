@@ -1,0 +1,191 @@
+{
+  "_id": "a759ccf5f7d3e823",
+  "name": "伤口包扎术 Bind the Wound",
+  "folder": "feca5bf712a38637",
+  "type": "feat",
+  "img": "icons/tools/medical/bandage-rough.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>一位久经沙场的圣武士教给你了一系列战中急救措施的基础知识。当你或你周围5尺范围内的盟友接受到任何形式的治疗时，你可以使用你的反应，消耗一次诗人激励的使用次数，使这次治疗获得等同于 \n激励骰骰出结果+你的感知调整值（至少+1） \n点额外治疗。为便于迅速包扎目标的伤口，你必须空出一只手才能使用此技艺。<br>达到第6级之后，你习得了如何辨别草药。使用此技艺提供额外治疗的同时，你还可以移除技艺目标正遭受的一项特定负面状态（<strong>中毒Poisoned</strong> 或 <strong>麻痹Paralyzed</strong>）。<br>达到第14级之后，你发掘到了战场急救的真正诀窍。你还可以移除此技艺目标正遭受的一项疾病。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院 College of the Road",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "1d5d55c220ce23ba": {
+        "_id": "1d5d55c220ce23ba",
+        "type": "heal",
+        "name": "伤口包扎术 Bind the Wound",
+        "sort": 0,
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "condition": "你或 5 尺内盟友接受治疗时，且你有一只空手。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": true
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@scale.bard.inspiration + max(1, @abilities.wis.mod)"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "ally",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      },
+      "3f3f24f20a57374b": {
+        "_id": "3f3f24f20a57374b",
+        "type": "utility",
+        "name": "伤口包扎：检查可移除的状况",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "原治疗已消费激励。6 级起可选中毒或麻痹；14 级起还可移除一项疾病。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 6,
+            "max": null
+          }
+        },
+        "range": {
+          "units": "ft",
+          "value": "5",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "ally",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-bind-the-wound",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!a759ccf5f7d3e823"
+}

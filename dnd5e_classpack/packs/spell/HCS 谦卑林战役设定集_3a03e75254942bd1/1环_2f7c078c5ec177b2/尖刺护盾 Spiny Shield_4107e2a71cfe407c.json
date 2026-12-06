@@ -1,0 +1,130 @@
+{
+  "_id": "4107e2a71cfe407c",
+  "name": "尖刺护盾 Spiny Shield",
+  "folder": "2f7c078c5ec177b2",
+  "type": "spell",
+  "img": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "abj",
+    "level": 1,
+    "activation": {
+      "type": "reaction",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "round",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "vocal",
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一支小羽毛笔",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>一环 防护（德鲁伊、游侠、术士、法师）</em> \n<br><strong>施法时间：</strong>反应<br><strong>施法距离：</strong>自身<br><strong>法术成分：</strong>V、S、M（一支小羽毛笔）<br><strong>持续时间：</strong>一轮<br>由魔法力场构成的尖刺般的虚无屏障阻挡在你和攻击者之间。当你被近战攻击命中时，屏障令你受到的伤害降低 \n2d4，并对攻击者造成等量的穿刺伤害。屏障对远程攻击无效，但仍可在法术持续期间AC+2(视为半身掩护）以抵抗它。<br><strong>升环施法。</strong>当你使用2环或更高环阶的法术位施展该法术时，每比1环高1环，法术的效果提高1d4。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "bb38805d0470300a": {
+        "_id": "bb38805d0470300a",
+        "type": "utility",
+        "name": "尖刺护盾 Spiny Shield",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "spiny-shield",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!4107e2a71cfe407c"
+}

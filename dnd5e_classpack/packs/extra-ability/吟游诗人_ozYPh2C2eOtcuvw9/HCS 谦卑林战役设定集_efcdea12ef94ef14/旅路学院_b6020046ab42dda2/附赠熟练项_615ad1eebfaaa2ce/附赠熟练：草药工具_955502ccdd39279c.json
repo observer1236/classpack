@@ -1,0 +1,69 @@
+{
+  "_id": "955502ccdd39279c",
+  "name": "附赠熟练：草药工具",
+  "folder": "615ad1eebfaaa2ce",
+  "type": "feat",
+  "img": "icons/tools/cooking/mortar-herbs-yellow.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>获得草药工具熟练。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "6ff50a8f1a50186c": {
+        "_id": "6ff50a8f1a50186c",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [
+            "tool:herb"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "草药工具"
+      }
+    },
+    "identifier": "college-of-the-road-bonus-herbalism",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!955502ccdd39279c"
+}

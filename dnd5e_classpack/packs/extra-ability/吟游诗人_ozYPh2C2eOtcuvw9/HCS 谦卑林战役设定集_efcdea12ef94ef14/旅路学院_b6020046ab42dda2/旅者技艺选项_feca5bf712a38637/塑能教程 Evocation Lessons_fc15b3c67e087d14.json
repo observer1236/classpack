@@ -1,0 +1,100 @@
+{
+  "_id": "fc15b3c67e087d14",
+  "name": "塑能教程* Evocation Lessons*",
+  "folder": "feca5bf712a38637",
+  "type": "feat",
+  "img": "icons/magic/fire/projectile-bolt-zigzag-orange.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>一名尊敬的法师与你分享了塑能魔法的秘密。当你选择此技艺时，选择一个你可以施展的伤害性法术。当你施展所选法术时，你可以消耗一次诗人激励的使用次数，将其伤害类型改为强酸、寒冷、火焰、闪电、或雷鸣伤害（在你施展法术时选择）。此外，投掷你的诗人激励骰，该法术造成的伤害增加 \n骰出数值+你的感知调整值（至少+1） \n点。<br>达到第6级时，你可以将你在此技艺中选择的法术改为另一个你已知的法术。<br>达到第14级时，你可以将你在此技艺中选择的法术改为另一个你已知的法术。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院 College of the Road",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "b5f09153e89fa2a9": {
+        "_id": "b5f09153e89fa2a9",
+        "type": "utility",
+        "name": "塑能教程* Evocation Lessons*",
+        "sort": 0,
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "condition": "6、14 级的强化和招牌技艺限制按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "roll": {
+          "formula": "@scale.bard.inspiration + max(1, @abilities.wis.mod)",
+          "name": "伤害加值",
+          "prompt": false,
+          "visible": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-evocation-lessons",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!fc15b3c67e087d14"
+}

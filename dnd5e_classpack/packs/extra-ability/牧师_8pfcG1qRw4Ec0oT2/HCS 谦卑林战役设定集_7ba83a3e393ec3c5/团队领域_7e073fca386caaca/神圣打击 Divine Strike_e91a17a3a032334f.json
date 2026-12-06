@@ -1,0 +1,109 @@
+{
+  "_id": "e91a17a3a032334f",
+  "name": "神圣打击 Divine Strike",
+  "folder": "7e073fca386caaca",
+  "type": "feat",
+  "img": "icons/consumables/plants/fern-sword-green.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>自8级起，你可以为你的武器注入惩戒不义行为的力量。每个你的回合一次，当你用武器攻击命中一个生物时，你可以使该攻击对目标造成额外的1d8点心灵伤害——他们曾经所做过的恶行，将以幻象的形式闪现在他们的眼前。如果本次攻击将敌人生命值降低至0，你可以选择令该生物以伤势稳定的状态倒下，亦或是直接死亡。当你达到14级后，额外伤害增加至2d8。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "团队领域 Community Domain 8级",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "7101354a2560a581": {
+        "_id": "7101354a2560a581",
+        "type": "damage",
+        "name": "神圣打击 Divine Strike",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "psychic"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.community-domain.divine-strike"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "community-domain-divine-strike",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!e91a17a3a032334f"
+}

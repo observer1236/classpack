@@ -1,0 +1,69 @@
+{
+  "_id": "46e271395b9baef2",
+  "name": "附赠熟练：盗贼工具",
+  "folder": "615ad1eebfaaa2ce",
+  "type": "feat",
+  "img": "icons/skills/trades/security-locksmith-key-gray.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>获得盗贼工具熟练。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "a1d4789c155624b7": {
+        "_id": "a1d4789c155624b7",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [
+            "tool:thief"
+          ],
+          "choices": [],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "盗贼工具"
+      }
+    },
+    "identifier": "college-of-the-road-bonus-thieves-tools",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!46e271395b9baef2"
+}

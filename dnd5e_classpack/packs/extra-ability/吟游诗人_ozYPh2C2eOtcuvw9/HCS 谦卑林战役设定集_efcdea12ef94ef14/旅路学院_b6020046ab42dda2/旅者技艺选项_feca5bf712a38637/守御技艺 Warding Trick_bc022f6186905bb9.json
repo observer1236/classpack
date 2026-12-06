@@ -1,0 +1,290 @@
+{
+  "_id": "bc022f6186905bb9",
+  "name": "守御技艺* Warding Trick*",
+  "folder": "feca5bf712a38637",
+  "type": "feat",
+  "img": "icons/equipment/finger/ring-shield-silver.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>一名温和尔雅的牧师教会了你如何引导魔力，将其转化为一层保护它人的守御面纱。以一个动作，你可以消耗一次诗人激励的使用次数，投掷你的诗人激励骰，并给予你周围60尺范围内你可见的一名盟友等同于 \n骰出数值+你的感知调整值（至少+1） \n点的临时生命值。此技艺创造的守御面纱需要你为其保持专注，至多可持续10分钟。<br>达到第6级之后，你的练习令你习得了如何编织出可以对那些伤害你盟友的人进行反击的守御面纱。任何对具有此技艺临时生命值的盟友造成伤害的生物都必须通过一次感知豁免。豁免失败时该生物将会受到等同于你的诗人激励骰的光耀伤害。<br>达到第14级之后，你习得了使你编织出的守御防护能力更上一层楼的方法。技艺效应期间，在每轮之中你的回合开始时，目标都会重新获得等同于 \n你的诗人激励骰+你的感知调整值（至少+1） 点临时生命值。这些新的临时生命值会取代那些之前的临时生命值。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院 College of the Road",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {
+      "4916161782587a97": {
+        "_id": "4916161782587a97",
+        "type": "heal",
+        "name": "守御技艺* Warding Trick*",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "6、14 级的强化和招牌技艺限制按正文。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:bardic-inspiration",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "special": "",
+          "override": true
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "ally",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@scale.bard.inspiration + max(1, @abilities.wis.mod)"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": true,
+          "special": "",
+          "expiry": null
+        }
+      },
+      "9775adcd9a0861ec": {
+        "_id": "9775adcd9a0861ec",
+        "type": "save",
+        "name": "伤害受护盟友时",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "第 6 级起，受护盟友仍有此技艺的临时生命值。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "wis",
+            "formula": ""
+          },
+          "visible": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": null,
+              "denomination": null,
+              "bonus": "",
+              "types": [
+                "radiant"
+              ],
+              "custom": {
+                "enabled": true,
+                "formula": "@scale.bard.inspiration"
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "onSave": "none",
+          "critical": {
+            "allow": false
+          }
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 6,
+            "max": null
+          }
+        }
+      },
+      "9aedbe5a077e8f34": {
+        "_id": "9aedbe5a077e8f34",
+        "type": "heal",
+        "name": "守御技艺：刷新临时生命值",
+        "sort": 0,
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "condition": "守御面纱仍持续，你的回合开始时，用新数值替换先前的临时生命值。",
+          "override": true
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": false,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "visibility": {
+          "identifier": "bard",
+          "level": {
+            "min": 14,
+            "max": null
+          }
+        },
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "temphp"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "@scale.bard.inspiration + max(1, @abilities.wis.mod)"
+          },
+          "scaling": {
+            "mode": "",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "ally",
+            "count": "1",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "special": "",
+          "override": true
+        }
+      }
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {},
+    "identifier": "college-of-the-road-warding-trick",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!bc022f6186905bb9"
+}

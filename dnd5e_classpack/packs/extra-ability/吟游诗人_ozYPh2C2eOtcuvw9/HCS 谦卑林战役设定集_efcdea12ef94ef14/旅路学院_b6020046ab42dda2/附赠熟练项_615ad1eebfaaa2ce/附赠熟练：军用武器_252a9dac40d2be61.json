@@ -1,0 +1,74 @@
+{
+  "_id": "252a9dac40d2be61",
+  "name": "附赠熟练：军用武器",
+  "folder": "615ad1eebfaaa2ce",
+  "type": "feat",
+  "img": "icons/creatures/fish/fish-marlin-swordfight-blue.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p>选择一把军用武器，获得其熟练。</p>",
+      "chat": ""
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "旅路学院",
+    "properties": [],
+    "prerequisites": {
+      "level": null,
+      "repeatable": false,
+      "items": []
+    },
+    "activities": {},
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "advancement": {
+      "edb90278e7660778": {
+        "_id": "edb90278e7660778",
+        "type": "Trait",
+        "level": 0,
+        "configuration": {
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "weapon:mar:*"
+              ]
+            }
+          ],
+          "mode": "default",
+          "allowReplacements": false
+        },
+        "value": {},
+        "name": "军用武器"
+      }
+    },
+    "identifier": "college-of-the-road-bonus-weapon",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!252a9dac40d2be61"
+}

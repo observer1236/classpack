@@ -1,0 +1,129 @@
+{
+  "_id": "4f9febb78402c957",
+  "name": "伏击猎物 Ambush Prey",
+  "folder": "3680d56252f7be56",
+  "type": "spell",
+  "img": "icons/magic/defensive/illusion-evasion-echo-purple.webp",
+  "sort": 0,
+  "effects": [],
+  "flags": {
+    "dnd5e_classpack": {
+      "content": {
+        "book": "HCS",
+        "rules": "2014",
+        "ua": false,
+        "thirdParty": true
+      }
+    }
+  },
+  "system": {
+    "school": "ill",
+    "level": 2,
+    "activation": {
+      "type": "action",
+      "value": 1,
+      "condition": ""
+    },
+    "range": {
+      "units": "self",
+      "special": ""
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1",
+      "expiry": null
+    },
+    "properties": [
+      "somatic",
+      "material"
+    ],
+    "materials": {
+      "value": "一根折断的树枝",
+      "consumed": false,
+      "cost": 0,
+      "supply": 0
+    },
+    "description": {
+      "value": "<p><em>二环 幻术（游侠）</em> <br><strong>施法时间：</strong> 动作<br><strong>施法距离：</strong>自身<br><strong>法术成分：</strong>S、M（一根折断的树枝）<br><strong>持续时间：</strong>1 \n小时<br>你引导原始的掠食能量，完美地隐藏自己的存在，让你能够出其不意地攻击目标。法术持续期间你会保持隐形，并在所有敏捷（隐匿）检定上具有优势。隐形持续至法术持续时间结束，但当你期间移动超过施法时的位置5尺或更远就会提前结束。<br>只要保持隐形，对任何未察觉您的目标发动的第一次攻击额外造成1d6 \n点伤害。这次攻击会结束法术。<br><strong>升环施法。</strong>当你使用三环或更高环阶的法术位施展该法术时，每比二环高一环，第一次攻击的额外伤害就会增加 1d6。</p>",
+      "chat": ""
+    },
+    "target": {
+      "prompt": true,
+      "affects": {
+        "type": "self",
+        "count": "",
+        "choice": false,
+        "special": ""
+      },
+      "template": {
+        "units": "ft",
+        "contiguous": false,
+        "stationary": false
+      },
+      "override": false
+    },
+    "ability": "",
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "activities": {
+      "e89a18d167883bc2": {
+        "_id": "e89a18d167883bc2",
+        "type": "utility",
+        "name": "伏击猎物 Ambush Prey",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "spellSlot": true,
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "effects": [],
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "target": {
+          "prompt": true,
+          "affects": {
+            "type": "self",
+            "count": "",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "override": false
+        }
+      }
+    },
+    "identifier": "ambush-prey",
+    "source": {
+      "book": "HCS",
+      "rules": "2014",
+      "custom": "谦卑林战役设定集",
+      "page": "",
+      "license": "",
+      "revision": 1
+    }
+  },
+  "_key": "!items!4f9febb78402c957"
+}
