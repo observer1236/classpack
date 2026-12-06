@@ -24,7 +24,52 @@
       "subtype": ""
     },
     "requirements": "月之术法等级 1",
-    "activities": {},
+    "activities": {
+      "moonFireCast0001": {
+        "_id": "moonFireCast0001",
+        "type": "cast",
+        "name": "月火：圣火术",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "target": {
+          "affects": {
+            "count": "2",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "template": {
+            "type": "",
+            "units": "ft",
+            "contiguous": false,
+            "stationary": false
+          },
+          "prompt": true,
+          "override": true
+        },
+        "spell": {
+          "uuid": "Compendium.dnd5e_classpack.spell.Item.yu8LatUOZ08ORwSU",
+          "ability": "cha",
+          "level": 0,
+          "spellbook": false,
+          "properties": [],
+          "challenge": {
+            "override": false
+          }
+        }
+      }
+    },
     "identifier": "moon-fire",
     "advancement": {},
     "enchant": {},
@@ -37,7 +82,23 @@
   },
   "effects": [],
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "moon-fire",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "systemId": "dnd5e",

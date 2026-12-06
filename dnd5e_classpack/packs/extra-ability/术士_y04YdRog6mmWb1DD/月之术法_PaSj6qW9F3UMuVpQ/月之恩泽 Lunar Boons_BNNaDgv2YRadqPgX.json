@@ -40,22 +40,29 @@
           "override": false
         },
         "consumption": {
+          "spellSlot": false,
           "targets": [
             {
               "type": "itemUses",
               "target": "",
               "value": "1",
               "scaling": {
-                "mode": "",
-                "formula": ""
+                "mode": ""
+              }
+            },
+            {
+              "type": "itemUses",
+              "target": "feat:font-of-magic",
+              "value": "-1",
+              "scaling": {
+                "mode": ""
               }
             }
           ],
           "scaling": {
             "allowed": false,
             "max": ""
-          },
-          "spellSlot": true
+          }
         },
         "description": {
           "chatFlavor": "",
@@ -191,7 +198,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "name": "减免 1 点超魔法术法点"
       }
     },
     "identifier": "lunar-boons",
@@ -206,7 +214,23 @@
   },
   "effects": [],
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "lunar-boons",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "systemId": "dnd5e",

@@ -31,71 +31,171 @@
     "requirements": "月之术法等级 18",
     "activities": {
       "dnd5eactivity000": {
-        "_id": "dnd5eactivity000",
-        "type": "save",
         "activation": {
           "type": "bonus",
           "value": 1,
-          "condition": "",
-          "override": false
-        },
-        "consumption": {
-          "targets": [],
-          "scaling": {
-            "allowed": false,
-            "max": ""
-          },
-          "spellSlot": true
-        },
-        "description": {
-          "chatFlavor": "",
-          "value": ""
-        },
-        "duration": {
-          "concentration": false,
-          "value": "",
-          "units": "inst",
-          "special": "",
-          "override": false,
-          "expiry": null
-        },
-        "effects": [],
-        "range": {
-          "units": "self",
-          "special": "",
           "override": false
         },
         "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "",
-            "size": "",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
           "affects": {
+            "type": "creature",
             "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
+            "choice": false
           },
-          "prompt": true,
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
           "override": false
         },
-        "uses": {
-          "spent": 0,
-          "max": "",
-          "recovery": []
+        "duration": {
+          "units": "inst",
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
         },
         "damage": {
-          "onSave": "half",
-          "parts": [],
-          "critical": {
-            "allow": false
+          "onSave": "none",
+          "parts": []
+        },
+        "_id": "dnd5eactivity000",
+        "type": "save",
+        "name": "满月",
+        "sort": 0,
+        "flags": {
+          "cat": {
+            "moonPhase": "full"
           }
+        },
+        "useConditionText": "workflow.actor.getFlag(\"cat\",\"lunarPhase\") === \"full\"",
+        "effects": [
+          {
+            "_id": "lunarFullBlind00",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        }
+      },
+      "lunarPaidfull000": {
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "override": false
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "_id": "lunarPaidfull000",
+        "type": "save",
+        "name": "满月（消耗术法点）",
+        "sort": 1000,
+        "flags": {
+          "cat": {
+            "moonPhase": "full"
+          }
+        },
+        "useConditionText": "workflow.actor.getFlag(\"cat\",\"lunarPhase\") === \"full\"",
+        "effects": [
+          {
+            "_id": "lunarFullBlind00",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:font-of-magic",
+              "value": "5",
+              "scaling": {
+                "mode": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        }
+      },
+      "lunarPhenonew000": {
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "override": false
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false
         },
         "save": {
           "ability": [
@@ -104,96 +204,340 @@
           "dc": {
             "calculation": "spellcasting",
             "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 10,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole"
+              }
+            }
+          ]
+        },
+        "_id": "lunarPhenonew000",
+        "type": "save",
+        "name": "朔月",
+        "sort": 100000,
+        "flags": {
+          "cat": {
+            "moonPhase": "new"
+          }
+        },
+        "useConditionText": "workflow.actor.getFlag(\"cat\",\"lunarPhase\") === \"new\"",
+        "effects": [
+          {
+            "_id": "lunarNewSlow0000",
+            "uuid": null,
+            "level": {},
+            "onSave": false
           },
-          "visible": true
+          {
+            "_id": "lunarNewInvis000",
+            "uuid": null,
+            "level": {}
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        }
+      },
+      "lunarPaidnew0000": {
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
         },
-        "sort": 0,
-        "img": null,
-        "behaviors": [],
-        "flags": {},
-        "visibility": {
-          "level": {},
-          "requireAttunement": false,
-          "requireIdentification": false,
-          "requireMagic": false
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "prompt": true
         },
-        "useConditionText": "",
-        "useConditionReason": "",
-        "effectConditionText": "",
-        "otherActivityId": null,
-        "macroData": {
-          "name": "",
-          "command": ""
+        "range": {
+          "units": "ft",
+          "value": "30",
+          "override": false
         },
-        "ignoreTraits": {
-          "idi": false,
-          "idr": false,
-          "idv": false,
-          "ida": false,
-          "idm": false
+        "duration": {
+          "units": "inst",
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 10,
+              "bonus": "",
+              "types": [
+                "necrotic"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "whole"
+              }
+            }
+          ]
+        },
+        "_id": "lunarPaidnew0000",
+        "type": "save",
+        "name": "朔月（消耗术法点）",
+        "sort": 101000,
+        "flags": {
+          "cat": {
+            "moonPhase": "new"
+          }
+        },
+        "useConditionText": "workflow.actor.getFlag(\"cat\",\"lunarPhase\") === \"new\"",
+        "effects": [
+          {
+            "_id": "lunarNewSlow0000",
+            "uuid": null,
+            "level": {},
+            "onSave": false
+          },
+          {
+            "_id": "lunarNewInvis000",
+            "uuid": null,
+            "level": {}
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:font-of-magic",
+              "value": "5",
+              "scaling": {
+                "mode": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        }
+      },
+      "lunarPhenoCres00": {
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "override": false
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false
+        },
+        "_id": "lunarPhenoCres00",
+        "type": "teleport",
+        "name": "新月",
+        "sort": 200000,
+        "flags": {
+          "cat": {
+            "moonPhase": "crescent"
+          }
+        },
+        "useConditionText": "workflow.actor.getFlag(\"cat\",\"lunarPhase\") === \"crescent\"",
+        "effects": [
+          {
+            "_id": "lunarCresResist0",
+            "uuid": null,
+            "level": {}
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "midiTeleport": {
+          "movers": "casterAndTargets",
+          "plan": "auto",
+          "blocked": "fail",
+          "requireSight": true
+        }
+      },
+      "lunarPaidCres000": {
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": false
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "range": {
+          "units": "ft",
+          "value": "60",
+          "override": false
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false
+        },
+        "_id": "lunarPaidCres000",
+        "type": "teleport",
+        "name": "新月（消耗术法点）",
+        "sort": 201000,
+        "flags": {
+          "cat": {
+            "moonPhase": "crescent"
+          }
+        },
+        "useConditionText": "workflow.actor.getFlag(\"cat\",\"lunarPhase\") === \"crescent\"",
+        "effects": [
+          {
+            "_id": "lunarCresResist0",
+            "uuid": null,
+            "level": {}
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "feat:font-of-magic",
+              "value": "5",
+              "scaling": {
+                "mode": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "midiTeleport": {
+          "movers": "casterAndTargets",
+          "plan": "auto",
+          "blocked": "fail",
+          "requireSight": true
+        }
+      },
+      "lunarFullHeal000": {
+        "_id": "lunarFullHeal000",
+        "name": "满月治疗",
+        "type": "heal",
+        "healing": {
+          "number": null,
+          "denomination": null,
+          "bonus": "",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": true,
+            "formula": "3d8"
+          },
+          "scaling": {
+            "mode": "whole",
+            "number": null,
+            "formula": ""
+          },
+          "modifiers": []
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "prompt": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          }
+        },
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
         },
         "midiProperties": {
-          "ignoreTraits": [],
-          "triggeredActivityId": "none",
-          "triggeredActivityConditionText": "",
-          "triggeredActivityTargets": "targets",
-          "triggeredActivityRollAs": "self",
-          "triggeredActivityConsume": true,
-          "triggeredActivityConfigure": true,
-          "autoConsume": false,
-          "forceConsumeDialog": "default",
-          "forceRollDialog": "default",
-          "forceDamageDialog": "default",
-          "confirmTargets": "default",
-          "autoTargetType": "any",
-          "autoTargetAction": "default",
-          "automationOnly": false,
-          "otherActivityCompatible": true,
-          "otherActivityAsParentType": true,
-          "identifier": "",
-          "displayActivityName": false,
-          "rollMode": "default",
-          "chooseEffects": false,
-          "toggleEffect": false,
-          "ignoreFullCover": false,
-          "removeChatButtons": "default",
-          "magicEffect": false,
-          "magicDamage": false,
-          "noConcentrationCheck": false,
-          "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
-        },
-        "isOverTimeFlag": false,
-        "overTimeProperties": {
-          "saveRemoves": true,
-          "rollAs": "target",
-          "preRemoveConditionText": "",
-          "postRemoveConditionText": ""
-        },
-        "regionBehavior": {
-          "enabled": false,
-          "dispositionFilter": -1,
-          "excludeSource": true,
-          "oncePerTurn": true,
-          "wallRestriction": "none",
-          "regionVisibility": 2,
-          "attachToken": "default",
-          "templateOrigin": "default",
-          "rules": []
-        },
-        "regionLight": {
-          "enabled": false,
-          "dim": 0,
-          "bright": 0,
-          "color": null,
-          "alpha": 0.5,
-          "luminosity": 0.5,
-          "animationType": "",
-          "animationSpeed": 5,
-          "animationIntensity": 5
-        },
-        "otherActivityAsParentType": true,
-        "friendlySave": "default"
+          "automationOnly": true
+        }
       }
     },
     "identifier": "lunar-phenomenon",
@@ -206,9 +550,282 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "lunarFullBlind00",
+      "name": "月之异象：目盲",
+      "img": "icons/magic/defensive/barrier-shield-dome-deflect-teal.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [
+        "blinded"
+      ],
+      "system": {
+        "changes": []
+      },
+      "duration": {
+        "units": "rounds",
+        "value": 1,
+        "expiry": "turnEnd"
+      },
+      "flags": {},
+      "_key": "!items.effects!6pO6buPK01H57vW8.lunarFullBlind00"
+    },
+    {
+      "_id": "lunarNewSlow0000",
+      "name": "月之异象：速度为零",
+      "img": "icons/magic/defensive/barrier-shield-dome-deflect-teal.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.speeds.walk",
+            "value": 0,
+            "type": "override",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.attributes.movement.speeds.fly",
+            "value": 0,
+            "type": "override",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.attributes.movement.speeds.swim",
+            "value": 0,
+            "type": "override",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.attributes.movement.speeds.climb",
+            "value": 0,
+            "type": "override",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.attributes.movement.speeds.burrow",
+            "value": 0,
+            "type": "override",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          }
+        ]
+      },
+      "duration": {
+        "units": "rounds",
+        "value": 1,
+        "expiry": "turnEnd"
+      },
+      "flags": {},
+      "_key": "!items.effects!6pO6buPK01H57vW8.lunarNewSlow0000"
+    },
+    {
+      "_id": "lunarNewInvis000",
+      "name": "月之异象：隐形",
+      "img": "icons/magic/defensive/barrier-shield-dome-deflect-teal.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [
+        "invisible"
+      ],
+      "system": {
+        "changes": []
+      },
+      "duration": {
+        "units": "rounds",
+        "value": 1,
+        "expiry": "turnEnd"
+      },
+      "flags": {
+        "dae": {
+          "selfTargetAlways": true,
+          "specialDuration": [
+            "1Attack",
+            "1Spell"
+          ]
+        }
+      },
+      "_key": "!items.effects!6pO6buPK01H57vW8.lunarNewInvis000"
+    },
+    {
+      "_id": "lunarCresResist0",
+      "name": "月之异象：伤害抗性",
+      "img": "icons/magic/defensive/barrier-shield-dome-deflect-teal.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "acid",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "bludgeoning",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "cold",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "fire",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "force",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "lightning",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "necrotic",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "piercing",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "poison",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "psychic",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "radiant",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "slashing",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "thunder",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          }
+        ]
+      },
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": "sourceStart"
+      },
+      "flags": {
+        "dae": {
+          "selfTargetAlways": true
+        }
+      },
+      "_key": "!items.effects!6pO6buPK01H57vW8.lunarCresResist0"
+    }
+  ],
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "lunar-phenomenon",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "systemId": "dnd5e",

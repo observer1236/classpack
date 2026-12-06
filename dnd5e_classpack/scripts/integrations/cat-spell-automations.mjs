@@ -31,7 +31,6 @@ import { bastionOfLaw } from "./bastion-of-law.mjs";
 import { clockworkCavalcade } from "./clockwork-cavalcade.mjs";
 import { eldritchStrike } from "./eldritch-strike.mjs";
 import { battleragerCharge } from "./battlerager-charge.mjs";
-
 import { sharpenTheBlade } from "./sharpen-the-blade.mjs";
 import { unerringAccuracy } from "./unerring-accuracy.mjs";
 import { mortalBulwark } from "./mortal-bulwark.mjs";
@@ -43,8 +42,16 @@ import { championChallenge, registerChampionChallenge } from "./champion-challen
 import { embodimentOfTheLaw } from "./embodiment-of-the-law.mjs";
 import { voiceOfAuthority } from "./voice-of-authority.mjs";
 import { ordersWrath } from "./orders-wrath.mjs";
+import { moonFire } from "./moon-fire.mjs";
+import { lunarBoons, lunarEmbodiment, waxingAndWaning, lunarEmpowerment, lunarPhenomenon } from "./lunar-sorcery.mjs";
 
 const features = {
+  "lunar-phenomenon": { id: "6pO6buPK01H57vW8", macro: lunarPhenomenon },
+  "lunar-empowerment": { id: "5KjxUbqZwzdTyNoA", macro: lunarEmpowerment },
+  "waxing-and-waning": { id: "uaTAid19VLIGlP7S", macro: waxingAndWaning },
+  "lunar-boons": { id: "BNNaDgv2YRadqPgX", macro: lunarBoons },
+  "lunar-embodiment": { id: "93SWuqQa3gbWs70m", macro: lunarEmbodiment },
+  "moon-fire": { id: "Jgr0YniF73oALVYy", macro: moonFire },
   "sharpen-the-blade": { id: "7ShzwIqbtJW9M2cg", macro: sharpenTheBlade },
   "unerring-accuracy": { id: "gRkU4RaaZC8IY85b", macro: unerringAccuracy },
   "mortal-bulwark": { id: "rt2w2oWZgdNmOm3n", macro: mortalBulwark },

@@ -35,12 +35,12 @@
           "override": false
         },
         "consumption": {
+          "spellSlot": false,
           "targets": [],
           "scaling": {
             "allowed": false,
             "max": ""
-          },
-          "spellSlot": true
+          }
         },
         "description": {
           "chatFlavor": "",
@@ -61,24 +61,12 @@
           "override": false
         },
         "target": {
-          "template": {
-            "count": "",
-            "contiguous": false,
-            "type": "radius",
-            "size": "20",
-            "width": "",
-            "height": "",
-            "units": "ft",
-            "stationary": false
-          },
           "affects": {
+            "type": "self",
             "count": "",
-            "type": "",
-            "choice": false,
-            "special": ""
+            "choice": false
           },
-          "prompt": true,
-          "override": false
+          "prompt": false
         },
         "uses": {
           "spent": 0,
@@ -101,7 +89,7 @@
           "requireIdentification": false,
           "requireMagic": false
         },
-        "useConditionText": "",
+        "useConditionText": "workflow.actor.getFlag(\"cat\",\"lunarPhase\") === \"full\"",
         "useConditionReason": "",
         "effectConditionText": "",
         "otherActivityId": null,
@@ -176,7 +164,8 @@
           "animationSpeed": 5,
           "animationIntensity": 5
         },
-        "otherActivityAsParentType": true
+        "otherActivityAsParentType": true,
+        "name": "开启或熄灭月光"
       }
     },
     "identifier": "lunar-empowerment",
@@ -189,9 +178,150 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "lunarBright00000",
+      "name": "满月月光",
+      "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "key": "check",
+            "value": 1,
+            "type": "dnd5e.advantage",
+            "conditions": "[{\"k\":\"roll.skill\",\"o\":\"in\",\"v\":[\"inv\",\"prc\"]}]",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          }
+        ]
+      },
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": null
+      },
+      "flags": {
+        "cat": {
+          "lunarEmpowerment": "full",
+          "macros": {
+            "effect": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "lunar-empowerment",
+                "rules": "2014"
+              }
+            ]
+          }
+        }
+      },
+      "_key": "!items.effects!5KjxUbqZwzdTyNoA.lunarBright00000"
+    },
+    {
+      "_id": "lunarNewMoon0000",
+      "name": "朔月",
+      "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "key": "check",
+            "value": 1,
+            "type": "dnd5e.advantage",
+            "conditions": "[{\"k\":\"roll.skill\",\"v\":\"ste\"},{\"k\":\"roll.ability\",\"v\":\"dex\"}]",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          }
+        ]
+      },
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": null
+      },
+      "flags": {
+        "cat": {
+          "lunarEmpowerment": "new"
+        }
+      },
+      "_key": "!items.effects!5KjxUbqZwzdTyNoA.lunarNewMoon0000"
+    },
+    {
+      "_id": "lunarCrescent000",
+      "name": "新月",
+      "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "necrotic",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "radiant",
+            "type": "add",
+            "conditions": "{}",
+            "phase": "initial",
+            "priority": 20,
+            "replacement": ""
+          }
+        ]
+      },
+      "duration": {
+        "units": "seconds",
+        "value": null,
+        "expiry": null
+      },
+      "flags": {
+        "cat": {
+          "lunarEmpowerment": "crescent"
+        }
+      },
+      "_key": "!items.effects!5KjxUbqZwzdTyNoA.lunarCrescent000"
+    }
+  ],
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "lunar-empowerment",
+            "rules": "2014"
+          }
+        ],
+        "skill": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "lunar-empowerment",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "systemId": "dnd5e",
