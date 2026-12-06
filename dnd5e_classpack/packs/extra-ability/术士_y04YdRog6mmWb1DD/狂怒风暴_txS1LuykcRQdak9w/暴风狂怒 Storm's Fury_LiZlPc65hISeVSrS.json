@@ -133,7 +133,7 @@
           "cat": {
             "genericConfig": {
               "chris-premades": {
-                "pushOnHit": {
+                "pushOnFail": {
                   "distance": "20",
                   "choose": false,
                   "stopAdjacent": false,
@@ -149,7 +149,7 @@
               "roll": [
                 {
                   "source": "chris-premades",
-                  "identifier": "pushOnHit",
+                  "identifier": "pushOnFail",
                   "rules": "all"
                 }
               ]
@@ -325,6 +325,14 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "storms-fury",
+        "rules": "2014",
+        "version": "1.0.0"
+      }
     }
   },
   "_stats": {

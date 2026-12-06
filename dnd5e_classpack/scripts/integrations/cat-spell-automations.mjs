@@ -3,6 +3,7 @@ import { ravenousVoid } from "./ravenous-void.mjs";
 import { arcaneDeflection } from "./arcane-deflection.mjs";
 import { deflectingShroud } from "./deflecting-shroud.mjs";
 import { instinctiveCharm } from "./instinctive-charm.mjs";
+import { counterspell } from "./counterspell.mjs";
 import { dispelMagic } from "./dispel-magic.mjs";
 import { powerSurge } from "./power-surge.mjs";
 import { guardedMind } from "./guarded-mind.mjs";
@@ -188,6 +189,7 @@ Hooks.once("setup", () => {
   cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "planar-warrior-mark", ...planarWarriorMark });
   registerUnwaveringMarkCleanup();
   cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "unwavering-mark-effect", ...unwaveringMarkEffect });
+  cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "counterspell", ...counterspell });
   cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier: "dispel-magic", ...dispelMagic });
   for (const [identifier, { macro }] of Object.entries(features)) {
     cat.api.registerFnMacro({ source: "dnd5e_classpack", identifier, ...macro });
@@ -208,12 +210,21 @@ Hooks.once("catReady", () => {
   cat.api.registerAutomations([
     { identifier: "silvery-barbs", uuid: "Compendium.dnd5e_classpack.spell.Item.SRXFuIkZsIJecpSi", type: "spell", version },
     { identifier: "ravenous-void", uuid: "Compendium.dnd5e_classpack.spell.Item.jW7PSiC6nwFx2zyV", type: "spell", version },
+    { identifier: "counterspell", uuid: "Compendium.dnd5e_classpack.spell.Item.895yeeloz2EhpEYC", type: "spell", version: counterspell.version },
     { identifier: "dispel-magic", uuid: "Compendium.dnd5e_classpack.spell.Item.as6xgBANCbyoWPXX", type: "spell", version: dispelMagic.version },
 
     ...(game.modules.get("chris-premades")?.active ? [
       { identifier: "benign-transposition", uuid: "Compendium.dnd5e_classpack.class-abilityphb.Item.HgAQFcV5JFxGLmKf", type: "feat", featType: "class", version },
       { identifier: "superiority-dice", uuid: "Compendium.dnd5e_classpack.class-abilityphb.Item.etA1oLtnnD27jna2", type: "feat", featType: "class", version },
       { identifier: "dimension-door", uuid: "Compendium.dnd5e_classpack.spell.Item.u86hMx0ODfccAtu8", type: "spell", version },
+      { identifier: "psychic-blades-whispers", uuid: "Compendium.dnd5e_classpack.extra-ability.Item.krzQeK2QuWmhc4C1", type: "feat", featType: "class", version: "1.0.0" },
+      { identifier: "protective-field", uuid: "Compendium.dnd5e_classpack.extra-ability.Item.IGFbodPoYQ6aujAT", type: "feat", featType: "class", version: "1.0.0" },
+      { identifier: "psionic-strike", uuid: "Compendium.dnd5e_classpack.extra-ability.Item.uaPefnuz8mYlc7Th", type: "feat", featType: "class", version: "1.0.0" },
+      { identifier: "storms-fury", uuid: "Compendium.dnd5e_classpack.extra-ability.Item.LiZlPc65hISeVSrS", type: "feat", featType: "class", version: "1.0.0" },
+      { identifier: "hand-of-ultimate-mercy", uuid: "Compendium.dnd5e_classpack.extra-ability.Item.gDsqXKtRpltzhHLP", type: "feat", featType: "class", version: "1.0.0" },
+      { identifier: "mastery-of-death", uuid: "Compendium.dnd5e_classpack.extra-ability.Item.w0IMquliwMc0Awb4", type: "feat", featType: "class", version: "1.0.0" },
+      { identifier: "demolishing-might", uuid: "Compendium.dnd5e_classpack.extra-ability.Item.H71jDR9VzqPUYgi7", type: "feat", featType: "class", version: "1.0.0" },
+      { identifier: "banishing-smite", uuid: "Compendium.dnd5e_classpack.spell.Item.2CIeVJ6dzmDcGfic", type: "spell", version: "1.0.0" },
     ] : []),
     ...Object.entries(features).map(([identifier, { id, macro, pack = "extra-ability" }]) => ({
       identifier,
