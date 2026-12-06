@@ -25,7 +25,25 @@
     "requirements": "斥候等级 3",
     "activities": {},
     "identifier": "survivalist",
-    "advancement": {},
+    "advancement": {
+      "pboUNRxTVPJlrjbX": {
+        "name": "",
+        "type": "Trait",
+        "_id": "pboUNRxTVPJlrjbX",
+        "configuration": {
+          "allowReplacements": false,
+          "choices": [],
+          "grants": [
+            "skills:sur",
+            "skills:nat"
+          ],
+          "mode": "forcedExpertise"
+        },
+        "flags": {},
+        "level": 0,
+        "hint": ""
+      }
+    },
     "cover": null,
     "crewed": false,
     "enchant": {},
@@ -36,79 +54,7 @@
     },
     "properties": []
   },
-  "effects": [
-    {
-      "_id": "tAaH1N9Er0IgLijR",
-      "disabled": false,
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "origin": "Compendium.dnd5e_classpack.extra-ability.g7PSjAUIkd11YW3I",
-      "transfer": true,
-      "flags": {},
-      "tint": "#ffffff",
-      "_stats": {
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "name": "获得自然、生存熟练",
-      "img": "icons/tools/navigation/map-simple-tree.webp",
-      "type": "base",
-      "system": {
-        "changes": [
-          {
-            "key": "system.skills.sur.value",
-            "value": 1,
-            "priority": null,
-            "type": "upgrade",
-            "phase": "initial",
-            "_id": "mEg4QmvQtsL9nrxu",
-            "conditions": "{}",
-            "replacement": ""
-          },
-          {
-            "key": "system.skills.nat.value",
-            "value": 1,
-            "priority": null,
-            "type": "upgrade",
-            "phase": "initial",
-            "_id": "1U4UrcF4d4n3hdXV",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": null,
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": false,
-        "rider": {
-          "statuses": []
-        }
-      },
-      "description": "",
-      "statuses": [],
-      "sort": 0,
-      "start": null,
-      "showIcon": 1,
-      "folder": null,
-      "_key": "!items.effects!g7PSjAUIkd11YW3I.tAaH1N9Er0IgLijR"
-    }
-  ],
+  "effects": [],
   "folder": "76DibarHVTaLqKPV",
   "sort": 36200000,
   "flags": {
