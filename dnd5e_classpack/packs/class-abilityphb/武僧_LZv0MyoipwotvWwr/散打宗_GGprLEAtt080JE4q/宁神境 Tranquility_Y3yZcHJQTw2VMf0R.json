@@ -19,7 +19,7 @@
     },
     "uses": {
       "max": "1",
-      "spent": 1,
+      "spent": 0,
       "recovery": [
         {
           "period": "lr",
@@ -42,8 +42,8 @@
             "somatic",
             "material"
           ],
-          "spellbook": true,
-          "ability": ""
+          "spellbook": false,
+          "ability": "wis"
         },
         "_id": "QugFnX29M31CPqAf",
         "sort": 0,
@@ -57,7 +57,7 @@
           "scaling": {
             "allowed": false
           },
-          "spellSlot": true,
+          "spellSlot": false,
           "targets": [
             {
               "type": "itemUses",
@@ -72,11 +72,11 @@
           "value": ""
         },
         "duration": {
-          "units": "day",
+          "units": "spec",
           "concentration": false,
           "override": true,
           "expiry": "longRest",
-          "value": "1"
+          "value": ""
         },
         "range": {
           "units": "self",
@@ -89,10 +89,11 @@
             "stationary": false
           },
           "affects": {
-            "choice": false
+            "choice": false,
+            "type": "self"
           },
-          "override": false,
-          "prompt": true
+          "override": true,
+          "prompt": false
         },
         "uses": {
           "spent": 0,
@@ -154,7 +155,11 @@
         "name": "",
         "img": "",
         "behaviors": [],
-        "flags": {},
+        "flags": {
+          "cat": {
+            "hidden": true
+          }
+        },
         "visibility": {
           "level": {
             "min": null,
@@ -238,7 +243,23 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "rest": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "tranquility",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

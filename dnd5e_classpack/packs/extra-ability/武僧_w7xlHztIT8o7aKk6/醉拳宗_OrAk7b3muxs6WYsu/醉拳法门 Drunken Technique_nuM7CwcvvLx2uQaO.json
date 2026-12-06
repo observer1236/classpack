@@ -43,9 +43,9 @@
       "_id": "CSt6BEGVerNp2sIr",
       "disabled": false,
       "duration": {
-        "value": 1,
-        "units": "turns",
-        "expiry": "turnStart",
+        "units": "seconds",
+        "value": null,
+        "expiry": "turnEnd",
         "expired": false
       },
       "origin": "Compendium.dnd5e_classpack.extra-ability.nuM7CwcvvLx2uQaO",
@@ -65,10 +65,13 @@
         },
         "core": {
           "overlay": false
+        },
+        "cat": {
+          "identifier": "drunken-technique"
         }
       },
       "tint": "#ffffff",
-      "name": "增加 10 尺步行速度",
+      "name": "Disengage",
       "description": "",
       "statuses": [],
       "_stats": {
@@ -82,7 +85,7 @@
         "duplicateSource": null,
         "exportSource": null
       },
-      "img": null,
+      "img": "systems/dnd5e/icons/svg/action/disengage.svg",
       "type": "base",
       "system": {
         "changes": [
@@ -144,7 +147,23 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "drunken-technique",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

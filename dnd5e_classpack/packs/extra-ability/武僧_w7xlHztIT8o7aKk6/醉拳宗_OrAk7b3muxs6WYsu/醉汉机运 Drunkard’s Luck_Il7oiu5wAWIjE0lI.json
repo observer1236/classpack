@@ -49,7 +49,7 @@
             "allowed": false,
             "max": ""
           },
-          "spellSlot": true
+          "spellSlot": false
         },
         "description": {
           "chatFlavor": "",
@@ -142,7 +142,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "drunkards-luck",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -229,7 +229,51 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "drunkards-luck",
+            "rules": "2014"
+          }
+        ],
+        "check": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "drunkards-luck",
+            "rules": "2014"
+          }
+        ],
+        "skill": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "drunkards-luck",
+            "rules": "2014"
+          }
+        ],
+        "tool": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "drunkards-luck",
+            "rules": "2014"
+          }
+        ],
+        "save": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "drunkards-luck",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",
