@@ -20,7 +20,16 @@
     "uses": {
       "max": "1",
       "spent": 0,
-      "recovery": []
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "recoverAll"
+        },
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ]
     },
     "requirements": "怪物杀手等级 11",
     "activities": {
@@ -154,7 +163,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "magic-users-nemesis",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -165,7 +174,8 @@
           "magicDamage": false,
           "noConcentrationCheck": false,
           "skipConcentrationCheck": false,
-          "autoCEEffects": "default"
+          "autoCEEffects": "default",
+          "targetMustBeSeen": true
         },
         "isOverTimeFlag": false,
         "overTimeProperties": {
@@ -218,7 +228,31 @@
   "folder": "N3oKFDOYUcf9hc0k",
   "sort": 10500000,
   "flags": {
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "magic-users-nemesis",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "magic-users-nemesis",
+            "rules": "2014"
+          }
+        ],
+        "move": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "magic-users-nemesis",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

@@ -86,11 +86,21 @@ import { feyReinforcements } from "./fey-reinforcements.mjs";
 import { gatheredSwarm } from "./gathered-swarm.mjs";
 import { writhingTide } from "./writhing-tide.mjs";
 import { swarmingDispersal } from "./swarming-dispersal.mjs";
+import { huntersSense } from "./hunters-sense.mjs";
+import { slayersPrey } from "./slayers-prey.mjs";
+import { supernaturalDefense } from "./supernatural-defense.mjs";
+import { slayersCounter } from "./slayers-counter.mjs";
+import { magicUsersNemesis } from "./magic-users-nemesis.mjs";
 
 const features = {
   "gathered-swarm": { id: "PTCrPW76ym8UFl6t", macro: gatheredSwarm },
   "writhing-tide": { id: "x5rkrFYjoYkkY1jj", macro: writhingTide },
   "swarming-dispersal": { id: "IMV7fmo8A5rk0rzm", macro: swarmingDispersal },
+  "hunters-sense": { id: "kIUKnDJ9qdscR3zt", macro: huntersSense },
+  "slayers-prey": { id: "zJRRsdKNnidyjqQD", macro: slayersPrey },
+  "supernatural-defense": { id: "YMVLurWdUfCApbPa", macro: supernaturalDefense },
+  "magic-users-nemesis": { id: "6tL2DF7EFrYNcZki", macro: magicUsersNemesis },
+  "slayers-counter": { id: "FghPh1QoXjq2lH5W", macro: slayersCounter },
   "fey-reinforcements": { id: "DcQOhZPhVZbslq9W", macro: feyReinforcements },
   "shadowy-dodge": { id: "PdBrw1PES4UJnlVT", macro: shadowyDodge },
   "stalkers-flurry": { id: "lvgd0LAWO41fbYRk", macro: stalkersFlurry },
