@@ -71,8 +71,8 @@
         },
         "effects": [],
         "range": {
-          "value": "30",
-          "units": "ft",
+          "value": "",
+          "units": "self",
           "special": "",
           "override": false
         },
@@ -88,12 +88,12 @@
             "stationary": false
           },
           "affects": {
-            "count": "1",
-            "type": "space",
+            "count": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
-          "prompt": true,
+          "prompt": false,
           "override": false
         },
         "uses": {
@@ -150,7 +150,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "swarming-dispersal",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -226,6 +226,23 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "swarming-dispersal",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "swarming-dispersal",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "ownership": {

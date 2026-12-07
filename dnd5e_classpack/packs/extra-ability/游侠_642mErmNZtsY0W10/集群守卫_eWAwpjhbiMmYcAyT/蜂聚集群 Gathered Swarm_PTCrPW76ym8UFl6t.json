@@ -28,7 +28,7 @@
         "_id": "dnd5eactivity000",
         "type": "damage",
         "activation": {
-          "type": "",
+          "type": "special",
           "value": 0,
           "condition": "",
           "override": false
@@ -54,9 +54,10 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
+          "units": "any",
           "special": "",
-          "override": false
+          "override": false,
+          "value": ""
         },
         "target": {
           "template": {
@@ -70,8 +71,8 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
-            "type": "",
+            "count": "1",
+            "type": "creature",
             "choice": false,
             "special": ""
           },
@@ -90,15 +91,15 @@
           },
           "parts": [
             {
-              "number": 1,
-              "denomination": 6,
+              "number": null,
+              "denomination": null,
               "bonus": "",
               "types": [
                 "piercing"
               ],
               "custom": {
-                "enabled": false,
-                "formula": ""
+                "enabled": true,
+                "formula": "@scale.swarmkeeper.swarm-extra-damage"
               },
               "scaling": {
                 "mode": "whole",
@@ -152,7 +153,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "swarm-damage",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -193,6 +194,168 @@
           "animationType": "",
           "animationSpeed": 5,
           "animationIntensity": 5
+        },
+        "name": "集群伤害"
+      },
+      "swarmPush0000001": {
+        "_id": "swarmPush0000001",
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "value": 0,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "units": "inst",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "units": "any",
+          "special": "",
+          "override": false,
+          "value": ""
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "1",
+            "type": "creature",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "max": "",
+          "recovery": []
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "sort": 100000,
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "useConditionText": "",
+        "useConditionReason": "",
+        "effectConditionText": "",
+        "otherActivityId": null,
+        "macroData": {
+          "name": "",
+          "command": ""
+        },
+        "ignoreTraits": {
+          "idi": false,
+          "idr": false,
+          "idv": false,
+          "ida": false,
+          "idm": false
+        },
+        "midiProperties": {
+          "ignoreTraits": [],
+          "triggeredActivityId": "none",
+          "triggeredActivityConditionText": "",
+          "triggeredActivityTargets": "targets",
+          "triggeredActivityRollAs": "self",
+          "triggeredActivityConsume": true,
+          "triggeredActivityConfigure": true,
+          "autoConsume": false,
+          "forceConsumeDialog": "default",
+          "forceRollDialog": "default",
+          "forceDamageDialog": "default",
+          "confirmTargets": "default",
+          "autoTargetType": "any",
+          "autoTargetAction": "default",
+          "automationOnly": false,
+          "otherActivityCompatible": true,
+          "otherActivityAsParentType": true,
+          "identifier": "swarm-push",
+          "displayActivityName": false,
+          "rollMode": "default",
+          "chooseEffects": false,
+          "toggleEffect": false,
+          "ignoreFullCover": false,
+          "removeChatButtons": "default",
+          "magicEffect": false,
+          "magicDamage": false,
+          "noConcentrationCheck": false,
+          "skipConcentrationCheck": false,
+          "autoCEEffects": "default"
+        },
+        "isOverTimeFlag": false,
+        "overTimeProperties": {
+          "saveRemoves": true,
+          "rollAs": "target",
+          "preRemoveConditionText": "",
+          "postRemoveConditionText": ""
+        },
+        "regionBehavior": {
+          "enabled": false,
+          "dispositionFilter": -1,
+          "excludeSource": true,
+          "oncePerTurn": true,
+          "wallRestriction": "none",
+          "regionVisibility": 2,
+          "attachToken": "default",
+          "templateOrigin": "default",
+          "rules": []
+        },
+        "regionLight": {
+          "enabled": false,
+          "dim": 0,
+          "bright": 0,
+          "color": null,
+          "alpha": 0.5,
+          "luminosity": 0.5,
+          "animationType": "",
+          "animationSpeed": 5,
+          "animationIntensity": 5
+        },
+        "name": "移动目标",
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          },
+          "visible": true
         }
       }
     },
@@ -229,6 +392,23 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "gathered-swarm",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "gathered-swarm",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "_stats": {

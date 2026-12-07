@@ -283,6 +283,30 @@
         "name": "获得法术",
         "flags": {},
         "hint": ""
+      },
+      "wxjqQtHaTFjpPn3L": {
+        "name": "集群伤害",
+        "type": "ScaleValue",
+        "_id": "wxjqQtHaTFjpPn3L",
+        "configuration": {
+          "identifier": "swarm-extra-damage",
+          "type": "dice",
+          "distance": {
+            "units": ""
+          },
+          "scale": {
+            "3": {
+              "faces": 6,
+              "number": 1
+            },
+            "11": {
+              "faces": 8
+            }
+          }
+        },
+        "flags": {},
+        "value": {},
+        "hint": ""
       }
     },
     "spellcasting": {

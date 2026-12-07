@@ -223,7 +223,11 @@
       },
       "origin": "Compendium.dnd5e_classpack.extra-ability.x5rkrFYjoYkkY1jj",
       "transfer": false,
-      "flags": {},
+      "flags": {
+        "cat": {
+          "identifier": "writhing-tide-flight"
+        }
+      },
       "tint": "#ffffff",
       "_stats": {
         "coreVersion": "14.368",
@@ -304,6 +308,23 @@
       "noConcentrationCheck": false,
       "toggleEffect": false,
       "ignoreTotalCover": false
+    },
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "writhing-tide",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "effect": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "writhing-tide",
+            "rules": "2014"
+          }
+        ]
+      }
     }
   },
   "ownership": {

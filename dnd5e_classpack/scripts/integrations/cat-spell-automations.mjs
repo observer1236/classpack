@@ -83,8 +83,14 @@ import { mistyWanderer } from "./misty-wanderer.mjs";
 import { elegantManeuver } from "./elegant-maneuver.mjs";
 import { planarWarrior, planarWarriorMark } from "./planar-warrior.mjs";
 import { feyReinforcements } from "./fey-reinforcements.mjs";
+import { gatheredSwarm } from "./gathered-swarm.mjs";
+import { writhingTide } from "./writhing-tide.mjs";
+import { swarmingDispersal } from "./swarming-dispersal.mjs";
 
 const features = {
+  "gathered-swarm": { id: "PTCrPW76ym8UFl6t", macro: gatheredSwarm },
+  "writhing-tide": { id: "x5rkrFYjoYkkY1jj", macro: writhingTide },
+  "swarming-dispersal": { id: "IMV7fmo8A5rk0rzm", macro: swarmingDispersal },
   "fey-reinforcements": { id: "DcQOhZPhVZbslq9W", macro: feyReinforcements },
   "shadowy-dodge": { id: "PdBrw1PES4UJnlVT", macro: shadowyDodge },
   "stalkers-flurry": { id: "lvgd0LAWO41fbYRk", macro: stalkersFlurry },
