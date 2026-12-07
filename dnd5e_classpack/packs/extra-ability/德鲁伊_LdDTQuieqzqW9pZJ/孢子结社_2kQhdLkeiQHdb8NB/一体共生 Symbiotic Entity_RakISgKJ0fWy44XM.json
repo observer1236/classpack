@@ -67,7 +67,8 @@
         "range": {
           "units": "self",
           "special": "",
-          "override": false
+          "override": false,
+          "value": ""
         },
         "target": {
           "template": {
@@ -82,11 +83,11 @@
           },
           "affects": {
             "count": "",
-            "type": "",
+            "type": "self",
             "choice": false,
             "special": ""
           },
-          "prompt": true,
+          "prompt": false,
           "override": false
         },
         "uses": {
@@ -155,7 +156,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "symbiotic-entity",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -213,7 +214,63 @@
     },
     "properties": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "symbioticSpores1",
+      "name": "一体共生 Symbiotic Entity",
+      "img": "icons/magic/nature/root-vine-entangled-humanoid.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "duration": {
+        "value": 600,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "flags": {
+        "cat": {
+          "identifier": "symbiotic-entity",
+          "specialDuration": [
+            "tempHP"
+          ],
+          "macros": {
+            "roll": [
+              {
+                "source": "chris-premades",
+                "identifier": "damageBonusToOneRoll",
+                "rules": "all"
+              }
+            ]
+          },
+          "genericConfig": {
+            "chris-premades": {
+              "damageBonusToOneRoll": {
+                "bonus": "1d6",
+                "bonusDamageType": [
+                  "necrotic"
+                ],
+                "attackType": [
+                  "meleeWeaponAttack"
+                ],
+                "requireHit": true,
+                "everyRoll": true,
+                "prompt": false,
+                "allowCritical": true
+              }
+            }
+          }
+        }
+      },
+      "system": {
+        "changes": [],
+        "conditions": "{}",
+        "origin": {}
+      },
+      "_key": "!items.effects!RakISgKJ0fWy44XM.symbioticSpores1"
+    }
+  ],
   "folder": "2kQhdLkeiQHdb8NB",
   "sort": 25000000,
   "flags": {
@@ -241,7 +298,24 @@
       "reactionCondition": "",
       "otherCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "symbiotic-entity",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "symbiotic-entity",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",

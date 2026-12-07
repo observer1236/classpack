@@ -91,6 +91,10 @@ import { slayersPrey } from "./slayers-prey.mjs";
 import { supernaturalDefense } from "./supernatural-defense.mjs";
 import { slayersCounter } from "./slayers-counter.mjs";
 import { magicUsersNemesis } from "./magic-users-nemesis.mjs";
+import { registerSymbioticTempHPReplacement, symbioticEntity } from "./symbiotic-entity.mjs";
+import { haloOfSpores } from "./halo-of-spores.mjs";
+import { spreadingSpores } from "./spreading-spores.mjs";
+import { fungalInfestation } from "./fungal-infestation.mjs";
 
 const features = {
   "gathered-swarm": { id: "PTCrPW76ym8UFl6t", macro: gatheredSwarm },
@@ -101,6 +105,10 @@ const features = {
   "supernatural-defense": { id: "YMVLurWdUfCApbPa", macro: supernaturalDefense },
   "magic-users-nemesis": { id: "6tL2DF7EFrYNcZki", macro: magicUsersNemesis },
   "slayers-counter": { id: "FghPh1QoXjq2lH5W", macro: slayersCounter },
+  "halo-of-spores": { id: "XvZtgLjExeMcMxrd", macro: haloOfSpores },
+  "symbiotic-entity": { id: "RakISgKJ0fWy44XM", macro: symbioticEntity },
+  "fungal-infestation": { id: "esOkyryLICY1Aew7", macro: fungalInfestation },
+  "spreading-spores": { id: "lRPmBxHLeaBTnDC0", macro: spreadingSpores },
   "fey-reinforcements": { id: "DcQOhZPhVZbslq9W", macro: feyReinforcements },
   "shadowy-dodge": { id: "PdBrw1PES4UJnlVT", macro: shadowyDodge },
   "stalkers-flurry": { id: "lvgd0LAWO41fbYRk", macro: stalkersFlurry },
@@ -212,6 +220,7 @@ Hooks.once("setup", () => {
   }
   Hooks.on("dnd5e.advancementManagerComplete", syncStormAuraAfterAdvancement);
   registerRecklessAbandonTempHPTracking();
+  registerSymbioticTempHPReplacement();
   registerRageBeyondDeathProtection();
   if (game.modules.get("chris-premades")?.active) registerUnstoppable();
   registerConvergentFuture();

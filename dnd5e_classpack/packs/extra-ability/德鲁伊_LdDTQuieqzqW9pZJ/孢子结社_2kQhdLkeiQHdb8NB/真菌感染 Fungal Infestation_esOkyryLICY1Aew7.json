@@ -70,9 +70,10 @@
         },
         "effects": [],
         "range": {
-          "units": "self",
+          "units": "ft",
           "special": "",
-          "override": false
+          "override": false,
+          "value": "10"
         },
         "target": {
           "template": {
@@ -86,8 +87,8 @@
             "stationary": false
           },
           "affects": {
-            "count": "",
-            "type": "",
+            "count": "1",
+            "type": "creature",
             "choice": false,
             "special": ""
           },
@@ -148,7 +149,7 @@
           "automationOnly": false,
           "otherActivityCompatible": true,
           "otherActivityAsParentType": true,
-          "identifier": "",
+          "identifier": "fungal-infestation",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -233,7 +234,24 @@
       "reactionCondition": "",
       "effectCondition": ""
     },
-    "dnd5e": {}
+    "dnd5e": {},
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "fungal-infestation",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "fungal-infestation",
+            "rules": "2014"
+          }
+        ]
+      }
+    }
   },
   "_stats": {
     "coreVersion": "14.368",
