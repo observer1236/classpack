@@ -95,8 +95,12 @@ import { registerSymbioticTempHPReplacement, symbioticEntity } from "./symbiotic
 import { haloOfSpores } from "./halo-of-spores.mjs";
 import { spreadingSpores } from "./spreading-spores.mjs";
 import { fungalInfestation } from "./fungal-infestation.mjs";
+import { bendLuck } from "./bend-luck.mjs";
+import { spellBombardment } from "./spell-bombardment.mjs";
 
 const features = {
+  "bend-luck": { id: "2rHHPjPZWDNC4BSY", macro: bendLuck, pack: "class-abilityphb" },
+  "spell-bombardment": { id: "5PwOFQEanri0RnxI", macro: spellBombardment, pack: "class-abilityphb" },
   "gathered-swarm": { id: "PTCrPW76ym8UFl6t", macro: gatheredSwarm },
   "writhing-tide": { id: "x5rkrFYjoYkkY1jj", macro: writhingTide },
   "swarming-dispersal": { id: "IMV7fmo8A5rk0rzm", macro: swarmingDispersal },
