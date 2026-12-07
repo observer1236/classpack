@@ -82,25 +82,6 @@
               "duplicateSource": null,
               "exportSource": null
             }
-          },
-          {
-            "_id": "gb9aEytaugsvy5wD",
-            "level": {
-              "min": null,
-              "max": null
-            },
-            "uuid": null,
-            "_stats": {
-              "compendiumSource": null,
-              "duplicateSource": null,
-              "coreVersion": "14.368",
-              "systemId": "dnd5e",
-              "systemVersion": "6.0.5",
-              "createdTime": 1757095621075,
-              "modifiedTime": 1757097374903,
-              "lastModifiedBy": "WqWGW8MuBm7BNHxt",
-              "exportSource": null
-            }
           }
         ],
         "range": {
@@ -139,7 +120,7 @@
         "effectConditionText": "",
         "macroData": {
           "name": "Midi Use",
-          "command": "const activityId = \"threat-aura-activate\";\nconst saveId = \"threat-aura-save\";\n\nif (workflow.activity.midiProperties.identifier !== activityId) return;\n\nif (workflow.macroPass === \"preActiveEffects\") {\n  const sourceToken = workflow.token;\n  if (!sourceToken) return;\n\n  const saveActivity = workflow.item.system.activities.find(\n    a => a.type === 'save'\n  );\n  if (!saveActivity) return;\n\n  const targets = MidiQOL.findNearby(-1, sourceToken, 30, {\n    includeToken: false,\n    includeIncapacitated: true,\n    relative: true\n  }).filter(t => t.actor);\n\n  workflow.threatAuraInitialTargets =\n    targets.map(t => t.actor.uuid);\n\n  if (!targets.length) return;\n\n  await MidiQOL.completeActivityUse(\n    saveActivity,\n    {\n      midiOptions: {\n        targetUuids: targets.map(t => t.document.uuid),\n        ignoreUserTargets: true,\n        workflowOptions: {\n          noOnUseMacro: true,\n        }\n      }\n    },\n    { configure: false },\n    { create: true }\n  );\n}\n\nelse if (workflow.macroPass === \"postActiveEffects\") {\n  const aura = workflow.actor.effects.find(\n    effect =>\n      effect.type === \"auraeffects.aura\" &&\n      DAE.getEffectSource(effect).activityUuid === workflow.activity.uuid\n  );\n\n  if (!aura) return;\n\n  const initialTargets = workflow.threatAuraInitialTargets ?? [];\n\n  // 等待 Aura Effects 创建初始子效果\n  for (let i = 0; i < 40; i++) {\n    const ready = initialTargets.every(actorUuid => {\n      const actor = fromUuidSync(actorUuid);\n      return actor?.effects.some(e => e.flags?.auraeffects?.fromAura === aura.uuid);\n    });\n\n    if (ready) break;\n    await new Promise(resolve => setTimeout(resolve, 50));\n  }\n\n  await aura.update({\n    \"flags.dae.threatAuraInitial\": false\n  });\n}"
+          "command": ""
         },
         "ignoreTraits": {
           "idi": false,
@@ -276,7 +257,7 @@
         ],
         "flags": {},
         "range": {
-          "units": "self",
+          "units": "any",
           "override": false,
           "special": ""
         },
@@ -288,8 +269,10 @@
             "type": ""
           },
           "affects": {
+            "type": "creature",
+            "count": "1",
             "choice": false,
-            "type": ""
+            "special": ""
           },
           "override": false,
           "prompt": true
@@ -321,7 +304,7 @@
             "wis"
           ],
           "dc": {
-            "calculation": "spellcasting",
+            "calculation": "cha",
             "formula": ""
           },
           "visible": true
@@ -358,7 +341,7 @@
           "automationOnly": true,
           "otherActivityCompatible": false,
           "otherActivityAsParentType": true,
-          "identifier": "save",
+          "identifier": "threat-aura-save",
           "displayActivityName": false,
           "rollMode": "default",
           "chooseEffects": false,
@@ -371,13 +354,12 @@
           "skipConcentrationCheck": false,
           "autoCEEffects": "default"
         },
-        "isOverTimeFlag": true,
+        "isOverTimeFlag": false,
         "overTimeProperties": {
-          "saveRemoves": false,
-          "rollAs": "source",
+          "saveRemoves": true,
           "preRemoveConditionText": "",
           "postRemoveConditionText": "",
-          "turnChoice": "start"
+          "rollAs": "target"
         },
         "otherActivityId": "none",
         "otherActivityAsParentType": true,
@@ -431,7 +413,7 @@
       "duration": {
         "value": 3600,
         "units": "seconds",
-        "expiry": "turnStart",
+        "expiry": null,
         "expired": false
       },
       "origin": "Compendium.dnd5e_classpack.class-abilityphb.8zoMnbYdejOaDvXu",
@@ -451,6 +433,18 @@
         },
         "core": {
           "overlay": false
+        },
+        "cat": {
+          "identifier": "avenging-angel",
+          "macros": {
+            "aura": [
+              {
+                "source": "dnd5e_classpack",
+                "identifier": "avenging-angel",
+                "rules": "2014"
+              }
+            ]
+          }
         }
       },
       "tint": "#ffffff",
@@ -503,118 +497,6 @@
       "_key": "!items.effects!8zoMnbYdejOaDvXu.f3WYikh5TP5RvI66"
     },
     {
-      "name": "复仇天使",
-      "img": "icons/magic/holy/angel-wings-gray.webp",
-      "origin": null,
-      "transfer": false,
-      "_id": "gb9aEytaugsvy5wD",
-      "type": "auraeffects.aura",
-      "system": {
-        "showRadius": true,
-        "applyToSelf": false,
-        "bestFormula": "",
-        "canStack": false,
-        "color": null,
-        "combatOnly": true,
-        "disableOnHidden": true,
-        "distanceFormula": "30",
-        "disposition": -1,
-        "evaluatePreApply": false,
-        "overrideName": "",
-        "script": "",
-        "stashedChanges": [],
-        "stashedStatuses": [],
-        "changes": [
-          {
-            "key": "macro.itemMacro",
-            "value": "",
-            "priority": 20,
-            "type": "custom",
-            "phase": "initial",
-            "_id": "4rZUjiLnY6EP7rIh",
-            "conditions": "{}",
-            "replacement": ""
-          },
-          {
-            "key": "flags.midi-qol.ActivityOverTime",
-            "value": "save",
-            "priority": 20,
-            "type": "add",
-            "phase": "initial",
-            "_id": "DoJ9cIFpYruXmBMz",
-            "conditions": "{}",
-            "replacement": ""
-          }
-        ],
-        "rider": {
-          "statuses": []
-        },
-        "collisionType": "move",
-        "origin": {
-          "actor": null,
-          "behavior": null,
-          "effect": null,
-          "item": "Compendium.dnd5e_classpack.class-abilityphb.Item.8zoMnbYdejOaDvXu",
-          "message": null
-        },
-        "conditions": "{}",
-        "magical": true
-      },
-      "disabled": false,
-      "duration": {
-        "value": 3600,
-        "units": "seconds",
-        "expiry": "turnStart",
-        "expired": false
-      },
-      "description": "",
-      "tint": "#ffffff",
-      "statuses": [
-        "frightened"
-      ],
-      "sort": 0,
-      "flags": {
-        "dae": {
-          "enableCondition": "",
-          "disableCondition": "",
-          "disableIncapacitated": false,
-          "selfTarget": false,
-          "selfTargetAlways": false,
-          "dontApply": false,
-          "stackable": "noneName",
-          "showIcon": false,
-          "durationExpression": "",
-          "macroRepeat": "none",
-          "specialDuration": [],
-          "threatAuraInitial": true
-        },
-        "dnd5e": {
-          "riders": {}
-        },
-        "core": {
-          "overlay": false
-        },
-        "auraeffects": {
-          "originalType": "base"
-        }
-      },
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "14.368",
-        "systemId": "dnd5e",
-        "systemVersion": "6.0.5",
-        "createdTime": 1757095621075,
-        "modifiedTime": 1757097374903,
-        "lastModifiedBy": "WqWGW8MuBm7BNHxt",
-        "exportSource": null
-      },
-      "showIcon": 2,
-      "start": null,
-      "folder": null,
-      "_key": "!items.effects!8zoMnbYdejOaDvXu.gb9aEytaugsvy5wD"
-    },
-    {
       "name": "恐慌",
       "img": "icons/magic/holy/angel-wings-gray.webp",
       "origin": null,
@@ -651,7 +533,7 @@
       "duration": {
         "value": 60,
         "units": "seconds",
-        "expiry": "turnStart",
+        "expiry": null,
         "expired": false
       },
       "description": "",
@@ -722,8 +604,7 @@
       "itemCondition": "",
       "reactionCondition": "",
       "otherCondition": "",
-      "effectCondition": "",
-      "onUseMacroName": "[preActiveEffects]ActivityMacro-o0UE3jH8xIR8KK6z,[postActiveEffects]ActivityMacro-o0UE3jH8xIR8KK6z"
+      "effectCondition": ""
     },
     "midiProperties": {
       "autoFailFriendly": false,
@@ -734,32 +615,21 @@
       "toggleEffect": false,
       "ignoreTotalCover": false
     },
-    "dae": {
-      "macro": {
-        "name": "复仇天使 Avenging Angel",
-        "img": "icons/magic/holy/angel-wings-gray.webp",
-        "type": "script",
-        "scope": "global",
-        "command": "if (args[0] == 'off') return;\n\nif (!effect?.getFlag(\"auraeffects\", \"fromAura\")) return;\n\n// 初次激活时，真正的豁免已经由 Save Activity 完成\nif (effect.getFlag(\"dae\", \"threatAuraInitial\")) return;\n\nconst activationActivity = fromUuidSync(\n  DAE.getEffectSource(effect).activityUuid\n);\n\nconst saveActivity = activationActivity?.item?.system.activities.find(\n  a => a.type === \"save\"\n);\n\nif (!saveActivity) return;\n\nconst targetUuid =\n  token?.document?.uuid ??\n  actor?.getActiveTokens(false, true)?.[0]?.document?.uuid;\n\nif (!targetUuid) return;\n\nawait MidiQOL.completeActivityUse(\n  saveActivity,\n  {\n    midiOptions: {\n      targetUuids: [targetUuid],\n      ignoreUserTargets: true,\n      workflowOptions: {\n        noOnUseMacro: true,\n        noTargetOnUseMacro: true,\n        noProvokeReaction: true\n      }\n    }\n  },\n  { configure: false },\n  { create: true }\n);",
-        "author": "TEhQZHmGMOcY5c4a",
-        "ownership": {
-          "default": 3
-        },
-        "_id": null,
-        "folder": null,
-        "sort": 0,
-        "flags": {},
-        "_stats": {
-          "coreVersion": "13.351",
-          "systemId": "dnd5e",
-          "systemVersion": "5.3.3",
-          "createdTime": null,
-          "modifiedTime": null,
-          "lastModifiedBy": null,
-          "compendiumSource": null,
-          "duplicateSource": null,
-          "exportSource": null
-        }
+    "cat": {
+      "automation": {
+        "source": "classpack-automation",
+        "identifier": "avenging-angel",
+        "rules": "2014",
+        "version": "1.0.0"
+      },
+      "macros": {
+        "roll": [
+          {
+            "source": "dnd5e_classpack",
+            "identifier": "avenging-angel",
+            "rules": "2014"
+          }
+        ]
       }
     }
   },

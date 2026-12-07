@@ -97,8 +97,18 @@ import { spreadingSpores } from "./spreading-spores.mjs";
 import { fungalInfestation } from "./fungal-infestation.mjs";
 import { bendLuck } from "./bend-luck.mjs";
 import { spellBombardment } from "./spell-bombardment.mjs";
+import { abjureEnemy } from "./abjure-enemy.mjs";
+import { registerVowHitPointExpiry, vowOfEnmity } from "./vow-of-enmity.mjs";
+import { relentlessAvenger } from "./relentless-avenger.mjs";
+import { soulOfVengeance } from "./soul-of-vengeance.mjs";
+import { avengingAngel } from "./avenging-angel.mjs";
 
 const features = {
+  "channel-divinity-abjure-enemy": { id: "7nwusoIaAEN4QtdU", macro: abjureEnemy, pack: "class-abilityphb" },
+  "channel-divinity-vow-of-enmity": { id: "9tHkjupIEW3QqBa2", macro: vowOfEnmity, pack: "class-abilityphb" },
+  "relentless-avenger": { id: "Z0wwVSUtN7YlJNeg", macro: relentlessAvenger, pack: "class-abilityphb" },
+  "soul-of-vengeance": { id: "X7VhirgyfXKUNPdu", macro: soulOfVengeance, pack: "class-abilityphb" },
+  "avenging-angel": { id: "8zoMnbYdejOaDvXu", macro: avengingAngel, pack: "class-abilityphb" },
   "bend-luck": { id: "2rHHPjPZWDNC4BSY", macro: bendLuck, pack: "class-abilityphb" },
   "spell-bombardment": { id: "5PwOFQEanri0RnxI", macro: spellBombardment, pack: "class-abilityphb" },
   "gathered-swarm": { id: "PTCrPW76ym8UFl6t", macro: gatheredSwarm },
@@ -225,6 +235,7 @@ Hooks.once("setup", () => {
   Hooks.on("dnd5e.advancementManagerComplete", syncStormAuraAfterAdvancement);
   registerRecklessAbandonTempHPTracking();
   registerSymbioticTempHPReplacement();
+  registerVowHitPointExpiry();
   registerRageBeyondDeathProtection();
   if (game.modules.get("chris-premades")?.active) registerUnstoppable();
   registerConvergentFuture();
