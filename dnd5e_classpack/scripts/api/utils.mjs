@@ -6,6 +6,10 @@ import { tokenCenter, tokenDocument } from "./geometry.mjs";
 export const MODULE_ID = "dnd5e_classpack";
 export const SOCKET_NAME = "dnd5e_classpack";
 
+export function getCatUtils() {
+  if (game.modules.get("cat")?.active) return globalThis.cat?.utils;
+}
+
 export function log(level, ...args) {
   console[level]?.(`[${MODULE_ID}]`, ...args);
 }
@@ -165,6 +169,8 @@ function asActor(doc) {
 export function firstOwner(doc, asId = false) {
   const actor = asActor(doc);
   if (!actor) return undefined;
+  const cat = getCatUtils()?.queryUtils;
+  if (cat?.firstOwner) return cat.firstOwner(actor, asId);
 
   const ownerLevel = CONST.DOCUMENT_OWNERSHIP_LEVELS?.OWNER ?? 3;
   const ownership = foundry.utils.getProperty(actor, "ownership") ?? {};

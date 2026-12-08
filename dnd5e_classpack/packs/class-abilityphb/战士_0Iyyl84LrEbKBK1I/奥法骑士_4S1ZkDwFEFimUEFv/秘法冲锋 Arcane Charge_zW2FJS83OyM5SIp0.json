@@ -213,7 +213,7 @@
         "img": "icons/magic/movement/portal-vortex-orange.webp",
         "type": "script",
         "scope": "global",
-        "command": "if (globalThis.cat?.api && workflow.item.flags.cat?.macros?.roll?.some(macro =>\n  macro.source === \"dnd5e_classpack\" && macro.identifier === \"arcane-charge\")) return;\nconst api = globalThis.dnd5eClasspack;\nif (!api?.teleport) return ui.notifications.warn(\"请先启用 ClassPack。\");\nconst caster = workflow.token;\n\nconst range = dnd5e.utils.convertLength(30, \"ft\", canvas.scene.grid.units, { strict: false });\nreturn await api.teleport(caster, null, {\n  range, timeout: 20000, avoidOccupied: true, animate: false, previewTokens: true,\n  crosshairsConfig: { label: \"秘法冲锋\" },\n  validityFunctions: [point => !caster.checkCollision(point, { type: \"sight\", mode: \"any\" })]\n});\n",
+        "command": "if (globalThis.cat?.api && workflow.item.flags.cat?.macros?.roll?.some(macro =>\n  macro.source === \"dnd5e_classpack\" && macro.identifier === \"arcane-charge\")) return;\nconst api = globalThis.dnd5eClasspack;\nif (!api?.teleport) return ui.notifications.warn(\"请先启用 ClassPack。\");\nconst caster = workflow.token;\n\nconst range = dnd5e.utils.convertLength(30, \"ft\", canvas.scene.grid.units, { strict: false });\nreturn await api.teleport(caster, null, {\n  range, timeout: 20000, avoidOccupied: true, animate: false, previewTokens: true,\n  crosshairsConfig: { label: \"秘法冲锋\" },\n  requireSight: true\n});\n",
         "author": "WqWGW8MuBm7BNHxt",
         "ownership": {
           "default": 3

@@ -17,13 +17,14 @@
  * `scripts/api.mjs` file.
  */
 
-import { canUpdateToken, firstOwner, log, MODULE_ID, SOCKET_NAME, registerHandlebarsHelpers, resolveOriginPoint, resolveToken, resolveUserId, toSocketSafeOptions } from "./api/utils.mjs";
+import { canUpdateToken, firstOwner, getCatUtils, log, MODULE_ID, SOCKET_NAME, registerHandlebarsHelpers, resolveOriginPoint, resolveToken, resolveUserId, toSocketSafeOptions } from "./api/utils.mjs";
 import { ClasspackDialogApp } from "./api/dialog-app.mjs";
 import { registerImportedAutomation, installImportedSpellUse, prepareImportedItem } from "./integrations/imported-automation.mjs";
 import { ClasspackCrosshairs } from "./api/crosshairs.mjs";
 import { ClasspackTeleport } from "./api/teleport.mjs";
 import { createDialogUtils } from "./api/dialog-utils.mjs";
 import { calculatePushUpdates } from "./api/push.mjs";
+import { pushWithCat, teleportWithCat } from "./api/cat-movement.mjs";
 import { socketFunctions } from "./api/socket-functions.mjs";
 import { createActorItems, addFavorite, removeFavorite } from "./api/actor-items.mjs";
 import { hideActivity, installActivityVisibility } from "./api/activity-visibility.mjs";
@@ -74,8 +75,13 @@ const api = {
    * socketlib and the result is returned here.
    */
   dialog: async (...args) => {
-    const options = args[4] ?? {};
-    const targetUserId = resolveUserId(options.userId ?? options.user);
+    const [title, content, inputs, buttons, config = {}] = args;
+    const { userId, user, ...options } = config ?? {};
+    const targetUserId = resolveUserId(userId ?? user);
+    const catDialog = getCatUtils()?.dialogUtils;
+    if (catDialog?.runDialog && !options.compact) {
+      return catDialog.runDialog(targetUserId, title, content, inputs, buttons, options);
+    }
 
     if (targetUserId && targetUserId !== game.user.id) {
       if (!api.socket) {
@@ -97,16 +103,19 @@ const api = {
   updateTargets: async function (tokens, user = game.user, workflow) {
     tokens = tokens?.documents ?? tokens;
     let list = Array.isArray(tokens) || tokens instanceof Set ? tokens : [tokens];
+    const targetUser = (typeof user === "string" ? game.users.get(user) : user) ?? game.user;
     if (workflow) {
       const resolved = await Promise.all(Array.from(list, resolveToken));
-      workflow.targets = new Set(resolved.filter(Boolean));
+      const documents = resolved.filter(Boolean).map(tokenDocument);
+      const catWorkflow = getCatUtils()?.workflowUtils;
+      if (!workflow.workflowOptions.ignoreUserTargets && catWorkflow?.updateTargets) {
+        return await catWorkflow.updateTargets(workflow, documents, targetUser.id);
+      }
+      workflow.targets = new Set(documents);
       if (workflow.workflowOptions.ignoreUserTargets) return;
       list = workflow.targets.documents;
     }
     const ids = Array.from(list, token => token?.id ?? token);
-
-    let targetUser = typeof user === "string" ? game.users.get(user) : user;
-    if (!targetUser) targetUser = game.user;
 
     if (targetUser === game.user) {
       canvas.tokens?.setTargets(ids);
@@ -150,28 +159,47 @@ const api = {
     const list = Array.isArray(tokens) || tokens instanceof Set ? Array.from(tokens) : [tokens];
     const resolved = (await Promise.all(list.map(resolveToken))).filter(Boolean);
     if (!resolved.length) return;
-    const sceneId = tokenDocument(resolved[0]).parent.id;
-    if (sceneId !== canvas.scene?.id) throw new Error("ClassPack placement requires the originating scene to be viewed.");
+    const scene = tokenDocument(resolved[0]).parent;
+    if (scene.id !== canvas.scene?.id) throw new Error("ClassPack placement requires the originating scene to be viewed.");
     const reference = target == null ? null : await resolveToken(target);
     if (target != null && !reference) return;
+    if (resolved.some(token => tokenDocument(token).parent !== scene)
+      || (reference && tokenDocument(reference).parent !== scene)) throw new Error("ClassPack teleport requires one scene.");
+    const cat = getCatUtils();
+    const catMovement = cat?.tokenUtils;
+    const customPlacement = options.commit || options.callbacks || options.signal || options.validityFunctions?.length
+      || Object.keys(options.updates ?? {}).length || options.preserveOffsets === false || options.isSynchronous === false
+      || options.previewTokens === false || options.previewAlpha != null || options.avoidOccupied === false
+      || (options.checkCollision && !options.displace);
+    if (catMovement?.aimDestinationAs && catMovement.teleportToken && !customPlacement
+      && (!options.displace || catMovement.displaceToken)) {
+      return teleportWithCat(cat, resolved, reference, options);
+    }
     const requested = resolveUserId(options.userId ?? options.user);
     if (requested && requested !== game.user.id && api.socket) {
       const remote = toSocketSafeOptions({ ...options,
+        sightToken: options.sightToken ? tokenDocument(await resolveToken(options.sightToken))?.uuid : undefined,
         centerpoint: options.centerpoint ? await resolveOriginPoint(options.centerpoint) : undefined }, requested);
       const uuids = resolved.map(token => tokenDocument(token).uuid);
       return reference ? api.socket.executeAsUser("teleport", requested, uuids, tokenDocument(reference).uuid, remote)
         : api.socket.executeAsUser("teleportPoint", requested, uuids, remote);
     }
     const local = resolved.every(canUpdateToken);
-    if (!local && !api.socket) {
+    if (!options.commit && !local && !api.socket) {
       log("warn", "No permission to move these tokens; socketlib is unavailable.");
       return { x: 0, y: 0, direction: 0, elevation: 0, valid: false, cancelled: true };
     }
-    const settings = local ? options : { ...options, commit: updates => api.socket.executeAsGM("teleportUpdate", sceneId, updates,
+    const settings = local || options.commit ? options
+      : { ...options, commit: updates => api.socket.executeAsGM(options.displace ? "pushUpdate" : "teleportUpdate", scene.id, updates,
       { animate: options.animate === true, animation: options.movementAnimation }) };
     return reference ? (resolved.length > 1 ? ClasspackTeleport.group(resolved, reference, settings)
       : ClasspackTeleport.target(resolved[0], reference, settings)) : ClasspackTeleport.point(resolved, settings);
   },
+
+  /** Choose a landing point for forced movement. */
+  displace: (token, options = {}) => api.teleport(token, null, {
+    checkCollision: true, avoidOccupied: true, animate: true, ...options, displace: true
+  }),
 
   /** Push/pull in scene units, using a zero-cost forced movement action. */
   push: async function (targets, origin, distance, options = {}) {
@@ -180,9 +208,17 @@ const api = {
     if (!resolved.length) return {};
     const sceneId = tokenDocument(resolved[0]).parent.id;
     if (resolved.some(token => tokenDocument(token).parent.id !== sceneId)) throw new Error("ClassPack push requires one scene.");
-    const point = await resolveOriginPoint(origin);
+    const originDocument = tokenDocument(typeof origin === "string" ? await fromUuid(origin) : origin);
+    const point = await resolveOriginPoint(originDocument);
     if (!point) return {};
+    const cat = getCatUtils();
+    if (cat?.tokenUtils?.slideToken && cat.tokenUtils.displaceToken &&
+      options.animate !== false && options.checkCollision !== false && !options.animation) {
+      return pushWithCat(cat, resolved, originDocument?.documentName === "Token" ? originDocument : undefined,
+        point, Number(distance), options);
+    }
     const updates = calculatePushUpdates(resolved, point, Number(distance), options);
+    if (!updates.length) return {};
     const movementOptions = { animate: options.animate !== false, animation: options.animation };
     if (resolved.every(canUpdateToken)) return moveTokens(sceneId, updates, movementOptions);
     if (api.socket) return api.socket.executeAsGM("pushUpdate", sceneId, updates, movementOptions);

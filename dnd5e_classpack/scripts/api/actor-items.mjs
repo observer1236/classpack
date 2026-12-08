@@ -1,3 +1,5 @@
+import { getCatUtils } from "./utils.mjs";
+
 const actorItemQueues = new Map();
 
 /** Create actor-owned items and optionally favorite them on the same GM client. Returns UUIDs. */
@@ -15,9 +17,13 @@ export async function createActorItemsOnGM(actorUuid, data, { favorite = false, 
   const actor = await fromUuid(actorUuid);
   if (actor?.documentName !== "Actor") throw new Error("ClassPack item creation requires an Actor UUID.");
   return queueActorItems(actor, async () => {
-    const items = await actor.createEmbeddedDocuments("Item", data, options);
+    const cat = getCatUtils();
+    const items = cat?.documentUtils?.createEmbeddedDocuments
+      ? await cat.documentUtils.createEmbeddedDocuments(actor, "Item", data, options)
+      : await actor.createEmbeddedDocuments("Item", data, options);
     if (favorite) {
-      for (const item of items) await actor.system.addFavorite({
+      if (cat?.actorUtils?.addFavorites) await cat.actorUtils.addFavorites(actor, items);
+      else for (const item of items) await actor.system.addFavorite({
         type: "item", id: foundry.utils.buildRelativeUuid(item, actor)
       });
     }
@@ -41,7 +47,9 @@ export async function addFavoriteOnGM(uuid) {
   const actor = item?.actor;
   if (!actor?.system?.addFavorite) throw new Error("ClassPack favorites require an actor-owned item or activity.");
   return queueActorItems(actor, async () => {
-    await actor.system.addFavorite({
+    const cat = getCatUtils()?.actorUtils;
+    if (cat?.addFavorites) await cat.addFavorites(actor, [document]);
+    else await actor.system.addFavorite({
       type: document.item ? "activity" : "item",
       id: foundry.utils.buildRelativeUuid(item, actor) + (document.item ? `.Activity.${document.id}` : "")
     });
@@ -65,7 +73,9 @@ export async function removeFavoriteOnGM(uuid) {
   const actor = item?.actor;
   if (!actor?.system?.removeFavorite) throw new Error("ClassPack favorites require an actor-owned item or activity.");
   return queueActorItems(actor, async () => {
-    await actor.system.removeFavorite(
+    const cat = getCatUtils()?.actorUtils;
+    if (cat?.removeFavorites) await cat.removeFavorites(actor, [document]);
+    else await actor.system.removeFavorite(
       foundry.utils.buildRelativeUuid(item, actor) + (document.item ? `.Activity.${document.id}` : "")
     );
     return document.uuid;

@@ -1,7 +1,6 @@
 /**
  * Dialog helpers used by the classpack macros. Every helper accepts a `userId`
- * option and routes through the open-dialog function supplied by the entry
- * point, so socketlib routing is applied automatically.
+ * option and uses the dialog implementation selected by the public API.
  */
 
 function stripHtml(value) {
@@ -205,6 +204,7 @@ export function createDialogUtils(openDialog) {
     skipDeadAndUnconscious = true,
     maxAmount = 1,
     minAmount = 0,
+    requireTotal = false,
     userId = game.user.id,
     buttons = "okCancel",
     maxes = {},
@@ -239,7 +239,7 @@ export function createDialogUtils(openDialog) {
       });
     }
 
-    const inputs = [[inputType, options, { displayAsRows: true, radioName: "targets", totalMax: maxAmount }]];
+    const inputs = [[inputType, options, { displayAsRows: true, radioName: "targets", totalMax: maxAmount, requireTotal }]];
     if (skipDeadAndUnconscious) {
       inputs.push(["checkbox", [{ label: localize("DND5E.SkipDeadAndUnconscious", "Skip dead & unconscious"), name: "skip", options: { isChecked: true } }]]);
     }

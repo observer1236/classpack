@@ -1,4 +1,4 @@
-import { resolveOriginPoint } from "./utils.mjs";
+import { resolveOriginPoint, resolveToken } from "./utils.mjs";
 import { aimCrosshair } from "./crosshairs.mjs";
 import { occupied, pointDistance, positionAtCenter, tokenCenter, tokenDocument } from "./geometry.mjs";
 import { moveTokens } from "./movement.mjs";
@@ -18,7 +18,7 @@ class ClasspackTeleport {
     if (this.tokens.some(token => tokenDocument(token).parent !== this.scene)
       || tokenDocument(this.reference).parent !== this.scene) throw new Error("ClassPack teleport requires one scene.");
     this.commit = options.commit ?? (updates => moveTokens(this.scene.id, updates,
-      { teleport: true, animate: this.options.animate, animation: this.options.movementAnimation }));
+      { teleport: !this.options.displace, animate: this.options.animate, animation: this.options.movementAnimation }));
   }
   static group(tokens, reference, options = {}) {
     return new this(tokens, reference, { ...options, isGroup: true }).go();
@@ -60,6 +60,29 @@ class ClasspackTeleport {
       if (restore) await sheet.minimize();
       const origin = this.options.centerpoint ? await resolveOriginPoint(this.options.centerpoint) : tokenCenter(this.reference);
       const reference = tokenDocument(this.reference);
+      const sightToken = this.options.requireSight ? (this.options.sightToken
+        ? await resolveToken(this.options.sightToken) : this.reference) : null;
+      const validityFunctions = [...(this.options.validityFunctions ?? [])];
+      if (sightToken) {
+        const document = tokenDocument(sightToken);
+        const level = this.scene.levels.get(document.level);
+        const sightOrigin = tokenCenter(document);
+        validityFunctions.push(point => {
+          if (CONFIG.Canvas.polygonBackends.sight.testCollision(
+            sightOrigin, point, { type: "sight", mode: "any", level }
+          )) return false;
+          if (!this.scene.tokenVision || !document.sight?.enabled) return true;
+          const vision = document.object?.vision;
+          if (!vision) return false;
+          const config = canvas.visibility._createVisibilityTestConfig([{
+            x: point.x, y: point.y, elevation: (point.elevation ?? document.elevation) + 0.01
+          }], { tolerance: 0 });
+          return ["basicSight", "lightPerception"].some(id => {
+            const mode = document.detectionModes?.[id];
+            return mode && CONFIG.Canvas.detectionModes[id].testVisibility(vision, mode, config);
+          });
+        });
+      }
       const config = { size: this.scene.grid.distance * reference.width,
         direction: reference._source.rotation ?? reference.rotation ?? 0,
         elevation: tokenCenter(this.reference).elevation,
@@ -74,7 +97,7 @@ class ClasspackTeleport {
       this.result = await aimCrosshair({ token: this.reference, maxRange: this.options.range,
         centerpoint: origin, crosshairsConfig: config, customCallbacks: callbacks,
         checkCollision: this.options.checkCollision === true,
-        validityFunctions: [point => this.validPositions(point, origin), ...(this.options.validityFunctions ?? [])] });
+        validityFunctions: [point => this.validPositions(point, origin), ...validityFunctions] });
       await preview?.destroy();
       if (this.result.cancelled || !this.result.valid) return this.result;
       if (!this.validPositions(this.result, origin)) return { ...this.result, valid: false, cancelled: true };

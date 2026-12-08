@@ -331,7 +331,7 @@
         "img": "icons/magic/air/fog-gas-smoke-purple-blue.webp",
         "type": "script",
         "scope": "global",
-        "command": "const api = globalThis.dnd5eClasspack;\nif (!api?.teleport) return ui.notifications.warn(\"请先启用 ClassPack。\");\nconst caster = workflow.token;\n\nconst range = dnd5e.utils.convertLength(60, \"ft\", canvas.scene.grid.units, { strict: false });\nreturn await api.teleport(caster, null, {\n  range, timeout: 20000, avoidOccupied: true, animate: false, previewTokens: true,\n  crosshairsConfig: { label: \"雾遁\" },\n  validityFunctions: [point => !caster.checkCollision(point, { type: \"sight\", mode: \"any\" })]\n});\n",
+        "command": "const api = globalThis.dnd5eClasspack;\nif (!api?.teleport) return ui.notifications.warn(\"请先启用 ClassPack。\");\nconst caster = workflow.token;\n\nconst range = dnd5e.utils.convertLength(60, \"ft\", canvas.scene.grid.units, { strict: false });\nreturn await api.teleport(caster, null, {\n  range, timeout: 20000, avoidOccupied: true, animate: false, previewTokens: true,\n  crosshairsConfig: { label: \"雾遁\" },\n  requireSight: true\n});\n",
         "author": "WqWGW8MuBm7BNHxt",
         "ownership": {
           "default": 3
